@@ -115,7 +115,7 @@
 - work.html در ZIP با HTML زنده Work بایت‌به‌بایت یکسان است.
 - blog/business-growth-barriers.html در ZIP با HTML زنده Q-001 بایت‌به‌بایت یکسان است.
 - blog.html موجود در ZIP با خروجی زنده Blog Hub متفاوت است.
-- .htaccess در ZIP دارای قانون RewriteRule ^blog\.html$ blog.php [L] است؛ بنابراین منطق موجود، درخواست Blog Hub را به blog.php بازنویسی می‌کند.
+- .htaccess موجود در ZIP دارای قانون RewriteRule ^blog\.html$ blog.php [L] است؛ اگر این فایل در لایه وب‌سرور فعال باشد، این قانون درخواست Blog Hub را به blog.php بازنویسی می‌کند. مسیر واقعی اجرا در Production از روی این ZIP به‌تنهایی مستقل تأیید نشده است.
 - blog.php به blogmaker/posts.json وابسته است. فایل blogmaker/posts.json و پوشه blogmaker/ در ZIP ارسالی وجود ندارند؛ پس داده لازم برای بازتولید کامل لیست مقاله‌ها در این بسته حاضر نیست.
 - blog.html استاتیک بک‌آپ دو canonical دارد و به /assets/js/blog-pagination.js ارجاع می‌دهد؛ این JS در ZIP موجود نیست. در مقابل، HTML زنده Blog Hub یک canonical دارد و به این فایل pagination ارجاع نمی‌دهد.
 - این اختلاف‌ها به معنی خرابی Production نیستند؛ اما نشان می‌دهند زیرمجموعه بک‌آپ برای بازسازی کامل Blog Hub کافی نیست.
