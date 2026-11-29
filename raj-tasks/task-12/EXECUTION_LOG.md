@@ -56,3 +56,16 @@
 - تلاش واکشی مستقیم `media.githubusercontent.com` از کانکتور با محدودیت دامنه مجاز GitHub رد شد. بنابراین محتویات tar.gz هنوز استخراج یا بررسی نشده‌اند.
 - بازکردن هر سه URL از ابزار وب با `DisabledError` شکست خورد؛ این وضعیت به معنی down بودن سایت نیست و هیچ HTTP status/header جاری به دست نیامد.
 - نتیجه: URL Work و مرجع نسخه ۲۸ نوامبر ثبت شدند؛ اما بررسی سورس و بک‌آپ واقعی، تست HTTP جاری و Preview همچنان مسدودند.
+
+
+## 2026-11-29 — بررسی خروجی HTTP و زیرمجموعه بک‌آپ کاربر
+- ZIP خروجی PowerShell (task12-evidence.zip) باز شد؛ هر سه URL با HTTP 200، صفر redirect و final URL برابر URL درخواست‌شده گزارش شده‌اند.
+- HTML زنده هر سه صفحه بررسی شد؛ هرکدام دقیقاً یک canonical self-referential دارند.
+- headers مشاهده‌شده و SHA-256 HTMLها در evidence/live-http-capture.md ثبت شدند.
+- ZIP زیرمجموعه بک‌آپ (task12-backup-subset.zip) باز شد؛ 113 ورودی و 33,204,322 بایت.
+- SHA-256 آرشیو: eecb3aa742f78627cef271a6593eaa9a0b993798af528c596fc8597dab573a3e.
+- work.html و blog/business-growth-barriers.html بک‌آپ با HTML زنده متناظر بایت‌به‌بایت یکسان‌اند.
+- Blog Hub بک‌آپ با خروجی زنده متفاوت است. .htaccess درخواست blog.html را به blog.php بازنویسی می‌کند؛ blog.php وابسته به blogmaker/posts.json است که در ZIP نیست.
+- blog.html استاتیک بک‌آپ دو canonical دارد و به assets/js/blog-pagination.js ارجاع می‌دهد که در ZIP نیست؛ HTML زنده یک canonical دارد و این فایل JS را ارجاع نمی‌دهد.
+- کاندید قبلی اصلاح canonical متوقف شد؛ چون HTML زنده هر سه صفحه canonical یکتا و self-referential دارد.
+- هیچ Patch یا Restore در Preview/Production اجرا نشده است. اقدام بعدی محدود به دریافت وابستگی‌های مفقود Blog Hub و تأیید مسیر runtime در Preview است.
