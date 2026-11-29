@@ -1,101 +1,62 @@
-# اصلاح محدود پیشنهادی و برنامه تست قبل/بعد
+# پیشنهاد اصلاح محدود و برنامه تست — Task 12
 
 **مرجع تصمیم:** [Issue #13](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/13)  
-**وضعیت:** کاندید مشروط؛ Diff قابل اعمال و تست قبل/بعد هنوز مسدود است.
+**وضعیت:** هیچ Patch سایت برای اجرا پیشنهاد نمی‌شود؛ ایراد قابل اثباتی که اصلاح آن موجه باشد فعلاً شناسایی نشده است.
 
-## 1. کاندید اصلاح
+## 1. نتیجه بررسی صفحات زنده
 
-**هدف محدود:** تضمین اینکه صفحه هدف فقط یک canonical معتبر داشته باشد و آن canonical به URL نهایی همان صفحه اشاره کند.
+خروجی PowerShell کاربر در 2026-11-29 برای Work، Blog Hub و Q-001 نشان می‌دهد:
+- هر سه HTTP 200 و بدون redirect بوده‌اند.
+- هر سه دقیقاً یک canonical self-referential دارند.
+- هدرها و checksumها در [live-http-capture.md](../evidence/live-http-capture.md) ثبت شده‌اند.
 
-**چرایی انتخاب:** در سابقه تحویل قدیمی Q-001، duplicate canonical در پیش‌نمایش گزارش شده بود. گزارش QA بعدی #6 برای مقاله و Blog Hub self-canonical را گزارش کرد؛ بنابراین معلوم نیست ایراد در نسخه فعلی وجود دارد. اصلاح فقط در صورت مشاهده مجدد ایراد در HTML خام مجاز است.
+بنابراین پیشنهاد قبلی اصلاح canonical صریحاً پس گرفته می‌شود. اعمال آن بدون وجود ایراد، تغییر غیرضروری و پرریسک است.
 
-**دامنه پیشنهادی:** فقط یک صفحه (ترجیحاً همان صفحه‌ای که ممیزی #15 ایراد را روی آن اثبات کند)؛ نه اصلاح هم‌زمان همه صفحات و نه تغییر قالب سراسری.
+## 2. یافته بک‌آپ Blog Hub — هنوز Patch نیست
 
-## 2. Diff مفهومی (نمونه، نه Patch آماده اعمال)
+در ZIP زیرمجموعه بک‌آپ:
+- `.htaccess` حاوی قانون rewrite از `blog.html` به `blog.php` است؛ فعال‌بودن آن در Production مستقلاً اثبات نشده.
+- `blog.php` به `blogmaker/posts.json` وابسته است.
+- `blogmaker/posts.json` در ZIP زیرمجموعه وجود ندارد.
+- `blog.html` استاتیک بک‌آپ با HTML زنده متفاوت است؛ HTML زنده یک canonical دارد، درحالی‌که نسخه استاتیک بک‌آپ دو canonical دارد.
 
-اگر HTML خام نشان داد canonical تکراری/اشتباه است، head صفحه باید به یک تگ canonical واحد و دقیق محدود شود:
+این تفاوت‌ها نقص قطعی Production نیستند. تا زمان بررسی فایل‌های runtime کامل، انتخاب هر فایل برای اصلاح یا تولید Diff واقعی توجیه ندارد.
 
-```diff
- <head>
--  <link rel="canonical" href="https://example.invalid/old-or-duplicate-url">
--  <link rel="canonical" href="https://example.invalid/another-url">
-+  <link rel="canonical" href="https://example.invalid/final-page-url">
- </head>
-```
+## 3. Diff و مسیر فایل
 
-مقادیر `example.invalid` صرفاً placeholder هستند و نباید وارد سایت شوند. URL نهایی باید از پاسخ واقعی و تصمیم مالک استخراج شود.
+**Diff اجرایی ارائه نمی‌شود.** نمونه Diff canonical قبلی حذف شده، چون با وضعیت واقعی HTML زنده سازگار نیست. مسیرهای فایل‌های بک‌آپ که مشاهده شده‌اند:
+- `task12-backup-subset/.htaccess`
+- `task12-backup-subset/blog.php`
+- `task12-backup-subset/blog.html`
+- وابستگی غایب: `task12-backup-subset/blogmaker/posts.json`
 
-## 3. مسیر دقیق فایل و مرجع سالم
+این مسیرها مسیرهای داخل ZIP زیرمجموعه‌اند، نه مسیر تأییدشده روی هاست Production.
 
-| مورد لازم | وضعیت فعلی |
+## 4. Known-good و rollback
+
+- برای `work.html` و `blog/business-growth-barriers.html` نسخه ZIP با HTML زنده byte-identical است؛ این فقط تطابق محتوای همان دو فایل را ثابت می‌کند.
+- برای Blog Hub نسخه Known-good کامل/قابل‌بازتولید تعیین نشده است.
+- رویه rollback در [backup-and-rollback.md](backup-and-rollback.md) ثبت شده؛ rollback واقعی اجرا یا آزموده نشده است.
+- هیچ فایل Production تغییر نکرده است.
+
+## 5. تست‌ها و محدودیت محیط
+
+راژ Preview/Staging جداگانه ندارد؛ سه URL هدف همگی Production هستند.
+
+| تست | نتیجه |
 |---|---|
-| مسیر آرشیو معرفی‌شده | `mother-website/backup-Nov-28-2026-1.tar.gz` در `iemawant/raj-asset`؛ فایل LFS است و محتوایش هنوز در دسترس ابزار نیست |
-| مسیر دقیق فایل هدف داخل سورس | نامشخص؛ آرشیو هنوز استخراج نشده |
-| نام فایل/قالب/قالب فرزند | نامشخص |
-| نسخه سالم پیش از اصلاح | نامشخص؛ SHA/Release/Backup ID ارائه نشده |
-| نسخه Preview برای اعمال Diff | ارائه نشده |
-| URLهای سه صفحه هدف | Work: `https://rajtm.ir/work.html`؛ Blog Hub و Q-001 نیز از کاربر دریافت شدند؛ تست جاری هنوز ناموفق است |
+| Baseline HTTP/redirect/canonical سه صفحه | انجام شد؛ خروجی PowerShell کاربر |
+| مقایسه byte-level Work و Q-001 با ZIP | انجام شد؛ identical |
+| مقایسه Blog Hub با ZIP | انجام شد؛ متفاوت |
+| اجرای Patch در Preview | غیرقابل اجرا؛ Preview وجود ندارد |
+| تست بعد از Patch | انجام نشده؛ Patch معتبری انتخاب نشده |
+| restore/rollback آزمایشی | انجام نشده |
+| تست Production پس از تغییر | انجام نشده؛ تغییری مجاز/اعمال نشده |
 
-به همین دلیل مسیر ساختگی مانند `index.html` یا مسیر فرضی WordPress ثبت نمی‌شود. برای Patch واقعی، فایل هدف باید از سورس/ZIP واقعی استخراج و مسیر آن با مالک تأیید شود.
+## 6. دروازه تصمیم #13
 
-## 4. تست قبل از تغییر (Baseline)
+آرشیا باید یکی از این تصمیم‌ها را در #13 ثبت کند:
+1. پذیرش بسته baseline و backup review بدون Patch، با توجه به نبود Preview و نبود ایراد اثبات‌شده؛ یا
+2. تعیین اصلاح مشخص و تأیید صریح تغییر Production، همراه با فایل‌های مجاز، زمان نگهداری، Known-good و معیار rollback.
 
-برای صفحه انتخاب‌شده، پیش از اعمال Diff این موارد ذخیره شوند:
-- GET status و تمام redirect hopها با URL، status و Location
-- تمام تگ‌های canonical در HTML خام و مقدار دقیق href
-- canonical در DOM پس از بارگذاری صفحه
-- meta robots و X-Robots-Tag
-- پاسخ و canonical لینک‌های اصلی ورودی/خروجی صفحه
-- یک نسخه HTML خام و screenshot از Preview
-- نسخه فایل و checksum
-
-**نتیجه فعلی:** تست قبل انجام نشده؛ محیط نتوانست DNS دامنه را resolve کند و Preview در دسترس نبود.
-
-## 5. تست بعد از تغییر
-
-پس از اعمال Patch فقط در Preview:
-1. همان درخواست GET و همان User-Agent/محیط را تکرار کن.
-2. پاسخ HTTP و زنجیره redirect را با Baseline مقایسه کن.
-3. اطمینان حاصل کن دقیقاً یک canonical وجود دارد و href آن برابر URL نهایی مورد انتظار است.
-4. تمام لینک‌های اصلی را دنبال کن و status/مقصدشان را ثبت کن.
-5. HTML اولیه و DOM نهایی را مقایسه کن.
-6. رفتار موبایل و دسکتاپ و هر مسیر وابسته را بررسی کن.
-7. اگر هر لینک شکسته، status غیرمنتظره یا canonical نادرست بود، Patch را رد و Preview را به نسخه سالم برگردان.
-
-**نتیجه فعلی:** تست بعد انجام نشده؛ هیچ Patch واقعی اعمال نشده است.
-
-## 6. معیار پذیرش برای #13
-
-- مسیر دقیق فایل‌های تغییرکرده و Diff واقعی
-- مرجع Known-good و checksum/نسخه
-- نتیجه تست قبل و بعد با شواهد قابل بازتولید
-- تأیید عدم شکست لینک‌ها، پاسخ صفحات و canonical
-- ترتیب rollback و امکان اجرای آن
-- تصمیم آرشیا درباره دامنه اثر و زمان استقرار
-
-هیچ‌یک از موارد بالا به معنی مجوز Production نیست. انتخاب تغییر و زمان استقرار باید در #13 ثبت شود.
-
-
-## الحاقیه 2026-11-29 — بازنگری کاندید اصلاح پس از مشاهده HTML زنده و بک‌آپ
-
-خروجی زنده PowerShell نشان می‌دهد هر سه صفحه در پاسخ دریافت‌شده دقیقاً یک canonical self-referential دارند. بنابراین **کاندید قبلی اصلاح canonical در وضعیت فعلی توجیه اجرایی ندارد و نباید اعمال شود**.
-
-یافته جدید، شکاف کامل‌بودن بسته بک‌آپ برای Blog Hub است:
-- در .htaccess موجود در ZIP، برای blog.html قانون rewrite به blog.php تعریف شده است؛ فعال‌بودن همین قانون در لایه وب‌سرور Production مستقلاً تأیید نشده است.
-- blog.php داده مقاله‌ها را از blogmaker/posts.json می‌خواند.
-- blogmaker/posts.json در زیرمجموعه بک‌آپ ارسالی وجود ندارد.
-- نسخه زنده Blog Hub با blog.html و blog.php ذخیره‌شده در ZIP یکسان نیست.
-
-**اقدام محدود پیشنهادی فعلی (غیر Production):** تکمیل بسته backup/restore با دریافت فقط blogmaker/posts.json و فایل‌های runtime لازم در blogmaker/؛ سپس اجرای مقایسه خروجی blog.php در Preview با Blog Hub زنده. این اقدام، Patch سایت نیست و هیچ فایل زنده‌ای را تغییر نمی‌دهد.
-
-**مسیرهای دقیق شناسایی‌شده در ZIP:**
-- task12-backup-subset/.htaccess
-- task12-backup-subset/blog.php
-- task12-backup-subset/blog.html
-- وابستگی مفقود: task12-backup-subset/blogmaker/posts.json (در ZIP وجود ندارد)
-
-**Known-good:** برای فایل‌های work.html و Q-001، نسخه بک‌آپ با HTML زنده byte-identical است. برای Blog Hub، نسخه Known-good قابل بازتولید هنوز تعیین نشده است؛ چون ورودی runtime فوق غایب است. SHA-256ها در evidence index ثبت شده‌اند.
-
-**ترتیب rollback:** چون در این اقدام هیچ تغییر Production وجود ندارد، rollback اجرایی مطرح نیست. اگر بعداً تغییر مجاز و محدود در Preview انجام شود: توقف تغییر، بازگردانی فقط فایل‌های تغییرکرده از نسخه Known-good تأییدشده، تطبیق checksum، سپس اجرای مجدد سه تست HTTP/canonical و لینک‌های اصلی.
-
-**تست‌های انجام‌شده:** تست HTTP/redirect/canonical قبل از تغییر از خروجی کاربر موجود است؛ مقایسه بایت‌به‌بایت Work و Q-001 انجام شده؛ Blog Hub mismatch ثبت شده است. تست Preview، تست بعد از تغییر و restore آزمایشی انجام نشده‌اند.
+تا ثبت تصمیم، هیچ تغییر Production انجام نمی‌شود. معیارهای توقف #13 (لینک شکسته، پاسخ غیرمنتظره، canonical نادرست) برای هر تست مجاز لازم‌الاجرا هستند.
