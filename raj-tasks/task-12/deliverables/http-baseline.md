@@ -53,12 +53,20 @@ curl -sS -D headers.txt -o page.html \
 
 برای زنجیره redirect، اجرای جداگانه با `-L` و `-w` انجام شود و خروجی هر hop نیز ذخیره شود؛ فقط خروجی نهایی کافی نیست.
 
+## URLهای Preview معرفی‌شده توسط کاربر
+
+این URLها برای سه صفحه ارائه شده‌اند، اما واکشی آن‌ها از محیط ابزار با `DisabledError` ناموفق بوده است؛ بنابراین status/headers/redirect/canonical جاری قابل تأیید نیست:
+
+- Work: `https://rajtm.ir/work.html`
+- Blog Hub: `https://rajtm.ir/blog.html`
+- Q-001: `https://rajtm.ir/blog/business-growth-barriers.html`
+
 ## وضعیت
 
+- [x] URL Work از کاربر دریافت شد
 - [x] استخراج داده تاریخی Q-001 و Blog Hub
 - [x] ثبت URLهای تاریخی موجود
 - [x] تفکیک داده تاریخی از مقدار جاری
-- [ ] URL قطعی Work
 - [ ] پاسخ HTTP و زنجیره redirect جاری هر سه صفحه
 - [ ] canonical دقیق و شمارش تگ‌های canonical در HTML خام
 - [ ] ذخیره headers خام هر hop
