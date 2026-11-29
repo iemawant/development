@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="fa-IR" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- PREVIEW SAFETY: replace only after explicit release approval. -->
+  <meta name="robots" content="noindex,nofollow">
+  <title>{{SEO_TITLE}}</title>
+  <meta name="description" content="{{META_DESCRIPTION}}">
+  <!-- Replace with the final verified HTTPS URL; never publish a placeholder. -->
+  <link rel="canonical" href="{{CANONICAL_URL}}">
+  <meta property="og:locale" content="fa_IR">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="{{OG_TITLE}}">
+  <meta property="og:description" content="{{OG_DESCRIPTION}}">
+  <meta property="og:url" content="{{CANONICAL_URL}}">
+  <meta property="og:image" content="{{ABSOLUTE_OG_IMAGE_URL}}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{OG_TITLE}}">
+  <meta name="twitter:description" content="{{OG_DESCRIPTION}}">
+  <meta name="twitter:image" content="{{ABSOLUTE_OG_IMAGE_URL}}">
+  <!-- SITE INTEGRATION REQUIRED: import the approved RAJ header/footer, typography, CSS and components. -->
+</head>
+<body>
+  <!-- Keep the current approved site header/navigation here. -->
+  <main id="main-content">
+    <article>
+      <header>
+        <p class="article-category">{{CATEGORY_LABEL}}</p>
+        <h1>{{ARTICLE_H1}}</h1>
+        <p class="article-excerpt">{{INTRO_OR_EXCERPT}}</p>
+        <div class="article-meta">
+          <span>{{VERIFIED_PUBLIC_AUTHOR_NAME}}</span>
+          <time datetime="{{DATE_PUBLISHED_ISO}}">{{DATE_PUBLISHED_DISPLAY}}</time>
+        </div>
+        <figure>
+          <img src="{{FEATURED_IMAGE_URL}}" alt="{{FEATURED_IMAGE_ALT}}"
+               width="{{FEATURED_IMAGE_WIDTH}}" height="{{FEATURED_IMAGE_HEIGHT}}"
+               fetchpriority="high">
+          <figcaption>{{FEATURED_IMAGE_CAPTION}}</figcaption>
+        </figure>
+      </header>
+      <div class="article-body">
+        <!-- Insert approved article body; use semantic h2/h3, lists and tables. -->
+        <section aria-labelledby="section-one">
+          <h2 id="section-one">{{SECTION_HEADING}}</h2>
+          <p>{{SECTION_CONTENT}}</p>
+        </section>
+        <!-- Add only verified links. -->
+        <p><a href="{{VERIFIED_INTERNAL_OR_EXTERNAL_URL}}">{{DESCRIPTIVE_LINK_TEXT}}</a></p>
+      </div>
+      <footer class="article-footer"></footer>
+    </article>
+  </main>
+  <!-- Keep the current approved site footer here. -->
+  <!-- Replace every value below with verified data before use; no placeholders may ship. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "{{ARTICLE_H1}}",
+    "description": "{{META_DESCRIPTION}}",
+    "image": ["{{ABSOLUTE_FEATURED_IMAGE_URL}}"],
+    "author": {"@type": "Person", "name": "{{VERIFIED_PUBLIC_AUTHOR_NAME}}"},
+    "datePublished": "{{DATE_PUBLISHED_ISO}}",
+    "dateModified": "{{DATE_MODIFIED_ISO}}",
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "{{CANONICAL_URL}}"},
+    "inLanguage": "fa-IR"
+  }
+  </script>
+</body>
+</html>
