@@ -81,7 +81,7 @@
 خروجی زنده PowerShell نشان می‌دهد هر سه صفحه در پاسخ دریافت‌شده دقیقاً یک canonical self-referential دارند. بنابراین **کاندید قبلی اصلاح canonical در وضعیت فعلی توجیه اجرایی ندارد و نباید اعمال شود**.
 
 یافته جدید، شکاف کامل‌بودن بسته بک‌آپ برای Blog Hub است:
-- مسیر blog.php در .htaccess برای blog.html بازنویسی می‌شود.
+- در .htaccess موجود در ZIP، برای blog.html قانون rewrite به blog.php تعریف شده است؛ فعال‌بودن همین قانون در لایه وب‌سرور Production مستقلاً تأیید نشده است.
 - blog.php داده مقاله‌ها را از blogmaker/posts.json می‌خواند.
 - blogmaker/posts.json در زیرمجموعه بک‌آپ ارسالی وجود ندارد.
 - نسخه زنده Blog Hub با blog.html و blog.php ذخیره‌شده در ZIP یکسان نیست.
