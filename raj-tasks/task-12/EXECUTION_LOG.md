@@ -39,3 +39,20 @@
 
 ## محدودیت ادعا
 این گزارش «خط پایه مستند از شواهد موجود» است، نه گزارش اندازه‌گیری جاری. هر موردی که تست نشده صریحاً تست‌نشده/نامشخص باقی مانده است.
+
+
+## 2026-11-29 — تکمیل ورودی‌های کاربر و بررسی مخزن raj-asset
+- کاربر URL دقیق Work را تأیید کرد: `https://rajtm.ir/work.html`.
+- سه URL ارائه‌شده به‌عنوان Preview ثبت شدند:
+  - `https://rajtm.ir/work.html`
+  - `https://rajtm.ir/blog.html`
+  - `https://rajtm.ir/blog/business-growth-barriers.html`
+- مخزن `iemawant/raj-asset` و درخت `main` بررسی شد؛ مسیر `mother-website/backup-Nov-28-2026-1.tar.gz` وجود دارد.
+- `mother-website/.gitattributes` تأیید می‌کند فایل‌های بک‌آپ ۴ و ۲۸ نوامبر Git LFS هستند.
+- GitHub connector فایل را به‌صورت LFS pointer بازگرداند، نه آرشیو واقعی. Pointer:
+  - OID: `sha256:69949e3ab76758784999dd92fb7ac89d263b63625a481123adc29887389ade27`
+  - Size: `175,581,551 bytes`
+  - Git blob SHA (pointer): `748928ec5ccaa0c8361390113e9e7e765dd4641f`
+- تلاش واکشی مستقیم `media.githubusercontent.com` از کانکتور با محدودیت دامنه مجاز GitHub رد شد. بنابراین محتویات tar.gz هنوز استخراج یا بررسی نشده‌اند.
+- بازکردن هر سه URL از ابزار وب با `DisabledError` شکست خورد؛ این وضعیت به معنی down بودن سایت نیست و هیچ HTTP status/header جاری به دست نیامد.
+- نتیجه: URL Work و مرجع نسخه ۲۸ نوامبر ثبت شدند؛ اما بررسی سورس و بک‌آپ واقعی، تست HTTP جاری و Preview همچنان مسدودند.
