@@ -1,36 +1,49 @@
-# Task 10 — خط پایه وبلاگ و چک‌لیست تحویل مقاله
+# Task 10 — عملیات مستمر فنی وبلاگ راژ
 
-**مرجع اجرا:** [Issue #10 — فاز بعد راژ | وبلاگ | حسین](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/10)  
-**مرجع محتوایی Q-008:** [Issue #11 — فاز بعد راژ | وبلاگ | آرشیا](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/11)  
+**مرجع اجرا:** [Issue #10](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/10)  
+**مرجع محتوایی Q-008:** [Issue #11](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/11)  
 **مسئول اجرا:** @iemawant  
 **آخرین به‌روزرسانی:** 2026-11-29
 
 ## هدف
-ثبت Q-001 تا Q-003 و Blog Hub به‌عنوان خط پایه عملیاتی، ایجاد چک‌لیست تکرارپذیر برای تحویل مقاله، و اجرای نمونه پیش‌نمایش روی Q-008 بدون فرض‌کردن وجود متن، تصویر یا انتشار تأییدنشده.
+تبدیل خط پایه Q-001 تا Q-003 و Blog Hub و چک‌لیست اولیه به یک عملیات مستمر: ممیزی دوره‌ای، قالب فنی تکرارپذیر، رجیستری مقالات، نقشه خودکارسازی و مسیر تحویل به مخزن عملیات فنی.
 
-## وضعیت واقعی
-- [x] بررسی Issue #10، کامنت‌های آن و Issue #11
-- [x] بررسی ساختار مخزن و سوابق Task 8 و Task 9
-- [x] بررسی مرجع‌های Q-001، Q-002 و Q-003 و راهنمای سریع تیم
-- [x] ثبت خط پایه و تفکیک کنترل‌های پیش‌نمایش از کنترل‌های انتشار
-- [x] تهیه چک‌لیست قابل تکرار تحویل مقاله
-- [x] اجرای ممیزی اولیه چک‌لیست روی Q-008 بر اساس اطلاعات موجود در Issue #11
-- [x] ثبت محدودیت دسترسی به متن کامل و تصاویر Q-008
-- [ ] دریافت HTML/URL پیش‌نمایش واقعی Q-008 و متن/تصاویر نهایی
-- [ ] اجرای تست واقعی لینک‌ها، تصاویر، canonical و کارت Blog Hub روی پیش‌نمایش
-- [ ] اجرای تست sitemap و صفحه‌بندی پس از مجوز و در مرحله انتشار
-- [ ] بازبینی و پذیرش مدیریت
+## وضعیت واقعی این مرحله
+- [x] بازبینی مجدد Issue #10 و کامنت‌های آن
+- [x] بررسی پیام خصوصی مدیریت به‌عنوان دامنه تکمیلی
+- [x] بازخوانی اسناد Q-001 تا Q-003 و سوابق Issueهای #3 تا #6
+- [x] ثبت گزارش ممیزی اسنادی و تلاش دسترسی زنده
+- [x] ایجاد قالب فنی HTML خنثی با placeholderهای صریح و حفاظت noindex پیش‌نمایش
+- [x] ایجاد دفتر مرکزی رجیستری مقالات و وضعیت‌ها
+- [x] ایجاد نقشه خودکارسازی و مرز اتصال RAJ Intelligence
+- [x] ایجاد چک‌لیست انتقال به مخزن عملیات فنی
+- [x] ثبت محدودیت‌های دسترسی و ورودی‌های لازم
+- [ ] اجرای ممیزی زنده Q-001 تا Q-003 و Blog Hub
+- [ ] تطبیق قالب HTML با سورس واقعی و کامپوننت‌های Production راژ
+- [ ] اجرای اتصال واقعی به RAJ Intelligence
+- [ ] تکمیل شناسه و اطلاعات پنج مقاله قدیمی از فهرست رسمی Sprint 01
+- [ ] دریافت و اجرای QA روی HTML/URL پیش‌نمایش Q-008
+- [ ] انتقال بسته به مخزن اصلی عملیات فنی پس از تعیین مقصد و پذیرش
+- [ ] انتشار/تغییر Production؛ فقط با مجوز صریح مدیریت
 
 ## فایل‌ها
-- [requirements-and-findings.md](requirements-and-findings.md): دامنه، خط پایه، وابستگی‌ها و یافته‌ها
+- [requirements-and-findings.md](requirements-and-findings.md): دامنه، خط پایه و شکاف‌های ورودی
 - [EXECUTION_LOG.md](EXECUTION_LOG.md): اقدامات و نتایج واقعی
-- [deliverables/article-delivery-checklist.md](deliverables/article-delivery-checklist.md): چک‌لیست استاندارد و قابل تکرار
+- [deliverables/article-delivery-checklist.md](deliverables/article-delivery-checklist.md): چک‌لیست فنی
+- [deliverables/article-template.html](deliverables/article-template.html): scaffold HTML قابل تکرار؛ نیازمند تطبیق با قالب واقعی سایت
+- [operations/article-registry.md](operations/article-registry.md): دفتر مرکزی مقالات
+- [deliverables/automation-opportunities.md](deliverables/automation-opportunities.md): ماتریس خودکارسازی و طرح اتصال RAJ Intelligence
 - [evidence/README.md](evidence/README.md): ماتریس شواهد و وضعیت آزمون‌ها
-- [preview/q-008-preflight.html](preview/q-008-preflight.html): برگه پیش‌نمایش کنترل آمادگی Q-008؛ نه مقاله نهایی
+- [evidence/baseline-re-audit-2026-11-29.md](evidence/baseline-re-audit-2026-11-29.md): ممیزی مجدد Q-001 تا Q-003 و Blog Hub
+- [deliverables/operational-handoff-checklist.md](deliverables/operational-handoff-checklist.md): چک‌لیست انتقال به مخزن عملیات فنی
+- [preview/q-008-preflight.html](preview/q-008-preflight.html): برگه QA مبتنی بر brief؛ نه مقاله نهایی
 
-## خط قرمزهای اجرا
-- هیچ تغییری خارج از `raj-tasks/` در مخزن development انجام نشده است.
-- این بسته صرفاً مستندسازی و پیش‌نمایش QA است؛ Production، sitemap، robots و محتوای زنده تغییر نکرده‌اند.
-- URL، slug، تاریخ انتشار، نام نویسنده عمومی، تصویر و مقصد لینک تأییدنشده حدس زده نمی‌شوند.
-- وضعیت تستی که اجرا نشده «تأیید نشده» یا «در انتظار ورودی» باقی می‌ماند.
-- Review پس از تحویل؛ Done فقط پس از پذیرش صریح مدیریت.
+## محدودیت‌ها و مرز اختیار
+- تمام تغییرات فقط در مسیر raj-tasks/task-10/ مخزن development انجام شده‌اند.
+- صفحات rajtm.ir از محیط دسترسی فعلی قابل دریافت نبودند؛ این موضوع اثبات‌کننده 404 یا قطعی سایت نیست.
+- فایل قالب HTML scaffold است و هنوز با سورس واقعی سایت، CSS، header/footer و قراردادهای تولیدی تطبیق داده نشده است.
+- مخزن/endpoint/credential قابل انتساب به RAJ Intelligence در اتصال فعلی شناسایی نشد؛ اتصال اجرا نشده است.
+- فهرست پنج مقاله قدیمی و مخزن raj-content-ops قابل دریافت نبودند؛ شناسه‌ها حدس زده نشده‌اند.
+- هیچ تغییری در Production، sitemap، robots، canonical یا انتشار انجام نشده است.
+- هیچ تستی که اجرا نشده Pass اعلام نمی‌شود.
+- Issue پس از تحویل Review می‌شود؛ Done فقط با پذیرش صریح مدیریت.
