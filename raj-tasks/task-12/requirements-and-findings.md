@@ -93,7 +93,7 @@ URLها و مرجع بک‌آپ از کاربر دریافت و ثبت شده‌
 ### تطبیق بک‌آپ با Production
 زیرمجموعه ZIP انتخاب‌شده از بک‌آپ ۲۸ نوامبر بررسی شد:
 - Work و Q-001 با HTML زنده byte-identical هستند.
-- Blog Hub متفاوت است. .htaccess درخواست blog.html را به blog.php rewrite می‌کند؛ blog.php به blogmaker/posts.json وابسته است که در ZIP حاضر نیست.
+- Blog Hub متفاوت است. در .htaccess موجود در ZIP قانون rewrite از blog.html به blog.php تعریف شده؛ فعال‌بودن این قانون در لایه وب‌سرور Production مستقلاً تأیید نشده است. blog.php به blogmaker/posts.json وابسته است که در ZIP حاضر نیست.
 - فایل استاتیک blog.html در ZIP دارای دو canonical و ارجاع به JS pagination غایب است؛ اما HTML زنده Blog Hub یک canonical دارد و JS مذکور را ارجاع نمی‌دهد.
 - این تفاوت به‌تنهایی اشکال Production را اثبات نمی‌کند؛ مسیر PHP و داده runtime غایب توضیح محتملی در محدوده شواهد است، اما برای تأیید کامل باید blogmaker/posts.json و در صورت وجود سایر اجزای runtime ارائه شوند.
 
