@@ -47,3 +47,11 @@
 - تست انجام‌نشده با Pass علامت نمی‌خورد.
 - Screenshot یا HAR تولیدنشده به‌عنوان فایل شاهد معرفی نمی‌شود.
 - هیچ داده ورود، رمز، token یا بک‌آپ حساس در این پوشه یا Issue قرار نگیرد.
+
+
+## E. شواهد دریافت‌شده در 2026-11-29
+
+- [خروجی HTTP و HTML زنده سه صفحه](live-http-capture.md): summary، headers، canonical count و SHA-256 HTMLها از ZIP ارسالی کاربر.
+- [فهرست و مقایسه زیرمجموعه بک‌آپ](backup-subset-inventory.md): 113 ورودی ZIP، اندازه و SHA-256 آرشیو، مقایسه byte-identical دو صفحه و شکاف Blog Hub.
+
+**محدودیت:** فایل‌های ZIP خام در گفتگو ارائه شدند و در این مرحله به‌عنوان binary attachment در این Repository commit نشده‌اند؛ گزارش‌های متنی بالا یافته‌ها و checksumها را ثبت می‌کنند.
