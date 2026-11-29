@@ -1,50 +1,49 @@
 # Task 12 — زیرساخت فنی راژ: خط پایه، بک‌آپ و اصلاح محدود
 
-**Issue اجرا:** [#12 — فاز بعد راژ | زیرساخت فنی | حسین](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/12)  
-**مرجع تصمیم استقرار:** [#13 — فاز بعد راژ | زیرساخت فنی | آرشیا](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/13)  
-**مأموریت مادر:** [#15 — ممیزی و رفع مستمر ایرادات سایت با RAJ Intelligence](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/15)  
-**مسئول بسته:** @iemawant  
+**Issue اجرا:** [#12](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/12)  
+**مرجع پذیرش/تصمیم:** [#13](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/13)  
+**مأموریت مادر:** [#15](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/15)  
 **شاخه مستندات:** `task-12-infrastructure-baseline`  
-**تاریخ ثبت:** 2026-11-29
+**تاریخ آخرین بازبینی:** 2026-11-29
 
-## خلاصه وضعیت
+## خلاصه اجرایی
 
-این بسته، خط پایه قابل اثبات از شواهد موجود را ثبت می‌کند، رویه بک‌آپ/بازگشت امن را مستند می‌سازد و یک اصلاح محدود کاندید را برای تصمیم #13 مشخص می‌کند.
+خط پایه سه صفحه از خروجی PowerShell کاربر ثبت شده است: هر سه HTTP 200، بدون redirect و با یک canonical self-referential. هدرهای مشاهده‌شده و SHA-256 HTMLها در [شاهد HTTP](evidence/live-http-capture.md) آمده‌اند.
 
-**وضعیت تحویل: ناقص از نظر آزمون زنده و Diff قابل اعمال.** URL Work و لینک بک‌آپ ۲۸ نوامبر دریافت شد. فایل بک‌آپ در Git LFS است و ابزار فقط pointer را دریافت کرد؛ محتوای آرشیو و فایل‌های سورس هنوز استخراج نشده‌اند. واکشی سه URL Preview نیز با محدودیت ابزار ناموفق بود. بنابراین مقادیر زنده، مسیر فایل Production و نتیجه تست قبل/بعد جعل نشده‌اند.
+زیرمجموعه بک‌آپ 28 نوامبر نیز بررسی شده است: Work و Q-001 با HTML زنده بایت‌به‌بایت یکسان‌اند؛ Blog Hub متفاوت است و فایل‌های runtime لازم برای بازتولید کامل آن در ZIP زیرمجموعه حاضر نیستند. جزئیات در [فهرست بک‌آپ](evidence/backup-subset-inventory.md) آمده است.
 
-## فایل‌ها
+**محدودیت محیط:** راژ فقط سایت اصلی Production را دارد و Preview/Staging جداگانه‌ای وجود ندارد. بنابراین تست قبل/بعدِ اصلاح بدون تغییر Production ممکن نیست. هیچ اصلاحی روی Production اعمال نشده و با توجه به canonical صحیح صفحات، کاندید قبلی canonical کنار گذاشته شده است.
 
-- [requirements-and-findings.md](requirements-and-findings.md) — دامنه، وابستگی‌ها و یافته‌های قابل اثبات
-- [EXECUTION_LOG.md](EXECUTION_LOG.md) — گزارش دقیق اجرا و محدودیت‌ها
-- [deliverables/http-baseline.md](deliverables/http-baseline.md) — ماتریس URL، HTTP، redirect، canonical و headers
-- [deliverables/backup-and-rollback.md](deliverables/backup-and-rollback.md) — رویه بررسی بک‌آپ و بازگشت امن
-- [deliverables/proposed-change-and-test-plan.md](deliverables/proposed-change-and-test-plan.md) — اصلاح محدود پیشنهادی، Diff مفهومی و تست‌های لازم
-- [evidence/README.md](evidence/README.md) — فهرست شواهد و وضعیت اعتبار آن‌ها
-- [preview/README.md](preview/README.md) — وضعیت پیش‌نمایش و تست قبل/بعد
+## خروجی‌ها
 
-## تفکیک مسئولیت بین Issueها
+- [Execution Log](EXECUTION_LOG.md)
+- [یافته‌ها و نیازمندی‌ها](requirements-and-findings.md)
+- [خط پایه HTTP](deliverables/http-baseline.md)
+- [بک‌آپ و rollback](deliverables/backup-and-rollback.md)
+- [پیشنهاد اصلاح و تست](deliverables/proposed-change-and-test-plan.md)
+- [فهرست شواهد](evidence/README.md)
+- [وضعیت محیط تست](preview/README.md)
 
-- #15 مرجع ممیزی مستمر است؛ این بسته اسکن گسترده و تکراری ۵۰۰ URL انجام نمی‌دهد.
-- #12 بسته محدود زیرساخت برای ثبت شواهد سه صفحه و آماده‌سازی تغییر است.
-- #13 مرجع تصمیم درباره دامنه اثر، زمان، معیار پذیرش و شرط rollback است.
-- هیچ تغییر Production یا استقرار بدون تأیید صریح مدیریت انجام نمی‌شود.
-
-## وضعیت معیارها
+## وضعیت معیارهای Issue #12
 
 | معیار | وضعیت |
 |---|---|
-| استخراج شواهد تاریخی Q-001 و Blog Hub | انجام شد؛ تاریخی، نه تست جاری |
-| URL دقیق Work | دریافت شد: `https://rajtm.ir/work.html`؛ تست زنده هنوز انجام نشده |
-| HTTP/redirect/canonical/header جاری هر سه صفحه | مسدود؛ URLها دریافت شدند اما واکشی از ابزار ناموفق بود |
-| مستندسازی بک‌آپ و rollback | انجام شد؛ LFS pointer و metadata بک‌آپ ۲۸ نوامبر شناسایی شد؛ آرشیو واقعی هنوز استخراج/اعتبارسنجی نشده |
-| اصلاح کوچک و Diff با مسیر دقیق فایل | کاندید مشخص شد؛ مسیر سورس و تأیید وجود ایراد لازم است |
-| تست قبل/بعد در Preview | انجام نشده؛ محیط Preview و سورس در دسترس نیست |
-| تصمیم استقرار | در اختیار آرشیا در #13 |
+| URL، HTTP، redirect، canonical و headers سه صفحه | انجام شد؛ بر اساس خروجی PowerShell مورخ 2026-11-29 |
+| بررسی زیرمجموعه بک‌آپ | انجام شد؛ کامل‌بودن کل آرشیو تأیید نشده |
+| رویه backup/rollback | مستند شد؛ restore عملی انجام نشده |
+| اصلاح محدود با ایراد اثبات‌شده | انجام‌نشده؛ در سه صفحه ایراد canonical مشاهده نشد و ایراد دیگری با شواهد فعلی اثبات نشده |
+| Diff واقعی، مسیر فایل و Known-good برای اصلاح | مسدود؛ هنوز اصلاح معتبر و سورس/runtime کامل Blog Hub مشخص نیست |
+| تست قبل/بعد در Preview | غیرقابل اجرا؛ Preview/Staging وجود ندارد |
+| تصمیم درباره هر تغییر Production | در اختیار آرشیا/مدیریت در #13 |
 
-## خط قرمزها
+## خط قرمزها و تصمیم ایمنی
 
-- هیچ تغییری خارج از `raj-tasks/task-12/` در مخزن `iemawant/development` انجام نشده است.
-- هیچ فایلی از سایت زنده تغییر نکرده و هیچ بک‌آپی جابه‌جا یا بازگردانی نشده است.
+- هیچ فایل یا تنظیمی در Production تغییر نکرده است.
+- هیچ restore یا rollback واقعی اجرا نشده است.
+- هیچ Diff ساختگی یا ایراد فرضی به‌عنوان یافته ثبت نشده است.
+- هیچ استقرار Production بدون تأیید صریح مدیریت انجام نمی‌شود.
 - Task 10 و Task 11 دست‌نخورده باقی مانده‌اند.
-- هیچ مقدار نامعلوم با حدس پر نشده است.
+
+## وضعیت تحویل
+
+بخش خط پایه و مستندسازی بک‌آپ قابل بازبینی است. اما تحویل کامل مطابق همه معیارهای #12/#13 به علت نبود Preview و نبود ایراد معتبر برای اصلاح، هنوز ممکن نیست. برای بستن نهایی، آرشیا باید در #13 مشخص کند آیا تحویل مستندات و عدم نیاز به Patch در این محیط Production-only را می‌پذیرد یا اصلاحی را با مجوز و پنجره تغییر Production درخواست می‌کند.
