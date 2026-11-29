@@ -74,3 +74,28 @@
 - تصمیم آرشیا درباره دامنه اثر و زمان استقرار
 
 هیچ‌یک از موارد بالا به معنی مجوز Production نیست. انتخاب تغییر و زمان استقرار باید در #13 ثبت شود.
+
+
+## الحاقیه 2026-11-29 — بازنگری کاندید اصلاح پس از مشاهده HTML زنده و بک‌آپ
+
+خروجی زنده PowerShell نشان می‌دهد هر سه صفحه در پاسخ دریافت‌شده دقیقاً یک canonical self-referential دارند. بنابراین **کاندید قبلی اصلاح canonical در وضعیت فعلی توجیه اجرایی ندارد و نباید اعمال شود**.
+
+یافته جدید، شکاف کامل‌بودن بسته بک‌آپ برای Blog Hub است:
+- مسیر blog.php در .htaccess برای blog.html بازنویسی می‌شود.
+- blog.php داده مقاله‌ها را از blogmaker/posts.json می‌خواند.
+- blogmaker/posts.json در زیرمجموعه بک‌آپ ارسالی وجود ندارد.
+- نسخه زنده Blog Hub با blog.html و blog.php ذخیره‌شده در ZIP یکسان نیست.
+
+**اقدام محدود پیشنهادی فعلی (غیر Production):** تکمیل بسته backup/restore با دریافت فقط blogmaker/posts.json و فایل‌های runtime لازم در blogmaker/؛ سپس اجرای مقایسه خروجی blog.php در Preview با Blog Hub زنده. این اقدام، Patch سایت نیست و هیچ فایل زنده‌ای را تغییر نمی‌دهد.
+
+**مسیرهای دقیق شناسایی‌شده در ZIP:**
+- task12-backup-subset/.htaccess
+- task12-backup-subset/blog.php
+- task12-backup-subset/blog.html
+- وابستگی مفقود: task12-backup-subset/blogmaker/posts.json (در ZIP وجود ندارد)
+
+**Known-good:** برای فایل‌های work.html و Q-001، نسخه بک‌آپ با HTML زنده byte-identical است. برای Blog Hub، نسخه Known-good قابل بازتولید هنوز تعیین نشده است؛ چون ورودی runtime فوق غایب است. SHA-256ها در evidence index ثبت شده‌اند.
+
+**ترتیب rollback:** چون در این اقدام هیچ تغییر Production وجود ندارد، rollback اجرایی مطرح نیست. اگر بعداً تغییر مجاز و محدود در Preview انجام شود: توقف تغییر، بازگردانی فقط فایل‌های تغییرکرده از نسخه Known-good تأییدشده، تطبیق checksum، سپس اجرای مجدد سه تست HTTP/canonical و لینک‌های اصلی.
+
+**تست‌های انجام‌شده:** تست HTTP/redirect/canonical قبل از تغییر از خروجی کاربر موجود است؛ مقایسه بایت‌به‌بایت Work و Q-001 انجام شده؛ Blog Hub mismatch ثبت شده است. تست Preview، تست بعد از تغییر و restore آزمایشی انجام نشده‌اند.
