@@ -65,7 +65,7 @@
 - ZIP زیرمجموعه بک‌آپ (task12-backup-subset.zip) باز شد؛ 113 ورودی و 33,204,322 بایت.
 - SHA-256 آرشیو: eecb3aa742f78627cef271a6593eaa9a0b993798af528c596fc8597dab573a3e.
 - work.html و blog/business-growth-barriers.html بک‌آپ با HTML زنده متناظر بایت‌به‌بایت یکسان‌اند.
-- Blog Hub بک‌آپ با خروجی زنده متفاوت است. .htaccess درخواست blog.html را به blog.php بازنویسی می‌کند؛ blog.php وابسته به blogmaker/posts.json است که در ZIP نیست.
+- Blog Hub بک‌آپ با خروجی زنده متفاوت است. .htaccess داخل ZIP قانون rewrite از blog.html به blog.php دارد؛ فعال‌بودن این قانون در لایه وب‌سرور Production مستقلاً تأیید نشده است. blog.php وابسته به blogmaker/posts.json است که در ZIP نیست.
 - blog.html استاتیک بک‌آپ دو canonical دارد و به assets/js/blog-pagination.js ارجاع می‌دهد که در ZIP نیست؛ HTML زنده یک canonical دارد و این فایل JS را ارجاع نمی‌دهد.
 - کاندید قبلی اصلاح canonical متوقف شد؛ چون HTML زنده هر سه صفحه canonical یکتا و self-referential دارد.
 - هیچ Patch یا Restore در Preview/Production اجرا نشده است. اقدام بعدی محدود به دریافت وابستگی‌های مفقود Blog Hub و تأیید مسیر runtime در Preview است.
