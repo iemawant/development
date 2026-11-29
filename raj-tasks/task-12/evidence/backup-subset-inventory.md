@@ -34,7 +34,7 @@
 
 ## نکته اجرایی Blog Hub
 
-1. در .htaccess قانون RewriteRule ^blog\.html$ blog.php [L] وجود دارد.
+1. در .htaccess قانون RewriteRule ^blog\.html$ blog.php [L] وجود دارد؛ این فقط تنظیم ثبت‌شده در بک‌آپ را ثابت می‌کند و فعال‌بودن آن در لایه وب‌سرور Production مستقلاً تأیید نشده است.
 2. ابتدای blog.php مقدار postsFile را برابر مسیر __DIR__ . '/blogmaker/posts.json' قرار می‌دهد.
 3. blogmaker/posts.json و پوشه blogmaker/ در ZIP دریافت‌شده وجود ندارند.
 4. فایل blog.html استاتیک داخل ZIP دو canonical دارد و به /assets/js/blog-pagination.js ارجاع می‌دهد؛ فایل JS مذکور در ZIP وجود ندارد.
