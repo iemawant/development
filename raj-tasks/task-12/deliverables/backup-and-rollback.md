@@ -99,3 +99,26 @@
 | اجرای rollback واقعی | انجام نشده و مجاز/لازم نبوده |
 
 **نکته:** این سند دستورالعمل کنترل‌شده است، نه ادعای تهیه یا تأیید بک‌آپ واقعی.
+
+
+## الحاقیه 2026-11-29 — بررسی ZIP زیرمجموعه بک‌آپ
+
+کاربر یک ZIP منتخب از فایل‌های بک‌آپ مورخ 2026-11-28 ارائه کرد. این ZIP، آرشیو کامل 175MB از Git LFS نیست؛ بنابراین فقط فایل‌های داخل همین زیرمجموعه قابل ارزیابی‌اند.
+
+- فایل دریافت‌شده: task12-backup-subset.zip
+- اندازه ZIP: 33,204,322 bytes
+- SHA-256 خود ZIP: eecb3aa742f78627cef271a6593eaa9a0b993798af528c596fc8597dab573a3e
+- تعداد ورودی‌های ZIP: 113 (شامل مسیرهای پوشه)
+- فهرست مسیرها و checksum صفحات در [فهرست زیرمجموعه بک‌آپ](../evidence/backup-subset-inventory.md).
+
+### نتایج مهم
+- work.html در ZIP با HTML زنده Work بایت‌به‌بایت یکسان است.
+- blog/business-growth-barriers.html در ZIP با HTML زنده Q-001 بایت‌به‌بایت یکسان است.
+- blog.html موجود در ZIP با خروجی زنده Blog Hub متفاوت است.
+- .htaccess در ZIP دارای قانون RewriteRule ^blog\.html$ blog.php [L] است؛ بنابراین منطق موجود، درخواست Blog Hub را به blog.php بازنویسی می‌کند.
+- blog.php به blogmaker/posts.json وابسته است. فایل blogmaker/posts.json و پوشه blogmaker/ در ZIP ارسالی وجود ندارند؛ پس داده لازم برای بازتولید کامل لیست مقاله‌ها در این بسته حاضر نیست.
+- blog.html استاتیک بک‌آپ دو canonical دارد و به /assets/js/blog-pagination.js ارجاع می‌دهد؛ این JS در ZIP موجود نیست. در مقابل، HTML زنده Blog Hub یک canonical دارد و به این فایل pagination ارجاع نمی‌دهد.
+- این اختلاف‌ها به معنی خرابی Production نیستند؛ اما نشان می‌دهند زیرمجموعه بک‌آپ برای بازسازی کامل Blog Hub کافی نیست.
+
+### تصمیم ایمنی
+هیچ فایل Production تغییر نکرده و restore انجام نشده است. تا دریافت blogmaker/posts.json و تأیید اینکه این فایل داده runtime مرجع است، هیچ اصلاح canonical روی Blog Hub پیشنهاد/اعمال نمی‌شود؛ HTML زنده فعلی یک canonical self-referential دارد.
