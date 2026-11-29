@@ -83,3 +83,19 @@ Issue [#5](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/5) نیز
 ## 8. وضعیت نهایی
 
 URLها و مرجع بک‌آپ از کاربر دریافت و ثبت شده‌اند؛ اما بسته برای Review نهایی فنی/تصمیم استقرار کامل نیست تا محتوای LFS، داده زنده/HTML و Diff واقعی بررسی شوند. وضعیت Issue و برد تغییر داده نشده است.
+
+
+## 9. یافته‌های تکمیلی بر اساس شواهد 2026-11-29
+
+### HTTP و canonical زنده
+کاربر خروجی PowerShell را برای سه URL ارائه کرد. هر سه پاسخ HTTP 200، تعداد redirect صفر و final URL برابر URL درخواست‌شده دارند. HTML خام هر سه دقیقاً یک canonical self-referential دارد. headerهای مشاهده‌شده و checksumها در [شاهد اجرای زنده](evidence/live-http-capture.md) ثبت شده‌اند.
+
+### تطبیق بک‌آپ با Production
+زیرمجموعه ZIP انتخاب‌شده از بک‌آپ ۲۸ نوامبر بررسی شد:
+- Work و Q-001 با HTML زنده byte-identical هستند.
+- Blog Hub متفاوت است. .htaccess درخواست blog.html را به blog.php rewrite می‌کند؛ blog.php به blogmaker/posts.json وابسته است که در ZIP حاضر نیست.
+- فایل استاتیک blog.html در ZIP دارای دو canonical و ارجاع به JS pagination غایب است؛ اما HTML زنده Blog Hub یک canonical دارد و JS مذکور را ارجاع نمی‌دهد.
+- این تفاوت به‌تنهایی اشکال Production را اثبات نمی‌کند؛ مسیر PHP و داده runtime غایب توضیح محتملی در محدوده شواهد است، اما برای تأیید کامل باید blogmaker/posts.json و در صورت وجود سایر اجزای runtime ارائه شوند.
+
+### بازنگری تصمیم تغییر
+با توجه به canonical یکتای مشاهده‌شده در هر سه صفحه زنده، اصلاح canonical دیگر کاندید مناسبی نیست و نباید اعمال شود. اقدام محدود بعدی، تکمیل evidence/backup برای وابستگی‌های Blog Hub و مقایسه خروجی PHP در Preview است؛ هیچ تغییر Production مجاز یا انجام نشده است.
