@@ -18,7 +18,7 @@ ZIP شامل 21 ورودی است: 18 فایل و 3 پوشه.
 | `blog-hub/blogmaker/save-post.php` | 19,212 bytes |
 | `blog-hub/blogmaker/delete-post.php` | 7,190 bytes |
 | `blog-hub/blogmaker/.htaccess` | 53 bytes |
-| 11 فایل HTML مقاله | در مجموع 317,? bytes |
+| 11 فایل HTML مقاله | در مجموع 319,313 bytes |
 
 فایل‌های مقاله:
 - `business-development-transformation-signs.html`
