@@ -10,7 +10,7 @@
 
 کاربر اعلام کرده نسخه 7 برنامه RAJ Intelligence کامل‌ترین نسخه‌ای است که اجرا و آزمایش کرده و گزارش JSON آن را در مخزن قرار داده است:
 
-[RAJ-Intelligence7.0-report.json](`https://github.com/iemawant/development/blob/main/raj-tasks/RAJ-Intelligence/RAJ-Intelligence7.0-report.json`)
+[RAJ-Intelligence7.0-report.json](https://github.com/iemawant/development/blob/main/raj-tasks/RAJ-Intelligence/RAJ-Intelligence7.0-report.json)
 
 گزارش قابل خواندن است و شامل snapshot تکمیل‌شده از ۱۸۹ URL است. خلاصهٔ دقیق و محدودیت‌های آن در [requirements-and-findings.md](requirements-and-findings.md) و [EXECUTION_LOG.md](EXECUTION_LOG.md) آمده است.
 
@@ -22,7 +22,7 @@
 - ۱۸۹ URL در snapshot؛ ۱۸۰ پاسخ HTTP 200، شش پاسخ 301 و سه مورد بدون status ثبت شده است.
 - ۱۳۴ finding ثبت شده: ۳ high، ۴ medium و ۱۲۷ review.
 - این موارد هنوز یافته‌های ابزار هستند، نه ۱۳۴ ایراد قطعی؛ به‌ویژه canonicalهای متفاوت باید از نظر intentional بودن بررسی شوند.
-- ZIP کامل Blog Hub در مسیر [raj-tasks/Blog Hub/blog-hub.zip](https://github.com/iemawant/development/blob/main/raj-tasks/Blog%20Hub/blog-hub.zip) موجود است؛ محتوای ZIP باید در مرحلهٔ Task 12 استخراج و بررسی شود. وجود فایل تأیید شده، اما هنوز ادعای استخراج/اجرای محلی نداریم.
+- ZIP کامل Blog Hub در مسیر [raj-tasks/Blog Hub/blog-hub.zip](https://github.com/iemawant/development/blob/main/raj-tasks/Blog%20Hub/blog-hub.zip) موجود است؛ ZIP در Task 12 استخراج و از نظر ساختار، 11 رکورد posts.json و کنترل‌های ایستای PHP بررسی شده است؛ اجرای PHP و تست runtime هنوز انجام نشده است.
 - هیچ تغییری در Production انجام نشده است.
 
 ## فایل‌های این تسک
