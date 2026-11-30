@@ -2,7 +2,7 @@
 
 **تاریخ:** 2026-11-30  
 **Issue اجرا:** [#12](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/12)  
-**مراجع:** [#13](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/13) · [#15](https://github.com/arshiayazdani-cmd/raj-web-ops/issues/15)
+**مراجع:** [#13](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/13) · [#15](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/15)
 
 ## 1. دامنه و مراجع
 - ثبت خط پایه HTTP، redirect، canonical و headers برای Work، Blog Hub و Q-001.
