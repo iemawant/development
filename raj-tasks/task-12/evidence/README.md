@@ -39,3 +39,9 @@
 - تفاوت فایل بک‌آپ و خروجی زنده به‌تنهایی اثبات خرابی Production نیست.
 - تست before/after و restore که انجام نشده‌اند، Pass علامت نمی‌خورند.
 - هیچ رمز، token یا داده حساس مشتری در این بسته قرار نمی‌گیرد.
+
+## F. پیگیری Review — 2026-11-30
+
+- [review-followup-2026-11-30.md](review-followup-2026-11-30.md): تصمیم مرحله‌ای آرشیا در #13 و وابستگی‌های باز runtime Blog Hub.
+- وضعیت: baseline و backup review پذیرفته شده‌اند؛ runtime Blog Hub و Known-good کامل همچنان BLOCKED هستند.
+- هیچ مجوز Production یا تأیید restore ثبت نشده است.
