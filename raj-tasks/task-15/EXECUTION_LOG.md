@@ -1,26 +1,67 @@
 # Execution Log — Task 15
 
-## 2026-11-30 — بازخوانی دامنه و وابستگی‌ها
-- Issue #15 و کامنت آرشیا مورخ 2026-11-30 خوانده شد.
-- دستور مدیریت تأیید می‌کند RAJ Intelligence نسخه 1.4 یک برنامه محلی Windows با سقف ۵۰۰ URL در هر اجرا است؛ مسیر API/webhook/n8n خارج از نیاز فعلی است.
-- Issue #12 و Review آرشیا در #13 خوانده شدند. baseline سه URL مورخ 2026-11-29 قابل reuse است؛ اسکن تکراری این سه URL به‌عنوان ممیزی گسترده انجام نمی‌شود.
-- #13 پذیرفته است که سه URL در snapshot مورخ 29 نوامبر HTTP 200، بدون redirect و self-canonical یکتا داشته‌اند؛ این پذیرش مرحله‌ای، تأیید restore یا سلامت کامل backup نیست.
-- Issue #10 و Review آن خوانده شد؛ از شواهد #12 و خروجی مشترک #15 برای تکمیل رجیستری استفاده می‌شود.
+## 2026-11-30 — بررسی گزارش RAJ Intelligence 7.0
 
-## 2026-11-30 — بررسی امکان اجرا
-- فایل اجرایی/نصب‌کننده RAJ Intelligence 1.4 در منابع GitHub قابل دسترس این اجرا یافت نشد.
-- محیط اجرای دستیار به سیستم Windows محلی کاربر دسترسی ندارد؛ بنابراین اجرای برنامه، ثبت نسخه/تنظیمات واقعی و دریافت خروجی خام امکان‌پذیر نبود.
-- تلاش read-only برای بازکردن https://rajtm.ir/work.html، https://rajtm.ir/blog.html و https://rajtm.ir/blog/business-growth-barriers.html از ابزار مرور این اجرا با خطای دسترسی مواجه شد. هیچ HTTP status از این تلاش به دست نیامد؛ این خطا به‌هیچ‌وجه 404 یا Down بودن سایت را ثابت نمی‌کند.
-- هیچ crawl جایگزین/تکراری پرهزینه یا درخواست crawl از Production اجرا نشد.
-- هیچ یافته P0/P1/P2 بدون خروجی قابل بازتولید ثبت نشد.
-- هیچ فایل Production یا تنظیم سایت تغییر نکرد.
+- فایل [RAJ-Intelligence7.0-report.json](https://github.com/iemawant/development/blob/main/raj-tasks/RAJ-Intelligence/RAJ-Intelligence7.0-report.json) از شاخه main مخزن `iemawant/development` دریافت و به‌صورت JSON parse شد.
+- SHA فایل در زمان بررسی: `10bd7f07387a00f58ca396a760272608390b9c1d`.
+- نام فایل و اعلام کاربر به نسخه 7.0 اشاره دارد؛ مقدار `tool_version` در JSON برابر `raj-local/0.9` است. این اختلاف در مستندات حفظ شد و نسخهٔ داخلی 0.9 به‌اشتباه 7.0 نامیده نشد.
+- زمان ثبت‌شده در JSON: `2026-11-29T10:26:32Z`.
+- `mode=resume`، `scope=technical-findings`، `pageLimit=500`، تعداد URLهای کشف‌شده 189، تعداد requestها 202 و وضعیت snapshot برابر `completed` است.
+- snapshot شامل 189 رکورد URL است: 180 پاسخ HTTP 200، شش پاسخ HTTP 301 و سه رکورد با status برابر 0.
+- 176 رکورد دارای metadata inspection و تکمیل شواهد لینک داخلی هستند؛ 5 رکورد با noindex علامت‌گذاری شده‌اند.
 
-## قدم بعدی
-1. دریافت برنامه محلی RAJ Intelligence 1.4 از مسیر تحویل مجاز، بدون قراردادن secret یا داده مشتری در GitHub.
-2. اجرای read-only از Windows روی allowlist دامنه rajtm.ir، با سقف ۵۰۰ URL و تنظیمات محافظه‌کارانه؛ ثبت زمان، نسخه، تنظیمات، URLهای پوشش‌داده‌شده و خروجی خام غیرحساس.
-3. پس از دریافت خروجی، normalize یافته‌ها، حذف false positiveها، تطبیق با backlog موجود و اولویت‌بندی P0 سپس P1 و P2.
-4. کنترل دستی/ابزار مکمل برای مواردی که برنامه نمی‌سنجد؛ هر تست با شاهد مستقل ثبت شود.
-5. هر اصلاح فقط در محیط محلی ایزوله/Preview و با Diff، Known-good، backup، تست قبل/بعد و rollback پیشنهاد شود. هیچ Production بدون مجوز صریح.
+### شمارش findings
 
-## محدودیت ادعا
-این گزارش ثبت blocker و تلاش دسترسی است؛ گزارش اجرای RAJ Intelligence نیست و هیچ نتیجه ممیزی کامل سایت یا Pass فنی اعلام نمی‌کند.
+| نوع | تعداد |
+|---|---:|
+| fetch_failed | 3 |
+| h1_missing | 4 |
+| h1_multiple | 4 |
+| redirected | 6 |
+| canonicalised | 106 |
+| canonical_missing | 6 |
+| noindex | 5 |
+| **مجموع** | **134** |
+
+اولویت ثبت‌شده در JSON: 3 high، 4 medium و 127 review.
+
+### مواردی که باید اول بررسی شوند
+
+1. سه `fetch_failed`:
+   - `/blog/why-smaller-competitors-get-more-customers.html`
+   - `/demos/chaapkhoneh/`
+   - `/demos/raj-industrial/en/insights/structuring-technical-product-catalogues-b2b/`
+2. پنج URL دارای noindex:
+   - `/demos/khaneh-gard/`
+   - `/demos/tala-javaher/about.html`
+   - `/demos/tala-javaher/contact.html`
+   - `/demos/tala-javaher/gems.html`
+   - `/demos/tala-javaher/shop.html`
+3. شش canonical_missing و چهار مورد H1 missing؛ جزئیات URLها در JSON مرجع است.
+4. 106 مورد canonicalised به معنی 106 ایراد نیست. 80 مورد به مقصدی خارج از `rajtm.ir` اشاره دارند؛ بخشی از آن‌ها مسیرهای RAJ Industrial روی `rajindustrial.ir` هستند و ممکن است عمدی باشند. مقصدهای نمونه‌ای `example.com` و `digeaval.example` باید با اولویت بالا از نظر placeholder بودن بررسی شوند.
+5. شش redirect ثبت‌شده شامل مسیر `/demos` به `/work.html` و پنج مسیر `index.html` به مسیر اسلش‌دار هستند؛ intentional بودن مقصدها باید تأیید شود.
+
+### محدودیت‌ها و تفسیر
+
+- سه رکورد status=0 و سه finding از نوع fetch_failed را نباید بدون بررسی مجدد معادل HTTP 404 یا قطعی سایت دانست؛ خود JSON برای آن‌ها «پاسخی دریافت نشد» ثبت کرده است.
+- 127 مورد review هشدار قطعی نیستند؛ canonicalهای متفاوت، redirectها و ساختار heading باید با هدف صفحه و ساختار فعلی سایت سنجیده شوند.
+- گزارش از نظر ساختار snapshot با وضعیت completed پایان یافته، اما پوشش 189 URL به‌تنهایی ثابت نمی‌کند کل وب‌سایت یا تمام URLهای ممکن بررسی شده‌اند.
+- checksum فایل اجرایی در JSON موجود نیست.
+- هیچ اصلاح یا تغییر Production از این گزارش نتیجه‌گیری یا اجرا نشده است.
+
+## 2026-11-30 — بررسی بسته Blog Hub
+
+- فهرست مسیر `raj-tasks/Blog Hub/` در شاخه main بررسی شد.
+- فایل `blog-hub.zip` با اندازه 111,782 بایت و SHA blob برابر `876fd843c13a4668f9dc3169dc88ba360e8e5a3d` در GitHub موجود است.
+- وجود و مشخصات فایل تأیید شد؛ محتوای ZIP هنوز استخراج و بررسی نشده است. بررسی محتوا و وابستگی‌ها در Task 12 ادامه می‌یابد.
+
+## اقدام بعدی
+
+1. یافته‌های high را با درخواست مستقل و کم‌فشار دوباره بررسی کن؛ ابتدا fetch failure مقاله وبلاگ و دو URL دیگر.
+2. مقصد canonical و noindex را برای هر صفحه با آرشیا/مالک محتوای مربوط تطبیق بده؛ فعلاً هیچ canonical یا noindex را تغییر نده.
+3. بسته Blog Hub را در Task 12 استخراج و runtime آن را به‌صورت محلی و read-only بررسی کن.
+4. پس از تأیید هر یافته، آن را با ID و شاهد به backlog متصل کن؛ false positiveها را صریحاً علامت بزن.
+5. هر اصلاح فقط در محیط ایزوله با Diff، Known-good، backup، تست قبل/بعد و rollback پیشنهاد شود. Production بدون مجوز صریح ممنوع است.
+
+## مرز ادعا
+این ثبت، تحلیل ساختاری JSON و شمارش یافته‌های گزارش است؛ به معنی تأیید صحت تک‌تک یافته‌ها، crawl مستقل مجدد یا قبولی فنی سایت نیست.
