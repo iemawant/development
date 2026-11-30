@@ -53,7 +53,10 @@
 
 - فهرست مسیر `raj-tasks/Blog Hub/` در شاخه main بررسی شد.
 - فایل `blog-hub.zip` با اندازه 111,782 بایت و SHA blob برابر `876fd843c13a4668f9dc3169dc88ba360e8e5a3d` در GitHub موجود است.
-- وجود و مشخصات فایل تأیید شد؛ محتوای ZIP هنوز استخراج و بررسی نشده است. بررسی محتوا و وابستگی‌ها در Task 12 ادامه می‌یابد.
+- ZIP در Task 12 به‌صورت تحلیلی استخراج شد: 21 ورودی، 18 فایل، شامل blog.php، blogmaker/posts.json، سه فایل پنل و 11 مقاله HTML.
+- posts.json با موفقیت parse شد و 11 رکورد دارد؛ مقاله why-smaller-competitors-get-more-customers.html نیز در آرشیو موجود است، هرچند همان URL در crawl report یک fetch_failed دارد.
+- assetهای مشترک CSS/JS/font/image و تنظیم Basic Auth والد در ZIP نیستند؛ جزئیات و static review در [Task 12 archive review](https://github.com/iemawant/development/blob/task-12-infrastructure-baseline/raj-tasks/task-12/evidence/blog-hub-archive-review-2026-11-30.md) ثبت شده است.
+- اجرای PHP و تست runtime هنوز انجام نشده است.
 
 ## اقدام بعدی
 
