@@ -11,9 +11,9 @@
 | RI-03 | یافته‌های ابزار | همان JSON، `raj_local.findings` | 134 مورد شمارش شد | 3 high، 4 medium و 127 review؛ نیازمند اعتبارسنجی |
 | INF-01 | baseline Work/Blog Hub/Q-001 | [Task 12 live HTTP capture](https://github.com/iemawant/development/blob/task-12-infrastructure-baseline/raj-tasks/task-12/evidence/live-http-capture.md) | PASS برای snapshot 2026-11-29 | سه URL محدود؛ نه crawl گسترده |
 | INF-02 | تصمیم فنی/عدم Patch | [Issue #13](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/13) | ثبت‌شده | پذیرش مرحله‌ای، نه مجوز Production |
-| APP-01 | ZIP کامل Blog Hub | [blog-hub.zip](https://github.com/iemawant/development/blob/main/raj-tasks/Blog%20Hub/blog-hub.zip) | FILE PRESENT | 111,782 bytes؛ استخراج و بررسی محتوا در Task 12 باقی است |
+| APP-01 | ZIP اختصاصی Blog Hub | [blog-hub.zip](https://github.com/iemawant/development/blob/main/raj-tasks/Blog%20Hub/blog-hub.zip) | EXTRACTED / STATIC REVIEW | 21 ورودی؛ posts.json با 11 رکورد؛ اجرای PHP باقی است |
 
-## آمار استخراج‌شده از JSON
+جزئیات ZIP در [Task 12 archive review](https://github.com/iemawant/development/blob/task-12-infrastructure-baseline/raj-tasks/task-12/evidence/blog-hub-archive-review-2026-11-30.md) ثبت شده است.\n\n## آمار استخراج‌شده از JSON
 
 | نوع finding | تعداد |
 |---|---:|
