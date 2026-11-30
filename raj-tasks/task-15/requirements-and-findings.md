@@ -92,7 +92,7 @@
 | گزارش RAJ Intelligence 7.0 | موجود و خوانده‌شده | JSON اصلی در مسیر بالا؛ SHA: `10bd7f07387a00f58ca396a760272608390b9c1d` |
 | baseline سه URL در Task 12 | موجود، قابل reuse | [Task 12 live HTTP capture](https://github.com/iemawant/development/blob/task-12-infrastructure-baseline/raj-tasks/task-12/evidence/live-http-capture.md) |
 | تصمیم #13 | ثبت‌شده | پذیرش مرحله‌ای baseline و backup review؛ بدون مجوز Production |
-| ZIP کامل Blog Hub | موجود، استخراج نشده | [blog-hub.zip](https://github.com/iemawant/development/blob/main/raj-tasks/Blog%20Hub/blog-hub.zip)، 111,782 bytes |
+| ZIP اختصاصی Blog Hub | موجود و استخراج تحلیلی‌شده | [blog-hub.zip](https://github.com/iemawant/development/blob/main/raj-tasks/Blog%20Hub/blog-hub.zip)، 21 ورودی؛ شامل posts.json و 11 مقاله |
 | crawl مستقل مجدد | NOT RUN | گزارش JSON کاربر مبنای تحلیل این نوبت است؛ crawl جدیدی اجرا نشده |
 | checksum فایل اجرایی | نامشخص | در JSON موجود نیست |
 | Preview/Staging | ندارد | فقط Production در دسترس تیم است |
@@ -113,6 +113,7 @@
 - [ ] اعتبارسنجی دستی/مستقل یافته‌های high.
 - [ ] تصمیم‌گیری درباره canonical/noindexهای مشکوک با مالک محتوا.
 - [ ] تطبیق یافته‌های معتبر با backlog و حذف موارد تکراری.
-- [ ] استخراج و بررسی محلی Blog Hub در Task 12.
+- [x] استخراج تحلیلی ZIP Blog Hub و parse کردن 11 رکورد posts.json در Task 12.
+- [ ] اجرای PHP و بررسی runtime محلی Blog Hub در Task 12.
 - [ ] در صورت نیاز، ممیزی مجدد با تنظیمات قابل مقایسه و گزارش قبل/بعد.
 
