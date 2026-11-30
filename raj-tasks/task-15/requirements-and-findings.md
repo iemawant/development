@@ -3,46 +3,116 @@
 **تاریخ:** 2026-11-30  
 **Issue:** [#15](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/15)  
 **زیرساخت:** [#12](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/12)  
-**تصمیم مدیریت:** [#13](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/13)
+**تصمیم مدیریت:** [#13](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/13)  
+**گزارش اصلی:** [RAJ-Intelligence7.0-report.json](https://github.com/iemawant/development/blob/main/raj-tasks/RAJ-Intelligence/RAJ-Intelligence7.0-report.json)
 
-## دامنه مصوب
-- RAJ Intelligence نسخه 1.4، برنامه محلی Windows، حداکثر ۵۰۰ URL در هر اجرا.
-- اجرای read-only فقط روی دامنه مجاز راژ با تنظیمات محافظه‌کارانه.
-- ثبت نسخه، زمان، تنظیمات، پوشش URL، خروجی خام غیرحساس، خطاهای ابزار و یافته‌های معتبر.
-- کنترل HTTP/404/redirect، canonical، sitemap/robots/indexability، inlinks/orphan، metadata، headings، Schema، تصاویر، HTML اولیه/DOM، موبایل، cache، headers، HTTPS و قابلیت استخراج محتوا.
-- ابتدا P0، سپس P1 و P2؛ اصلاح فقط در محیط ایزوله با Diff/backup/test/rollback و مجوز مستقل مدیریت.
-- روز هفتم ممیزی مجدد با تنظیمات قابل مقایسه و گزارش قبل/بعد.
+## خلاصه گزارش واقعی
 
-## وابستگی‌ها و شواهد موجود
+| شاخص | مقدار |
+|---|---:|
+| زمان ثبت گزارش | 2026-11-29 10:26:32 UTC |
+| mode | resume |
+| scope | technical-findings |
+| URLهای کشف‌شده | 189 |
+| سقف هر اجرا | 500 |
+| تعداد request | 202 |
+| snapshot records | 189 |
+| HTTP 200 | 180 |
+| HTTP 301 | 6 |
+| status=0 | 3 |
+| metadata و internal-link evidence کامل | 176 |
+| findings | 134 |
+| اولویت high / medium / review | 3 / 4 / 127 |
+
+**تطبیق نسخه:** نام فایل و اعلام کاربر نسخه 7.0 را مشخص می‌کند، ولی `tool_version` داخل JSON برابر `raj-local/0.9` است. نسخهٔ برنامه و نسخهٔ داخلی موتور گزارش دو مقدار جدا هستند تا وقتی مدرک بیشتری ارائه شود.
+
+## دسته‌بندی یافته‌های ابزار
+
+| نوع | تعداد | تفسیر اولیه |
+|---|---:|---|
+| fetch_failed | 3 | دریافت ناموفق؛ نیازمند تکرار کنترل‌شده |
+| h1_missing | 4 | نبود H1 در HTML دریافتی |
+| h1_multiple | 4 | بیش از یک H1 یا تشخیص چند عنوان |
+| redirected | 6 | پاسخ 301؛ مقصد باید از نظر intent بررسی شود |
+| canonicalised | 106 | canonical به URL دیگر؛ به‌خودی‌خود خطا نیست |
+| canonical_missing | 6 | canonical یافت نشده؛ نیازمند بررسی نوع صفحه |
+| noindex | 5 | دستور noindex مشاهده شده؛ باید intentional بودن مشخص شود |
+| **مجموع** | **134** | یافته‌های ابزار، نه ایرادهای قطعی |
+
+## موارد با اولویت بررسی
+
+### 1. دریافت ناموفق — 3 مورد (priority=high)
+- `https://rajtm.ir/blog/why-smaller-competitors-get-more-customers.html`
+- `https://rajtm.ir/demos/chaapkhoneh/`
+- `https://rajtm.ir/demos/raj-industrial/en/insights/structuring-technical-product-catalogues-b2b/`
+
+در JSON برای هر سه «پاسخی دریافت نشد» ثبت شده است. این evidence به‌تنهایی status=404 یا Down بودن صفحه را اثبات نمی‌کند.
+
+### 2. noindex — 5 مورد
+- `/demos/khaneh-gard/`
+- `/demos/tala-javaher/about.html`
+- `/demos/tala-javaher/contact.html`
+- `/demos/tala-javaher/gems.html`
+- `/demos/tala-javaher/shop.html`
+
+باید روشن شود این Demoها باید در موتور جست‌وجو index شوند یا عمداً noindex هستند.
+
+### 3. H1
+چهار URL بدون H1:
+- `/demos/cherie/`
+- `/demos/classic/`
+- `/demos/khaneh-gard/`
+- `/demos/mahrokh/`
+
+چهار URL با H1 چندگانه:
+- `/blog/hazine-tarahi-site.html`
+- `/blog/menu-online-ya-site-cafe.html`
+- `/blog/sabt-kasbokar-google-map-neshan-balad.html`
+- `/demos/ivan/`
+
+این موارد باید با HTML و ساختار بصری واقعی تطبیق داده شوند.
+
+### 4. Canonical
+106 مورد canonicalised گزارش شده‌اند؛ 80 مورد مقصدی خارج از `rajtm.ir` دارند. بخش قابل توجهی از این 80 مورد به `rajindustrial.ir` اشاره می‌کند و ممکن است انتقال عمدی محتوای سایت Demo به سایت مستقل باشد. مواردی با مقصدهای نمونه‌ای مثل `example.com` و `digeaval.example` باید جداگانه بررسی شوند؛ بدون بررسی مالکیت/هدف صفحه، اصلاح خودکار ممنوع است.
+
+شش canonical_missing در:
+- `/demos/cherie/`
+- `/demos/classic/`
+- `/demos/lumea/about.html`
+- `/demos/lumea/contact.html`
+- `/demos/lumea/products.html`
+- `/demos/mahrokh/`
+
+### 5. Redirect
+شش مورد 301 گزارش شده‌اند. یک مورد مهم `/demos` به `/work.html` است؛ پنج مورد دیگر از `index.html` به مسیر اسلش‌دار منتقل می‌شوند. باید با ساختار URL مورد انتظار و لینک‌های داخلی مقایسه شوند.
+
+## وابستگی‌ها و شواهد
 | مورد | وضعیت | شاهد/توضیح |
 |---|---|---|
-| Task #12 baseline سه URL | موجود، قابل reuse | [live-http-capture.md](https://github.com/iemawant/development/blob/task-12-infrastructure-baseline/raj-tasks/task-12/evidence/live-http-capture.md)، snapshot کاربر مورخ 2026-11-29 |
-| تصمیم #13 | ثبت‌شده | پذیرش مرحله‌ای baseline و backup review بدون Patch فعلی؛ هیچ مجوز Production صادر نشده |
-| RAJ Intelligence 1.4 | BLOCKED | فایل برنامه در منابع قابل دسترس GitHub/این اجرا موجود نیست؛ سیستم Windows کاربر قابل کنترل از این محیط نیست |
-| اجرای crawl گسترده | NOT RUN | هیچ crawl واقعی اجرا نشده؛ نسخه، زمان و coverage قابل ثبت نیست |
-| دسترسی مرورگری rajtm.ir | BLOCKED | ابزار مرور این اجرا نتوانست صفحات را باز کند؛ هیچ HTTP status از آن به دست نیامد |
-| Blog Hub runtime | BLOCKED | blog.php به blogmaker/posts.json وابسته است؛ فایل در ZIP زیرمجموعه Task 12 موجود نیست |
-| Preview/Staging | ندارد | طبق تأیید کاربر، فقط Production در دسترس تیم است |
-| Production change approval | صادر نشده | طبق #13، هر تغییر نیازمند مجوز صریح و دامنه/زمان/rollback مشخص است |
+| گزارش RAJ Intelligence 7.0 | موجود و خوانده‌شده | JSON اصلی در مسیر بالا؛ SHA: `10bd7f07387a00f58ca396a760272608390b9c1d` |
+| baseline سه URL در Task 12 | موجود، قابل reuse | [Task 12 live HTTP capture](https://github.com/iemawant/development/blob/task-12-infrastructure-baseline/raj-tasks/task-12/evidence/live-http-capture.md) |
+| تصمیم #13 | ثبت‌شده | پذیرش مرحله‌ای baseline و backup review؛ بدون مجوز Production |
+| ZIP کامل Blog Hub | موجود، استخراج نشده | [blog-hub.zip](https://github.com/iemawant/development/blob/main/raj-tasks/Blog%20Hub/blog-hub.zip)، 111,782 bytes |
+| crawl مستقل مجدد | NOT RUN | گزارش JSON کاربر مبنای تحلیل این نوبت است؛ crawl جدیدی اجرا نشده |
+| checksum فایل اجرایی | نامشخص | در JSON موجود نیست |
+| Preview/Staging | ندارد | فقط Production در دسترس تیم است |
+| Production change approval | صادر نشده | طبق #13 هر تغییر نیازمند مجوز صریح است |
 
-## قواعد اعتبار یافته
-- یافته باید URL، زمان، ابزار/نسخه، شاهد خام، شدت، علت ریشه‌ای یا فرضیه برچسب‌خورده، و وضعیت داشته باشد.
+## قواعد اعتبارسنجی و ایمنی
+- هر finding باید با URL، شاهد خام، زمان و رفتار مورد انتظار صفحه تطبیق داده شود.
 - false positiveها با دلیل حذف یا به حالت نیازمند بررسی منتقل شوند.
-- نتیجه baseline سه URL فقط برای همان snapshot معتبر است و جایگزین crawl 500 URL نیست.
-- خطای ابزار مرور، اثبات 404/Down بودن سایت نیست.
+- canonical خارجی لزوماً ایراد نیست؛ ممکن است URL مقصد، مرجع صحیح صفحه باشد.
+- noindex باید با هدف ایندکس‌پذیری صفحه مقایسه شود.
+- status=0 یا fetch_failed را بدون HTTP response مستقل، 404 تلقی نکن.
 - هیچ تست اجرا‌نشده PASS نمی‌شود.
-- اسکن Production فقط read-only و در دامنه مجاز است؛ تغییر سایت ممنوع بدون مجوز.
+- هر اصلاح فقط در محیط ایزوله با Diff، Known-good، backup، تست قبل/بعد و rollback انجام شود؛ Production بدون مجوز صریح ممنوع است.
 
 ## معیارهای پذیرش
-- [ ] اجرای واقعی RAJ Intelligence 1.4 با ثبت نسخه/زمان/تنظیمات/coverage و خروجی خام.
-- [ ] جدول یافته‌ها با ID، URL، شاهد، شدت، علت، وضعیت و اقدام پیشنهادی.
-- [ ] تطبیق با backlog موجود و حذف تکراری‌ها.
-- [ ] کنترل مکمل موارد خارج از توان ابزار.
-- [ ] اصلاح‌های مجاز در محیط ایزوله با Diff، backup، test و rollback.
-- [ ] ممیزی مجدد روز ۷ و گزارش مقایسه‌ای.
+- [x] دریافت و parse گزارش JSON موجود و ثبت شمارش‌ها.
+- [x] ثبت مراجع و شناسه فایل گزارش.
+- [ ] اعتبارسنجی دستی/مستقل یافته‌های high.
+- [ ] تصمیم‌گیری درباره canonical/noindexهای مشکوک با مالک محتوا.
+- [ ] تطبیق یافته‌های معتبر با backlog و حذف موارد تکراری.
+- [ ] استخراج و بررسی محلی Blog Hub در Task 12.
+- [ ] در صورت نیاز، ممیزی مجدد با تنظیمات قابل مقایسه و گزارش قبل/بعد.
 
-## ریسک‌ها
-- اجرای crawl بدون کنترل نرخ می‌تواند فشار غیرضروری به هاست وارد کند؛ اجرای ابزار تا دریافت باینری و تأیید تنظیمات متوقف است.
-- نبود Preview مانع تست امن تغییرات سایت می‌شود.
-- ناقص بودن runtime بک‌آپ Blog Hub مانع بازسازی کامل محلی است.
-- نبود خروجی خام RAJ Intelligence هر گونه شمارش یا رتبه‌بندی مشکلات را غیرقابل اتکا می‌کند.
