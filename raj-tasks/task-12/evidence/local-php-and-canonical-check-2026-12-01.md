@@ -18,23 +18,24 @@
 
 **محدودیت:** این lint فقط همین چهار فایل را پوشش می‌دهد؛ ادعای lint تمام فایل‌های PHP احتمالی در کل بک‌آپ نیست. خروجی توسط کاربر اجرا و گزارش شده است.
 
-## Canonical
-کاربر ابتدا گزارش کرد در هر یک از دو صفحه محلی یک canonical وجود دارد و سپس مقصدهای زیر را ارائه کرد:
+## Canonical — تأیید شد
+کاربر تأیید کرد هر دو صفحه محلی را از View Source بررسی کرده و canonicalها صحیح هستند. متن قبلی که به شکل لینک Markdown ارسال شده بود صرفاً اشتباه در کپی‌کردن بود و منعکس‌کننده HTML خام نبود.
 
-| صفحه محلی | مقصد canonical گزارش‌شده |
+| صفحه محلی | مقصد canonical تأییدشده |
 |---|---|
 | صفحه مقاله `/blog/why-smaller-competitors-get-more-customers.html` | `https://rajtm.ir/blog/why-smaller-competitors-get-more-customers.html` |
 | صفحه فهرست `/blog.php` | `https://rajtm.ir/blog.html` |
 
-این مقصدها به URLهای Production متناظر اشاره می‌کنند؛ بنابراین از نظر انتخاب مقصد، برای نسخه محلی منطقی‌اند و نسخه محلی را به‌عنوان URL مستقل canonical نمی‌کنند.
-
-**محدودیت مهم:** متن ارسالی کاربر در چت به شکل لینک Markdown نمایش داده شده بود. مقصد URLها ثبت شده، اما برای تأیید syntax دقیق attribute در HTML خام (این‌که مقدار `href` فقط URL باشد و براکت/پرانتز Markdown داخل آن نباشد) باید خط canonical از View Source خام بررسی شود. همچنین هنوز پاسخ HTTP و URL نهایی هر دو مقصد Production در همین نوبت دوباره بررسی نشده است.
+- در هر صفحه دقیقاً یک canonical وجود دارد.
+- syntax خط canonical در سورس خام بررسی و توسط کاربر تأیید شده است.
+- مقصد هر canonical، URL متناظر Production است.
+- هیچ اصلاحی لازم تشخیص داده نشد و هیچ کدی تغییر نکرد.
 
 ## وضعیت
 - [x] ثبت نسخه PHP CLI
 - [x] lint چهار فایل PHP مشخص‌شده
-- [x] ثبت مقصد URL canonical مقاله و صفحه فهرست، بر اساس گزارش کاربر
-- [ ] تأیید syntax دقیق attribute در HTML خام از View Source
+- [x] تأیید وجود canonical یکتا در هر دو صفحه
+- [x] تأیید syntax خام و مقصد canonical هر دو صفحه توسط کاربر
 - [ ] بررسی HTML اولیه و رفتار بدون JavaScript
 - [ ] تست پنل/Basic Auth/CSRF با حساب آزمایشی
 - [ ] Known-good و checksum فایل‌های runtime
