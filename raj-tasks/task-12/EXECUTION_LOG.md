@@ -28,7 +28,7 @@
 - تست before/after در Preview و restore آزمایشی انجام نشد؛ هیچ تغییر یا restore در Production انجام نشده است.
 
 ## 2026-11-30 — Review آرشیا
-- کامنت Review آرشیا در [Issue #13](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/13#issuecomment-7270592716) خوانده شد.
+- کامنت Review آرشیا در [Issue #13](https://github.com/arshiayazadani2020-cmd/raj-web-ops/issues/13#issuecomment-7270592716) خوانده شد.
 - تصمیم مدیریت: baseline و بررسی محدود بک‌آپ بدون Patch فعلی پذیرفتنی است؛ این پذیرش مرحله‌ای است، نه تأیید کامل بک‌آپ/restore و نه مجوز Production.
 - آرشیا خواست runtime واقعی Blog Hub و وابستگی‌های PHP/CSS/JS در محیط کاری ایزوله آماده شود.
 
@@ -43,31 +43,39 @@
 - در مسیر delete، ابتدا JSON ذخیره و سپس HTML حذف می‌شود؛ شکست unlink می‌تواند فایل یتیم باقی بگذارد.
 
 ## 2026-12-01 — Smoke test محلی Blog Hub (تأیید کاربر)
-- کاربر اعلام کرد نسخه محلی از طریق XAMPP/localhost اجرا می‌شود.
+- کاربر اعلام کرد نسخه محلی از طریق XAMPP روی localhost اجرا می‌شود.
 - مسیرهای `/blog.html` و `/blog.php` صفحه فهرست وبلاگ را نمایش می‌دهند.
 - کاربر بازشدن کامل یک مقاله، عملکرد صفحه دوم Pagination و نمایش صحیح تصاویر/استایل صفحه مقاله را تأیید کرد.
 - این موارد به‌عنوان **تأیید دستی کاربر** ثبت شدند؛ screenshot، HAR، headers یا تست خودکار ارائه نشده است.
-- این نتیجه اجرای محلی فرانت‌اند و مسیر عمومی Blog Hub را در سطح smoke test تأیید می‌کند؛ php lint، canonical محلی، JS-off، پنل مدیریت، امنیت، Known-good و restore هنوز انجام نشده‌اند.
 - هیچ فایل یا تنظیمی در Production تغییر نکرده است.
 
 ## 2026-12-01 — PHP lint و بررسی canonical محلی (تأیید کاربر)
-- کاربر از مسیر `C:\\xampp\\htdocs\\rajtm` نسخه PHP CLI را با `C:\\xampp\\php\\php.exe -v` بررسی کرد: PHP 8.2.12.
-- کاربر `php -l` را روی `blog.php` و سه فایل `blogmaker/*.php` اجرا کرد؛ هر چهار فایل پیام `No syntax errors detected` دادند.
-- کاربر ابتدا گزارش کرد در هر یک از دو صفحه محلی یک canonical وجود دارد و مقصدهای متناظر Production را ارائه کرد.
-- سپس کاربر تأیید کرد هر دو canonical را مستقیماً در View Source بررسی کرده و syntax خام و مقصد هر دو صحیح است. لینک‌های Markdown داخل پیام قبلی صرفاً ناشی از اشتباه کپی‌کردن بوده‌اند.
-- canonical مقاله: `https://rajtm.ir/blog/why-smaller-competitors-get-more-customers.html`.
-- canonical صفحه فهرست: `https://rajtm.ir/blog.html`.
-- هر صفحه دقیقاً یک canonical صحیح دارد؛ مورد canonical **تأیید شد** و هیچ اصلاحی لازم یا اعمال نشد.
-- این نتایج به‌عنوان **تأییدشده توسط کاربر** ثبت می‌شوند، نه اجرای مستقل دستیار.
-- شاهد: [local-php-and-canonical-check-2026-12-01.md](evidence/local-php-and-canonical-check-2026-12-01.md).
+- PHP CLI نسخه 8.2.12 گزارش شد.
+- `php -l` روی `blog.php` و سه فایل PHP داخل `blogmaker` اجرا شد؛ هر چهار فایل بدون خطای syntax بودند.
+- کاربر تأیید کرد در هر یک از دو صفحه محلی دقیقاً یک canonical با syntax خام و مقصد صحیح وجود دارد:
+  - مقاله: `https://rajtm.ir/blog/why-smaller-competitors-get-more-customers.html`
+  - فهرست: `https://rajtm.ir/blog.html`
+- نگرانی قبلی ناشی از اشتباه کپی‌کردن متن در چت بود؛ HTML صحیح بود و اصلاحی لازم نشد.
+- جزئیات در [شاهد PHP و Canonical](evidence/local-php-and-canonical-check-2026-12-01.md) ثبت شده است.
 
-## موارد باز (به‌روزرسانی)
-1. بررسی HTML اولیه و رفتار بدون JavaScript.
-2. ثبت Known-good و SHA-256 فایل‌های PHP، داده و assetهای runtime.
-3. بررسی پنل فقط در محیط آزمایشی با Basic Auth/کاربر آزمایشی، session و CSRF؛ بدون استفاده از credential واقعی Production.
-4. آزمون کنترل‌شده سناریوی شکست حذف HTML و ثبت نتیجه.
-5. restore آزمایشی فقط روی کپی محلی جدا؛ نه سایت اصلی.
-6. هر اصلاح احتمالی با Diff، تست و rollback برای Review آرشیا؛ استقرار فقط با مجوز صریح و جداگانه.
+## 2026-12-01 — تست بدون JavaScript (تأیید کاربر)
+- کاربر در Chrome گزینه Disable JavaScript را فعال و صفحه محلی Blog Hub را reload کرد.
+- فهرست وبلاگ و مقاله‌ها بدون JavaScript بارگذاری شدند.
+- مقاله با محتوای کامل باز شد.
+- Pagination نمایش داده نشد و همه مقاله‌ها در یک صفحه قرار گرفتند؛ چون Pagination فعلی با JavaScript ساخته شده است.
+- این رفتار به‌عنوان fallback مورد انتظار ثبت شد: دسترسی به محتوا حفظ می‌شود اما صفحه‌بندی در حالت JS-off وجود ندارد.
+- نتیجه به‌عنوان **تأیید دستی کاربر** ثبت شده است؛ screenshot یا تست خودکار ارائه نشده.
+- شاهد: [تست JS-off](evidence/local-js-disabled-test-2026-12-01.md).
 
-## محدودیت ادعا
-خط پایه زنده، ZIP زیرمجموعه قدیمی، ZIP اختصاصی جدید و smoke test محلی چهار شاهد مجزا هستند. تست دستی کاربر جایگزین تست خودکار یا بررسی امنیتی نیست. هیچ restore، rollback یا تغییر Production انجام نشده است.
+## موارد باز
+1. ثبت Known-good و SHA-256 فایل‌های runtime از نسخه محلی کامل.
+2. تست پنل فقط در محیط محلی/آزمایشی با Basic Auth و حساب آزمایشی؛ بررسی session و CSRF.
+3. آزمون کنترل‌شده رفتار شکست حذف HTML و بررسی یکپارچگی `posts.json`.
+4. تهیه کپی آزمایشی مستقل و اجرای restore از backup روی آن؛ بدون دست‌زدن به Production.
+5. جمع‌بندی یافته‌های تست‌های فوق و درخواست Review نهایی آرشیا.
+
+## محدودیت و خط قرمز
+- پنل مدیریتی، CSRF، سناریوی شکست حذف و restore هنوز انجام نشده‌اند.
+- تست JS-off، PHP lint، canonical و smoke test توسط کاربر انجام شده و گزارش شده‌اند؛ دستیار آن‌ها را مستقلاً اجرا نکرده است.
+- هیچ restore، rollback، deploy یا تغییر Production انجام نشده است.
+- Issue #12 تا تکمیل موارد باز و پذیرش نهایی آرشیا باز می‌ماند.
