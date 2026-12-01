@@ -1,9 +1,9 @@
-# پیگیری Review و وابستگی Blog Hub — 2026-11-30
+# پیگیری Review و وابستگی Blog Hub — 2026-12-01
 
 ## تصمیم ثبت‌شده مدیریت
 در [Issue #13](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/13#issuecomment-7270592716)، آرشیا پذیرش مرحله‌ای خط پایه و بررسی محدود بک‌آپ را بدون Patch فعلی تأیید کرد.
 
-این تصمیم، تأیید کامل آرشیو LFS یا restore نیست و مجوز تغییر Production/انتشار محسوب نمی‌شود. Issue #12 تا تکمیل شواهد runtime و پذیرش نهایی باز می‌ماند.
+این تصمیم، تأیید کامل آرشیو یا restore نیست و مجوز تغییر Production/انتشار محسوب نمی‌شود. Issue #12 تا تکمیل شواهد runtime و پذیرش نهایی باز می‌ماند.
 
 ## شواهد قابل reuse
 [شاهد HTTP مورخ 2026-11-29](live-http-capture.md) برای Work، Blog Hub و Q-001:
@@ -14,27 +14,27 @@
 
 این snapshot جایگزین crawl گسترده #15 یا QA runtime نیست.
 
-## اصلاح وضعیت وابستگی Blog Hub
-در بررسی قبلی ZIP زیرمجموعه 113 ورودی، `blogmaker/posts.json` وجود نداشت؛ این blocker فقط درباره همان ZIP زیرمجموعه بود.
+## بررسی آرشیو اختصاصی و رفع blocker داده
+ZIP اختصاصی [blog-hub.zip](https://github.com/iemawant/development/blob/main/raj-tasks/Blog%20Hub/blog-hub.zip) شامل `blog.php`، `blogmaker/posts.json` با 11 رکورد، پنل PHP و 11 مقاله متناظر است. بنابراین نبود posts.json فقط محدود به ZIP زیرمجموعه قدیمی است و در ZIP اختصاصی جدید رفع شده است.
 
-در 2026-11-30 کاربر ZIP اختصاصی جدید [blog-hub.zip](https://github.com/iemawant/development/blob/main/raj-tasks/Blog%20Hub/blog-hub.zip) را در مخزن قرار داد. آرشیو جدید دریافت و استخراج تحلیلی شد و شامل:
-- `blog.php` و `blog.html`
-- `blogmaker/posts.json` با 11 رکورد مقاله
-- `index.php`، `save-post.php`، `delete-post.php` و .htaccess
-- 11 فایل HTML مقاله
+## تأیید smoke test محلی — 2026-12-01
+کاربر نسخه محلی را با XAMPP/localhost اجرا کرده و این موارد را دستی تأیید کرده است:
+- فهرست وبلاگ از مسیرهای `/blog.html` و `/blog.php` نمایش داده می‌شود.
+- بازشدن کامل یک مقاله تأیید شد.
+- صفحه دوم Pagination تأیید شد.
+- تصاویر و استایل صفحه مقاله درست نمایش داده می‌شوند.
 
-بنابراین مانع نبودن `posts.json` برای این آرشیو جدید رفع شده است. جزئیات در [blog-hub-archive-review-2026-11-30.md](blog-hub-archive-review-2026-11-30.md) ثبت شده است.
+شاهد و محدودیت‌ها در [local-blog-hub-smoke-test-2026-12-01.md](local-blog-hub-smoke-test-2026-12-01.md) ثبت شده‌اند. این تست، فرانت‌اند عمومی را در سطح smoke test تأیید می‌کند؛ نه lint همه PHPها، پنل مدیریت، امنیت، restore یا سلامت کامل بک‌آپ را.
 
-## موانع باقی‌مانده برای بازسازی محلی
-1. assetهای مشترک سایت در ZIP جدید نیستند: CSS، JS، فونت و تصویر لوگو با مسیرهای /assets ارجاع شده‌اند.
-2. فایل .htaccess داخل blogmaker فقط posts.json را Deny می‌کند. پنل PHP به Basic Auth والد با `AUTH_TYPE=Basic` و `REMOTE_USER=rajblog` متکی است؛ تنظیم والد/هاست در ZIP موجود نیست و باید تأیید شود.
-3. اجرای PHP، پنل مدیریت، pagination و مقایسه خروجی runtime هنوز انجام نشده است.
-4. ریسک ترتیب حذف: delete ابتدا JSON را ذخیره و سپس فایل HTML را حذف می‌کند؛ شکست unlink می‌تواند فایل یتیم باقی بگذارد.
+## موارد باز
+1. ثبت نسخه دقیق PHP و اجرای `php -l` روی فایل‌های PHP.
+2. بررسی canonical محلی یکتا، URL نهایی مقاله، HTML اولیه و JS خاموش.
+3. ثبت فایل‌های Known-good و SHA-256 برای PHP، داده و assetها.
+4. تأیید تنظیم Basic Auth والد بدون افشای credential؛ تست پنل/CSRF فقط با حساب آزمایشی.
+5. پوشش سناریوی شکست حذف HTML پس از به‌روزرسانی JSON.
+6. restore آزمایشی فقط روی کپی محلی جدا، نه سایت اصلی.
 
-## اقدام بعدی
-- فراهم‌کردن assetهای مشترک از منبع Known-good و تأیید تنظیم Basic Auth بدون افشای credential.
-- اجرای محلی با نسخه PHP سازگار و read-only؛ بررسی HTML اولیه، کارت‌ها، لینک‌ها، canonical، JS و pagination.
-- ثبت Known-good و نتیجه تست‌های تکرارپذیر.
-- restore آزمایشی فقط روی نسخه محلی جدا، نه سایت اصلی.
+## روال تغییر و انتشار
+از این پس تغییرات ابتدا فقط روی نسخه محلی انجام می‌شوند. پس از هر تغییر، Diff، تست قبل/بعد، Known-good و rollback آماده و برای Review آرشیا ارائه می‌شود. **تأیید Review به‌تنهایی مجوز انتشار نیست**؛ دیپلوی روی هاست فقط پس از تأیید صریح و مشخص مالک/مدیریت در #13، تعیین فایل‌های مجاز و پنجره اجرا انجام می‌شود.
 
-هیچ فایل Production تغییر نکرده است. هیچ مجوزی برای تغییر Production صادر نشده است.
+هیچ فایل Production تغییر نکرده و هیچ restore آزمایشی هنوز انجام نشده است.
