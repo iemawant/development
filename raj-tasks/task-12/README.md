@@ -4,12 +4,14 @@
 **مرجع پذیرش/تصمیم:** [#13](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/13)  
 **مأموریت مادر:** [#15](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/15)  
 **شاخه مستندات:** task-12-infrastructure-baseline  
-**آخرین بازبینی:** 2026-11-30
+**آخرین بازبینی:** 2026-12-01
 
 ## خلاصه اجرایی
-خط پایه سه صفحه از خروجی PowerShell کاربر ثبت شده است: هر سه HTTP 200، بدون redirect و با یک canonical self-referential.
+خط پایه سه صفحه از خروجی PowerShell کاربر ثبت شده است: هر سه HTTP 200، بدون redirect و با یک canonical self-referential (snapshot مورخ 2026-11-29).
 
-ZIP اختصاصی جدید Blog Hub از مسیر `raj-tasks/Blog Hub/blog-hub.zip` بررسی و استخراج تحلیلی شد. این آرشیو 11 مقاله، `blog.php`، `blogmaker/posts.json` و فایل‌های مدیریتی PHP را دارد. مانع قبلیِ نبودن `posts.json` مربوط به ZIP زیرمجموعه 113 ورودی بود و با آرشیو اختصاصی جدید برطرف شده است.
+ZIP اختصاصی Blog Hub شامل `blog.php`، `blogmaker/posts.json` با 11 رکورد، فایل‌های مدیریتی PHP و 11 مقاله است. بررسی ایستا نشان داد رکوردها با فایل‌های مقاله متناظرند.
+
+**تأیید محلی جدید، 2026-12-01:** کاربر از طریق XAMPP روی localhost، نمایش فهرست وبلاگ، بازشدن کامل یک مقاله، صفحه دوم Pagination و نمایش صحیح تصاویر/استایل مقاله را دستی تأیید کرد. این smoke test فرانت‌اند است و به‌عنوان اجرای مستقل/تست خودکار یا تأیید پنل مدیریت ثبت نشده است.
 
 **تصمیم Review مورخ 2026-11-30:** آرشیا baseline و بررسی محدود بک‌آپ را بدون Patch فعلی مرحله‌ای پذیرفته است. این پذیرش، تأیید کامل بک‌آپ یا restore نیست و هیچ مجوز Production صادر نمی‌کند.
 
@@ -21,6 +23,7 @@ ZIP اختصاصی جدید Blog Hub از مسیر `raj-tasks/Blog Hub/blog-hub.
 - [پیشنهاد اصلاح و تست](deliverables/proposed-change-and-test-plan.md)
 - [فهرست شواهد](evidence/README.md)
 - [بررسی ZIP اختصاصی Blog Hub](evidence/blog-hub-archive-review-2026-11-30.md)
+- [تأیید smoke test محلی](evidence/local-blog-hub-smoke-test-2026-12-01.md)
 - [پیگیری Review و وابستگی Blog Hub](evidence/review-followup-2026-11-30.md)
 - [وضعیت محیط تست](preview/README.md)
 
@@ -32,23 +35,27 @@ ZIP اختصاصی جدید Blog Hub از مسیر `raj-tasks/Blog Hub/blog-hub.
 | دریافت و بررسی آرشیو اختصاصی Blog Hub | انجام شد؛ 21 ورودی، 18 فایل |
 | وجود و parse کردن blogmaker/posts.json | انجام شد؛ 11 رکورد مقاله |
 | بررسی ایستای PHP و کنترل‌های امنیتی | انجام شد؛ محدود به static review |
-| دارایی‌های مشترک CSS/JS/font/image | خارج از ZIP؛ باید از Known-good فراهم شوند |
-| تنظیم Basic Auth والد برای /blogmaker/ | در ZIP نیست؛ نیازمند تأیید تنظیمات Apache/DirectAdmin |
-| اجرای PHP و بازسازی محلی Blog Hub | باز؛ هنوز اجرا نشده |
-| تست cards/links/canonical/JS/pagination | باز؛ وابسته به اجرای محلی و assetها |
-| restore آزمایشی و تست before/after | انجام نشده؛ Preview/Staging وجود ندارد |
+| نمایش فهرست، بازشدن مقاله، Pagination و تصاویر/استایل در localhost | تأیید دستی کاربر؛ 2026-12-01 |
+| assetهای عمومی CSS/JS/font/image در نسخه محلی | نمایش ظاهری تأیید شده؛ فهرست و hash Known-good هنوز ثبت نشده |
+| اجرای php -l و ثبت نسخه دقیق PHP | باز |
+| canonical محلی، HTML اولیه و JS off | باز |
+| تست پنل مدیریت، Basic Auth، session و CSRF | باز؛ هنوز تست نشده |
+| آزمون سناریوی حذف ناموفق HTML پس از تغییر JSON | باز |
+| ثبت Known-good و hash فایل‌های runtime | باز |
+| restore آزمایشی روی کپی محلی جدا | باز؛ انجام نشده |
 | تصمیم درباره هر تغییر Production | فقط با مجوز صریح مدیریت در #13 |
 
 ## گام بعدی
-1. فراهم‌کردن دارایی‌های مشترک CSS/JS/font/image در محیط محلی از منبع Known-good.
-2. تأیید تنظیم Basic Auth در فایل .htaccess والد یا تنظیمات Apache/DirectAdmin؛ رمزها و hashها نباید در GitHub یا چت ارسال شوند.
-3. اجرای محلی با نسخه PHP سازگار و تست read-only صفحه Blog Hub و پنل مدیریت.
-4. بررسی HTML اولیه، تعداد کارت‌ها، لینک‌ها، canonical، رفتار JS و pagination؛ ثبت Known-good و نتایج.
-5. ارجاع یافته‌های واقعی به #15؛ اسکن گسترده تکراری انجام نشود.
+1. نسخه دقیق PHP را ثبت و `php -l` را روی فایل‌های PHP اجرا کن.
+2. URL نهایی یک مقاله، canonical و HTML اولیه را بررسی و شواهد غیرحساس ثبت کن.
+3. پنل را فقط در محیط آزمایشی و با حساب/تنظیم آزمایشی بررسی کن؛ credential واقعی هاست را در GitHub یا چت قرار نده.
+4. Known-good فایل‌ها و hashها را ثبت و restore را فقط روی کپی محلی جدا تست کن.
+5. هر نقص واقعی را با Diff محدود، تست و rollback پیشنهادی برای Review آرشیا آماده کن.
 
 ## خط قرمزها
 - هیچ فایل یا تنظیمی در Production تغییر نکرده است.
-- هیچ restore یا rollback واقعی اجرا نشده است.
+- هیچ restore یا rollback واقعی انجام نشده است.
+- smoke test محلی توسط کاربر تأیید شده؛ دستیار آن را مستقلاً اجرا نکرده است.
 - هیچ Diff ساختگی یا ایراد فرضی ثبت نشده است.
-- هیچ استقرار Production بدون تأیید صریح مدیریت انجام نمی‌شود.
-- Issue #12 باز می‌ماند تا تست محلی و پذیرش نهایی.
+- تأیید Review محلی به‌تنهایی مجوز استقرار نیست؛ انتشار نیازمند مجوز صریح و مشخص مالک/مدیریت در #13 است.
+- Issue #12 تا تکمیل موارد باز و پذیرش نهایی، باز می‌ماند.
