@@ -61,3 +61,20 @@
 
 ## محدودیت ادعا
 خط پایه زنده، ZIP زیرمجموعه قدیمی، ZIP اختصاصی جدید و smoke test محلی چهار شاهد مجزا هستند. تست دستی کاربر جایگزین تست خودکار یا بررسی امنیتی نیست. هیچ restore، rollback یا تغییر Production انجام نشده است.
+
+## 2026-12-01 — PHP lint و شمارش canonical محلی (تأیید کاربر)
+- کاربر از مسیر `C:\\xampp\\htdocs\\rajtm` نسخه PHP CLI را با `C:\\xampp\\php\\php.exe -v` بررسی کرد: PHP 8.2.12.
+- کاربر `php -l` را روی `blog.php` و سه فایل `blogmaker/*.php` اجرا کرد؛ هر چهار فایل پیام `No syntax errors detected` دادند.
+- کاربر در دو صفحه محلی بررسی‌شده گزارش کرد در هر صفحه فقط یک canonical وجود دارد.
+- مقدار href canonical هنوز ارائه نشده؛ صحت مقصد و self-referential بودن canonical محلی تأییدشده محسوب نمی‌شود.
+- این نتایج به‌عنوان **تأییدشده توسط کاربر** ثبت می‌شوند، نه اجرای مستقل دستیار.
+- شاهد: [local-php-and-canonical-check-2026-12-01.md](evidence/local-php-and-canonical-check-2026-12-01.md).
+
+## موارد باز (به‌روزرسانی)
+1. دریافت href دقیق canonical صفحه فهرست و مقاله و مقایسه با URL نهایی هر صفحه.
+2. بررسی HTML اولیه و رفتار بدون JavaScript.
+3. ثبت Known-good و SHA-256 فایل‌های PHP، داده و assetهای runtime.
+4. بررسی پنل فقط در محیط آزمایشی با Basic Auth/کاربر آزمایشی، session و CSRF؛ بدون استفاده از credential واقعی Production.
+5. آزمون کنترل‌شده سناریوی شکست حذف HTML و ثبت نتیجه.
+6. restore آزمایشی فقط روی کپی محلی جدا؛ نه سایت اصلی.
+7. هر اصلاح احتمالی با Diff، تست و rollback برای Review آرشیا؛ استقرار فقط با مجوز صریح و جداگانه.
