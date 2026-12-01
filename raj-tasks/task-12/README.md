@@ -1,27 +1,23 @@
 # Task 12 — زیرساخت فنی راژ: خط پایه، بک‌آپ و اصلاح محدود
 
-**Issue اجرا:** [#12](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/12)  
-**مرجع پذیرش/تصمیم:** [#13](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/13)  
-**مأموریت مادر:** [#15](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/15)  
+**Issue اجرا:** [#12](https://github.com/arshiayazadni2020-cmd/raj-web-ops/issues/12)  
+**مرجع پذیرش/تصمیم:** [#13](https://github.com/arshiayazadni2020-cmd/raj-web-ops/issues/13)  
+**مأموریت مادر:** [#15](https://github.com/arshiayazadni2020-cmd/raj-web-ops/issues/15)  
 **شاخه مستندات:** task-12-infrastructure-baseline  
 **آخرین بازبینی:** 2026-12-01
 
 ## خلاصه اجرایی
-خط پایه سه صفحه از خروجی PowerShell کاربر ثبت شده است: هر سه HTTP 200، بدون redirect و با یک canonical self-referential (snapshot مورخ 2026-11-29).
+خط پایه سه صفحه زنده ثبت شده است (snapshot مورخ 2026-11-29): هر سه HTTP 200، بدون redirect و دارای یک canonical self-referential.
 
-ZIP اختصاصی Blog Hub شامل `blog.php`، `blogmaker/posts.json` با 11 رکورد، فایل‌های مدیریتی PHP و 11 مقاله است. بررسی ایستا نشان داد رکوردها با فایل‌های مقاله متناظرند.
+ZIP اختصاصی Blog Hub بررسی شد: `posts.json` دارای 11 رکورد است و هر رکورد با فایل HTML مقاله متناظر است.
 
-**تأیید محلی:** کاربر از طریق XAMPP روی localhost، نمایش فهرست وبلاگ، بازشدن کامل یک مقاله، صفحه دوم Pagination و نمایش صحیح تصاویر/استایل مقاله را دستی تأیید کرد.
+**تست‌های محلی تأییدشده توسط کاربر:**
+- فهرست وبلاگ، بازشدن مقاله کامل، Pagination در حالت عادی و تصاویر/استایل.
+- PHP CLI 8.2.12 و lint چهار فایل PHP بدون خطای syntax.
+- وجود دقیقاً یک canonical صحیح در صفحه فهرست و مقاله.
+- در حالت JavaScript خاموش، فهرست و لینک مقاله همچنان کار می‌کنند و محتوای کامل مقاله نمایش داده می‌شود. Pagination به دلیل پیاده‌سازی JavaScript محور غیرفعال است و همه مقاله‌ها در یک صفحه نمایش داده می‌شوند؛ این fallback مورد انتظار ثبت شده است.
 
-**PHP:** کاربر PHP CLI نسخه 8.2.12 را گزارش کرد و lint چهار فایل مشخص‌شده (`blog.php` و سه فایل PHP داخل `blogmaker`) بدون خطای syntax بود.
-
-**Canonical — تأیید شد:** کاربر تأیید کرد در سورس خام هر دو صفحه محلی، دقیقاً یک canonical با syntax صحیح وجود دارد و مقصد آن‌ها نیز درست است:
-- مقاله: `https://rajtm.ir/blog/why-smaller-competitors-get-more-customers.html`
-- فهرست: `https://rajtm.ir/blog.html`
-
-متن لینک‌دار قبلی صرفاً اشتباه کپی‌کردن در پیام بود؛ HTML سایت ایرادی نداشت و هیچ اصلاحی انجام نشد.
-
-**تصمیم Review مورخ 2026-11-30:** آرشیا baseline و بررسی محدود بک‌آپ را بدون Patch فعلی مرحله‌ای پذیرفته است. این پذیرش، تأیید کامل بک‌آپ یا restore نیست و هیچ مجوز Production صادر نمی‌کند.
+**تصمیم Review آرشیا:** baseline و بررسی محدود بک‌آپ مرحله‌ای پذیرفته شده، اما این پذیرش تأیید کامل restore یا مجوز Production نیست.
 
 ## خروجی‌ها
 - [Execution Log](EXECUTION_LOG.md)
@@ -31,35 +27,34 @@ ZIP اختصاصی Blog Hub شامل `blog.php`، `blogmaker/posts.json` با 11
 - [پیشنهاد اصلاح و تست](deliverables/proposed-change-and-test-plan.md)
 - [فهرست شواهد](evidence/README.md)
 - [بررسی ZIP اختصاصی Blog Hub](evidence/blog-hub-archive-review-2026-11-30.md)
-- [تأیید smoke test محلی](evidence/local-blog-hub-smoke-test-2026-12-01.md)
-- [بررسی PHP و Canonical محلی](evidence/local-php-and-canonical-check-2026-12-01.md)
+- [Smoke test محلی](evidence/local-blog-hub-smoke-test-2026-12-01.md)
+- [PHP و Canonical محلی](evidence/local-php-and-canonical-check-2026-12-01.md)
+- [تست بدون JavaScript](evidence/local-js-disabled-test-2026-12-01.md)
 - [پیگیری Review و وابستگی Blog Hub](evidence/review-followup-2026-11-30.md)
 - [وضعیت محیط تست](preview/README.md)
 
-## وضعیت معیارهای Issue #12
+## وضعیت معیارها
 | معیار | وضعیت |
 |---|---|
-| خط پایه HTTP سه صفحه | انجام شد؛ snapshot کاربر مورخ 2026-11-29 |
-| بررسی ZIP زیرمجموعه و ZIP اختصاصی Blog Hub | انجام شد؛ محدودیت‌ها ثبت شده |
-| parse و تطبیق 11 رکورد posts.json | انجام شد |
-| smoke test فهرست، مقاله، Pagination و تصاویر/استایل | تأیید دستی کاربر |
-| PHP CLI 8.2.12 و lint چهار فایل مشخص | تأیید دستی کاربر؛ PASS |
-| وجود canonical یکتا و syntax صحیح در دو صفحه محلی | تأیید دستی کاربر؛ PASS |
-| مقصد canonical مقاله و فهرست | تأیید دستی کاربر؛ PASS |
-| HTML اولیه و JS off | باز |
-| پنل مدیریت، Basic Auth، session و CSRF | باز؛ هنوز تست نشده |
-| Known-good و hash فایل‌های runtime | باز |
-| سناریوی شکست حذف HTML و restore آزمایشی | باز |
-| تصمیم هر تغییر Production | فقط با مجوز صریح مدیریت در #13 |
+| خط پایه HTTP سه صفحه | انجام‌شده |
+| بررسی ZIP اختصاصی و تطبیق 11 مقاله | انجام‌شده |
+| Smoke test فهرست، مقاله، Pagination و تصاویر | تأیید دستی کاربر |
+| PHP 8.2.12 و lint چهار فایل مشخص | تأیید دستی کاربر؛ PASS |
+| Canonical یکتا، syntax و مقصد صحیح | تأیید دستی کاربر؛ PASS |
+| HTML و محتوای مقاله بدون JavaScript | تأیید دستی کاربر؛ PASS |
+| Pagination بدون JavaScript | عمداً در دسترس نیست؛ همه مقاله‌ها نمایش داده می‌شوند |
+| Known-good و SHA-256 فایل‌های runtime | باز |
+| پنل، Basic Auth، session و CSRF | باز |
+| سناریوی شکست حذف HTML و یکپارچگی داده | باز |
+| Restore آزمایشی روی کپی مستقل | باز |
+| تغییر Production | انجام نشده؛ نیازمند مجوز صریح |
 
-## گام بعدی
-1. بررسی HTML اولیه و رفتار بدون JavaScript.
-2. ثبت Known-good و SHA-256 فایل‌های runtime.
-3. تست پنل و CSRF با حساب آزمایشی، سپس سناریوی شکست حذف HTML و restore فقط روی کپی محلی جدا.
+## گام‌های باقی‌مانده
+1. ثبت Known-good و SHA-256 فایل‌های runtime.
+2. تست پنل و CSRF با حساب آزمایشی.
+3. تست failure mode حذف مقاله و یکپارچگی JSON.
+4. restore آزمایشی روی کپی جدا و ثبت نتیجه.
+5. ارسال برای Review نهایی آرشیا.
 
 ## خط قرمزها
-- هیچ فایل یا تنظیمی در Production تغییر نکرده است.
-- هیچ restore یا rollback واقعی انجام نشده است.
-- تست‌های محلی دستی توسط کاربر انجام و گزارش شده‌اند؛ دستیار آن‌ها را مستقلاً اجرا نکرده است.
-- تأیید Review محلی به‌تنهایی مجوز استقرار نیست؛ انتشار نیازمند مجوز صریح و مشخص مالک/مدیریت در #13 است.
-- Issue #12 تا تکمیل موارد باز و پذیرش نهایی، باز می‌ماند.
+هیچ تغییری در Production، deploy یا restore واقعی انجام نشده است. هیچ‌یک از تست‌های پنل و restore بدون اجرای واقعی PASS اعلام نمی‌شوند. Issue تا تکمیل موارد باز و پذیرش نهایی آرشیا باز می‌ماند.
