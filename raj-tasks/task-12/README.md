@@ -15,11 +15,11 @@ ZIP اختصاصی Blog Hub شامل `blog.php`، `blogmaker/posts.json` با 11
 
 **PHP:** کاربر PHP CLI نسخه 8.2.12 را گزارش کرد و lint چهار فایل مشخص‌شده (`blog.php` و سه فایل PHP داخل `blogmaker`) بدون خطای syntax بود.
 
-**Canonical:** کاربر در هر یک از دو صفحه محلی یک canonical مشاهده کرده و مقصدهای زیر را گزارش کرده است:
+**Canonical — تأیید شد:** کاربر تأیید کرد در سورس خام هر دو صفحه محلی، دقیقاً یک canonical با syntax صحیح وجود دارد و مقصد آن‌ها نیز درست است:
 - مقاله: `https://rajtm.ir/blog/why-smaller-competitors-get-more-customers.html`
 - فهرست: `https://rajtm.ir/blog.html`
 
-این مقصدها به URLهای Production متناظر اشاره می‌کنند و از نظر انتخاب مقصد برای نسخه محلی منطقی‌اند. با این حال، چون خطوط ارسالی در چت به‌صورت Markdown لینک‌دار نمایش داده شدند، syntax دقیق attribute در HTML خام هنوز نیازمند تأیید از View Source است.
+متن لینک‌دار قبلی صرفاً اشتباه کپی‌کردن در پیام بود؛ HTML سایت ایرادی نداشت و هیچ اصلاحی انجام نشد.
 
 **تصمیم Review مورخ 2026-11-30:** آرشیا baseline و بررسی محدود بک‌آپ را بدون Patch فعلی مرحله‌ای پذیرفته است. این پذیرش، تأیید کامل بک‌آپ یا restore نیست و هیچ مجوز Production صادر نمی‌کند.
 
@@ -44,9 +44,8 @@ ZIP اختصاصی Blog Hub شامل `blog.php`، `blogmaker/posts.json` با 11
 | parse و تطبیق 11 رکورد posts.json | انجام شد |
 | smoke test فهرست، مقاله، Pagination و تصاویر/استایل | تأیید دستی کاربر |
 | PHP CLI 8.2.12 و lint چهار فایل مشخص | تأیید دستی کاربر؛ PASS |
-| وجود یک canonical در هر یک از دو صفحه محلی | تأیید دستی کاربر |
-| مقصد canonical مقاله و فهرست | گزارش شده؛ مقصدها متناظر با URLهای Production هستند |
-| syntax دقیق href در HTML خام | باز؛ نیازمند View Source |
+| وجود canonical یکتا و syntax صحیح در دو صفحه محلی | تأیید دستی کاربر؛ PASS |
+| مقصد canonical مقاله و فهرست | تأیید دستی کاربر؛ PASS |
 | HTML اولیه و JS off | باز |
 | پنل مدیریت، Basic Auth، session و CSRF | باز؛ هنوز تست نشده |
 | Known-good و hash فایل‌های runtime | باز |
@@ -54,9 +53,9 @@ ZIP اختصاصی Blog Hub شامل `blog.php`، `blogmaker/posts.json` با 11
 | تصمیم هر تغییر Production | فقط با مجوز صریح مدیریت در #13 |
 
 ## گام بعدی
-1. syntax دقیق خط canonical را از View Source خام تأیید کن.
-2. سپس HTML اولیه و رفتار بدون JavaScript را بررسی می‌کنیم.
-3. بعد از آن سراغ پنل آزمایشی، Known-good و restore روی کپی محلی جدا می‌رویم.
+1. بررسی HTML اولیه و رفتار بدون JavaScript.
+2. ثبت Known-good و SHA-256 فایل‌های runtime.
+3. تست پنل و CSRF با حساب آزمایشی، سپس سناریوی شکست حذف HTML و restore فقط روی کپی محلی جدا.
 
 ## خط قرمزها
 - هیچ فایل یا تنظیمی در Production تغییر نکرده است.
