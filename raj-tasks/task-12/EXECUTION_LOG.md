@@ -53,16 +53,16 @@
 ## 2026-12-01 — PHP lint و بررسی canonical محلی (تأیید کاربر)
 - کاربر از مسیر `C:\\xampp\\htdocs\\rajtm` نسخه PHP CLI را با `C:\\xampp\\php\\php.exe -v` بررسی کرد: PHP 8.2.12.
 - کاربر `php -l` را روی `blog.php` و سه فایل `blogmaker/*.php` اجرا کرد؛ هر چهار فایل پیام `No syntax errors detected` دادند.
-- کاربر در دو صفحه محلی گزارش کرد در هر صفحه فقط یک canonical وجود دارد و سپس مقصدها را ارائه کرد:
-  - صفحه مقاله `/blog/why-smaller-competitors-get-more-customers.html` ← `https://rajtm.ir/blog/why-smaller-competitors-get-more-customers.html`
-  - صفحه فهرست `/blog.php` ← `https://rajtm.ir/blog.html`
-- مقصدهای گزارش‌شده به URLهای Production متناظر اشاره می‌کنند و از نظر انتخاب مقصد برای نسخه محلی منطقی‌اند.
-- چون خطوط در پیام چت به شکل Markdown لینک‌دار نمایش داده شدند، syntax دقیق attribute در HTML خام (نبود براکت/پرانتز Markdown در مقدار href) هنوز باید با View Source تأیید شود.
+- کاربر ابتدا گزارش کرد در هر یک از دو صفحه محلی یک canonical وجود دارد و مقصدهای متناظر Production را ارائه کرد.
+- سپس کاربر تأیید کرد هر دو canonical را مستقیماً در View Source بررسی کرده و syntax خام و مقصد هر دو صحیح است. لینک‌های Markdown داخل پیام قبلی صرفاً ناشی از اشتباه کپی‌کردن بوده‌اند.
+- canonical مقاله: `https://rajtm.ir/blog/why-smaller-competitors-get-more-customers.html`.
+- canonical صفحه فهرست: `https://rajtm.ir/blog.html`.
+- هر صفحه دقیقاً یک canonical صحیح دارد؛ مورد canonical **تأیید شد** و هیچ اصلاحی لازم یا اعمال نشد.
 - این نتایج به‌عنوان **تأییدشده توسط کاربر** ثبت می‌شوند، نه اجرای مستقل دستیار.
 - شاهد: [local-php-and-canonical-check-2026-12-01.md](evidence/local-php-and-canonical-check-2026-12-01.md).
 
 ## موارد باز (به‌روزرسانی)
-1. تأیید syntax دقیق canonical در HTML خام و بررسی HTML اولیه و رفتار بدون JavaScript.
+1. بررسی HTML اولیه و رفتار بدون JavaScript.
 2. ثبت Known-good و SHA-256 فایل‌های PHP، داده و assetهای runtime.
 3. بررسی پنل فقط در محیط آزمایشی با Basic Auth/کاربر آزمایشی، session و CSRF؛ بدون استفاده از credential واقعی Production.
 4. آزمون کنترل‌شده سناریوی شکست حذف HTML و ثبت نتیجه.
