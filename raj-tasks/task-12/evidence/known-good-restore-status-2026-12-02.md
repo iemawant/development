@@ -2,7 +2,7 @@
 
 **Source candidate:** `C:\\xampp\\htdocs\\rajtm`  
 **Confirmation:** User confirmed this is the current local version used for the reported XAMPP tests.  
-**Status:** Pending execution. No Known-good checksum set or successful restore has been claimed.
+**Status:** A production restore was later reported successful and supported by written hosting-provider confirmation. The separate-copy Known-good restore test remains pending; no complete runtime checksum set has been established.
 
 ## 1. Required scope
 
