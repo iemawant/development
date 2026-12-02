@@ -48,3 +48,17 @@
 - Assessment: all five canonical hrefs point to reserved example namespaces/domains (.example or example.com). These are not normal production canonical destinations. This is strong evidence of placeholder canonical values in the live page source.
 - Remaining decision: confirm owner intent and whether demo pages should be independently indexable. If yes, prepare self-canonical changes locally only. If intentionally excluded, document the intended indexation policy.
 - No canonical values were changed on Production.
+
+
+## Local canonical patch — user report, 2026-12-02
+- User reports that all five placeholder canonical values identified above have now been changed in the local copy to self-canonical URLs matching their respective rajtm.ir page URLs.
+- User reports that the five local pages were tested successfully. This is recorded as a user-reported result; the exact local file paths, diff, test method/output, screenshots or HTTP transcript, and rollback procedure have not yet been attached to this log.
+- Expected local canonical targets:
+  - https://rajtm.ir/demos/dig-e-aval/
+  - https://rajtm.ir/demos/dig-e-aval/menu.html
+  - https://rajtm.ir/demos/khaneh-gard/
+  - https://rajtm.ir/demos/khanehno/
+  - https://rajtm.ir/demos/watch-gallary/
+- Register status for these five findings: FIXED_LOCAL (user-reported). They are not yet READY_FOR_REVIEW because the diff, reproducible test evidence and rollback record are not attached.
+- Production status: NOT DEPLOYED. User states readiness to apply the changes, but this log does not record a deployment authorization or execution. Issue #13 explicitly requires a separate, scoped authorization before any Production change; none is recorded in the reviewed decision/comments.
+- No GitHub issue comment was created.
