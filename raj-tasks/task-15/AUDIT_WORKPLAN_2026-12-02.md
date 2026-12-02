@@ -1,0 +1,73 @@
+# Task 15 — برنامه اجرایی اعتبارسنجی و اصلاح محلی (۲ دسامبر ۲۰۲۶)
+
+**Issue مادر:** [#15](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/15)  
+**وابستگی‌ها:** [#12](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/12)، [#13](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/13)، موارد مقاله [#10](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/10)
+**منبع خام:** [RAJ-Intelligence7.0-report.json](https://github.com/iemawant/development/blob/main/raj-tasks/RAJ-Intelligence/RAJ-Intelligence7.0-report.json)
+**محدوده:** فقط مستندات و شواهد در raj-tasks/task-15 روی شاخه کاری PR #2. هیچ فایل سایت یا Production تغییر نمی‌کند.
+
+## دستور اجرایی آرشیا در ۲ دسامبر
+Task 15 اولویت اول امروز است؛ هدف اعتبارسنجی واقعی یافته‌ها و تهیه بسته اصلاح محلیِ قابل Review است، نه صرفاً مستندسازی. برنامه چهار ساعته:
+1. دسترسی و indexability (۶۰–۹۰ دقیقه): سه fetch_failed، sitemap.xml و robots.txt.
+2. canonical و heading (۹۰ دقیقه): پنج canonical نمونه‌ای و سه مقاله دارای H1 تکراری.
+3. صفحات اصلی (۶۰ دقیقه): Home، Services، Work، Blog Hub، Q-001/Q-002/Q-003 و شش نمونه‌کار ممتاز.
+4. گزارش کوتاه (۳۰ دقیقه): وضعیت، شاهد، تصمیم، اقدام، تست و blocker.
+اگر نقص معتبر پیدا نشد Patch ساختگی نساز؛ دلیل رد یا عدم احراز را با شاهد ثبت کن.
+
+## کارهای قبلی انجام‌شده و جلوگیری از دوباره‌کاری
+- گزارش JSON نسخه‌نام‌گذاری‌شده 7.0 دریافت و شمارش آن توسط آرشیا مستقلاً تطبیق داده شده: ۱۸۹ URL، ۲۰۲ request، ۱۸۰ پاسخ 200، شش 301، سه status=0 و ۱۳۴ finding (۳ high، ۴ medium، ۱۲۷ review).
+- snapshot زمان 2026-11-29T10:26:32Z و mode برابر resume است؛ این گزارش اسکن تازه ۲ دسامبر نیست. coverage.maps خالی است؛ پوشش sitemap تأیید نشده.
+- نام فایل و اعلام مالک نسخه 7.0 را می‌گویند، اما tool_version برابر raj-local/0.9 است. نسخه اجرایی واقعی باید از About/metadata برنامه تأیید شود.
+- #12 شواهد جداگانه‌ای برای Work، Blog Hub و Q-001 دارد. تست‌های اخیر Blog Hub روی localhost طبق گزارش مالک شامل نمایش فهرست/مقاله، pagination، CSS/تصویر، PHP 8.2.12 و lint چهار فایل، canonical خام و JS-off است. این‌ها به‌تنهایی HTTP زنده Q-003 را ثابت نمی‌کنند.
+- طبق گزارش ۲ دسامبر #12، مالک بازیابی بک‌آپ را روی هاست Production انجام داده و پشتیبانی نت‌افراز سلامت بازیابی را تأیید کرده است. این شاهد توان بازیابی است، نه مجوز انتشار تغییرات Task 15.
+- Issue #13 دروازه تصمیم استقرار است؛ هیچ Production change، درخواست index، تغییر robots/sitemap یا اصلاح حساس بدون مجوز صریح مجاز نیست.
+
+## بسته ۱ — سه fetch_failed
+هر URL را جداگانه، با یک درخواست در هر نوبت و بدون retry خودکار، از Windows مالک بررسی کن. PowerShell:
+
+```powershell
+$urls = @("https://rajtm.ir/blog/why-smaller-competitors-get-more-customers.html","https://rajtm.ir/demos/chaapkhoneh/","https://rajtm.ir/demos/raj-industrial/en/insights/structuring-technical-product-catalogues-b2b/")
+New-Item -ItemType Directory -Force -Path "$env:USERPROFILE\Desktop\task15-http" | Out-Null
+foreach ($u in $urls) { $name = ([uri]$u).AbsolutePath.Trim("/") -replace "[^a-zA-Z0-9_-]","_"; curl.exe -sS -L --max-redirs 10 --connect-timeout 10 --max-time 30 -D "$env:USERPROFILE\Desktop\task15-http\$name-headers.txt" -o "$env:USERPROFILE\Desktop\task15-http\$name-body.html" -w "requested=%{url}\nhttp_code=%{http_code}\neffective_url=%{url_effective}\nredirects=%{num_redirects}\nremote_ip=%{remote_ip}\ntime_total=%{time_total}\nsize_download=%{size_download}\nssl_verify_result=%{ssl_verify_result}\n" "$u" | Out-File "$env:USERPROFILE\Desktop\task15-http\$name-summary.txt" -Encoding utf8; Start-Sleep -Seconds 2 }
+```
+برای هر مورد summary، زنجیره header، خطای curl و در صورت دریافت HTML را نگه دار. status=0 یا خطای curl را 404 ننام. اگر نتیجه از سیستم مالک با نتیجه ابزار متفاوت بود، زمان، شبکه و تفاوت User-Agent/مسیر را ثبت کن. Q-003 اولویت اول است؛ وجود فایل مقاله در ZIP Blog Hub فقط وجود فایل محلی را ثابت می‌کند، نه پاسخ HTTP سایت.
+
+## Sitemap و robots
+```powershell
+curl.exe -sS -L --max-time 30 -D sitemap-headers.txt -o sitemap.xml https://rajtm.ir/sitemap.xml
+curl.exe -sS -L --max-time 30 -D robots-headers.txt -o robots.txt https://rajtm.ir/robots.txt
+```
+ثبت کن: status، final URL، Content-Type، sitemap index یا URL set، تعداد URL، robots Sitemap directives، Disallow/Allow و نمونه URLهای مهم غایب یا غیرقابل index. فقط read-only؛ هیچ تغییری در Production نده.
+
+## بسته ۲ — canonical و H1
+### پنج canonical نمونه‌ای
+- /demos/dig-e-aval/ و /demos/dig-e-aval/menu.html
+- /demos/khaneh-gard/
+- /demos/khanehno/
+- /demos/watch-gallary/
+برای هر صفحه URL درخواست، status/final URL، مقدار دقیق canonical از raw HTML، مقصد و status مقصد، مالکیت/هم‌ارزی محتوا، indexation intent و تصمیم intentional / false-positive / valid-defect / unresolved را ثبت کن. مقصدهای example.com یا .example را به‌عنوان placeholder مشکوک اولویت بده؛ بدون تأیید هدف/مالکیت canonical را تغییر نده. ۷۳ مقصد rajindustrial.ir را خوشه‌ای بررسی کن، نه با bulk edit.
+
+### سه مقاله دارای H1 چندگانه
+- /blog/hazine-tarahi-site.html
+- /blog/menu-online-ya-site-cafe.html
+- /blog/sabt-kasbokar-google-map-neshan-balad.html
+raw HTML و DOM رندرشده را مقایسه کن؛ تعداد H1، متن هر H1، منبع احتمالی تکرار (قالب/محتوا/اسکریپت) و ظاهر صفحه را ثبت کن. H1 چندگانه به‌تنهایی اثبات جریمه رتبه نیست.
+
+## بسته ۳ — صفحات مهم راژ
+Home، Services، Work، Blog Hub، Q-001/Q-002/Q-003 و شش نمونه‌کار ممتاز: title/description یکتا، canonical/robots، H1 و heading hierarchy، لینک داخلی قابل خزش، Schema متناسب، image alt، HTML اولیه، موبایل و performance. نام/URL شش نمونه‌کار باید از backlog یا مالک تأیید شود؛ این سند URL آن‌ها را حدس نمی‌زند.
+
+## دروازه هر اصلاح محلی
+هیچ Patchی تا وقتی defect با شاهد تأیید نشده نساز. برای هر اصلاح: (۱) فایل دقیق و نسخه Known-good؛ (۲) کپی محلی/ایزوله جدا از Production؛ (۳) Diff کوچک؛ (۴) تست قبل و بعد با ورودی یکسان، لینک‌ها، status، canonical، HTML و ظاهر؛ (۵) rollback دقیق فایل‌به‌فایل و smoke test بعد از rollback؛ (۶) بسته Review برای آرشیا. استقرار فقط با مجوز صریح #13.
+شرط توقف: لینک شکسته، پاسخ غیرمنتظره، canonical نامعتبر، فایل/نسخه سالم نامعلوم، یا ریسک امنیتی/دسترسی نامشخص. تغییر را متوقف و مورد را unresolved ثبت کن.
+
+## وضعیت‌های رجیستر
+- UNVERIFIED: فقط گزارش ابزار موجود است.
+- VALIDATED: مشاهده مستقل و شاهد ذخیره شده است.
+- INTENTIONAL: رفتار مطابق تصمیم/هدف مالک است.
+- FALSE_POSITIVE: ابزار اشتباه تشخیص داده و دلیل مستند است.
+- VALID_DEFECT: نقص واقعی با شاهد تأیید شده است.
+- FIXED_LOCAL: اصلاح فقط روی نسخه محلی انجام و تست شده است.
+- READY_FOR_REVIEW: Diff و تست و rollback کامل است.
+- BLOCKED: مانع مشخص همراه با اقدام بعد ثبت شده است.
+
+## وضعیت در شروع این برنامه
+در شواهد بررسی‌شده، اجرای تازه RAJ Intelligence در ۲ دسامبر، HTTP validation سه URL status=0 از Windows مالک، بررسی sitemap/robots، بررسی دستی canonicalهای پنج‌گانه، اصلاح محلی Task 15 یا Diff/rollback این تسک ثبت نشده است. این‌ها قدم‌های بعدی‌اند، نه ادعای انجام‌شده.
