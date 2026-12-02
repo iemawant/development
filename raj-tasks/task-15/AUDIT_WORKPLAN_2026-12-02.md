@@ -77,3 +77,26 @@ Home، Services، Work، Blog Hub، Q-001/Q-002/Q-003 و شش نمونه‌کا�
 - وضعیت canonicalها: شواهد placeholder معتبر است؛ اما تصمیم نهایی اصلاح به تأیید مالک درباره indexation intent و مقصد canonical صحیح وابسته است. هنوز هیچ Patch محلی یا Production ساخته/اعمال نشده است.
 - قدم بعدی: پس از تعیین سیاست ایندکس این پنج demo، در صورت تأیید indexable بودن، Patch کوچک self-canonical را فقط روی نسخه محلی/ایزوله آماده کن؛ Diff، تست قبل/بعد، rollback و smoke test را ثبت و برای Review ارائه بده. استقرار روی Production فقط پس از مجوز صریح مدیریت/#13.
 - HTTP مستقل سه مورد status=0، تحلیل کامل sitemap/robots، بررسی H1 و صفحات کلیدی و Diff/rollback همچنان باز هستند.
+
+## وضعیت جدید — گزارش اصلاح محلی canonicalها (۲ دسامبر ۲۰۲۶)
+- کاربر گزارش کرده هر پنج canonical نمونه‌ای در نسخه لوکال به self-canonical همان URL در دامنه rajtm.ir تغییر داده شده و هر پنج صفحه در لوکال با موفقیت تست شده‌اند.
+- این وضعیت در رجیستر با FIXED_LOCAL ثبت شده است؛ گزارش فعلی از نوع user-reported است. مسیر دقیق پنج فایل، Diff، روش/خروجی قابل تکرار تست و rollback هنوز در بسته شواهد ضمیمه نشده‌اند؛ بنابراین READY_FOR_REVIEW هنوز احراز نشده است.
+- هیچ فایل یا تنظیمی روی Production تغییر نکرده است. طبق تصمیم جاری #13، آماده‌بودن کاربر برای انتشار به‌تنهایی جایگزین مجوز صریح و محدوده‌دار استقرار نیست؛ در کامنت‌های بررسی‌شده #13 مجوز استقرار این اصلاحات صادر نشده است.
+
+## کارهای باقی‌مانده Task 15 پس از اصلاح محلی canonicalها
+1. **تکمیل بسته Review همین پنج canonical:** ثبت مسیر دقیق فایل‌ها، Diff پنج‌تایی، خروجی تست قبل/بعد با URL و canonical نهایی هر صفحه، کنترل status/redirect و ظاهر/لینک‌ها، و دستور rollback فایل‌به‌فایل به‌همراه تست rollback. تا تکمیل این موارد، بسته READY_FOR_REVIEW نیست.
+2. **سه URL status=0 مورد تأکید آخرین دستور آرشیا (مجزا از هشت URLی که کاربر در مرورگر باز کرده):**
+   - https://rajtm.ir/blog/why-smaller-competitors-get-more-customers.html (Q-003؛ اولویت اول)
+   - https://rajtm.ir/demos/chaapkhoneh/
+   - https://rajtm.ir/demos/raj-industrial/en/insights/structuring-technical-product-catalogues-b2b/
+   باید با curl/browser به‌صورت read-only، هر URL جداگانه، status واقعی، redirect chain، final URL، خطای دریافت و HTML در صورت دریافت ثبت شود. بازشدن هشت URL دیگر در مرورگر، این سه مورد را پوشش نمی‌دهد.
+3. **Sitemap و robots:** صرف بازشدن فایل‌ها تأیید شده؛ هنوز status/final URL/Content-Type، تعداد و پوشش URLهای sitemap، Sitemap directiveها، Allow/Disallow و حضور/غیبت URLهای مهم تحلیل نشده است.
+4. **سه مقاله با H1 تکراری:** raw HTML و DOM رندرشده، متن/تعداد H1، منبع تکرار و ظاهر قبل/بعد بررسی شود:
+   - /blog/hazine-tarahi-site.html
+   - /blog/menu-online-ya-site-cafe.html
+   - /blog/sabt-kasbokar-google-map-neshan-balad.html
+5. **صفحات اصلی و اولویت‌دار:** Home، Services، Work، Blog Hub، Q-001/Q-002/Q-003 و شش نمونه‌کار ممتاز؛ title/description، canonical/robots، heading، لینک داخلی، Schema، alt، HTML اولیه، موبایل و performance. شش نمونه‌کار باید از backlog/مالک مشخص شوند و URL حدس زده نشود.
+6. **باقی یافته‌های رجیستر:** خوشه‌بندی و تعیین intent برای ۲۶ canonical داخلی، ۷۳ مقصد rajindustrial.ir، یک zarnegar.gallery و یک demos.rajtm.ir؛ بررسی جداگانه ۶ redirect، ۶ canonical_missing، ۵ noindex، ۴ H1 missing و H1های multiple باقی‌مانده (از جمله Ivan). هیچ bulk edit انجام نشود.
+7. **جمع‌بندی و مقایسه:** تطبیق موارد معتبر با backlog و موارد مشترک #10/#16؛ ثبت false-positive/intentional/unresolved با شاهد. ممیزی مقایسه‌ای پس از مجوز استقرار و با تنظیمات همسان انجام شود؛ رتبه یا ایندکس تضمین نشود.
+
+**دروازه Production:** هیچ تغییری روی هاست واقعی، sitemap/robots یا درخواست index تا دریافت مجوز صریح، محدوده فایل/URL و پنجره تغییر طبق #13 مجاز نیست. در این نوبت هیچ کامنتی در Issue یا PR ایجاد نشده است.
