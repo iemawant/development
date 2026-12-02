@@ -25,7 +25,7 @@
 - کاربر تأیید کرد راژ فقط سایت اصلی Production را دارد و Preview/Staging جداگانه ندارد.
 - کاندید اصلاح canonical کنار گذاشته شد؛ چون هر سه HTML زنده دقیقاً یک canonical صحیح دارند.
 - با شواهد آن زمان، ایراد دیگری که Patch محدود آن قابل دفاع باشد اثبات نشده بود.
-- تست before/after در Preview و restore آزمایشی انجام نشد؛ هیچ تغییر یا restore در Production انجام نشده است.
+- در وضعیت ثبت‌شده در 2026-11-29، تست before/after در Preview و restore آزمایشی انجام نشده بود؛ این گزاره تاریخی است. Restore واقعی Production در 2026-12-02 بعداً انجام شد و در بخش انتهایی همین لاگ ثبت شده است.
 
 ## 2026-11-30 — Review آرشیا
 - کامنت Review آرشیا در [Issue #13](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/13#issuecomment-7270592716) خوانده شد.
@@ -81,7 +81,7 @@
 - روش تهیه Known-good، SHA-256 و restore مستقل در [known-good-restore-status-2026-12-02.md](evidence/known-good-restore-status-2026-12-02.md) ثبت شد؛ اجرای واقعی هنوز باز است.
 - برنامه تست پنل و یکپارچگی داده در [admin-security-test-plan-2026-12-02.md](evidence/admin-security-test-plan-2026-12-02.md) ثبت شد؛ هیچ runtime test هنوز اجرا نشده است.
 - قالب خالی manifest در [known-good-manifest-template.csv](evidence/known-good-manifest-template.csv) اضافه شد؛ این فایل هنوز داده hash ندارد.
-- هیچ فایل Production تغییر نکرده و هیچ restore واقعی یا آزمایشی ادعا نشده است.
+- در آن مقطع هیچ فایل Production تغییر نکرده بود و Restore واقعی/آزمایشی هنوز گزارش نشده بود؛ وضعیت Restore واقعی در بخش 2026-12-02 به‌روزرسانی شده است.
 
 ## موارد باز
 1. ذخیره فایل HTML اولیه، raw HTTP response و screenshot موبایل.
@@ -92,10 +92,10 @@
 6. جمع‌بندی نتایج و Review نهایی آرشیا.
 
 ## محدودیت و خط قرمز
-- پنل مدیریتی، CSRF، سناریوی شکست حذف و restore هنوز انجام نشده‌اند.
+- پنل مدیریتی، CSRF و سناریوی شکست حذف هنوز اجرا نشده‌اند؛ Restore واقعی Production بعداً انجام شده، اما Restore مستقل همچنان باز است.
 - تست JS-off، PHP lint، canonical، smoke test و DOM baseline از گزارش مستقیم کاربر ثبت شده‌اند؛ دستیار آن‌ها را مستقلاً اجرا نکرده است.
 - HTML source در مکالمه paste شده، اما فایل capture مستقل و raw HTTP capture هنوز ثبت نشده‌اند.
-- هیچ restore، rollback، deploy یا تغییر Production انجام نشده است.
+- در آن مقطع هیچ Restore/rollback/deploy انجام نشده بود؛ Restore واقعی Production در 2026-12-02 بعداً اجرا و تأییدیه پشتیبانی ثبت شد.
 - Issue #12 تا تکمیل موارد باز و پذیرش نهایی آرشیا باز می‌ماند.
 
 
@@ -106,7 +106,7 @@
 - این اطلاعات به‌عنوان رویه عملیاتی اعلام‌شده توسط مالک ثبت شدند؛ Restore آزمایشی اجرا نشده و صحت بازیابی مستقلاً آزموده نشده است.
 - [سند شواهد بک‌آپ و بازیابی نت‌افراز](evidence/netafraz-backup-and-restore-2026-12-02.md) و [رویه backup/rollback](deliverables/backup-and-rollback.md) به‌روزرسانی شدند.
 - Inventory محلی: 3,910 فایل، 188.05 MB. SHA-256 manifest: 317 فایل پردازش‌شده، 0 خطا. هر دو در evidence قرار گرفتند؛ manifest یک subset است و هنوز Known-good کامل runtime محسوب نمی‌شود.
-- Restore مستقل، تست پنل/CSRF و failure mode همچنان باز هستند؛ هیچ Production change یا restore انجام نشده است.
+- Restore مستقل، تست پنل/CSRF و failure mode همچنان باز هستند. Restore واقعی Production بعداً انجام شد؛ هیچ تغییر کد یا Deploy در Production انجام نشده است.
 
 
 ## 2026-12-02 — ثبت Restore واقعی روی Production
