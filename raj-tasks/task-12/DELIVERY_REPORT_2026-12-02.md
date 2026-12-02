@@ -140,7 +140,7 @@ Inventory کل پروژه شامل 3,910 فایل و 188.05 MB است. Manifest 
 - [Inventory CSV](evidence/rajtm-file-inventory.csv)
 - [SHA-256 CSV](evidence/rajtm-sha256-manifest.csv)
 
-**موارد باز:** Restore آزمایشی روی کپی مستقل، تکمیل scope Known-good runtime، تست پنل/CSRF و failure mode. هیچ restore یا تغییری در Production انجام نشده است.
+**موارد باز:** Restore آزمایشی روی کپی مستقل، تکمیل scope Known-good runtime، تست پنل/CSRF و failure mode. Restore واقعی Production انجام شده و تأییدیه کتبی پشتیبانی در سند شواهد ثبت شده است؛ هیچ تغییر کد یا Deploy در Production انجام نشده است.
 
 
 ## اصلاح وضعیت Restore — ۲ دسامبر ۲۰۲۶
