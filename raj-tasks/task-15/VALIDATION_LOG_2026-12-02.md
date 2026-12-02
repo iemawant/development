@@ -36,3 +36,15 @@
 - No confirmed production defect or approved patch from these checks.
 - No production changes performed.
 - Next: validate suspicious canonical targets and H1 findings using page source/raw HTML and rendered DOM; preserve intentional cross-domain canonicals unless ownership and equivalence evidence says otherwise.
+
+## Canonical raw HTML — five demo pages
+- The user inspected page source (Ctrl+U) and supplied the exact canonical elements:
+  - `https://rajtm.ir/demos/dig-e-aval/` → `<link rel="canonical" href="https://digeaval.example/">`
+  - `https://rajtm.ir/demos/dig-e-aval/menu.html` → `<link rel="canonical" href="https://digeaval.example/menu.html">`
+  - `https://rajtm.ir/demos/khaneh-gard/` → `<link rel="canonical" href="https://example.com/demos/khaneh-gard/">`
+  - `https://rajtm.ir/demos/khanehno/` → `<link rel="canonical" href="https://example.com/khanehno/" />`
+  - `https://rajtm.ir/demos/watch-gallary/` → `<link rel="canonical" href="https://example.com/" />`
+- The user separately confirmed that all five pages display the intended matching content; the second URL correctly represents the Dig-e-Aval menu.
+- Assessment: all five canonical hrefs point to reserved example namespaces/domains (.example or example.com). These are not normal production canonical destinations. This is strong evidence of placeholder canonical values in the live page source.
+- Remaining decision: confirm owner intent and whether demo pages should be independently indexable. If yes, prepare self-canonical changes locally only. If intentionally excluded, document the intended indexation policy.
+- No canonical values were changed on Production.
