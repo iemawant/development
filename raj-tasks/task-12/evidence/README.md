@@ -7,7 +7,7 @@
 | [Issue #13](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/13) | معیار پذیرش و تصمیم استقرار |
 | [Issue #15](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/15) | ممیزی مادر و اولویت بعدی |
 | [RAJ Intelligence 7.0](https://github.com/iemawant/development/blob/main/raj-tasks/RAJ-Intelligence/RAJ-Intelligence7.0-report.json) | گزارش crawl |
-| [ZIP Blog Hub](https://github.com/iemawant/development/blob/main/raj-tasks/Blog%20Hub/blog-hub.zip) | سورس Blog Hub و 11 مقاله |
+| [Inventory و SHA-256 محلی](rajtm-file-inventory.csv) و [manifest هش](rajtm-sha256-manifest.csv) | فهرست فایل‌ها و هش‌های استخراج‌شده در محیط محلی |\n| [ZIP Blog Hub](https://github.com/iemawant/development/blob/main/raj-tasks/Blog%20Hub/blog-hub.zip) | سورس Blog Hub و 11 مقاله |
 
 ## گزارش اصلی
 - [گزارش تجمیعی تحویل Task 12 — 2026-12-02](../DELIVERY_REPORT_2026-12-02.md)
@@ -25,14 +25,14 @@
 | [known-good-restore-status-2026-12-02.md](known-good-restore-status-2026-12-02.md) | دامنه runtime، روش hash و Restore مستقل | روش اجرا؛ هنوز اجرا نشده |
 | [known-good-manifest-template.csv](known-good-manifest-template.csv) | قالب manifest فایل‌های runtime | عمداً خالی؛ تا دریافت hashها |
 | [admin-security-test-plan-2026-12-02.md](admin-security-test-plan-2026-12-02.md) | تست عدم دسترسی، CSRF، POST و شکست حذف | برنامه آزمون؛ runtime test انجام نشده |
-| [backup-and-rollback.md](../deliverables/backup-and-rollback.md) | رویه backup/rollback | restore هنوز انجام نشده |
+| [backup-and-rollback.md](../deliverables/backup-and-rollback.md) | رویه backup/rollback | restore هنوز انجام نشده |\n| [netafraz-backup-and-restore-2026-12-02.md](netafraz-backup-and-restore-2026-12-02.md) | بک‌آپ خودکار/دستی و مسیرهای بازیابی نت‌افراز | اعلام مستقیم مالک؛ بدون Restore آزمایشی |
 | [review-followup-2026-11-30.md](review-followup-2026-11-30.md) | تصمیم مرحله‌ای آرشیا | مجوز Production نیست |
 
 ## وضعیت موارد باز
 - [ ] ذخیره HTML اولیه به‌صورت فایل مستقل
 - [ ] ذخیره raw HTTP response و status code
 - [ ] screenshot موبایل
-- [ ] inventory فایل‌های runtime و SHA-256
+- [x] Inventory کل پروژه: 3,910 فایل / 188.05 MB\n- [x] SHA-256 manifest برای 317 فایل، 0 خطا (subset؛ نه پوشش کامل runtime)\n- [ ] تعیین scope کامل فایل‌های runtime و تطبیق manifest با آن
 - [ ] Restore روی کپی مستقل
 - [ ] مقایسه hash و smoke test کپی بازیابی‌شده
 - [ ] تست پنل و CSRF با حساب آزمایشی
