@@ -42,7 +42,7 @@ ZIP اختصاصی Blog Hub بررسی شد: `posts.json` دارای 11 رکور
 - [Known-good / SHA-256 / Restore — وضعیت و روش اجرا](evidence/known-good-restore-status-2026-12-02.md)
 - [قالب خالی manifest](evidence/known-good-manifest-template.csv)
 - [برنامه تست امنیت پنل و یکپارچگی داده](evidence/admin-security-test-plan-2026-12-02.md)
-- [وضعیت محیط تست](preview/README.md)
+- [وضعیت محیط تست](preview/README.md)\n- [شواهد بک‌آپ و بازیابی نت‌افراز](evidence/netafraz-backup-and-restore-2026-12-02.md)\n- [Inventory فایل‌های پروژه](evidence/rajtm-file-inventory.csv)\n- [SHA-256 manifest (317 فایل)](evidence/rajtm-sha256-manifest.csv)
 
 ## وضعیت معیارها
 
@@ -57,8 +57,8 @@ ZIP اختصاصی Blog Hub بررسی شد: `posts.json` دارای 11 رکور
 | DOM baseline: 11 / 6 / 5 و صفحه 1 از 2 | تأیید خروجی Console کاربر |
 | فایل مستقل HTML اولیه و raw HTTP capture | باز؛ ذخیره فایل تأیید نشده |
 | تصویر موبایل | باز؛ فایل شاهد دریافت نشده |
-| Known-good و SHA-256 فایل‌های runtime | باز |
-| Restore آزمایشی روی کپی مستقل | باز |
+| Inventory کل پروژه (3,910 فایل / 188.05 MB) | ثبت‌شده؛ scope کل پروژه و نه فقط runtime |\n| SHA-256 manifest (317 فایل / 0 خطا) | ثبت‌شده؛ subset انتخاب‌شده، نه کل runtime |\n| Known-good کامل فایل‌های runtime | باز؛ scope دقیق runtime هنوز باید تأیید شود |
+| رویه بک‌آپ خودکار/دستی و دو مسیر بازیابی نت‌افراز | اعلام‌شده توسط مالک؛ مستند شد |\n| Restore آزمایشی روی کپی مستقل | باز؛ هنوز اجرا نشده |
 | پنل، Basic Auth، session و CSRF | باز؛ static review موجود، runtime test انجام نشده |
 | سناریوی شکست حذف HTML و یکپارچگی داده | باز؛ runtime test انجام نشده |
 | تغییر Production | انجام نشده؛ نیازمند مجوز صریح |
