@@ -69,5 +69,11 @@ Home، Services، Work، Blog Hub، Q-001/Q-002/Q-003 و شش نمونه‌کا�
 - READY_FOR_REVIEW: Diff و تست و rollback کامل است.
 - BLOCKED: مانع مشخص همراه با اقدام بعد ثبت شده است.
 
-## وضعیت در شروع این برنامه
-در شواهد بررسی‌شده، اجرای تازه RAJ Intelligence در ۲ دسامبر، HTTP validation سه URL status=0 از Windows مالک، بررسی sitemap/robots، بررسی دستی canonicalهای پنج‌گانه، اصلاح محلی Task 15 یا Diff/rollback این تسک ثبت نشده است. این‌ها قدم‌های بعدی‌اند، نه ادعای انجام‌شده.
+## وضعیت به‌روزشده پس از اعتبارسنجی دستی — ۲ دسامبر ۲۰۲۶
+- هر ۸ مورد fetch_failed توسط کاربر در مرورگر باز و Hard Refresh شده‌اند؛ همگی قابل مشاهده بوده‌اند. علت خطای crawler هنوز نامشخص است و HTTP مستقل بررسی نشده است.
+- robots.txt و sitemap.xml در مرورگر باز و خوانا بوده‌اند؛ محتوای آن‌ها هنوز از نظر directiveها و پوشش URL تحلیل نشده است.
+- canonical خام هر پنج صفحه با Ctrl+U استخراج و در VALIDATION_LOG و FINDINGS_REGISTER ثبت شده است. هر پنج مقصد از دامنه/فضای رزروشده نمونه‌ای (.example یا example.com) هستند.
+- محتوای هر پنج صفحه نیز توسط کاربر با صفحه مورد انتظار تطبیق داده شده است.
+- وضعیت canonicalها: شواهد placeholder معتبر است؛ اما تصمیم نهایی اصلاح به تأیید مالک درباره indexation intent و مقصد canonical صحیح وابسته است. هنوز هیچ Patch محلی یا Production ساخته/اعمال نشده است.
+- قدم بعدی: پس از تعیین سیاست ایندکس این پنج demo، در صورت تأیید indexable بودن، Patch کوچک self-canonical را فقط روی نسخه محلی/ایزوله آماده کن؛ Diff، تست قبل/بعد، rollback و smoke test را ثبت و برای Review ارائه بده. استقرار روی Production فقط پس از مجوز صریح مدیریت/#13.
+- HTTP مستقل سه مورد status=0، تحلیل کامل sitemap/robots، بررسی H1 و صفحات کلیدی و Diff/rollback همچنان باز هستند.
