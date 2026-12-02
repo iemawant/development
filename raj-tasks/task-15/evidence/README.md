@@ -46,3 +46,15 @@
 
 ## منع جعل شواهد
 گزارش JSON منبع واقعی شمارش‌های بالا است. این شمارش‌ها به معنی تأیید تک‌تک یافته‌ها نیست. هیچ screenshot، HTTP status جدید، crawl مستقل یا تست Production در این مرحله ساخته یا ادعا نشده است.
+
+
+## Evidence index — 2026-12-02
+
+- [برنامه اجرایی و پروتکل اعتبارسنجی ۲ دسامبر](../AUDIT_WORKPLAN_2026-12-02.md)
+- [دفتر یافته‌های خام RAJ Intelligence 7.0 (134 ردیف)](../FINDINGS_REGISTER.csv)
+- [قالب ثبت اجرای روزانه و تست‌ها](../VALIDATION_LOG_TEMPLATE.md)
+- [گزارش خام RAJ Intelligence 7.0](https://github.com/iemawant/development/blob/main/raj-tasks/RAJ-Intelligence/RAJ-Intelligence7.0-report.json)
+- [شواهد Task 12 و وضعیت Blog Hub](https://github.com/iemawant/development/tree/task-12-infrastructure-baseline/raj-tasks/task-12)
+- [Issue #15](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/15)
+
+CSV دقیقاً از آرایه findings گزارش خام ساخته شده است؛ اولویت و evidence ابزار بدون بازتفسیر حفظ شده‌اند. همه ردیف‌ها در شروع UNVERIFIED هستند. این فایل‌ها گزارش اجرای crawl تازه یا تأیید defect نیستند.
