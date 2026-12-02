@@ -28,7 +28,7 @@
 - تست before/after در Preview و restore آزمایشی انجام نشد؛ هیچ تغییر یا restore در Production انجام نشده است.
 
 ## 2026-11-30 — Review آرشیا
-- کامنت Review آرشیا در [Issue #13](https://github.com/arshiayazadani2020-cmd/raj-web-ops/issues/13#issuecomment-7270592716) خوانده شد.
+- کامنت Review آرشیا در [Issue #13](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/13#issuecomment-7270592716) خوانده شد.
 - تصمیم مدیریت: baseline و بررسی محدود بک‌آپ بدون Patch فعلی پذیرفتنی است؛ این پذیرش مرحله‌ای است، نه تأیید کامل بک‌آپ/restore و نه مجوز Production.
 - آرشیا خواست runtime واقعی Blog Hub و وابستگی‌های PHP/CSS/JS در محیط کاری ایزوله آماده شود.
 
@@ -67,15 +67,33 @@
 - نتیجه به‌عنوان **تأیید دستی کاربر** ثبت شده است؛ screenshot یا تست خودکار ارائه نشده.
 - شاهد: [تست JS-off](evidence/local-js-disabled-test-2026-12-01.md).
 
+## 2026-12-02 — DOM baseline و شمارش مقاله‌ها (گزارش مستقیم کاربر)
+- کاربر تأیید کرد منبع محلی مورد آزمون همان `C:\\xampp\\htdocs\\rajtm` است.
+- از `blogmaker/posts.json` تعداد 11 رکورد و 11 URL یکتا استخراج شد؛ خروجی URLها به فایل Desktop با نام `article-urls.txt` ذخیره شد.
+- در `http://localhost/blog.html` خروجی Console کاربر: 11 article element و 11 لینک یکتای مقاله.
+- شمارش نهایی Console: total=11، visible=6، hidden=5، pagination=`صفحه 1 از 2` و canonical=`https://rajtm.ir/blog.html`.
+- کاربر HTML کامل `document.documentElement.outerHTML` را در مکالمه paste کرد؛ HTML نشان می‌داد 11 کارت در DOM وجود دارد و 5 کارت در صفحه اول hidden هستند.
+- این اطلاعات در [local-blog-hub-initial-baseline-2026-12-02.md](evidence/local-blog-hub-initial-baseline-2026-12-02.md) ثبت شد.
+- **محدودیت artifact:** ذخیره مستقل `blog-hub-initial.html` هنوز از سوی کاربر تأیید نشده؛ raw HTTP response و screenshot موبایل نیز هنوز تحویل نشده‌اند. بنابراین آن‌ها completed محسوب نمی‌شوند.
+
+## 2026-12-02 — بسته مستندات و مسیرهای باز
+- گزارش تجمیعی تحویل در [DELIVERY_REPORT_2026-12-02.md](DELIVERY_REPORT_2026-12-02.md) ساخته شد.
+- روش تهیه Known-good، SHA-256 و restore مستقل در [known-good-restore-status-2026-12-02.md](evidence/known-good-restore-status-2026-12-02.md) ثبت شد؛ اجرای واقعی هنوز باز است.
+- برنامه تست پنل و یکپارچگی داده در [admin-security-test-plan-2026-12-02.md](evidence/admin-security-test-plan-2026-12-02.md) ثبت شد؛ هیچ runtime test هنوز اجرا نشده است.
+- قالب خالی manifest در [known-good-manifest-template.csv](evidence/known-good-manifest-template.csv) اضافه شد؛ این فایل هنوز داده hash ندارد.
+- هیچ فایل Production تغییر نکرده و هیچ restore واقعی یا آزمایشی ادعا نشده است.
+
 ## موارد باز
-1. ثبت Known-good و SHA-256 فایل‌های runtime از نسخه محلی کامل.
-2. تست پنل فقط در محیط محلی/آزمایشی با Basic Auth و حساب آزمایشی؛ بررسی session و CSRF.
-3. آزمون کنترل‌شده رفتار شکست حذف HTML و بررسی یکپارچگی `posts.json`.
-4. تهیه کپی آزمایشی مستقل و اجرای restore از backup روی آن؛ بدون دست‌زدن به Production.
-5. جمع‌بندی یافته‌های تست‌های فوق و درخواست Review نهایی آرشیا.
+1. ذخیره فایل HTML اولیه، raw HTTP response و screenshot موبایل.
+2. inventory کامل runtime و ثبت SHA-256 فایل‌های انتخاب‌شده.
+3. Restore آزمایشی روی کپی مستقل، مقایسه hash و smoke test.
+4. تست پنل و CSRF فقط با حساب آزمایشی.
+5. آزمون کنترل‌شده سناریوی شکست حذف HTML و بررسی یکپارچگی JSON.
+6. جمع‌بندی نتایج و Review نهایی آرشیا.
 
 ## محدودیت و خط قرمز
 - پنل مدیریتی، CSRF، سناریوی شکست حذف و restore هنوز انجام نشده‌اند.
-- تست JS-off، PHP lint، canonical و smoke test توسط کاربر انجام شده و گزارش شده‌اند؛ دستیار آن‌ها را مستقلاً اجرا نکرده است.
+- تست JS-off، PHP lint، canonical، smoke test و DOM baseline از گزارش مستقیم کاربر ثبت شده‌اند؛ دستیار آن‌ها را مستقلاً اجرا نکرده است.
+- HTML source در مکالمه paste شده، اما فایل capture مستقل و raw HTTP capture هنوز ثبت نشده‌اند.
 - هیچ restore، rollback، deploy یا تغییر Production انجام نشده است.
 - Issue #12 تا تکمیل موارد باز و پذیرش نهایی آرشیا باز می‌ماند.
