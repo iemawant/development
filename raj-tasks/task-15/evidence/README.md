@@ -80,3 +80,5 @@ CSV دقیقاً از آرایه findings گزارش خام ساخته شده ا
 - backup کل هاست پیش از تغییرات طبق اعلام کاربر ایجاد شده؛ restore آزمایشی و hash verification هنوز مستند نشده است.
 - این آزمون، H1، robots/noindex، لینک‌های داخلی، رندر بصری، sitemap coverage یا وضعیت ایندکس را اثبات نمی‌کند.
 - [اسکریپت دور بعدی read-only](../scripts/task15-followup-validation.ps1): 27 URL هدف برای ثبت HTTP، canonical، H1، metadata، robots و لینک‌های داخلی. هنوز روی سیستم مالک اجرا نشده است.
+
+- [چک‌لیست بررسی بصری و لینک‌های داخلی](visual-internal-link-qa-checklist.md): آزمون دستی صفحات اصلاح‌شده، H1 و indexability؛ هنوز اجرا نشده است.
