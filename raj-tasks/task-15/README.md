@@ -73,3 +73,13 @@
 - وضعیت Canonicalهای پنج صفحه: `PRODUCTION_LIVE_TEST_PASS`.
 - این تست به‌تنهایی بررسی بصری، لینک‌های داخلی، وضعیت sitemap، پردازش مجدد Google یا تکمیل تمام معیارهای پذیرش Task 15 را ثابت نمی‌کند.
 - Task 15 همچنان باز است؛ Issue/PR comment ارسال نشده و تسک Done نشده است.
+
+
+## وضعیت اجرایی — 2026-12-03
+
+- سه URL دارای status=0 در snapshot اولیه با درخواست مستقل Windows/curl بررسی شدند: هر سه HTTP 200، بدون redirect و با Final URL برابر URL اولیه.
+- robots.txt با HTTP 200 و sitemap.xml با HTTP 200 دریافت شدند؛ XML معتبر، 32 URL و بدون تکرار. پوشش کامل sitemap هنوز بررسی نشده است.
+- پنج canonical دارای placeholder روی هاست اصلاح شدند؛ تست زنده Production برای هر پنج URL: HTTP 200، صفر redirect، دقیقاً یک canonical و مقدار self-canonical مورد انتظار (5/5 PASS). شواهد: [canonical-production-validation-2026-12-03.md](evidence/canonical-production-validation-2026-12-03.md).
+- اسکریپت read-only دور بعد: [task15-followup-validation.ps1](scripts/task15-followup-validation.ps1). اجرای آن هنوز از Windows کاربر دریافت نشده است.
+- backup کامل هاست طبق تأیید کاربر پیش از تغییرات ایجاد شده؛ restore آزمایشی و hash verification هنوز انجام/ثبت نشده است.
+- Task #15 باز است؛ H1، noindex، canonical_missingهای دیگر، صفحات مهم، لینک‌ها، ظاهر، مقایسه crawl و مرور همه findings باقی است. هیچ کامنت Issue/PR ارسال نشده و Task Done اعلام نشده است.
