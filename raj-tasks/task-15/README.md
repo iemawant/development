@@ -63,3 +63,13 @@
 - جزئیات و هش‌ها در [شاهد تفصیلی پنج Canonical](evidence/canonical-local-validation-2026-12-03.md) و [Validation Log](VALIDATION_LOG_2026-12-02.md) ثبت شده‌اند.
 - وضعیت: `FIXED_LOCAL`؛ هنوز `READY_FOR_REVIEW` نیست. Production: NOT DEPLOYED. Task 15 باز است.
 - این به‌روزرسانی فقط گزارش داخلی مخزن است؛ هیچ Issue comment یا PR comment ایجاد نشده و هیچ Production change انجام نشده است.
+
+
+## به‌روزرسانی Production — 2026-12-03
+
+- کاربر تأیید کرد پیش از تغییرات، از کل هاست backup گرفته است و هر پنج اصلاح را روی هاست اعمال کرده است.
+- تست زنده با `task15-live-canonical-test.ps1` روی پنج URL اجرا شد؛ خروجی کامل کاربر در [شواهد تست زنده Production](evidence/canonical-production-validation-2026-12-03.md) ثبت شده است.
+- نتیجه: HTTP 200 برای 5/5، صفر redirect برای 5/5، دقیقاً یک canonical برای 5/5 و تطابق canonical با URL مورد انتظار برای 5/5.
+- وضعیت Canonicalهای پنج صفحه: `PRODUCTION_LIVE_TEST_PASS`.
+- این تست به‌تنهایی بررسی بصری، لینک‌های داخلی، وضعیت sitemap، پردازش مجدد Google یا تکمیل تمام معیارهای پذیرش Task 15 را ثابت نمی‌کند.
+- Task 15 همچنان باز است؛ Issue/PR comment ارسال نشده و تسک Done نشده است.
