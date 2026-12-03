@@ -199,3 +199,36 @@
 **محدوده اثبات:** این خروجی HTML زنده و پاسخ HTTP پنج URL را تأیید می‌کند. بررسی بصری، لینک‌های داخلی، سازگاری sitemap و وضعیت ایندکس/بازپردازش موتور جست‌وجو در این تست پوشش داده نشده‌اند. backup کل هاست توسط کاربر تأیید شده، اما restore آزمایشی انجام نشده است.
 
 وضعیت این بخش: `PRODUCTION_LIVE_TEST_PASS`. این نتیجه به‌معنای تکمیل کل Task 15 نیست. Task باز می‌ماند؛ هیچ Issue/PR comment ارسال نشده و تسک Done اعلام نمی‌شود.
+
+
+## 2026-12-03 — انتشار پنج اصلاح Canonical و اعتبارسنجی زنده
+
+کاربر تأیید کرد پیش از تغییرات از کل هاست backup گرفته و سپس پنج اصلاح Canonical را روی هاست واقعی اعمال کرده است. خروجی کامل اجرای PowerShell از URLهای Production ارائه شد.
+
+| URL | HTTP | Final URL | Redirect | Canonical count | Canonical |
+|---|---:|---|---:|---:|---|
+| /demos/dig-e-aval/ | 200 | همان URL | 0 | 1 | https://rajtm.ir/demos/dig-e-aval/ |
+| /demos/dig-e-aval/menu.html | 200 | همان URL | 0 | 1 | https://rajtm.ir/demos/dig-e-aval/menu.html |
+| /demos/khanehno/ | 200 | همان URL | 0 | 1 | https://rajtm.ir/demos/khanehno/ |
+| /demos/khaneh-gard/ | 200 | همان URL | 0 | 1 | https://rajtm.ir/demos/khaneh-gard/ |
+| /demos/watch-gallary/ | 200 | همان URL | 0 | 1 | https://rajtm.ir/demos/watch-gallary/ |
+
+نتیجه 5/5 PASS در HTTP، مقصد نهایی، تعداد تگ و مقدار self-canonical است. این شاهد، صحت پاسخ HTTP و HTML خام پنج URL را در لحظه آزمون تأیید می‌کند؛ ظاهر رندرشده، لینک‌های داخلی، indexability و وضعیت بازپردازش موتور جست‌وجو را پوشش نمی‌دهد. Backup کل هاست طبق اعلام کاربر ایجاد شده؛ hash verification و restore آزمایشی هنوز گزارش نشده است.
+
+پنج ردیف canonical مربوط به Dig-e-Aval، منوی آن، Khanehno، Khaneh-Gard و Watch Gallery در رجیستر به وضعیت PRODUCTION_LIVE_TEST_PASS ارتقا یافتند. ردیف H1-missing و noindex مربوط به Khaneh-Gard عمداً باز مانده‌اند؛ self-canonical به‌تنهایی indexability را ثابت نمی‌کند.
+
+## 2026-12-03 — آماده‌سازی دور بعدی اعتبارسنجی read-only
+
+اسکریپت `scripts/task15-followup-validation.ps1` به شاخه کاری اضافه شد. این اسکریپت 27 URL شامل یافته‌های H1، canonical_missing، noindex، پنج canonical اصلاح‌شده و صفحات اصلی/وبلاگ اولویت‌دار را با فاصله دوثانیه‌ای بررسی می‌کند و برای هر URL خروجی HTTP، مقصد نهایی، redirect، canonical، تعداد/متن H1، title، meta description، robots meta، X-Robots-Tag و تعداد لینک‌های داخلی را ذخیره می‌کند. HTML و header خام نیز به‌صورت فایل جداگانه ذخیره می‌شوند.
+
+این اسکریپت هنوز روی Windows کاربر اجرا نشده است؛ هیچ خروجی آن به‌عنوان PASS ثبت نمی‌شود. پس از اجرا باید summary.csv و خروجی‌های HTML/headers بازبینی شوند. تست بصری و کلیک واقعی لینک‌ها همچنان بررسی دستی مرورگر می‌خواهد.
+
+### وضعیت دقیق پس از این نوبت
+- سه URL status=0: در تست مستقل 2026-12-03 هر سه HTTP 200 و بدون redirect؛ علت خطای تاریخی crawler نامشخص.
+- robots.txt: HTTP 200، بدون redirect، متن قابل خواندن؛ دستورها ثبت شده‌اند.
+- sitemap.xml: HTTP 200، XML معتبر، 32 URL و بدون تکرار؛ کامل‌بودن پوشش هنوز ثابت نشده.
+- پنج Canonical اصلاح‌شده: Production live test برابر 5/5 PASS.
+- H1های چندگانه/مفقود، canonical_missingهای دیگر، noindexها، صفحات اصلی، لینک‌های داخلی و ظاهر رندرشده: نیازمند اجرای اسکریپت/بررسی دستی.
+- backup: ایجاد کل هاست توسط کاربر تأیید شده؛ restore آزمایشی و hash compare ثبت نشده.
+- RAJ Intelligence: آخرین snapshot همچنان گزارش 2026-11-29 با mode=resume است؛ crawl مقایسه‌ای جدید انجام نشده.
+- هیچ Issue comment/PR comment در این مرحله ایجاد نشده و وضعیت Task #15 تغییر نکرده است.
