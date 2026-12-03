@@ -65,3 +65,10 @@ CSV دقیقاً از آرایه findings گزارش خام ساخته شده ا
 - [شواهد تفصیلی پنج Canonical محلی](canonical-local-validation-2026-12-03.md): مسیر دقیق پنج فایل، Canonicalهای نهایی، SHA256، تست HTTP محلی 5/5 PASS، مسیر manifest/backup و محدودیت‌های Diff و rollback.
 - [Validation Log](../VALIDATION_LOG_2026-12-02.md): ثبت کامل اجرای ۳ دسامبر، تست سه URL، robots/sitemap و پنج Canonical.
 - محدودیت: شواهد canonical مربوط به XAMPP است؛ Production deployment یا تست زنده پس از انتشار انجام نشده است. Backup ایجاد شده اما restore/hash verification آن باقی است.
+
+
+## Evidence index — Production update, 2026-12-03
+
+- [تست زنده پنج Canonical در Production](canonical-production-validation-2026-12-03.md): خروجی ارائه‌شده توسط کاربر از اجرای PowerShell روی پنج URL واقعی؛ HTTP 200، صفر redirect، یک canonical و تطابق self-canonical برای هر پنج مورد (5/5 PASS).
+- کاربر تأیید کرده پیش از اعمال اصلاحات از کل هاست backup گرفته است. restore آزمایشی گزارش نشده است.
+- تست Production صرفاً پاسخ HTTP و HTML پنج URL را تأیید می‌کند؛ بررسی بصری، لینک‌های داخلی، sitemap و وضعیت ایندکس خارج از محدوده این تست‌اند.
