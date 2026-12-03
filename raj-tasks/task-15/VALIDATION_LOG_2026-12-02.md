@@ -232,3 +232,103 @@
 - backup: ایجاد کل هاست توسط کاربر تأیید شده؛ restore آزمایشی و hash compare ثبت نشده.
 - RAJ Intelligence: آخرین snapshot همچنان گزارش 2026-11-29 با mode=resume است؛ crawl مقایسه‌ای جدید انجام نشده.
 - هیچ Issue comment/PR comment در این مرحله ایجاد نشده و وضعیت Task #15 تغییر نکرده است.
+
+
+## 2026-12-03 — پیگیری پس از آخرین گزارش Issue #15
+
+> این بخش فعالیت‌های انجام‌شده پس از کامنت Issue #15 با شناسه 7369497139 را ثبت می‌کند. خروجی‌هایی که از سیستم کاربر ارائه شده‌اند صریحاً به‌عنوان شواهد ارائه‌شده توسط کاربر مشخص شده‌اند. هیچ تست اجرا‌نشده‌ای PASS تلقی نشده است.
+
+### 1) اصلاح پنج canonical نمونه‌ای و تست Production
+
+کاربر اعلام کرد پیش از تغییرات از کل هاست backup گرفته و سپس پنج canonical placeholder را مستقیماً روی هاست اصلاح کرده است. تست زنده با اسکریپت `task15-live-canonical-test.ps1` روی HTTPS انجام و خروجی کامل آن ارائه شد.
+
+| URL | HTTP | Final URL | Redirect | Canonical count | Canonical |
+|---|---:|---|---:|---:|---|
+| /demos/dig-e-aval/ | 200 | همان URL | 0 | 1 | https://rajtm.ir/demos/dig-e-aval/ |
+| /demos/dig-e-aval/menu.html | 200 | همان URL | 0 | 1 | https://rajtm.ir/demos/dig-e-aval/menu.html |
+| /demos/khanehno/ | 200 | همان URL | 0 | 1 | https://rajtm.ir/demos/khanehno/ |
+| /demos/khaneh-gard/ | 200 | همان URL | 0 | 1 | https://rajtm.ir/demos/khaneh-gard/ |
+| /demos/watch-gallary/ | 200 | همان URL | 0 | 1 | https://rajtm.ir/demos/watch-gallary/ |
+
+نتیجه: 5/5 PASS در HTTP، مقصد نهایی، عدم redirect، تعداد دقیقاً یک canonical و تطبیق مقدار self-canonical. این تست، وضعیت پاسخ و HTML خام در زمان آزمون را اثبات می‌کند؛ index شدن در موتور جست‌وجو یا اثر رتبه را اثبات نمی‌کند.
+
+### 2) بررسی 27 URL با اسکریپت follow-up
+
+اسکریپت `task15-followup-validation.ps1` توسط کاربر روی Windows اجرا شد. فهرست 27 URL شامل چهار دمو با یافته H1، صفحات Dig-e-Aval/Khanehno/Watch Gallery، سه مقاله، صفحات Lumea و Tala Javaher، صفحات اصلی سایت و چند URL اولویت‌دار بود.
+
+خروجی کنسول برای هر 27 URL، HTTP 200 و صفر redirect را نشان داد. جدول خروجی PowerShell ستون Canonical را کوتاه‌شده نمایش می‌داد؛ بنابراین از transcript موجود فقط HTTP/redirect برای 27 مورد قابل تأیید است و تطبیق کامل canonical، H1، meta robots، X-Robots-Tag، title و لینک‌های داخلی برای همه 27 URL از این خروجی قابل نتیجه‌گیری نیست. فایل‌های evidence تولیدشده در سیستم کاربر در مسیر Desktop با نام `Task15-Followup-20261203-130340` قرار گرفتند؛ محتوای کامل پوشه در این گزارش به‌عنوان فایل قابل بازبینی مستقل پیوست نشده است.
+
+### 3) Canonical صفحات Lumea و Tala Javaher
+
+- سه صفحه `demos/lumea/about.html`، `contact.html` و `products.html` ابتدا فاقد canonical گزارش شدند.
+- کاربر اعلام کرد برای هر سه canonical اضافه کرده است.
+- اسکریپت `task15-lumea-canonical-check.ps1` سپس روی سه URL زنده HTTPS اجرا شد؛ هر سه دقیقاً یک canonical خودارجاع داشتند و نتیجه هر سه PASS بود.
+- برای چهار صفحه `demos/tala-javaher/about.html`، `contact.html`، `gems.html` و `shop.html` کاربر تأیید کرد هر صفحه canonical اختصاصی خود را دارد. در مکالمه حاضر transcript مستقل تست این چهار URL ارائه نشده؛ بنابراین این چهار مورد در وضعیت «تأیید کاربر، نیازمند evidence مستقل» نگه داشته می‌شوند.
+- کاربر همچنین اعلام کرد canonical صفحه اصلی `demos/ivan/` به خودش اشاره می‌کند و قبلاً اصلاح شده؛ `demos/chaapkhoneh/` نیز قبلاً اصلاح شده و به خودش اشاره دارد.
+- مسیر `/demos/cherie` به URL نهایی دارای اسلش انتهایی `/demos/cherie/` نرمال شده است؛ این مورد به‌تنهایی خطای canonical محسوب نمی‌شود.
+
+### 4) ممیزی H1 پس از اجرای JavaScript
+
+به علت SPA بودن چهار دمو، ممیزی اولیه HTML خام برای تشخیص H1 کافی نبود. پس از رفع مشکل ابزار capture، اسکریپت `task15-rendered-h1-audit.ps1` با Chrome headless و پس از اجرای JavaScript، DOM رندرشده را بررسی کرد.
+
+| صفحه | Title مشاهده‌شده | H1 رندرشده | ارزیابی |
+|---|---|---:|---|
+| /demos/cherie/ | چری | زیبایی، به انتخاب تو | 1 | از نظر تعداد H1 قابل قبول |
+| /demos/classic/ | فروشگاه کلاسیک | خرید آنلاین موبایل، لپ‌تاپ و لوازم خانگی | 3 | نیازمند اصلاح؛ سه H1 برای اسلایدهای Hero در DOM |
+| /demos/khaneh-gard/ | خانه‌گرد — خانه‌ای که به زندگی‌ات می‌خورد | 1 | از نظر تعداد H1 قابل قبول |
+| /demos/mahrokh/ | ماه‌رخ | زیبایی، به سبک شما | 1 | از نظر تعداد H1 قابل قبول |
+
+متن H1 صفحات:
+- Cherie: «زیبایی، به انتخاب تو.»
+- Classic: «حرفه‌ای‌ترین کنسول بازی در ایران»، «رقیب برات نمی‌مانه»، «تصویر سینمایی 4K در خانه»
+- Khaneh-Gard: «قرار نیست فقط خانه پیدا کنی؛ جای درستِ زندگی‌ات را پیدا کن.»
+- Mahrokh: «زیبایی، به سبک خودت.»
+
+نکته: نتیجه صفر H1 در اجرای قبلی Khaneh-Gard/Mahrokh ناشی از capture ناموفق/DOM ناآماده بود و با اجرای موفق بعدی جایگزین شد. نتیجه نهایی ثبت‌شده برای این دو صفحه یک H1 است.
+
+### 5) بررسی فایل JavaScript دمو Classic
+
+کاربر تنها فایل در دسترس از سورس دانلودشده هاست را با نام `index-Bx9p0EUn.js` در مسیر `raj-tasks/task15/` مخزن `iemawant/development` قرار داد. فایل در شاخه main خوانده شد:
+[مشاهده index-Bx9p0EUn.js](https://github.com/iemawant/development/blob/main/raj-tasks/task15/index-Bx9p0EUn.js)
+
+مشاهدات مستقیم از فایل:
+- اندازه فایل 232,084 کاراکتر و SHA blob برابر `5e0861e13304629be8925375ef41d6cdf9f620a6` است.
+- bundle شامل React 18.3.1 و React Router 6.30.6 است.
+- نقطه اتصال برنامه به DOM صراحتاً `document.getElementById("root")` است و React با `createRoot(...).render(...)` برنامه را در آن mount می‌کند.
+- بنابراین `root` محتوای متنی سایت یا نام یک صفحه نیست؛ عنصر ظرف (mount container) در HTML پایه است. محتوای قابل مشاهده صفحه Classic از کامپوننت‌های React داخل bundle ساخته و در این عنصر رندر می‌شود.
+- bundle حاوی markup/کامپوننت اسلاید Hero است که عنوان هر اسلاید را با عنصر `h1` با کلاس `hero-title` رندر می‌کند؛ این با خروجی سه H1 در DOM رندرشده Classic سازگار است.
+
+محدودیت: فقط bundle نهایی در دسترس بود و سورس اصلی ماژولار/فایل‌های build ورودی در اختیار نیست. اصلاح مستقیم bundle minified بدون source map یا پروژه build، پرریسک است و هنوز انجام نشده است. راه اصلاح پیشنهادی برای Review: یک H1 معنایی اصلی برای صفحه نگه داشته شود و عنوان اسلایدهای دیگر به سطح heading مناسب‌تر (مثلاً h2) یا عنصر غیر heading تبدیل شوند؛ سپس build/DOM و ظاهر اسلایدر دوباره تست شود. هیچ تغییری در این فایل یا Production اعمال نشده است.
+
+### 6) وضعیت فعلی یافته‌ها و کارهای باز
+
+**تأییدشده با تست زنده ارائه‌شده:**
+- پنج canonical نمونه‌ای: Production live test برابر 5/5 PASS.
+- سه canonical صفحه Lumea: تست زنده 3/3 PASS.
+- چهار دمو Cherie، Classic، Khaneh-Gard و Mahrokh: H1 رندرشده با موفقیت استخراج شد؛ Classic دارای 3 H1 و نیازمند اصلاح است.
+- 27 URL follow-up: HTTP 200 و بدون redirect در خروجی کنسول؛ سایر ستون‌های کوتاه‌شده نیازمند بررسی فایل evidence کامل هستند.
+
+**تأییدشده بر اساس اعلام کاربر، اما فاقد transcript مستقل در این گزارش:**
+- canonical اختصاصی چهار صفحه Tala Javaher.
+- self-canonical صفحه Ivan و Chaapkhoneh.
+- تهیه backup کامل هاست پیش از اعمال پنج canonical.
+
+**باز / نیازمند اقدام:**
+1. اصلاح سه H1 صفحه Classic در سورس قابل build؛ در حال حاضر فقط bundle minified موجود است.
+2. تهیه سورس/فایل HTML پایه و source map یا پروژه build مربوط به Classic برای اصلاح امن؛ اگر واقعاً در دسترس نیست، تصمیم درباره patch محدود bundle پس از backup و بررسی دقیق.
+3. دریافت و بررسی evidence کامل اجرای 27 URL، به‌ویژه canonical، robots meta، X-Robots-Tag، title/description، H1 و لینک‌های داخلی.
+4. تست مستقل چهار canonical صفحه Tala Javaher و ثبت مقدار دقیق هرکدام.
+5. تکمیل بررسی سه مقاله دارای H1 چندگانه: `hazine-tarahi-site.html`، `menu-online-ya-site-cafe.html` و `sabt-kasbokar-google-map-neshan-balad.html`. هنوز نتیجه DOM نهایی و تصمیم اصلاح مستند نشده است.
+6. بررسی indexability صفحه Khaneh-Gard؛ داشتن self-canonical، به‌تنهایی وضعیت noindex یا قابلیت ایندکس را تعیین نمی‌کند.
+7. تطبیق کامل Sitemap با URLهای مهم و تعیین تکلیف URLهای Chaapkhoneh و Raj Industrial که در Sitemap مشاهده نشده بودند.
+8. تکمیل ممیزی Home، Services، Work، Blog Hub، Q-001 تا Q-003 و شش نمونه‌کار ممتاز از نظر metadata، schema، تصاویر، لینک‌های داخلی، موبایل و indexability.
+9. برای پنج canonical منتشرشده، backup/rollback آزمایشی و بررسی بصری/لینک داخلی هنوز evidence مستقل ندارد؛ backup کل هاست صرفاً طبق اعلام کاربر ثبت شده است.
+10. علت تاریخی fetch_failed/status=0 در RAJ Intelligence و اختلاف `tool_version=raj-local/0.9` با نام/اعلام نسخه 7.0 همچنان باز است. crawl مقایسه‌ای جدید انجام نشده است.
+
+### مرز تغییرات و وضعیت تسک
+
+- پنج canonical نمونه‌ای و سه canonical صفحه Lumea طبق تست‌های زنده ارائه‌شده در Production درست پاسخ داده‌اند.
+- کاربر اعلام کرده backup کامل هاست را پیش از اصلاح پنج canonical تهیه کرده است؛ restore آزمایشی گزارش نشده است.
+- برای H1های Classic هیچ اصلاحی اعمال نشده است.
+- هیچ تغییری در robots.txt، sitemap.xml، سه مقاله وبلاگ یا bundle Classic در این مرحله گزارش نشده است.
+- این گزارش، جمع‌بندی پیشرفت است و به معنی تکمیل یا پذیرش نهایی Task #15 نیست. Task #15 باید باز بماند و پس از رفع موارد باز، تست رگرسیون و Review مدیریت، درباره پذیرش نهایی تصمیم‌گیری شود.
