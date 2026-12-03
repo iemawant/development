@@ -88,3 +88,16 @@
 
 ### قدم بعدی
 اجرای بسته اول از Windows مالک، ابتدا Q-003 و سپس دو URL دیگر؛ تحویل summary/header/body غیرحساس. پس از مشاهده خروجی واقعی، classification و شدت را تعیین می‌کنیم و فقط نقص اثبات‌شده را در کپی محلی patch می‌زنیم.
+
+
+## 2026-12-03 — اعتبارسنجی زنده پنج Canonical و آماده‌سازی دور بعد
+
+- کاربر تأیید کرد پیش از اصلاحات از کل هاست backup گرفته و سپس پنج Canonical نمونه‌ای را روی Production اصلاح کرده است.
+- خروجی واقعی PowerShell ارائه‌شده توسط کاربر برای هر پنج URL: HTTP 200، Final URL برابر URL درخواستی، صفر redirect، دقیقاً یک canonical و مقدار self-canonical مورد انتظار؛ نتیجه 5/5 PASS.
+- پنج finding متناظر در `FINDINGS_REGISTER.csv` از FIXED_LOCAL به PRODUCTION_LIVE_TEST_PASS ارتقا یافتند.
+- گزارش شواهد: `evidence/canonical-production-validation-2026-12-03.md`.
+- محدودیت: تست زنده، HTTP و canonical در HTML اولیه را پوشش می‌دهد؛ رندر بصری، لینک‌های داخلی، meta robots/X-Robots-Tag، sitemap coverage و indexation را اثبات نمی‌کند. backup کامل طبق اعلام کاربر موجود است، اما hash verification و restore آزمایشی ثبت نشده است.
+- بررسی مجدد Issue #13 نشان داد تصمیم ثبت‌شده آرشیا در ۲ دسامبر صریحاً هیچ مجوز Production صادر نکرده و اصلاحات #15 باید ابتدا محلی، با Diff، تست و rollback برای Review آماده شوند. بنابراین انتشار گزارش‌شده توسط کاربر در این لاگ به‌عنوان اقدام انجام‌شده ثبت می‌شود، اما به‌عنوان استقرار دارای مجوز #13 تأیید نمی‌شود. هیچ تغییر Production دیگری نباید بدون مجوز جداگانه انجام شود.
+- اسکریپت read-only `scripts/task15-followup-validation.ps1` برای 27 URL شامل H1، canonical_missing، noindex، صفحات اصلی و پنج صفحه اصلاح‌شده ایجاد شد؛ هنوز روی سیستم Windows کاربر اجرا نشده است.
+- نتیجه بازبینی ابزار وب از این محیط: rajtm.ir برای درخواست‌های مستقیم قابل دسترسی نبود؛ این محدودیت به معنی down/404 بودن صفحات نیست.
+- هیچ Issue comment یا PR comment ایجاد نشد؛ Task #15 باز و در انتظار تکمیل تست‌های تکمیلی/Review است.
