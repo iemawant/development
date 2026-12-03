@@ -39,7 +39,7 @@ foreach($url in $urls){
     Canonical=$canonical; H1Count=$h1.Count; H1Text=($h1 -join " || ")
     Title=([regex]::Replace($title,'<[^>]+>',' ') -replace '\s+',' ').Trim()
     MetaDescription=$description; MetaRobots=$robotsMeta; XRobotsTag=$xRobots
-    InternalLinkCount=$links.Count; BodyBytes=if(Test-Path $body){(Get-Item $body).Length}else{0}
+    InternalLinkCount=$links.Count; BodyBytes=$(if(Test-Path $body){(Get-Item $body).Length}else{0})
     CurlOutput=($joined -replace '\s+',' ')
   })
   Write-Host "[$i/$($urls.Count)] $url"
