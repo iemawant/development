@@ -101,3 +101,5 @@
 - اسکریپت read-only `scripts/task15-followup-validation.ps1` برای 27 URL شامل H1، canonical_missing، noindex، صفحات اصلی و پنج صفحه اصلاح‌شده ایجاد شد؛ هنوز روی سیستم Windows کاربر اجرا نشده است.
 - نتیجه بازبینی ابزار وب از این محیط: rajtm.ir برای درخواست‌های مستقیم قابل دسترسی نبود؛ این محدودیت به معنی down/404 بودن صفحات نیست.
 - هیچ Issue comment یا PR comment ایجاد نشد؛ Task #15 باز و در انتظار تکمیل تست‌های تکمیلی/Review است.
+
+- کنترل وضعیت PR #2 پس از مستندسازی: شاخه کاری 56 commit جلوتر و 12 commit عقب‌تر از `main` است (diverged). فایل‌های تغییرکرده در مقایسه فعلی همگی زیر `raj-tasks/task-10/` و `raj-tasks/task-15/` قرار دارند. PR merge یا branch sync انجام نشد تا ابتدا اختلاف 12 commit و احتمال conflict بررسی شود.
