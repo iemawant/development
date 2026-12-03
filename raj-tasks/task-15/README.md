@@ -1,0 +1,88 @@
+# Task 15 — ممیزی فنی سایت با گزارش RAJ Intelligence 7.0
+
+**Issue:** [#15](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/15)  
+**وابستگی زیرساخت:** [#12](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/12)  
+**تصمیم/پذیرش زیرساخت:** [#13](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/13)  
+**ارتباط وبلاگ:** [#10](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/10)  
+**آخرین بررسی:** 2026-11-30
+
+## گزارش موجود
+
+کاربر اعلام کرده نسخه 7 برنامه RAJ Intelligence کامل‌ترین نسخه‌ای است که اجرا و آزمایش کرده و گزارش JSON آن را در مخزن قرار داده است:
+
+[RAJ-Intelligence7.0-report.json](https://github.com/iemawant/development/blob/main/raj-tasks/RAJ-Intelligence/RAJ-Intelligence7.0-report.json)
+
+گزارش قابل خواندن است و شامل snapshot تکمیل‌شده از ۱۸۹ URL است. خلاصهٔ دقیق و محدودیت‌های آن در [requirements-and-findings.md](requirements-and-findings.md) و [EXECUTION_LOG.md](EXECUTION_LOG.md) آمده است.
+
+**نکتهٔ نسخه:** نام فایل 7.0 است، اما مقدار `tool_version` داخل JSON برابر `raj-local/0.9` است. این دو مقدار را نباید یکی فرض کرد؛ نسخهٔ رابط/برنامه از نام گزارش و اعلام کاربر شناخته می‌شود، ولی نسخهٔ داخلی ثبت‌شده در خروجی 0.9 است.
+
+## نتیجه این نوبت
+
+- گزارش JSON از GitHub خوانده و ساختار و یافته‌های آن شمارش شد.
+- ۱۸۹ URL در snapshot؛ ۱۸۰ پاسخ HTTP 200، شش پاسخ 301 و سه مورد بدون status ثبت شده است.
+- ۱۳۴ finding ثبت شده: ۳ high، ۴ medium و ۱۲۷ review.
+- این موارد هنوز یافته‌های ابزار هستند، نه ۱۳۴ ایراد قطعی؛ به‌ویژه canonicalهای متفاوت باید از نظر intentional بودن بررسی شوند.
+- ZIP کامل Blog Hub در مسیر [raj-tasks/Blog Hub/blog-hub.zip](https://github.com/iemawant/development/blob/main/raj-tasks/Blog%20Hub/blog-hub.zip) موجود است؛ ZIP در Task 12 استخراج و از نظر ساختار، 11 رکورد posts.json و کنترل‌های ایستای PHP بررسی شده است؛ اجرای PHP و تست runtime هنوز انجام نشده است.
+- هیچ تغییری در Production انجام نشده است.
+
+## فایل‌های این تسک
+- [requirements-and-findings.md](requirements-and-findings.md)
+- [EXECUTION_LOG.md](EXECUTION_LOG.md)
+- [evidence/README.md](evidence/README.md)
+
+## موارد باز
+1. بررسی دستی یافته‌های high و review، به‌ویژه سه fetch failure، پنج noindex و canonicalهای خارج از دامنه.
+2. تطبیق یافته‌ها با صفحات واقعی و تعیین intentional یا defect بودن canonical/noindex.
+3. استخراج و بازسازی محلی Blog Hub از ZIP در محدوده Task 12.
+4. ثبت false positiveها و اتصال یافته‌های معتبر به backlog.
+5. هر اصلاح فقط با Diff، Known-good، backup، تست و rollback؛ Production فقط با مجوز صریح.
+
+## مرز ایمنی
+این بسته فقط در `iemawant/development/raj-tasks/task-15/` تغییر می‌کند. هیچ Production، انتشار یا وضعیت Issue تغییر داده نشده است.
+
+
+## به‌روزرسانی اجرایی — 2026-12-02
+
+آخرین دستور آرشیا در Issue #15 اولویت را از تکمیل مستندات به اعتبارسنجی واقعی و اصلاح محلی تغییر داده است. برنامه دقیق در [AUDIT_WORKPLAN_2026-12-02.md](AUDIT_WORKPLAN_2026-12-02.md) قرار دارد.
+
+- رجیستر شامل تمام ۱۳۴ finding خام در [FINDINGS_REGISTER.csv](FINDINGS_REGISTER.csv) ساخته شد؛ همه موارد در شروع UNVERIFIED هستند.
+- قالب ثبت اجرای واقعی و تست‌های روزانه: [VALIDATION_LOG_TEMPLATE.md](VALIDATION_LOG_TEMPLATE.md).
+- گزارش 7.0 snapshot مورخ ۲۹ نوامبر است، نه crawl تازه ۲ دسامبر.
+- شواهد تازه Task 12 (تست‌های محلی Blog Hub و بازیابی تأییدشده توسط مالک/پشتیبانی) به‌عنوان زمینه مرتبط ارجاع شده‌اند؛ این شواهد جایگزین اعتبارسنجی سه URL status=0 نیستند.
+- هیچ اصلاح Task 15 یا Production change ادعا/اجرا نشده است؛ انتشار همچنان منوط به مجوز صریح #13 است.
+
+
+## به‌روزرسانی اجرایی — 2026-12-03 (پنج Canonical محلی)
+
+- پنج فایل دقیق در نسخه XAMPP کاربر شناسایی شدند: `demos/dig-e-aval/index.html`، `demos/dig-e-aval/menu.html`، `demos/khanehno/index.html`، `demos/khaneh-gard/index.html` و `demos/watch-gallary/index.html`.
+- مقدار canonical نهایی هر فایل self-canonical در دامنه rajtm.ir است؛ Khanehno و Khaneh-Gard مستقل هستند.
+- برای هر فایل دقیقاً یک canonical و SHA256 نهایی ثبت شد.
+- تست HTTP محلی از `http://localhost` برای هر پنج صفحه انجام شد: HTTP 200، صفر redirect، یک canonical مطابق Expected؛ نتیجه 5/5 PASS.
+- manifest و backup محلی توسط اسکریپت ساخته شده‌اند؛ تطبیق hash backup و restore آزمایشی هنوز انجام نشده است.
+- Diff قبل/بعد در دسترس نیست؛ پوشه XAMPP Git repository نبود و baseline قبل از اصلاح ثبت نشده است.
+- جزئیات و هش‌ها در [شاهد تفصیلی پنج Canonical](evidence/canonical-local-validation-2026-12-03.md) و [Validation Log](VALIDATION_LOG_2026-12-02.md) ثبت شده‌اند.
+- وضعیت: `FIXED_LOCAL`؛ هنوز `READY_FOR_REVIEW` نیست. در زمان ثبت این بخش Production هنوز Deploy نشده بود؛ وضعیت بعدی در بخش «به‌روزرسانی Production — 2026-12-03» ثبت شده است.
+- این به‌روزرسانی فقط گزارش داخلی مخزن است؛ هیچ Issue comment یا PR comment ایجاد نشده و هیچ Production change انجام نشده است.
+
+
+## به‌روزرسانی Production — 2026-12-03
+
+- کاربر تأیید کرد پیش از تغییرات، از کل هاست backup گرفته است و هر پنج اصلاح را روی هاست اعمال کرده است.
+- تست زنده با `task15-live-canonical-test.ps1` روی پنج URL اجرا شد؛ خروجی کامل کاربر در [شواهد تست زنده Production](evidence/canonical-production-validation-2026-12-03.md) ثبت شده است.
+- نتیجه: HTTP 200 برای 5/5، صفر redirect برای 5/5، دقیقاً یک canonical برای 5/5 و تطابق canonical با URL مورد انتظار برای 5/5.
+- وضعیت Canonicalهای پنج صفحه: `PRODUCTION_LIVE_TEST_PASS`.
+- این تست به‌تنهایی بررسی بصری، لینک‌های داخلی، وضعیت sitemap، پردازش مجدد Google یا تکمیل تمام معیارهای پذیرش Task 15 را ثابت نمی‌کند.
+- Task 15 همچنان باز است؛ Issue/PR comment ارسال نشده و تسک Done نشده است.
+
+
+## وضعیت اجرایی — 2026-12-03
+
+- سه URL دارای status=0 در snapshot اولیه با درخواست مستقل Windows/curl بررسی شدند: هر سه HTTP 200، بدون redirect و با Final URL برابر URL اولیه.
+- robots.txt با HTTP 200 و sitemap.xml با HTTP 200 دریافت شدند؛ XML معتبر، 32 URL و بدون تکرار. پوشش کامل sitemap هنوز بررسی نشده است.
+- پنج canonical دارای placeholder روی هاست اصلاح شدند؛ تست زنده Production برای هر پنج URL: HTTP 200، صفر redirect، دقیقاً یک canonical و مقدار self-canonical مورد انتظار (5/5 PASS). شواهد: [canonical-production-validation-2026-12-03.md](evidence/canonical-production-validation-2026-12-03.md).
+- اسکریپت read-only دور بعد: [task15-followup-validation.ps1](scripts/task15-followup-validation.ps1). اجرای آن هنوز از Windows کاربر دریافت نشده است.
+- backup کامل هاست طبق تأیید کاربر پیش از تغییرات ایجاد شده؛ restore آزمایشی و hash verification هنوز انجام/ثبت نشده است.
+- Task #15 باز است؛ H1، noindex، canonical_missingهای دیگر، صفحات مهم، لینک‌ها، ظاهر، مقایسه crawl و مرور همه findings باقی است. هیچ کامنت Issue/PR ارسال نشده و Task Done اعلام نشده است.
+
+
+- چک‌لیست بررسی بصری و لینک‌های داخلی: [visual-internal-link-qa-checklist.md](evidence/visual-internal-link-qa-checklist.md). اجرای دستی مرورگر و ثبت شواهد هنوز باقی است.

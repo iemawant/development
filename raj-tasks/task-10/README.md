@@ -3,47 +3,37 @@
 **مرجع اجرا:** [Issue #10](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/10)  
 **مرجع محتوایی Q-008:** [Issue #11](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/11)  
 **مسئول اجرا:** @iemawant  
-**آخرین به‌روزرسانی:** 2026-11-29
+**آخرین به‌روزرسانی:** 2026-11-30
 
-## هدف
-تبدیل خط پایه Q-001 تا Q-003 و Blog Hub و چک‌لیست اولیه به یک عملیات مستمر: ممیزی دوره‌ای، قالب فنی تکرارپذیر، رجیستری مقالات، نقشه خودکارسازی و مسیر تحویل به مخزن عملیات فنی.
-
-## وضعیت واقعی این مرحله
-- [x] بازبینی مجدد Issue #10 و کامنت‌های آن
-- [x] بررسی پیام خصوصی مدیریت به‌عنوان دامنه تکمیلی
-- [x] بازخوانی اسناد Q-001 تا Q-003 و سوابق Issueهای #3 تا #6
-- [x] ثبت گزارش ممیزی اسنادی و تلاش دسترسی زنده
-- [x] ایجاد قالب فنی HTML خنثی با placeholderهای صریح و حفاظت noindex پیش‌نمایش
-- [x] ایجاد دفتر مرکزی رجیستری مقالات و وضعیت‌ها
-- [x] ایجاد نقشه خودکارسازی و مرز اتصال RAJ Intelligence
-- [x] ایجاد چک‌لیست انتقال به مخزن عملیات فنی
-- [x] ثبت محدودیت‌های دسترسی و ورودی‌های لازم
-- [ ] اجرای ممیزی زنده Q-001 تا Q-003 و Blog Hub
-- [ ] تطبیق قالب HTML با سورس واقعی و کامپوننت‌های Production راژ
-- [ ] اجرای اتصال واقعی به RAJ Intelligence
-- [ ] تکمیل شناسه و اطلاعات پنج مقاله قدیمی از فهرست رسمی Sprint 01
-- [ ] دریافت و اجرای QA روی HTML/URL پیش‌نمایش Q-008
-- [ ] انتقال بسته به مخزن اصلی عملیات فنی پس از تعیین مقصد و پذیرش
-- [ ] انتشار/تغییر Production؛ فقط با مجوز صریح مدیریت
+## وضعیت واقعی
+- [x] خط پایه اسنادی Q-001 تا Q-003 و Blog Hub و چک‌لیست اولیه ثبت شد.
+- [x] قالب HTML scaffold، رجیستری اولیه، نقشه اتوماسیون و handoff checklist ایجاد شد.
+- [x] Review آرشیا: طراحی فرایند و مستندسازی اولیه پذیرفتنی است؛ اجرای عملی کامل نیست.
+- [x] فهرست پنج مقاله قدیمی و ده موضوع Sprint 01 طبق کامنت مدیریت به رجیستری افزوده شد.
+- [x] snapshot HTTP سه URL از Task 12 reuse شد؛ اسکن تکراری انجام نشد.
+- [ ] ممیزی مرورگری Q-002/Q-003 و Hub و QA کامل Q-001.
+- [ ] تطبیق قالب HTML با سورس واقعی سایت.
+- [ ] دریافت و اجرای QA روی پیش‌نمایش Q-008.
+- [ ] دریافت محتوا و ثبت نسخه/URL/QA ده موضوع جدید.
+- [ ] انتقال به raj-web-ops/docs/blog-operations؛ خارج از محدوده مجاز مخزن development و نیازمند مجوز جداگانه.
+- [ ] هرگونه انتشار Production؛ فقط با مجوز صریح مدیریت.
 
 ## فایل‌ها
-- [requirements-and-findings.md](requirements-and-findings.md): دامنه، خط پایه و شکاف‌های ورودی
-- [EXECUTION_LOG.md](EXECUTION_LOG.md): اقدامات و نتایج واقعی
-- [deliverables/article-delivery-checklist.md](deliverables/article-delivery-checklist.md): چک‌لیست فنی
-- [deliverables/article-template.html](deliverables/article-template.html): scaffold HTML قابل تکرار؛ نیازمند تطبیق با قالب واقعی سایت
-- [operations/article-registry.md](operations/article-registry.md): دفتر مرکزی مقالات
-- [deliverables/automation-opportunities.md](deliverables/automation-opportunities.md): ماتریس خودکارسازی و طرح اتصال RAJ Intelligence
-- [evidence/README.md](evidence/README.md): ماتریس شواهد و وضعیت آزمون‌ها
-- [evidence/baseline-re-audit-2026-11-29.md](evidence/baseline-re-audit-2026-11-29.md): ممیزی مجدد Q-001 تا Q-003 و Blog Hub
-- [deliverables/operational-handoff-checklist.md](deliverables/operational-handoff-checklist.md): چک‌لیست انتقال به مخزن عملیات فنی
-- [preview/q-008-preflight.html](preview/q-008-preflight.html): برگه QA مبتنی بر brief؛ نه مقاله نهایی
+- requirements-and-findings.md
+- EXECUTION_LOG.md
+- deliverables/article-delivery-checklist.md
+- deliverables/article-template.html
+- operations/article-registry.md
+- deliverables/automation-opportunities.md
+- evidence/README.md
+- deliverables/operational-handoff-checklist.md
 
-## محدودیت‌ها و مرز اختیار
-- تمام تغییرات فقط در مسیر raj-tasks/task-10/ مخزن development انجام شده‌اند.
-- صفحات rajtm.ir از محیط دسترسی فعلی قابل دریافت نبودند؛ این موضوع اثبات‌کننده 404 یا قطعی سایت نیست.
-- فایل قالب HTML scaffold است و هنوز با سورس واقعی سایت، CSS، header/footer و قراردادهای تولیدی تطبیق داده نشده است.
-- مخزن/endpoint/credential قابل انتساب به RAJ Intelligence در اتصال فعلی شناسایی نشد؛ اتصال اجرا نشده است.
-- فهرست پنج مقاله قدیمی و مخزن raj-content-ops قابل دریافت نبودند؛ شناسه‌ها حدس زده نشده‌اند.
+## محدودیت‌ها
+- تمام تغییرات فقط در raj-tasks/task-10/ مخزن development هستند.
+- ابزار مرور این اجرا نتوانست صفحات rajtm.ir را باز کند؛ این خطا HTTP 404 یا قطعی سایت را اثبات نمی‌کند.
+- snapshot #12 مربوط به 2026-11-29 است و فقط HTTP 200، بدون redirect و self-canonical را برای Work، Blog Hub و Q-001 مستند می‌کند.
+- قالب scaffold هنوز با CSS، header/footer و JS واقعی تطبیق داده نشده است.
+- Q-008 متن نهایی، بازخوانی ثبت‌شده، تصاویر و Preview ندارد.
+- مخزن raj-content-ops برای حساب اجرا قابل خواندن نیست؛ عنوان/URL موارد جدید جز Q-008 حدس زده نشده‌اند.
 - هیچ تغییری در Production، sitemap، robots، canonical یا انتشار انجام نشده است.
-- هیچ تستی که اجرا نشده Pass اعلام نمی‌شود.
-- Issue پس از تحویل Review می‌شود؛ Done فقط با پذیرش صریح مدیریت.
+- Done فقط با پذیرش صریح مدیریت.

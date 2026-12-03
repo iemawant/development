@@ -1,0 +1,105 @@
+# Execution Log — Task 15
+
+## 2026-11-30 — بررسی گزارش RAJ Intelligence 7.0
+
+- فایل [RAJ-Intelligence7.0-report.json](https://github.com/iemawant/development/blob/main/raj-tasks/RAJ-Intelligence/RAJ-Intelligence7.0-report.json) از شاخه main مخزن `iemawant/development` دریافت و به‌صورت JSON parse شد.
+- SHA فایل در زمان بررسی: `10bd7f07387a00f58ca396a760272608390b9c1d`.
+- نام فایل و اعلام کاربر به نسخه 7.0 اشاره دارد؛ مقدار `tool_version` در JSON برابر `raj-local/0.9` است. این اختلاف در مستندات حفظ شد و نسخهٔ داخلی 0.9 به‌اشتباه 7.0 نامیده نشد.
+- زمان ثبت‌شده در JSON: `2026-11-29T10:26:32Z`.
+- `mode=resume`، `scope=technical-findings`، `pageLimit=500`، تعداد URLهای کشف‌شده 189، تعداد requestها 202 و وضعیت snapshot برابر `completed` است.
+- snapshot شامل 189 رکورد URL است: 180 پاسخ HTTP 200، شش پاسخ HTTP 301 و سه رکورد با status برابر 0.
+- 176 رکورد دارای metadata inspection و تکمیل شواهد لینک داخلی هستند؛ 5 رکورد با noindex علامت‌گذاری شده‌اند.
+
+### شمارش findings
+
+| نوع | تعداد |
+|---|---:|
+| fetch_failed | 3 |
+| h1_missing | 4 |
+| h1_multiple | 4 |
+| redirected | 6 |
+| canonicalised | 106 |
+| canonical_missing | 6 |
+| noindex | 5 |
+| **مجموع** | **134** |
+
+اولویت ثبت‌شده در JSON: 3 high، 4 medium و 127 review.
+
+### مواردی که باید اول بررسی شوند
+
+1. سه `fetch_failed`:
+   - `/blog/why-smaller-competitors-get-more-customers.html`
+   - `/demos/chaapkhoneh/`
+   - `/demos/raj-industrial/en/insights/structuring-technical-product-catalogues-b2b/`
+2. پنج URL دارای noindex:
+   - `/demos/khaneh-gard/`
+   - `/demos/tala-javaher/about.html`
+   - `/demos/tala-javaher/contact.html`
+   - `/demos/tala-javaher/gems.html`
+   - `/demos/tala-javaher/shop.html`
+3. شش canonical_missing و چهار مورد H1 missing؛ جزئیات URLها در JSON مرجع است.
+4. 106 مورد canonicalised به معنی 106 ایراد نیست. 80 مورد به مقصدی خارج از `rajtm.ir` اشاره دارند؛ بخشی از آن‌ها مسیرهای RAJ Industrial روی `rajindustrial.ir` هستند و ممکن است عمدی باشند. مقصدهای نمونه‌ای `example.com` و `digeaval.example` باید با اولویت بالا از نظر placeholder بودن بررسی شوند.
+5. شش redirect ثبت‌شده شامل مسیر `/demos` به `/work.html` و پنج مسیر `index.html` به مسیر اسلش‌دار هستند؛ intentional بودن مقصدها باید تأیید شود.
+
+### محدودیت‌ها و تفسیر
+
+- سه رکورد status=0 و سه finding از نوع fetch_failed را نباید بدون بررسی مجدد معادل HTTP 404 یا قطعی سایت دانست؛ خود JSON برای آن‌ها «پاسخی دریافت نشد» ثبت کرده است.
+- 127 مورد review هشدار قطعی نیستند؛ canonicalهای متفاوت، redirectها و ساختار heading باید با هدف صفحه و ساختار فعلی سایت سنجیده شوند.
+- گزارش از نظر ساختار snapshot با وضعیت completed پایان یافته، اما پوشش 189 URL به‌تنهایی ثابت نمی‌کند کل وب‌سایت یا تمام URLهای ممکن بررسی شده‌اند.
+- checksum فایل اجرایی در JSON موجود نیست.
+- هیچ اصلاح یا تغییر Production از این گزارش نتیجه‌گیری یا اجرا نشده است.
+
+## 2026-11-30 — بررسی بسته Blog Hub
+
+- فهرست مسیر `raj-tasks/Blog Hub/` در شاخه main بررسی شد.
+- فایل `blog-hub.zip` با اندازه 111,782 بایت و SHA blob برابر `876fd843c13a4668f9dc3169dc88ba360e8e5a3d` در GitHub موجود است.
+- ZIP در Task 12 به‌صورت تحلیلی استخراج شد: 21 ورودی، 18 فایل، شامل blog.php، blogmaker/posts.json، سه فایل پنل و 11 مقاله HTML.
+- posts.json با موفقیت parse شد و 11 رکورد دارد؛ مقاله why-smaller-competitors-get-more-customers.html نیز در آرشیو موجود است، هرچند همان URL در crawl report یک fetch_failed دارد.
+- assetهای مشترک CSS/JS/font/image و تنظیم Basic Auth والد در ZIP نیستند؛ جزئیات و static review در [Task 12 archive review](https://github.com/iemawant/development/blob/task-12-infrastructure-baseline/raj-tasks/task-12/evidence/blog-hub-archive-review-2026-11-30.md) ثبت شده است.
+- اجرای PHP و تست runtime هنوز انجام نشده است.
+
+## اقدام بعدی
+
+1. یافته‌های high را با درخواست مستقل و کم‌فشار دوباره بررسی کن؛ ابتدا fetch failure مقاله وبلاگ و دو URL دیگر.
+2. مقصد canonical و noindex را برای هر صفحه با آرشیا/مالک محتوای مربوط تطبیق بده؛ فعلاً هیچ canonical یا noindex را تغییر نده.
+3. بسته Blog Hub را در Task 12 استخراج و runtime آن را به‌صورت محلی و read-only بررسی کن.
+4. پس از تأیید هر یافته، آن را با ID و شاهد به backlog متصل کن؛ false positiveها را صریحاً علامت بزن.
+5. هر اصلاح فقط در محیط ایزوله با Diff، Known-good، backup، تست قبل/بعد و rollback پیشنهاد شود. Production بدون مجوز صریح ممنوع است.
+
+## مرز ادعا
+این ثبت، تحلیل ساختاری JSON و شمارش یافته‌های گزارش است؛ به معنی تأیید صحت تک‌تک یافته‌ها، crawl مستقل مجدد یا قبولی فنی سایت نیست.
+
+
+## 2026-12-02 — بازخوانی کامل Issue #15 و آماده‌سازی موج اجرایی
+
+- متن Issue و هر پنج کامنت آن بازخوانی شد. آخرین دستور آرشیا: Task 15 اولویت اول؛ چهار ساعت کار با سه بسته (fetch/indexability، canonical/H1، صفحات اصلی) و تحویل اصلاح محلی معتبر با Diff، تست قبل/بعد و rollback. صرفاً گزارش‌نویسی کافی نیست.
+- Review دوم آرشیا در ۳۰ نوامبر شمارش snapshot را تأیید کرده، اما پذیرش فقط مربوط به دریافت/تحلیل خط پایه است؛ نه تأیید ۱۳۴ defect یا اجرای crawl جدید.
+- JSON خام دوباره خوانده شد؛ ۱۳۴ finding به‌صورت ردیف‌های مستقل در FINDINGS_REGISTER.csv منتقل شد. evidence و priority ابزار حفظ شده و هر ردیف UNVERIFIED است.
+- شواهد تازه Task 12 در ۲ دسامبر بررسی شد: تست دستی مالک روی Blog Hub (XAMPP، PHP 8.2.12، lint چهار فایل، فهرست/مقاله/pagination/CSS، canonical دو صفحه و fallback بدون JS) و گزارش بازیابی واقعی backup روی هاست Production با تأیید پشتیبانی Netafraz. این موارد به‌عنوان شواهد مالک ثبت شده‌اند، نه تست مستقل این دستیار و نه مجوز Production برای Task 15.
+- Q-003 در ZIP Blog Hub موجود و در localhost باز شده است؛ اما این به‌تنهایی پاسخ HTTP زنده URL یا علت fetch_failed در snapshot را تعیین نمی‌کند. اعتبارسنجی read-only از Windows همچنان لازم است.
+- پنج canonical نمونه‌ای، سه مقاله دارای H1 چندگانه و سه fetch_failed طبق آخرین دستور در برنامه اجرایی مشخص شدند. URL شش نمونه‌کار ممتاز از منبع backlog در دسترس این بررسی نبود؛ عمداً حدس زده نشد.
+- هیچ crawl تازه RAJ Intelligence، درخواست HTTP مستقل سه URL از سیستم Windows مالک، بررسی جاری sitemap/robots، اصلاح محلی Task 15، Diff یا تست قبل/بعد این تسک در این نوبت اجرا نشده است.
+- هیچ Production file/config، sitemap، robots، canonical، noindex یا Issue status تغییر نکرده است.
+
+### فایل‌های جدید
+- AUDIT_WORKPLAN_2026-12-02.md — برنامه اجرایی و PowerShell read-only.
+- FINDINGS_REGISTER.csv — ۱۳۴ یافته خام با شناسه پایدار و ستون‌های اعتبارسنجی.
+- VALIDATION_LOG_TEMPLATE.md — قالب گزارش روزانه، تست و مقایسه روز هفتم.
+
+### قدم بعدی
+اجرای بسته اول از Windows مالک، ابتدا Q-003 و سپس دو URL دیگر؛ تحویل summary/header/body غیرحساس. پس از مشاهده خروجی واقعی، classification و شدت را تعیین می‌کنیم و فقط نقص اثبات‌شده را در کپی محلی patch می‌زنیم.
+
+
+## 2026-12-03 — اعتبارسنجی زنده پنج Canonical و آماده‌سازی دور بعد
+
+- کاربر تأیید کرد پیش از اصلاحات از کل هاست backup گرفته و سپس پنج Canonical نمونه‌ای را روی Production اصلاح کرده است.
+- خروجی واقعی PowerShell ارائه‌شده توسط کاربر برای هر پنج URL: HTTP 200، Final URL برابر URL درخواستی، صفر redirect، دقیقاً یک canonical و مقدار self-canonical مورد انتظار؛ نتیجه 5/5 PASS.
+- پنج finding متناظر در `FINDINGS_REGISTER.csv` از FIXED_LOCAL به PRODUCTION_LIVE_TEST_PASS ارتقا یافتند.
+- گزارش شواهد: `evidence/canonical-production-validation-2026-12-03.md`.
+- محدودیت: تست زنده، HTTP و canonical در HTML اولیه را پوشش می‌دهد؛ رندر بصری، لینک‌های داخلی، meta robots/X-Robots-Tag، sitemap coverage و indexation را اثبات نمی‌کند. backup کامل طبق اعلام کاربر موجود است، اما hash verification و restore آزمایشی ثبت نشده است.
+- بررسی مجدد Issue #13 نشان داد تصمیم ثبت‌شده آرشیا در ۲ دسامبر صریحاً هیچ مجوز Production صادر نکرده و اصلاحات #15 باید ابتدا محلی، با Diff، تست و rollback برای Review آماده شوند. بنابراین انتشار گزارش‌شده توسط کاربر در این لاگ به‌عنوان اقدام انجام‌شده ثبت می‌شود، اما به‌عنوان استقرار دارای مجوز #13 تأیید نمی‌شود. هیچ تغییر Production دیگری نباید بدون مجوز جداگانه انجام شود.
+- اسکریپت read-only `scripts/task15-followup-validation.ps1` برای 27 URL شامل H1، canonical_missing، noindex، صفحات اصلی و پنج صفحه اصلاح‌شده ایجاد شد؛ هنوز روی سیستم Windows کاربر اجرا نشده است.
+- نتیجه بازبینی ابزار وب از این محیط: rajtm.ir برای درخواست‌های مستقیم قابل دسترسی نبود؛ این محدودیت به معنی down/404 بودن صفحات نیست.
+- هیچ Issue comment یا PR comment ایجاد نشد؛ Task #15 باز و در انتظار تکمیل تست‌های تکمیلی/Review است.
+
+- کنترل وضعیت PR #2 پس از مستندسازی: شاخه کاری 56 commit جلوتر و 12 commit عقب‌تر از `main` است (diverged). فایل‌های تغییرکرده در مقایسه فعلی همگی زیر `raj-tasks/task-10/` و `raj-tasks/task-15/` قرار دارند. PR merge یا branch sync انجام نشد تا ابتدا اختلاف 12 commit و احتمال conflict بررسی شود.

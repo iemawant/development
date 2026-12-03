@@ -1,0 +1,84 @@
+# Evidence Index — Task 15
+
+**آخرین بررسی:** 2026-11-30
+
+## شواهد موجود
+
+| ID | موضوع | منبع | وضعیت | محدودیت |
+|---|---|---|---|---|
+| RI-01 | گزارش JSON RAJ Intelligence 7.0 | [RAJ-Intelligence7.0-report.json](https://github.com/iemawant/development/blob/main/raj-tasks/RAJ-Intelligence/RAJ-Intelligence7.0-report.json) | READ / PARSED | مقدار داخلی tool_version برابر raj-local/0.9 است؛ checksum باینری وجود ندارد |
+| RI-02 | snapshot صفحات | همان JSON، `snapshot.pages` | 189 رکورد | 180 HTTP 200، شش 301 و سه status=0 |
+| RI-03 | یافته‌های ابزار | همان JSON، `raj_local.findings` | 134 مورد شمارش شد | 3 high، 4 medium و 127 review؛ نیازمند اعتبارسنجی |
+| INF-01 | baseline Work/Blog Hub/Q-001 | [Task 12 live HTTP capture](https://github.com/iemawant/development/blob/task-12-infrastructure-baseline/raj-tasks/task-12/evidence/live-http-capture.md) | PASS برای snapshot 2026-11-29 | سه URL محدود؛ نه crawl گسترده |
+| INF-02 | تصمیم فنی/عدم Patch | [Issue #13](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/13) | ثبت‌شده | پذیرش مرحله‌ای، نه مجوز Production |
+| APP-01 | ZIP اختصاصی Blog Hub | [blog-hub.zip](https://github.com/iemawant/development/blob/main/raj-tasks/Blog%20Hub/blog-hub.zip) | EXTRACTED / STATIC REVIEW | 21 ورودی؛ posts.json با 11 رکورد؛ اجرای PHP باقی است |
+
+جزئیات ZIP در [Task 12 archive review](https://github.com/iemawant/development/blob/task-12-infrastructure-baseline/raj-tasks/task-12/evidence/blog-hub-archive-review-2026-11-30.md) ثبت شده است.\n\n## آمار استخراج‌شده از JSON
+
+| نوع finding | تعداد |
+|---|---:|
+| fetch_failed | 3 |
+| h1_missing | 4 |
+| h1_multiple | 4 |
+| redirected | 6 |
+| canonicalised | 106 |
+| canonical_missing | 6 |
+| noindex | 5 |
+| **مجموع** | **134** |
+
+اولویت‌ها: high=3، medium=4، review=127.
+
+## موارد بررسی دستی با اولویت بالاتر
+- سه fetch_failed، از جمله مقاله `/blog/why-smaller-competitors-get-more-customers.html`.
+- پنج noindex در Demoهای khaneh-gard و tala-javaher.
+- مقصدهای canonical نمونه‌ای `example.com` و `digeaval.example`.
+- canonicalهای متعدد Demoهای RAJ Industrial به `rajindustrial.ir`؛ احتمال intentional بودن باید با مالک سایت تأیید شود.
+
+## قالب ثبت اعتبارسنجی
+برای هر موردی که بررسی می‌شود:
+- Finding ID یا نوع و URL دقیق
+- زمان و ابزار/نسخهٔ بررسی مجدد
+- پاسخ HTTP و redirect chain واقعی
+- canonical و robots directive واقعی
+- شواهد HTML و مقصد نهایی
+- تصمیم: valid / false positive / intentional / unresolved
+- مسئول تأیید و اقدام بعدی
+
+## منع جعل شواهد
+گزارش JSON منبع واقعی شمارش‌های بالا است. این شمارش‌ها به معنی تأیید تک‌تک یافته‌ها نیست. هیچ screenshot، HTTP status جدید، crawl مستقل یا تست Production در این مرحله ساخته یا ادعا نشده است.
+
+
+## Evidence index — 2026-12-02
+
+- [برنامه اجرایی و پروتکل اعتبارسنجی ۲ دسامبر](../AUDIT_WORKPLAN_2026-12-02.md)
+- [دفتر یافته‌های خام RAJ Intelligence 7.0 (134 ردیف)](../FINDINGS_REGISTER.csv)
+- [قالب ثبت اجرای روزانه و تست‌ها](../VALIDATION_LOG_TEMPLATE.md)
+- [گزارش خام RAJ Intelligence 7.0](https://github.com/iemawant/development/blob/main/raj-tasks/RAJ-Intelligence/RAJ-Intelligence7.0-report.json)
+- [شواهد Task 12 و وضعیت Blog Hub](https://github.com/iemawant/development/tree/task-12-infrastructure-baseline/raj-tasks/task-12)
+- [Issue #15](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/15)
+
+CSV دقیقاً از آرایه findings گزارش خام ساخته شده است؛ اولویت و evidence ابزار بدون بازتفسیر حفظ شده‌اند. همه ردیف‌ها در شروع UNVERIFIED هستند. این فایل‌ها گزارش اجرای crawl تازه یا تأیید defect نیستند.
+
+
+## Evidence index — 2026-12-03
+
+- [شواهد تفصیلی پنج Canonical محلی](canonical-local-validation-2026-12-03.md): مسیر دقیق پنج فایل، Canonicalهای نهایی، SHA256، تست HTTP محلی 5/5 PASS، مسیر manifest/backup و محدودیت‌های Diff و rollback.
+- [Validation Log](../VALIDATION_LOG_2026-12-02.md): ثبت کامل اجرای ۳ دسامبر، تست سه URL، robots/sitemap و پنج Canonical.
+- محدودیت: شواهد canonical مربوط به XAMPP است؛ Production deployment یا تست زنده پس از انتشار انجام نشده است. Backup ایجاد شده اما restore/hash verification آن باقی است.
+
+
+## Evidence index — Production update, 2026-12-03
+
+- [تست زنده پنج Canonical در Production](canonical-production-validation-2026-12-03.md): خروجی ارائه‌شده توسط کاربر از اجرای PowerShell روی پنج URL واقعی؛ HTTP 200، صفر redirect، یک canonical و تطابق self-canonical برای هر پنج مورد (5/5 PASS).
+- کاربر تأیید کرده پیش از اعمال اصلاحات از کل هاست backup گرفته است. restore آزمایشی گزارش نشده است.
+- تست Production صرفاً پاسخ HTTP و HTML پنج URL را تأیید می‌کند؛ بررسی بصری، لینک‌های داخلی، sitemap و وضعیت ایندکس خارج از محدوده این تست‌اند.
+
+
+## Evidence index — Production canonical validation, 2026-12-03
+
+- [تست زنده پنج Canonical در Production](canonical-production-validation-2026-12-03.md): خروجی PowerShell ارائه‌شده توسط کاربر؛ برای هر پنج URL پاسخ HTTP 200، صفر redirect، یک canonical و تطابق self-canonical ثبت شده است (5/5 PASS).
+- backup کل هاست پیش از تغییرات طبق اعلام کاربر ایجاد شده؛ restore آزمایشی و hash verification هنوز مستند نشده است.
+- این آزمون، H1، robots/noindex، لینک‌های داخلی، رندر بصری، sitemap coverage یا وضعیت ایندکس را اثبات نمی‌کند.
+- [اسکریپت دور بعدی read-only](../scripts/task15-followup-validation.ps1): 27 URL هدف برای ثبت HTTP، canonical، H1، metadata، robots و لینک‌های داخلی. هنوز روی سیستم مالک اجرا نشده است.
+
+- [چک‌لیست بررسی بصری و لینک‌های داخلی](visual-internal-link-qa-checklist.md): آزمون دستی صفحات اصلاح‌شده، H1 و indexability؛ هنوز اجرا نشده است.

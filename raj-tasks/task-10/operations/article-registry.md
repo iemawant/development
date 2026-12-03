@@ -1,49 +1,54 @@
 # دفتر مرکزی عملیات فنی مقالات راژ
 
-نسخه 1.0 — 2026-11-29  
-مالک نگهداری: مسئول عملیات فنی وبلاگ  
+نسخه 1.1 — 2026-11-30  
 مرجع: https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/10
 
-این دفتر مرجع وضعیت فنی هر مقاله است. هر ردیف باید به Issue تحریریه، نسخه محتوا، URL/Preview، گزارش آزمون و تصمیم پذیرش متصل شود. مقدار نامعلوم با «نامشخص» ثبت می‌شود؛ خالی بودن خانه به معنی Pass نیست.
+این دفتر مرجع وضعیت فنی هر مقاله است. مقدار نامعلوم با «نامشخص» ثبت می‌شود؛ خالی بودن خانه به معنی Pass نیست.
 
 ## وضعیت‌های مجاز
-- NOT_STARTED: هنوز وارد صف فنی نشده.
-- WAITING_CONTENT: متن/دارایی/تأیید تحریریه نرسیده.
-- IN_QA: ورودی فنی دریافت شده و آزمون در جریان است.
-- BLOCKED: آزمون به ورودی یا مجوز مشخص وابسته است.
-- CHANGES_REQUIRED: نقص واقعی ثبت شده و اصلاح لازم است.
-- READY_FOR_REVIEW: آزمون‌های قابل اجرا با شاهد ثبت شده‌اند؛ بازبینی انسانی لازم است.
-- ACCEPTED: پذیرش فنی/مدیریتی ثبت شده است.
-- PUBLISHED: انتشار Production با مجوز صریح ثبت شده است.
-- POST_RELEASE_QA: آزمون پس از انتشار در حال انجام است.
+NOT_STARTED، WAITING_CONTENT، IN_QA، BLOCKED، CHANGES_REQUIRED، READY_FOR_REVIEW، ACCEPTED، PUBLISHED و POST_RELEASE_QA مطابق تعریف نسخه پیشین معتبرند.
 
-## موجودی اولیه
-| ID | Issue مرجع | موضوع | مرجع محتوا | URL پیشنهادی/شناخته‌شده | وضعیت انتشار در این دفتر | وضعیت QA جاری | مانع/قدم بعد |
-|---|---|---|---|---|---|---|---|
-| Q-001 | [#5](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/5) و [#6](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/6) | دلایل رشد نکردن کسب‌وکار | [v1.1](https://github.com/arshiayazdani2020-cmd/raj-web-ops/blob/main/releases/Q-001/article-v1.1.md) | https://rajtm.ir/blog/business-growth-barriers.html | گزارش انتشار/ممیزی قبلی در #6 وجود دارد؛ تست مجدد این دوره انجام نشده | BLOCKED برای ممیزی زنده | دسترسی به HTML/HTTP زنده و Blog Hub لازم است |
-| Q-002 | [#3](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/3) | توسعه و تحول کسب‌وکار | [v1.1](https://github.com/arshiayazdani2020-cmd/raj-web-ops/blob/main/releases/Q-002/article-v1.1.md) | https://rajtm.ir/blog/business-development-transformation-signs.html | URL پیشنهادی در راهنما؛ انتشار جاری مستقلاً تأیید نشده | BLOCKED برای ممیزی زنده | URL واقعی و HTML/HTTP زنده تأیید شود |
-| Q-003 | [#4](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/4) | جذب مشتری رقبا | [v1.2](https://github.com/arshiayazdani2020-cmd/raj-web-ops/blob/main/releases/Q-003/article-v1.2.md) | https://rajtm.ir/blog/why-smaller-competitors-get-more-customers.html | URL پیشنهادی در راهنما؛ انتشار جاری مستقلاً تأیید نشده | BLOCKED برای ممیزی زنده | URL واقعی و HTML/HTTP زنده تأیید شود |
-| BLOG-HUB | مرجع مشترک | فهرست مقالات | نسخه Production نامشخص | https://rajtm.ir/blog.html | صفحه مرجع زنده؛ وضعیت فعلی در این اجرا قابل دریافت نبود | BLOCKED برای ممیزی زنده | HTML اولیه، DOM و صفحه‌بندی لازم است |
-| Q-008 | [#11](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/11) | برنامه هفت‌روزه برای فروش راکد | brief در #11؛ نسخه نهایی در دسترس نیست | نامشخص | انتشار تأیید نشده | WAITING_CONTENT | متن نهایی، تصاویر و URL/HTML Preview لازم است |
-| LEGACY-04 | موجودی پنج مقاله قدیمی در کامنت #10 | شناسه/عنوان نامشخص | نامشخص | نامشخص | نامشخص | NOT_STARTED | فهرست رسمی Sprint 01 و شناسه‌ها لازم است |
-| LEGACY-05 | موجودی پنج مقاله قدیمی در کامنت #10 | شناسه/عنوان نامشخص | نامشخص | نامشخص | نامشخص | NOT_STARTED | فهرست رسمی Sprint 01 و شناسه‌ها لازم است |
+## موجودی پایه
+| ID | Issue مرجع | موضوع | مرجع محتوا | URL | وضعیت QA / مانع |
+|---|---|---|---|---|---|
+| Q-001 | #5/#6 | دلایل رشد نکردن کسب‌وکار | v1.1 | https://rajtm.ir/blog/business-growth-barriers.html | snapshot HTTP در #12 موجود؛ سایر QAها باز |
+| Q-002 | #3 | توسعه و تحول کسب‌وکار | v1.1 | https://rajtm.ir/blog/business-development-transformation-signs.html | انتشار/HTML جاری تأیید نشده |
+| Q-003 | #4 | جذب مشتری رقبا | v1.2 | https://rajtm.ir/blog/why-smaller-competitors-get-more-customers.html | انتشار/HTML جاری تأیید نشده |
+| BLOG-HUB | مرجع مشترک | فهرست مقالات | نسخه Production نامشخص | https://rajtm.ir/blog.html | snapshot HTTP #12؛ runtime/pagination باز |
+| Q-008 | #11 | برنامه هفت‌روزه برای فروش راکد | brief در #11 | نامشخص | WAITING_CONTENT؛ پیش‌نویس/بازخوانی/تصاویر/Preview موجود نیست |
 
-LEGACY-04/05 دو جایگاه موقت برای ثبت اختلاف «سه مقاله شناخته‌شده» با «پنج مقاله قدیمی» هستند؛ شناسه یا عنوان واقعی به آن‌ها نسبت داده نشده است.
+## به‌روزرسانی موجودی Sprint 01 — 2026-11-30
+منبع: کامنت بازبینی آرشیا در [Issue #10](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/10#issuecomment-7270591574). داده‌های ارائه‌شده به رجیستری افزوده شده‌اند؛ عنوان یا URL نامعلوم حدس زده نشده است.
+
+### پنج مقاله قدیمی
+| Content Issue | URL | شناسه رجیستری | وضعیت |
+|---:|---|---|---|
+| #14 | https://rajtm.ir/blog/business-website-type-guide.html | LEGACY-14 | NOT_STARTED |
+| #15 | https://rajtm.ir/blog/logo-visual-identity-branding-difference.html | LEGACY-15 | NOT_STARTED |
+| #16 | https://rajtm.ir/blog/website-customer-acquisition-conversion-guide.html | LEGACY-16 | NOT_STARTED |
+| #17 | https://rajtm.ir/blog/business-process-automation-guide.html | LEGACY-17 | NOT_STARTED |
+| #18 | https://rajtm.ir/blog/crm-what-is-when-business-needs-it.html | LEGACY-18 | NOT_STARTED |
+
+### ده موضوع جدید
+| Article ID | اولویت | Content Issue | عنوان/URL | وضعیت |
+|---|---|---:|---|---|
+| Q-008 | P1 | #4 | عنوان در raj-web-ops #11؛ URL نامشخص | WAITING_CONTENT |
+| Q-051 | P1 | #5 | نامشخص | WAITING_CONTENT |
+| Q-068 | P1 | #6 | نامشخص | WAITING_CONTENT |
+| Q-088 | P1 | #7 | نامشخص | WAITING_CONTENT |
+| Q-082 | P1 | #8 | نامشخص | WAITING_CONTENT |
+| Q-097 | P1 | #9 | نامشخص | WAITING_CONTENT |
+| Q-119 | P1 | #10 | نامشخص | WAITING_CONTENT |
+| Q-138 | P2 | #11 | نامشخص | WAITING_CONTENT |
+| Q-147 | P2 | #12 | نامشخص | WAITING_CONTENT |
+| Q-025 | P2 | #13 | نامشخص | WAITING_CONTENT |
+
+**محدودیت منبع:** آرشیا اعلام کرده دسترسی حساب اجرا به مخزن raj-content-ops برابر none است. شماره Content Issue و اولویت‌ها طبق کامنت مدیریت ثبت شده‌اند؛ محتوای آن Issueها قابل خواندن نیست. برای ۹ موضوع جدید، عنوان و URL نامعلوم باقی مانده است.
+
+ردیف‌های LEGACY-04/05 نسخه 1.0 placeholderهای تاریخی بودند؛ برای حفظ سابقه حذف نشده‌اند. پنج مقاله قدیمی اکنون با شناسه‌های LEGACY-14 تا LEGACY-18 ثبت شده‌اند.
 
 ## فیلدهای لازم برای هر مقاله
-| فیلد | توضیح |
-|---|---|
-| Content owner / reviewer / approver | مسئول نگارش، بازبین و پذیرش محتوا |
-| Content version + source commit | نسخه دقیق و مرجع تغییرناپذیر |
-| Preview URL + captured at | URL پیش‌نمایش و زمان ثبت |
-| Production URL + approval reference | فقط پس از مجوز و انتشار واقعی |
-| Template version | نسخه قالب فنی |
-| QA run ID | شناسه گزارش آزمون |
-| Link/image/canonical/schema/Hub/mobile results | وضعیت و پیوند شواهد هر حوزه |
-| Open defects | نقص، شدت، مسئول و موعد |
-| Technical acceptance | نام/تاریخ/شاهد پذیرش |
-| Release approval | مرجع مجوز مستقل مدیریت |
-| Post-release QA | HTTP، robots، sitemap، canonical، OG و regression |
+Content owner/reviewer/approver، content version/source commit، Preview URL/captured at، Production URL/approval reference، template version، QA run ID، نتایج link/image/canonical/schema/Hub/mobile، open defects، technical acceptance، release approval و post-release QA.
 
 ## قاعده به‌روزرسانی
 1. هر تغییر وضعیت با تاریخ و مسئول ثبت شود.
