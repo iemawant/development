@@ -50,3 +50,16 @@
 - گزارش 7.0 snapshot مورخ ۲۹ نوامبر است، نه crawl تازه ۲ دسامبر.
 - شواهد تازه Task 12 (تست‌های محلی Blog Hub و بازیابی تأییدشده توسط مالک/پشتیبانی) به‌عنوان زمینه مرتبط ارجاع شده‌اند؛ این شواهد جایگزین اعتبارسنجی سه URL status=0 نیستند.
 - هیچ اصلاح Task 15 یا Production change ادعا/اجرا نشده است؛ انتشار همچنان منوط به مجوز صریح #13 است.
+
+
+## به‌روزرسانی اجرایی — 2026-12-03 (پنج Canonical محلی)
+
+- پنج فایل دقیق در نسخه XAMPP کاربر شناسایی شدند: `demos/dig-e-aval/index.html`، `demos/dig-e-aval/menu.html`، `demos/khanehno/index.html`، `demos/khaneh-gard/index.html` و `demos/watch-gallary/index.html`.
+- مقدار canonical نهایی هر فایل self-canonical در دامنه rajtm.ir است؛ Khanehno و Khaneh-Gard مستقل هستند.
+- برای هر فایل دقیقاً یک canonical و SHA256 نهایی ثبت شد.
+- تست HTTP محلی از `http://localhost` برای هر پنج صفحه انجام شد: HTTP 200، صفر redirect، یک canonical مطابق Expected؛ نتیجه 5/5 PASS.
+- manifest و backup محلی توسط اسکریپت ساخته شده‌اند؛ تطبیق hash backup و restore آزمایشی هنوز انجام نشده است.
+- Diff قبل/بعد در دسترس نیست؛ پوشه XAMPP Git repository نبود و baseline قبل از اصلاح ثبت نشده است.
+- جزئیات و هش‌ها در [شاهد تفصیلی پنج Canonical](evidence/canonical-local-validation-2026-12-03.md) و [Validation Log](VALIDATION_LOG_2026-12-02.md) ثبت شده‌اند.
+- وضعیت: `FIXED_LOCAL`؛ هنوز `READY_FOR_REVIEW` نیست. Production: NOT DEPLOYED. Task 15 باز است.
+- این به‌روزرسانی فقط گزارش داخلی مخزن است؛ هیچ Issue comment یا PR comment ایجاد نشده و هیچ Production change انجام نشده است.
