@@ -1,6 +1,6 @@
 # Task 15 — Rendered H1 audit (read-only)
 # Uses Chrome/Edge headless to execute page JavaScript and inspect the resulting DOM.
-# No website files or settings are modified.
+# Captures browser diagnostics if DOM output is unavailable. No website files/settings are modified.
 
 $ErrorActionPreference = "Stop"
 $targets = @(
@@ -45,24 +45,34 @@ foreach ($url in $targets) {
     Write-Host "URL: $url"
     $profile = Join-Path $env:TEMP ("task15-h1-" + [guid]::NewGuid().ToString("N"))
     $arguments = @(
-        "--headless=new",
+        "--headless",
         "--disable-gpu",
+        "--disable-dev-shm-usage",
         "--no-first-run",
         "--no-default-browser-check",
         "--disable-extensions",
         "--no-sandbox",
-        "--virtual-time-budget=12000",
+        "--virtual-time-budget=15000",
         "--dump-dom",
         "--user-data-dir=$profile",
         $url
     )
 
     try {
-        $raw = & $browser @arguments 2>$null
-        $html = ($raw -join "\`n")
+        $raw = @(& $browser @arguments 2>&1)
+        $exitCode = $LASTEXITCODE
+        $html = ($raw | Out-String)
+
         if ([string]::IsNullOrWhiteSpace($html) -or $html -notmatch '(?is)<html\b') {
             Write-Host "RENDER_RESULT: FAILED_TO_CAPTURE_DOM"
-            $results += [pscustomobject]@{ URL=$url; H1Count=$null; H1Text=""; Result="CAPTURE_FAILED" }
+            Write-Host "BROWSER_EXIT_CODE: $exitCode"
+            if ($raw.Count -gt 0) {
+                Write-Host "BROWSER_DIAGNOSTIC:"
+                $raw | Select-Object -Last 12 | ForEach-Object { Write-Host "$_" }
+            } else {
+                Write-Host "BROWSER_DIAGNOSTIC: (no stdout/stderr captured)"
+            }
+            $results += [pscustomobject]@{ URL=$url; H1Count=$null; H1Text=""; Result="CAPTURE_FAILED (exit $exitCode)" }
             continue
         }
 
@@ -78,6 +88,7 @@ foreach ($url in $targets) {
             }
         )
 
+        Write-Host "BROWSER_EXIT_CODE: $exitCode"
         Write-Host "RENDERED_H1_COUNT: $($h1Matches.Count)"
         if ($h1Texts.Count -gt 0) {
             for ($i = 0; $i -lt $h1Texts.Count; $i++) {
@@ -109,4 +120,5 @@ Write-Host "========== SUMMARY =========="
 $results | Format-Table -AutoSize -Wrap
 Write-Host ""
 Write-Host "NOTE: Checks rendered H1 elements, not visual prominence, semantic quality, or HTTP status."
+Write-Host "CAPTURE_FAILED means the browser did not provide parseable DOM; it is not an H1 failure."
 Write-Host "Inspect any missing/multiple result in a normal browser before changing production."
