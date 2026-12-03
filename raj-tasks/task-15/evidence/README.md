@@ -72,3 +72,11 @@ CSV دقیقاً از آرایه findings گزارش خام ساخته شده ا
 - [تست زنده پنج Canonical در Production](canonical-production-validation-2026-12-03.md): خروجی ارائه‌شده توسط کاربر از اجرای PowerShell روی پنج URL واقعی؛ HTTP 200، صفر redirect، یک canonical و تطابق self-canonical برای هر پنج مورد (5/5 PASS).
 - کاربر تأیید کرده پیش از اعمال اصلاحات از کل هاست backup گرفته است. restore آزمایشی گزارش نشده است.
 - تست Production صرفاً پاسخ HTTP و HTML پنج URL را تأیید می‌کند؛ بررسی بصری، لینک‌های داخلی، sitemap و وضعیت ایندکس خارج از محدوده این تست‌اند.
+
+
+## Evidence index — Production canonical validation, 2026-12-03
+
+- [تست زنده پنج Canonical در Production](canonical-production-validation-2026-12-03.md): خروجی PowerShell ارائه‌شده توسط کاربر؛ برای هر پنج URL پاسخ HTTP 200، صفر redirect، یک canonical و تطابق self-canonical ثبت شده است (5/5 PASS).
+- backup کل هاست پیش از تغییرات طبق اعلام کاربر ایجاد شده؛ restore آزمایشی و hash verification هنوز مستند نشده است.
+- این آزمون، H1، robots/noindex، لینک‌های داخلی، رندر بصری، sitemap coverage یا وضعیت ایندکس را اثبات نمی‌کند.
+- [اسکریپت دور بعدی read-only](../scripts/task15-followup-validation.ps1): 27 URL هدف برای ثبت HTTP، canonical، H1، metadata، robots و لینک‌های داخلی. هنوز روی سیستم مالک اجرا نشده است.
