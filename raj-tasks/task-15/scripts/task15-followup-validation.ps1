@@ -5,6 +5,7 @@ $root = Join-Path $env:USERPROFILE "Desktop\Task15-Followup-$(Get-Date -Format '
 New-Item -ItemType Directory -Force -Path $root | Out-Null
 $urls = @(
 "https://rajtm.ir/demos/cherie/","https://rajtm.ir/demos/classic/","https://rajtm.ir/demos/khaneh-gard/","https://rajtm.ir/demos/mahrokh/",
+"https://rajtm.ir/demos/dig-e-aval/","https://rajtm.ir/demos/dig-e-aval/menu.html","https://rajtm.ir/demos/khanehno/","https://rajtm.ir/demos/watch-gallary/",
 "https://rajtm.ir/blog/hazine-tarahi-site.html","https://rajtm.ir/blog/menu-online-ya-site-cafe.html","https://rajtm.ir/blog/sabt-kasbokar-google-map-neshan-balad.html","https://rajtm.ir/demos/ivan/",
 "https://rajtm.ir/demos/lumea/about.html","https://rajtm.ir/demos/lumea/contact.html","https://rajtm.ir/demos/lumea/products.html",
 "https://rajtm.ir/demos/tala-javaher/about.html","https://rajtm.ir/demos/tala-javaher/contact.html","https://rajtm.ir/demos/tala-javaher/gems.html","https://rajtm.ir/demos/tala-javaher/shop.html",
