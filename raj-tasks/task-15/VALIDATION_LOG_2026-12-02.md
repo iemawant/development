@@ -180,3 +180,22 @@
 - بسته هنوز `READY_FOR_REVIEW` نیست؛ Diff، تأیید hash نسخه‌های پشتیبان، تست restore/rollback و بررسی بصری/لینک‌ها باقی است.
 - Production: NOT DEPLOYED. هیچ فایل هاست واقعی تغییر نکرده است. پیش از هر استقرار باید دروازه مجوز Issue #13 و محدوده دقیق انتشار رعایت شود.
 - هیچ Issue comment یا PR comment ایجاد نشده است.
+
+
+## 2026-12-03 — انتشار پنج اصلاح و تست زنده Production
+
+کاربر تأیید کرد از کل هاست backup گرفته و سپس هر پنج اصلاح Canonical را روی هاست واقعی اعمال کرده است. پس از آن اسکریپت `task15-live-canonical-test.ps1` روی URLهای HTTPS واقعی اجرا شد و خروجی کامل PowerShell توسط کاربر ارائه شد.
+
+| صفحه | HTTP | Final URL | Redirects | Canonical count | Canonical match | Result |
+|---|---:|---|---:|---:|---|---|
+| Dig-e-Aval | 200 | URL درخواستی | 0 | 1 | Yes | PASS |
+| Dig-e-Aval Menu | 200 | URL درخواستی | 0 | 1 | Yes | PASS |
+| Khanehno | 200 | URL درخواستی | 0 | 1 | Yes | PASS |
+| Khaneh-Gard | 200 | URL درخواستی | 0 | 1 | Yes | PASS |
+| Watch Gallery | 200 | URL درخواستی | 0 | 1 | Yes | PASS |
+
+خلاصه: 5/5 پاسخ HTTP 200؛ 5/5 بدون redirect؛ 5/5 دقیقاً یک canonical؛ 5/5 canonical برابر URL self-canonical مورد انتظار. جزئیات URLها و مقادیر دقیق در [گزارش شواهد Production](evidence/canonical-production-validation-2026-12-03.md) آمده است.
+
+**محدوده اثبات:** این خروجی HTML زنده و پاسخ HTTP پنج URL را تأیید می‌کند. بررسی بصری، لینک‌های داخلی، سازگاری sitemap و وضعیت ایندکس/بازپردازش موتور جست‌وجو در این تست پوشش داده نشده‌اند. backup کل هاست توسط کاربر تأیید شده، اما restore آزمایشی انجام نشده است.
+
+وضعیت این بخش: `PRODUCTION_LIVE_TEST_PASS`. این نتیجه به‌معنای تکمیل کل Task 15 نیست. Task باز می‌ماند؛ هیچ Issue/PR comment ارسال نشده و تسک Done اعلام نمی‌شود.
