@@ -139,3 +139,44 @@
 ### نتیجه این نوبت
 
 فعالیت مستقل سه URL، دریافت و بررسی robots.txt و اعتبارسنجی ساختار sitemap.xml انجام شد و نتایج بالا ثبت شدند. این صرفاً گزارش پیشرفت فعلی است؛ **Task 15 هنوز تکمیل نشده و باید سایر فعالیت‌های برنامه‌ریزی‌شده اجرا، مستند و برای Review ارائه شوند.**
+
+
+## 2026-12-03 — تکمیل بسته شواهد پنج Canonical در محیط محلی
+
+> این بخش فقط گزارش تست و snapshot محلی است. هیچ فایل یا تنظیمی روی Production تغییر نکرده و هیچ کامنتی در Issue/PR ایجاد نشده است. Task 15 باز است.
+
+### فایل‌ها و مقادیر نهایی
+نسخه محلی کاربر در `C:\\xampp\\htdocs\\rajtm` بررسی شد. مسیرهای واقعی و مقادیر canonical نهایی:
+
+| فایل | Canonical |
+|---|---|
+| `demos/dig-e-aval/index.html` | `https://rajtm.ir/demos/dig-e-aval/` |
+| `demos/dig-e-aval/menu.html` | `https://rajtm.ir/demos/dig-e-aval/menu.html` |
+| `demos/khanehno/index.html` | `https://rajtm.ir/demos/khanehno/` |
+| `demos/khaneh-gard/index.html` | `https://rajtm.ir/demos/khaneh-gard/` |
+| `demos/watch-gallary/index.html` | `https://rajtm.ir/demos/watch-gallary/` |
+
+برای هر پنج فایل `CANONICAL_COUNT=1` ثبت شد. Khanehno و Khaneh-Gard مستقل‌اند و هرکدام self-canonical دارند.
+
+### SHA256 اجرای نهایی
+- dig-e-aval/index.html: `9EFFDD82E2FF298156372111D76705D3C5A28C6531A91C08EB67C9C53DA0A27F`
+- dig-e-aval/menu.html: `365745DDF0DD6FC6421960D5DCCAA28BF031A48B12BCADB30731672BE65CE30B`
+- khanehno/index.html: `5601E8989FC4E4278C2A21888B9D9953E3979A802CA7D7868AF50C2C8DDCB188`
+- khaneh-gard/index.html: `9540A165795D8F8C869F90E3B6C3B48B3D80EC49C161930C9C6AA8E17AD29DF7`
+- watch-gallary/index.html: `C4D84147DCBB31AD8A5C9AD0CABDCBEAD45CEB2E0D7ED22C8247270549CA19E0`
+
+### تست HTTP محلی XAMPP
+اسکریپت `task15-canonical-local-test.ps1` با base URL برابر `http://localhost` اجرا شد. هر پنج URL محلی پاسخ HTTP 200، تعداد Redirect برابر صفر، دقیقاً یک canonical و مقدار برابر با Expected داشتند. نتیجه هر پنج مورد PASS (5/5) بود. transcript کامل و جدول تست در [شاهد تفصیلی پنج Canonical](canonical-local-validation-2026-12-03.md) ثبت شده است.
+
+### Snapshot و محدودیت rollback
+اسکریپت evidence، manifest و کپی backup پنج فایل را در مسیر محلی زیر ایجاد کرد:
+`C:\\Users\\Rayaneh Pardaz\\Desktop\\Task15-Canonical-Evidence-20261203-113112\\`
+فایل manifest: `manifest.csv`؛ کپی‌ها در زیرپوشه `backup\\` قرار دارند.
+ایجاد کپی گزارش شده است، اما hash backupها با source مقایسه نشده و restore آزمایشی/smoke test پس از restore اجرا نشده است. Diff قبل/بعد نیز موجود نیست؛ دایرکتوری XAMPP یک Git repository نیست و baseline پیش از اصلاح ذخیره نشده بود.
+
+### وضعیت
+- پنج canonical: `FIXED_LOCAL`.
+- تست HTTP محلی: PASS 5/5.
+- بسته هنوز `READY_FOR_REVIEW` نیست؛ Diff، تأیید hash نسخه‌های پشتیبان، تست restore/rollback و بررسی بصری/لینک‌ها باقی است.
+- Production: NOT DEPLOYED. هیچ فایل هاست واقعی تغییر نکرده است. پیش از هر استقرار باید دروازه مجوز Issue #13 و محدوده دقیق انتشار رعایت شود.
+- هیچ Issue comment یا PR comment ایجاد نشده است.
