@@ -61,7 +61,7 @@
 - manifest و backup محلی توسط اسکریپت ساخته شده‌اند؛ تطبیق hash backup و restore آزمایشی هنوز انجام نشده است.
 - Diff قبل/بعد در دسترس نیست؛ پوشه XAMPP Git repository نبود و baseline قبل از اصلاح ثبت نشده است.
 - جزئیات و هش‌ها در [شاهد تفصیلی پنج Canonical](evidence/canonical-local-validation-2026-12-03.md) و [Validation Log](VALIDATION_LOG_2026-12-02.md) ثبت شده‌اند.
-- وضعیت: `FIXED_LOCAL`؛ هنوز `READY_FOR_REVIEW` نیست. Production: NOT DEPLOYED. Task 15 باز است.
+- وضعیت: `FIXED_LOCAL`؛ هنوز `READY_FOR_REVIEW` نیست. در زمان ثبت این بخش Production هنوز Deploy نشده بود؛ وضعیت بعدی در بخش «به‌روزرسانی Production — 2026-12-03» ثبت شده است.
 - این به‌روزرسانی فقط گزارش داخلی مخزن است؛ هیچ Issue comment یا PR comment ایجاد نشده و هیچ Production change انجام نشده است.
 
 
@@ -83,3 +83,6 @@
 - اسکریپت read-only دور بعد: [task15-followup-validation.ps1](scripts/task15-followup-validation.ps1). اجرای آن هنوز از Windows کاربر دریافت نشده است.
 - backup کامل هاست طبق تأیید کاربر پیش از تغییرات ایجاد شده؛ restore آزمایشی و hash verification هنوز انجام/ثبت نشده است.
 - Task #15 باز است؛ H1، noindex، canonical_missingهای دیگر، صفحات مهم، لینک‌ها، ظاهر، مقایسه crawl و مرور همه findings باقی است. هیچ کامنت Issue/PR ارسال نشده و Task Done اعلام نشده است.
+
+
+- چک‌لیست بررسی بصری و لینک‌های داخلی: [visual-internal-link-qa-checklist.md](evidence/visual-internal-link-qa-checklist.md). اجرای دستی مرورگر و ثبت شواهد هنوز باقی است.
