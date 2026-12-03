@@ -58,3 +58,10 @@
 - [Issue #15](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/15)
 
 CSV دقیقاً از آرایه findings گزارش خام ساخته شده است؛ اولویت و evidence ابزار بدون بازتفسیر حفظ شده‌اند. همه ردیف‌ها در شروع UNVERIFIED هستند. این فایل‌ها گزارش اجرای crawl تازه یا تأیید defect نیستند.
+
+
+## Evidence index — 2026-12-03
+
+- [شواهد تفصیلی پنج Canonical محلی](canonical-local-validation-2026-12-03.md): مسیر دقیق پنج فایل، Canonicalهای نهایی، SHA256، تست HTTP محلی 5/5 PASS، مسیر manifest/backup و محدودیت‌های Diff و rollback.
+- [Validation Log](../VALIDATION_LOG_2026-12-02.md): ثبت کامل اجرای ۳ دسامبر، تست سه URL، robots/sitemap و پنج Canonical.
+- محدودیت: شواهد canonical مربوط به XAMPP است؛ Production deployment یا تست زنده پس از انتشار انجام نشده است. Backup ایجاد شده اما restore/hash verification آن باقی است.
