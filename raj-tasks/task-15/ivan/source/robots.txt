@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rajtm.ir/demos/ivan-kohan/sitemap.xml
