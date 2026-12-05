@@ -1,6 +1,6 @@
 # Evidence Index — Task 15
 
-**آخرین بررسی:** 2026-11-30
+**آخرین بررسی:** 2026-12-05
 
 ## شواهد موجود
 
@@ -82,3 +82,10 @@ CSV دقیقاً از آرایه findings گزارش خام ساخته شده ا
 - [اسکریپت دور بعدی read-only](../scripts/task15-followup-validation.ps1): 27 URL هدف برای ثبت HTTP، canonical، H1، metadata، robots و لینک‌های داخلی. هنوز روی سیستم مالک اجرا نشده است.
 
 - [چک‌لیست بررسی بصری و لینک‌های داخلی](visual-internal-link-qa-checklist.md): آزمون دستی صفحات اصلاح‌شده، H1 و indexability؛ هنوز اجرا نشده است.
+
+
+## Evidence index — Ivan final technical audit, 2026-12-05
+
+- [Ivan Final Technical Audit](../ivan/IVAN_FINAL_TECHNICAL_AUDIT_2026-12-05.md): بازبینی source snapshot، تست‌های HTTP و sitemap ارائه‌شده توسط مالک، DOM دو route، route نمونه محصول، Schema policy، محدودیت‌ها و rollback.
+- شواهد Live و Browser Console در این گزارش با برچسب owner-reported ثبت شده‌اند؛ تست مستقل دستیار روی Production ادعا نشده است.
+- RI7-143 finding متادیتای Ivan است؛ RI7-132 اصلی به finding قبلی Volta تعلق دارد.
