@@ -112,3 +112,31 @@ Please confirm the intended indexation policy:
 2. Should Khaneh-Gard remain `noindex` as a demo, or should it be indexed?
 
 No robots/canonical/Production changes were made as part of this review. No Issue comment was posted.
+
+
+## 8. Owner-reported Production changes and validation — 2026-12-05
+
+The owner subsequently confirmed that the following changes were made directly on the live hosting account and that each was tested and validated successfully. These are owner-reported production results; no independent live request was executed by the assistant in this update.
+
+### Tala Javaher — gems canonical
+- On `https://rajtm.ir/demos/tala-javaher/gems.html`, the canonical was changed to the exact self-referencing URL:
+  `<link rel="canonical" href="https://rajtm.ir/demos/tala-javaher/gems.html" />`
+- Owner reports that the change was tested and verified on the live host.
+- RI7-127 is therefore recorded as resolved by owner-reported production validation.
+
+### Tala Javaher — duplicate robots directives
+- Duplicate robots meta directives were removed from `gems.html` and `shop.html`.
+- The owner confirms that exactly one robots directive remains on each page and that both live pages passed validation.
+- The remaining robots directive was not reported as changed; the prior captured value was `noindex, follow`. This record therefore closes only the duplicate-directive defect, not the broader indexation policy for all Tala subpages.
+- RI7-128 and RI7-131 are recorded as duplicate cleanup completed; noindex retained as previously observed.
+
+### Khaneh-Gard — robots policy changed
+- The live page's robots directive was changed to:
+  `<meta name="robots" content="index, follow">`
+- The owner reports completing tests and validation successfully on the production host.
+- RI7-029 is recorded as resolved by owner-reported production validation, with index/follow now the intended directive.
+
+### Evidence classification and scope
+- The above deployment and test results are attributed to the owner's direct production work and explicit confirmation.
+- This assistant did not independently fetch the live pages after these changes in this update; the previous 2026-12-05 capture remains the pre-change baseline.
+- No production files were changed by the assistant. No Issue comment was posted. Task #15 remains open; this update does not mark the task Done.
