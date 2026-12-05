@@ -179,3 +179,17 @@
 - هیچ Issue comment یا PR comment ارسال نشد. Task #15 باز است و Done اعلام نشده است.
 
 - رجیستر findings نیز با شواهد موجود همگام شد: `RI7-004` تا `RI7-007` به‌عنوان false positive در HTML اولیه SPA و دارای یک H1 در DOM رندرشده ثبت شدند؛ `RI7-008` تا `RI7-010` به وضعیت استقرار/تأیید گزارش‌شده توسط مالک ارتقا یافتند. Commit رجیستر: `ca0dd4a94ed85fd1e0bf659f8f55d8980a80dcb2`.
+
+
+## 2026-12-05 — بازبینی Ivan و تطبیق شواهد Canonical/Robots
+
+- گزارش خام RAJ Intelligence 7.0، بسته follow-up بیست‌وهفت URL، Validation Log، Findings Register و Issue #15 با کامنت‌ها دوباره خوانده شدند.
+- Ivan در Capture مورخ ۳ دسامبر دو H1 دارد: `.hero-copy .hero-title` با متن «گذشته، در دستان شما» و `.page-head .h1` با متن «مجموعه‌ی اشیاء». این مشاهده در Capture ذخیره‌شده تأیید می‌شود، اما تست تازه Live/DOM در ۵ دسامبر انجام نشده است. پیشنهاد معنایی اولیه: H1 قهرمان حفظ و عنوان مجموعه در صورت تأیید ساختار به H2 تبدیل شود؛ هنوز Patch انجام نشده است.
+- Canonical ثبت‌شده Ivan در Capture به `/demos/ivan-kohan/` اشاره دارد؛ تاریخچه Issue بعداً اصلاح آن به Self-canonical را به‌صورت گزارش مالک ذکر می‌کند. وضعیت جاری نیازمند Capture تازه است.
+- برای Lumea، Capture ۲۷ URL نبود Canonical در سه زیرصفحه و Canonical صفحه ریشه به `/demos/lumead/` را ثبت می‌کند؛ کامنت بعدی Issue می‌گوید سه زیرصفحه اصلاح و تست Live 3/3 PASS شده‌اند. این شواهد متعارض‌اند و بدون Capture هم‌زمان جدید قابل جمع‌بندی نیستند.
+- برای Tala Javaher، Capture ۲۷ URL چهار زیرصفحه را دارای Canonical به ریشه پروژه و `noindex, follow` ثبت می‌کند؛ گزارش بعدی مالک Self-canonical اختصاصی هر چهار صفحه را تأیید می‌کند، اما transcript مستقل در evidence موجود نیست. وضعیت Canonical متعارض/باز است؛ وضعیت فعلی noindex و هدف indexability جداگانه باید بررسی شود. Canonical ریشه به `zarnegar.gallery` نیز تصمیم جداگانه‌ای است.
+- برای Khaneh-Gard، Canonical self-canonical قبلاً با تست زنده 5/5 گروهی تأیید شده است؛ Capture ۲۷ URL همچنان `noindex, follow` ثبت می‌کند. تست Canonical قبلی indexability را ثابت نمی‌کند.
+- دسترسی مستقیم ابزار وب به دامنه rajtm.ir در این نوبت ممکن نبود. هیچ نتیجه‌ای به‌عنوان تست مستقل Live امروز ادعا نشده است.
+- سند تطبیق شواهد و برنامه تست تازه در `evidence/ivan-canonical-robots-reconciliation-2026-12-05.md` ثبت شد (commit: `66ad54a9ba65f98cc4af80d2a127af4f432bd3ec`).
+- Findings Register عمداً تا دریافت Capture تازه تغییر وضعیت نداد؛ هیچ finding متعارضی به‌زور FIXED/INTENTIONAL/FALSE_POSITIVE طبقه‌بندی نشد.
+- هیچ فایل سایت، Production، robots.txt، sitemap.xml یا canonical تغییر نکرد؛ هیچ Issue comment ارسال نشد.
