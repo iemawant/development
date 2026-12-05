@@ -220,3 +220,17 @@
 - Findings Register همگام شد: RI7-127 به‌عنوان canonical اصلاح‌شده؛ RI7-128 و RI7-131 به‌عنوان حذف duplicate و باقی‌ماندن یک دستور؛ و RI7-029 به‌عنوان تغییر index/follow و تست گزارش‌شده توسط مالک ثبت شدند.
 - جزئیات و محدودیت شواهد در [گزارش تطبیق Canonical/Robots](evidence/ivan-canonical-robots-reconciliation-2026-12-05.md) درج شد.
 - هیچ فایل Production توسط دستیار تغییر نکرد و هیچ Issue comment ارسال نشد. Task #15 همچنان باز است و Done اعلام نشده است.
+
+
+## 2026-12-05 — تکمیل ممیزی فنی دمو Ivan و ثبت شواهد نهایی
+
+- نسخه مرجع فعلی فایل‌های دمو در `raj-tasks/task-15/ivan/source/` بازبینی شد. Canonical، `og:url`، `og:image`، `twitter:image` و URLهای WebSite JSON-LD همگی با مسیر اصلی `https://rajtm.ir/demos/ivan/` هم‌راستا هستند.
+- JSON-LD فقط WebSite را نگه می‌دارد؛ Product و Offer schema و placeholder مربوط به `ld-product` در نسخه جاری وجود ندارند. این تصمیم برای جلوگیری از انتشار داده‌های نمونه و غیرواقعی کالا/قیمت/موجودی به‌عنوان داده ساختاریافته واقعی اتخاذ شده است؛ UI محصولات حذف نشده است.
+- مالک خروجی تست زنده را ارائه کرد: صفحه Ivan برابر HTTP 200 و تصویر Hero برابر HTTP 200 با Content-Type تصویر؛ sitemap نیز HTTP 200 و شامل URL صفحه و تصویر مورد انتظار بود.
+- تست مرورگر ارائه‌شده توسط مالک: Home و Shop هرکدام یک H1 قابل مشاهده داشتند؛ route محصول محتوا را نمایش داد؛ تصاویر شکسته، خطای Runtime و خطای Resource گزارش نشد. منابع اصلی JS/CSS نیز HTTP 200 بودند.
+- تست legacy path، Schema و sitemap در خروجی مالک موفق بود. عدم وجود ارجاع sitemap ایوان در robots ریشه (`RootRobotsHasIvanSitemap=False`) خطا تلقی نشد؛ robots اختصاصی Ivan خودش sitemap را اعلام می‌کند و robots ریشه فقط sitemap دامنه را معرفی می‌کند. فایل root robots تغییر نکرد.
+- یک مقدار `hello@ivan-kohan.example` در data.js باقی است؛ این ایمیل نمونه است و URL یا مسیر قدیمی سایت نیست. فایل تاریخی `ivan/index (3).html` نیز نسخه پیش از اصلاح است و به‌عنوان snapshot نگهداری شده؛ منبع جاری، پوشه `ivan/source/` است.
+- در بازبینی Findings Register مشخص شد شناسه RI7-132 قبلاً برای finding مربوط به Volta استفاده شده بود؛ بنابراین finding متادیتای Ivan از شناسه تکراری RI7-132 به **RI7-143** منتقل شد. RI7-132 اصلی Volta دست‌نخورده باقی ماند.
+- گزارش جامع، نوع شواهد (Owner-reported Live / Browser tests در برابر Source review)، محدودیت‌ها و rollback در [Ivan Final Technical Audit](ivan/IVAN_FINAL_TECHNICAL_AUDIT_2026-12-05.md) ثبت شد.
+- این گزارش فقط ممیزی Ivan را PASS می‌کند؛ بررسی تمام slugها و تعاملات، CWV، visual regression، Rich Results، Search Console و سایر موارد Task #15 خارج از این بسته باقی است. Task #15 همچنان In progress است و Done اعلام نمی‌شود.
+- هیچ تغییری در robots ریشه، سیاست indexability دامنه یا صفحات دیگر اعمال نشد.
