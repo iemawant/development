@@ -87,3 +87,4 @@
 
 - چک‌لیست بررسی بصری و لینک‌های داخلی: [visual-internal-link-qa-checklist.md](evidence/visual-internal-link-qa-checklist.md). اجرای دستی مرورگر و ثبت شواهد هنوز باقی است.
 - بسته follow-up شامل 27 URL در [گزارش تحلیل 27 URL](evidence/followup-27url-validation-2026-12-03.md) تحلیل و به Execution Log اضافه شد. نتیجه HTTP برابر 27/27 PASS است؛ سه مقاله وبلاگ و Ivan در HTML خام H1 چندگانه دارند. تناقض snapshot در Canonicalهای Lumea و Tala و وضعیت noindexها هنوز نیازمند revalidation/تأیید مالک است.
+- بررسی ساختاری سه مقاله H1 چندگانه در [گزارش blog H1 structural review](evidence/blog-h1-structural-review-2026-12-05.md) ثبت شد. الگوی مشترک page-head + post-content شناسایی شده، اما به دلیل نبود source files، patch/diff انجام نشده است.
