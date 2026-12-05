@@ -193,3 +193,18 @@
 - سند تطبیق شواهد و برنامه تست تازه در `evidence/ivan-canonical-robots-reconciliation-2026-12-05.md` ثبت شد (commit: `66ad54a9ba65f98cc4af80d2a127af4f432bd3ec`).
 - Findings Register عمداً تا دریافت Capture تازه تغییر وضعیت نداد؛ هیچ finding متعارضی به‌زور FIXED/INTENTIONAL/FALSE_POSITIVE طبقه‌بندی نشد.
 - هیچ فایل سایت، Production، robots.txt، sitemap.xml یا canonical تغییر نکرد؛ هیچ Issue comment ارسال نشد.
+
+
+## 2026-12-05 — تحلیل Capture تازه Canonical/Robots و Ivan
+
+- پوشه `raj-tasks/task-15/Task15-Recheck-20261205/` شامل HTML خام، summary و headers هر ۱۲ URL هدف بود و به‌طور مستقیم بررسی شد. هدرهای هر ۱۲ پاسخ نیز برای `X-Robots-Tag` بررسی شدند؛ در هیچ‌کدام این هدر وجود نداشت.
+- **Ivan:** `/demos/ivan/` با HTTP 200، بدون redirect و یک canonical خودارجاع پاسخ می‌دهد. مسیر قدیمی `/demos/ivan-kohan/` با HTTP 301 به `/demos/ivan/` می‌رود. RI7-026 از نظر canonical حل‌شده ثبت شد.
+- **Ivan H1:** دو H1 خام وجود دارد، اما اولی در `#view-home` و دومی در `#view-shop` است و `#view-shop` در HTML اولیه `hidden` است. این یک SPA با دو route view است و شمارش کل سورس به‌تنهایی اثبات دو H1 قابل مشاهده هم‌زمان نیست. هیچ H1 تغییر نکرد؛ باید DOM رندرشده هر route جداگانه تست شود.
+- **Ivan metadata:** canonical صحیح به `/demos/ivan/` اشاره می‌کند، اما `og:url`، `og:image` و JSON-LD WebSite/Store هنوز از مسیر قدیمی `/demos/ivan-kohan/` استفاده می‌کنند. finding جدید RI7-132 ساخته شد. پیش از اصلاح باید وجود asset در مسیر canonical تأیید شود.
+- **Lumea:** هر چهار URL (ریشه، about، contact، products) HTTP 200، بدون redirect و دقیقاً یک canonical خودارجاع دارند؛ meta robots و X-Robots-Tag مشاهده نشد. RI7-032 تا RI7-035 حل‌شده ثبت شدند.
+- **Tala Javaher:** ریشه و about/contact/shop دارای self-canonical هستند. RI7-122، RI7-123، RI7-125 و RI7-130 حل‌شده ثبت شدند. صفحه `gems.html` canonical به مسیر بدون پسوند `/gems` دارد؛ مقصد هنوز در Capture تست نشده و RI7-127 باز ماند.
+- **Tala Robots:** about و contact هرکدام یک `noindex, follow` دارند؛ gems و shop هرکدام دو meta robots تکراری `noindex, follow` دارند. X-Robots-Tag در هیچ‌یک از پاسخ‌ها نبود. RI7-124، RI7-126، RI7-128 و RI7-131 به‌عنوان noindex تأییدشده با intent باز ثبت شدند. حذف noindex یا dedupe تا تصمیم مالک انجام نمی‌شود.
+- **Khaneh-Gard:** HTTP 200، بدون redirect و self-canonical؛ meta robots `noindex, follow` موجود و X-Robots-Tag غایب است. RI7-029 به‌عنوان noindex تأییدشده با intent باز ثبت شد. HTML خام `main` خالی و H1=0 است چون اپ با JavaScript mount می‌شود؛ از این Capture نمی‌توان تعداد H1 رندرشده را نتیجه گرفت.
+- Findings Register در commit `99a74683ddf8d0834177644ded93323e2b9e4e96` به‌روزرسانی شد؛ RI7-132 نیز اضافه شد.
+- گزارش تطبیق شواهد در commit `8eef9529df98c92826d3cad9c65cd4f0b977e5da` اصلاح شد.
+- هیچ Production، canonical، robots یا فایل سایت تغییر نکرد؛ هیچ Issue comment ارسال نشد.
