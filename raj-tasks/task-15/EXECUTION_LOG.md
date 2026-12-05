@@ -120,3 +120,18 @@
 - روش جمع‌آوری خروجی نیز اصلاح شد؛ مدت virtual-time budget به ۱۵ ثانیه افزایش یافت.
 - تغییر فقط در ابزار ممیزی داخل مخزن است؛ هیچ فایل یا تنظیمی در وب‌سایت یا هاست تغییر نکرده است.
 - وضعیت: نسخه تشخیصی در مخزن ثبت شده؛ اجرای مجدد کاربر لازم است. تا دریافت خروجی معتبر، وضعیت H1 چهار صفحه نامشخص باقی می‌ماند.
+
+
+## 2026-12-05 — تحلیل بسته Follow-up برای 27 URL
+
+- ZIP ارسالی کاربر با مسیر `raj-tasks/Task15-Followup-20261203-121803/Task15-Followup-20261203-121803.zip` دریافت و استخراج شد؛ شامل `summary.csv`، 27 فایل HTML و 27 فایل HTTP headers (56 ورودی فایل/پوشه در آرشیو).
+- شواهد داخل بسته مربوط به درخواست‌های 2026-12-03، حدود 08:48 تا 08:49 GMT است؛ در این نوبت crawl زنده جدیدی اجرا نشد.
+- نتیجه HTTP در summary: 27/27 HTTP 200، صفر redirect و CurlExit=0. تمام 27 فایل header نیز فاقد `X-Robots-Tag` هستند.
+- HTML خام مستقل parse شد: سه مقاله مشخص‌شده هرکدام دو H1 دارند؛ در دو مقاله متن H1 تکراری و در مقاله ثبت کسب‌وکار دو متن متفاوت است. Ivan نیز دو H1 دارد (hero-title و page-head).
+- HTML ذخیره‌شده برای چهار SPA shell (Cherie، Classic، Khaneh-Gard، Mahrokh) H1 ندارد؛ این صرفاً پاسخ HTML اولیه است و درباره DOM نهایی پس از JavaScript نتیجه نمی‌دهد. شواهد rendered-DOM قبلی مالک برای این چهار صفحه جداگانه حفظ می‌شود.
+- Canonicalهای ثبت‌شده در بسته شامل Ivan → /demos/ivan-kohan/، Chaapkhoneh → /demos/kaghaz/، Raj Industrial article → همان مقاله در rajindustrial.ir و چهار Tala subpage → ریشه Tala Javaher است. سه صفحه Lumea در HTML این بسته canonical ندارند.
+- **تعارض شواهد نیازمند بازبینی:** گزارش‌های قبلی، Lumea را 3/3 live canonical PASS و تأیید مالک برای چهار Tala را self-canonical ثبت کرده‌اند؛ snapshot این ZIP خلاف آن را نشان می‌دهد. هیچ‌کدام حذف یا نادیده گرفته نمی‌شود؛ capture هم‌زمان و هم‌محیط جدید لازم است تا وضعیت جاری روشن شود.
+- Meta robots در HTML: Khaneh-Gard و چهار Tala subpage دارای `noindex, follow` هستند. این مشاهده تأیید می‌شود، اما intentional/defect بودن آن نیازمند تأیید مالک است.
+- فیلد `InternalLinkCount` در CSV قابل اتکای کامل نیست: برای 18 ردیف صفر ثبت شده، درحالی‌که parse مستقل HTML در چند مورد anchor پیدا می‌کند. استخراج لینک داخلی باید با فیلتر host و URL مقصد تکرار شود.
+- گزارش تفصیلی و محدودیت‌ها: [followup-27url-validation-2026-12-03.md](evidence/followup-27url-validation-2026-12-03.md).
+- هیچ فایل سایت یا تنظیم Production تغییر نکرد؛ Task #15 باز است و Done اعلام نشده است.
