@@ -1,0 +1,10 @@
+﻿REQUESTED_URL=https://rajtm.ir/demos/lumea/
+HTTP=200
+FINAL_URL=https://rajtm.ir/demos/lumea/
+REDIRECTS=0
+SIZE=14615
+CANONICAL_COUNT=1
+CANONICAL=<link rel="canonical" href="https://rajtm.ir/demos/lumea/">
+META_ROBOTS=
+H1_COUNT=1
+H1_TEXT=رایحه‌ای که شبیه شماست.

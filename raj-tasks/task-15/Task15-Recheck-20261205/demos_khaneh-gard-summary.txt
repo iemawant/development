@@ -1,0 +1,10 @@
+﻿REQUESTED_URL=https://rajtm.ir/demos/khaneh-gard/
+HTTP=200
+FINAL_URL=https://rajtm.ir/demos/khaneh-gard/
+REDIRECTS=0
+SIZE=4322
+CANONICAL_COUNT=1
+CANONICAL=<link rel="canonical" href="https://rajtm.ir/demos/khaneh-gard/" />
+META_ROBOTS=<meta name="robots" content="noindex, follow">
+H1_COUNT=0
+H1_TEXT=

@@ -1,0 +1,10 @@
+﻿REQUESTED_URL=https://rajtm.ir/demos/ivan/
+HTTP=200
+FINAL_URL=https://rajtm.ir/demos/ivan/
+REDIRECTS=0
+SIZE=26754
+CANONICAL_COUNT=1
+CANONICAL=<link rel="canonical" href="https://rajtm.ir/demos/ivan/">
+META_ROBOTS=
+H1_COUNT=2
+H1_TEXT=گذشته، در دستان شما | مجموعه‌ی اشیاء

@@ -1,0 +1,10 @@
+﻿REQUESTED_URL=https://rajtm.ir/demos/lumea/about.html
+HTTP=200
+FINAL_URL=https://rajtm.ir/demos/lumea/about.html
+REDIRECTS=0
+SIZE=7136
+CANONICAL_COUNT=1
+CANONICAL=<link rel="canonical" href="https://rajtm.ir/demos/lumea/about.html">
+META_ROBOTS=
+H1_COUNT=1
+H1_TEXT=ما به زبانِ رایحه فکر می‌کنیم.

@@ -1,0 +1,10 @@
+﻿REQUESTED_URL=https://rajtm.ir/demos/tala-javaher/about.html
+HTTP=200
+FINAL_URL=https://rajtm.ir/demos/tala-javaher/about.html
+REDIRECTS=0
+SIZE=4922
+CANONICAL_COUNT=1
+CANONICAL=<link rel="canonical" href="https://rajtm.ir/demos/tala-javaher/about.html" />
+META_ROBOTS=<meta name="robots" content="noindex, follow">
+H1_COUNT=1
+H1_TEXT=زرنگار یعنی نوشتن با طلا

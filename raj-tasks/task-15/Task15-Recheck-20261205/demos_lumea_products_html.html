@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fa" dir="rtl" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5f2">
+	<link rel="canonical" href="https://rajtm.ir/demos/lumea/products.html">
+  <meta name="description" content="کاتالوگ نمایشی ۳۰ عطر با جست‌وجو، فیلتر خانواده‌ی بویایی و نمایش تصویری نت‌های هر رایحه در LUMÉA.">
+  <meta property="og:type" content="website"><meta property="og:title" content="مجموعه عطرها — LUMÉA"><meta property="og:description" content="میان ۳۰ رایحه‌ی نمایشی جست‌وجو کنید و نت‌های هر عطر را بشناسید."><meta property="og:image" content="assets/images/hero/lumea-editorial.jpg">
+  <meta name="color-scheme" content="light dark">
+  <title>مجموعه عطرها — LUMÉA</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/responsive.css"><link rel="stylesheet" href="css/animations.css">
+  <script defer src="js/products.js"></script><script defer src="js/theme.js"></script><script defer src="js/search.js"></script><script defer src="js/site.js"></script><script defer src="js/main.js"></script>
+</head>
+<body data-page="catalog">
+  <a class="skip-link" href="#main-content">رفتن به محتوای اصلی</a>
+  <header id="site-header" class="site-header"></header>
+  <main id="main-content" class="catalog-page section-wrap">
+    <section class="page-intro" aria-labelledby="catalog-title">
+      <div class="page-intro__copy" data-reveal>
+        <p class="eyebrow"><span class="eyebrow__line"></span> آرشیو رایحه‌ها · نسخه‌ی نمایشی</p>
+        <h1 id="catalog-title">مجموعه‌ی <em>عطرها</em></h1>
+        <p>از نام یک عطر یا نت آغاز کنید؛ میان خانواده‌ها بگردید و داستان هر رایحه را کشف کنید.</p>
+      </div>
+      <div class="page-intro__aside" data-reveal><span class="page-intro__count">۳۰</span><span>عطر برای<br>جست‌وجو و الهام</span><span class="page-intro__aside-mark" aria-hidden="true">✳</span></div>
+    </section>
+
+    <section class="catalog-tools" aria-label="جست‌وجو و فیلتر عطرها">
+      <div class="catalog-search-wrap">
+        <label for="catalog-search">جست‌وجو در عطرها</label>
+        <div class="catalog-search">
+          <svg class="catalog-search__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.2 4.2"/></svg>
+          <input id="catalog-search" type="search" autocomplete="off" placeholder="نام عطر، برند، نت یا حال‌وهوا…" aria-describedby="search-help">
+          <button class="catalog-search__clear" id="clear-search" type="button" aria-label="پاک کردن عبارت جست‌وجو" hidden>×</button>
+        </div>
+        <small id="search-help">مثلاً: وانیل، CHANEL، چوبی یا مردانه</small>
+      </div>
+      <div class="filters" id="catalog-filters">
+        <div class="filter-control"><label for="gender-filter">برای چه کسی؟</label><select id="gender-filter"><option value="all">همه‌ی عطرها</option><option value="women">زنانه</option><option value="men">مردانه</option><option value="unisex">یونیسکس</option></select></div>
+        <div class="filter-control"><label for="family-filter">خانواده‌ی بویایی</label><select id="family-filter"><option value="all">همه‌ی خانواده‌ها</option><option value="Floral">گلی</option><option value="Woody">چوبی</option><option value="Oriental">شرقی</option><option value="Fresh">تازه</option><option value="Citrus">مرکباتی</option><option value="Gourmand">خوراکی و شیرین</option><option value="Musky">مشکی</option><option value="Amber">کهربایی</option><option value="Aquatic">دریایی</option></select></div>
+        <button type="button" class="filter-reset" id="reset-filters">پاک‌کردن فیلترها <span aria-hidden="true">↺</span></button>
+      </div>
+    </section>
+
+    <div class="catalog-result-line" aria-live="polite"><p id="result-count">در حال آماده‌سازی مجموعه…</p><span>کاتالوگ مستقل و نمایشی؛ بدون وابستگی به برندها</span></div>
+    <div class="product-grid catalog-grid" id="catalog-grid"></div>
+    <div class="empty-state" id="empty-state" hidden>
+      <span class="empty-state__spark" aria-hidden="true">✳</span><h2>رایحه‌ای پیدا نشد.</h2><p>نام دیگری را امتحان کنید یا فیلترها را پاک کنید.</p><button class="button button--outline" type="button" id="empty-reset">نمایش همه‌ی عطرها</button>
+    </div>
+    <noscript><p class="noscript-note">برای نمایش کاتالوگ تعاملی، اجرای جاوااسکریپت را در مرورگر فعال کنید.</p></noscript>
+    <aside class="catalog-disclaimer"><span aria-hidden="true">ⓘ</span><p>نام برندها و عطرها تنها برای معرفی نمونه‌های رایحه‌ای به‌کار رفته‌اند. این پروژه مستقل، نمایشی و غیرتجاری است؛ تصاویر بطری‌ها تصویرسازی مفهومی LUMÉA هستند و عکس رسمی محصول نیستند.</p></aside>
+  </main>
+  <footer id="site-footer" class="site-footer"></footer>
+  <div id="modal-root"></div>
+</body>
+</html>
