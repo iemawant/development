@@ -208,3 +208,15 @@
 - Findings Register در commit `99a74683ddf8d0834177644ded93323e2b9e4e96` به‌روزرسانی شد؛ RI7-132 نیز اضافه شد.
 - گزارش تطبیق شواهد در commit `8eef9529df98c92826d3cad9c65cd4f0b977e5da` اصلاح شد.
 - هیچ Production، canonical، robots یا فایل سایت تغییر نکرد؛ هیچ Issue comment ارسال نشد.
+
+
+## 2026-12-05 — ثبت اصلاحات Canonical/Robots تأییدشده توسط مالک روی هاست اصلی
+
+- مالک تأیید کرد Canonical صفحه `/demos/tala-javaher/gems.html` به Self-canonical دقیق با پسوند `.html` تغییر کرده است:
+  `https://rajtm.ir/demos/tala-javaher/gems.html`.
+- مالک تأیید کرد دستورهای تکراری robots از هر دو صفحه Tala Javaher یعنی `gems.html` و `shop.html` حذف شده‌اند و در هر صفحه فقط یک دستور باقی مانده است.
+- مالک تأیید کرد robots صفحه Khaneh-Gard به `<meta name="robots" content="index, follow">` تغییر کرده است.
+- طبق اعلام صریح مالک، تمام این تغییرات روی هاست اصلی اعمال شده و تست و صحت‌سنجی هر مورد با موفقیت انجام شده است. این شواهد با برچسب **Owner-reported Production test PASS** ثبت می‌شوند؛ در این به‌روزرسانی تست HTTP مستقل توسط دستیار اجرا نشده است.
+- Findings Register همگام شد: RI7-127 به‌عنوان canonical اصلاح‌شده؛ RI7-128 و RI7-131 به‌عنوان حذف duplicate و باقی‌ماندن یک دستور؛ و RI7-029 به‌عنوان تغییر index/follow و تست گزارش‌شده توسط مالک ثبت شدند.
+- جزئیات و محدودیت شواهد در [گزارش تطبیق Canonical/Robots](evidence/ivan-canonical-robots-reconciliation-2026-12-05.md) درج شد.
+- هیچ فایل Production توسط دستیار تغییر نکرد و هیچ Issue comment ارسال نشد. Task #15 همچنان باز است و Done اعلام نشده است.
