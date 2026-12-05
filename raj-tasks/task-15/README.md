@@ -4,7 +4,7 @@
 **وابستگی زیرساخت:** [#12](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/12)  
 **تصمیم/پذیرش زیرساخت:** [#13](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/13)  
 **ارتباط وبلاگ:** [#10](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/10)  
-**آخرین بررسی:** 2026-11-30
+**آخرین بررسی:** 2026-12-05
 
 ## گزارش موجود
 
@@ -98,3 +98,13 @@
 - کپی مرجع مقاله هزینه طراحی سایت در `raj-tasks/Blog Hub/new/` با مقدار نهایی JSON-LD همگام شد؛ commit: `77e88e78107a0cdc386eaea0b0c0dba1590fc2d8`.
 - بازبینی ایستای سه فایل در مسیر `new/`: هر سه یک H1، self-canonical، `index, follow` و تطابق تصویر اصلی با `og:image` و JSON-LD دارند.
 - تست‌های هاست و نمایش کارت‌ها به‌عنوان شواهد گزارش‌شده توسط مالک ثبت شده‌اند؛ تست مستقل دستیار روی هاست انجام نشده است. Task #15 همچنان باز است.
+
+
+## تکمیل ممیزی فنی Ivan — 2026-12-05
+
+- اصلاحات metadata و Schema در snapshot جاری `ivan/source/` بازبینی شد: canonical و Open Graph با URL اصلی یکسان‌اند؛ WebSite JSON-LD به URL اصلی اشاره می‌کند؛ Product/Offer schema منتشر نمی‌شود.
+- خروجی‌های ارائه‌شده توسط مالک برای HTTP صفحه و Hero، sitemap، دو SPA route و route نمونه محصول موفق بودند؛ خطای runtime/resource یا تصویر شکسته گزارش نشد.
+- نبود sitemap ایوان در robots ریشه، defect نیست؛ robots اختصاصی Ivan sitemap خودش را معرفی می‌کند و robots ریشه فقط sitemap اصلی دامنه را دارد.
+- گزارش تفصیلی و محدودیت‌های تست: [Ivan Final Technical Audit](ivan/IVAN_FINAL_TECHNICAL_AUDIT_2026-12-05.md).
+- Findings مربوط به metadata Ivan با شناسه یکتای RI7-143 ثبت شد؛ RI7-132 برای Volta محفوظ است.
+- **وضعیت کلی Task #15: In progress**؛ PASS شدن ممیزی Ivan به معنی تکمیل کل تسک نیست.
