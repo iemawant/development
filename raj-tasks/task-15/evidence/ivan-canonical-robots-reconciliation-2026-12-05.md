@@ -140,3 +140,34 @@ The owner subsequently confirmed that the following changes were made directly o
 - The above deployment and test results are attributed to the owner's direct production work and explicit confirmation.
 - This assistant did not independently fetch the live pages after these changes in this update; the previous 2026-12-05 capture remains the pre-change baseline.
 - No production files were changed by the assistant. No Issue comment was posted. Task #15 remains open; this update does not mark the task Done.
+
+
+## 9. Final Ivan validation — owner-reported results, 2026-12-05
+
+The owner subsequently supplied PowerShell and browser-console results for the live Ivan demo. These results post-date the raw capture described above and supersede the open metadata mismatch conclusion in section 2 for the current source/live version, subject to the evidence classification below.
+
+### Metadata and structured data
+- Current source snapshot under `ivan/source/` has canonical and `og:url` set to `https://rajtm.ir/demos/ivan/`.
+- `og:image` and `twitter:image` use the hero image under the canonical path.
+- WebSite JSON-LD `@id` and `url` use the canonical path.
+- Product/Offer JSON-LD and the `ld-product` placeholder are absent. The demo product UI remains, but sample inventory/price/stock is not emitted as Product/Offer structured data.
+- The owner's source/live checks report no legacy route URL, no Product schema and no Offer schema. The placeholder email `hello@ivan-kohan.example` remains in `data.js`; it is not a URL. The archived pre-fix `ivan/index (3).html` still contains historical metadata and is not the current source-of-record.
+
+### Live tests supplied by owner
+- Primary page: HTTP 200, `text/html`.
+- Hero image: HTTP 200, `image/webp`.
+- Ivan sitemap: HTTP 200; expected page and image URLs both found.
+- Home route: visible, exactly one visible H1 («گذشته، در دستان شما»).
+- Shop route: visible, exactly one visible H1 («مجموعه‌ی اشیاء»).
+- Product route: content exists; title «آینه‌ی میناکاری گل‌ومرغ | ایوان کهن».
+- No broken images, JavaScript runtime errors or resource errors were reported; the tested JS/CSS resources returned HTTP 200.
+
+### Robots interpretation
+The Ivan-local `robots.txt` declares the Ivan sitemap. The domain-level root robots file continues to declare only the root sitemap. The reported `RootRobotsHasIvanSitemap=False` is expected and is not a defect; no root robots edit was made.
+
+### Finding ID collision correction
+The earlier note referred to the Ivan metadata mismatch as RI7-132. The register already uses RI7-132 for the Volta canonical finding. To preserve unique IDs, the Ivan metadata finding is now **RI7-143**; the Volta RI7-132 row remains unchanged. RI7-143 is marked resolved on the basis of owner-reported live validation and current source review, not an independent assistant-run post-change crawl.
+
+Detailed scope, evidence classification, limitations and rollback are in [Ivan Final Technical Audit](../ivan/IVAN_FINAL_TECHNICAL_AUDIT_2026-12-05.md).
+
+No domain-level robots change was made. Task #15 remains In progress.
