@@ -144,3 +144,5 @@
 - ۲۱ مورد empty-alt بازبینی اولیه شدند؛ بیشترشان عناصر تزئینی یا دارای متن مجاورند. دو placeholder مربوط به مودال Poulad و Pari Gold برای بررسی runtime JS باز مانده‌اند.
 - جزئیات در [Priority audit follow-up](evidence/priority-audit-followup-canonical-alt-work-2026-12-07.md) ثبت شده است.
 - Task #15 همچنان Open / In Progress است. هیچ Issue comment یا تغییر وضعیت انجام نشده است.
+
+- اسکریپت read-only مرحله بعد آماده شد: [task15-postdeploy-canonical-and-alt-js-check.ps1](scripts/task15-postdeploy-canonical-and-alt-js-check.ps1). این اسکریپت ۵ Canonical اصلاح‌شده را روی Production می‌سنجد و فایل‌های JS دو modal را برای بررسی assignment مربوط به alt دریافت می‌کند. اجرای آن هنوز منتظر خروجی Windows مالک است.
