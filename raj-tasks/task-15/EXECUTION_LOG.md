@@ -281,3 +281,12 @@ Owner-generated read-only report: [report.txt](https://github.com/iemawant/devel
 The report also confirms HTTP 200 for both JavaScript assets (Poulad app.js and Pari Gold app.js). It found the expected modal identifiers (lbImage, lbTitle, qvImg, qvName) but did not find direct .alt assignments or setAttribute('alt') patterns for those identifiers. This limited scan is inconclusive: it does not rule out helper functions, aria-label, DOM property aliases, templating, or alt assignment through another variable. Do not mark the modal accessibility checks resolved yet.
 
 No Production files were modified by this check. Next action: inspect the actual modal open/update functions and their image data sources in both JS files, then test the accessibility tree if needed.
+
+## Dynamic modal image alt source review — 2026-12-07
+
+Reviewed the exact committed JavaScript sources supplied under [scripts/js](https://github.com/iemawant/development/tree/main/raj-tasks/task-15/scripts/js). Source-level findings:
+
+- Poulad Club `poulad-app.js`: `showLightbox()` reads the active gallery record and assigns both `$("#lbImage").src = g.src` and `$("#lbImage").alt = g.alt`; the visible caption is separately assigned from `g.caption` to `#lbTitle`. The code therefore does set the image alt dynamically. The content/quality of every `GALLERY[].alt` value and actual browser accessibility-tree behavior were not verified from this function alone.
+- Pari Gold `pari-gold-app.js`: `openQv(id)` obtains the product record via `byId(id)`, then assigns `$('#qvImg').src = p.img` and `$('#qvImg').alt = p.name`; the same product name is assigned to `#qvName`. The Quick View image therefore receives the product name as its alt text in source code.
+
+This resolves the earlier automated scan's false negative for direct alt assignment. It does not prove that all alt values are meaningful, nor replace a browser runtime/accessibility-tree check. No code or Production files were changed; source review only. Remaining check: inspect Poulad gallery data for populated, descriptive `alt` values and optionally verify both dialogs in browser.
