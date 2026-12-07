@@ -92,9 +92,11 @@ foreach ($Item in $Scripts) {
         $Js = Get-Content -LiteralPath $JsPath -Raw
         foreach ($Token in $Item.Tokens) {
             $HasToken = $Js.Contains($Token)
-            $AltPattern = [regex]::IsMatch($Js, [regex]::Escape($Token) + '\s*\.\s*alt\s*=', "IgnoreCase")
+            $DirectAltPattern = [regex]::IsMatch($Js, [regex]::Escape($Token) + '\s*\.\s*alt\s*=', "IgnoreCase")
+            $SetAttributePattern = [regex]::IsMatch($Js, [regex]::Escape($Token) + '\s*\.\s*setAttribute\s*\(\s*["'']alt["'']', "IgnoreCase")
             $Report.Add($Token + " found: " + $HasToken)
-            $Report.Add($Token + " direct .alt assignment found: " + $AltPattern)
+            $Report.Add($Token + " direct .alt assignment found: " + $DirectAltPattern)
+            $Report.Add($Token + " setAttribute(''alt'') found: " + $SetAttributePattern)
         }
         $Report.Add("DownloadedBytes: " + (Get-Item $JsPath).Length)
     }
