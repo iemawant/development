@@ -71,3 +71,8 @@ The two modal placeholders (`#lbImage` and `#qvImg`) need a targeted check of th
 - No new HTTP request to Production was independently executed for the five changes.
 - The image review is based on raw HTML snapshots, not browser accessibility-tree inspection or runtime modal interaction.
 - No Production file, configuration, sitemap, robots rule or Issue state was changed by this documentation update.
+
+## Next-stage executable check
+
+A read-only Windows PowerShell 5.1 script is now available: [task15-postdeploy-canonical-and-alt-js-check.ps1](../scripts/task15-postdeploy-canonical-and-alt-js-check.ps1). It checks the five reported Production canonical updates (HTTP, final URL, redirect count, canonical count/value) and downloads the Poulad/Pari Gold modal scripts to look for direct alt assignments. It does not modify the website. Run it from Windows and return the generated `report.txt` before classifying the Production changes as independently verified or closing the two dynamic-alt review items.
+
