@@ -108,3 +108,29 @@
 - گزارش تفصیلی و محدودیت‌های تست: [Ivan Final Technical Audit](ivan/IVAN_FINAL_TECHNICAL_AUDIT_2026-12-05.md).
 - Findings مربوط به metadata Ivan با شناسه یکتای RI7-143 ثبت شد؛ RI7-132 برای Volta محفوظ است.
 - **وضعیت کلی Task #15: In progress**؛ PASS شدن ممیزی Ivan به معنی تکمیل کل تسک نیست.
+
+
+## وضعیت اجرایی به‌روزشده — 2026-12-07
+
+### موارد تکمیل‌شده پس از آخرین بازبینی
+- سه Finding اولیه High از نوع fetch_failed (RI7-001 تا RI7-003) با Capture کاربر از ۲۷ URL در ۳ دسامبر تطبیق داده شدند: هر سه HTTP 200 و بدون Redirect. علت تاریخی crawler نامشخص است؛ این نتیجه تست تازه ۷ دسامبر نیست.
+- اصلاح H1 صفحه Classic قبلاً توسط مالک روی Live اعمال و یک H1 قابل مشاهده در تست مرورگر گزارش شده است؛ این مورد باز نیست.
+- ممیزی اختصاصی Ivan شامل Metadata، Schema policy، Sitemap و دو Route اصلی/Shop طبق Source review و شواهد Live/Browser ارائه‌شده توسط مالک PASS گزارش شده است.
+- سه مقاله Blog Hub اصلاح شده‌اند؛ مالک استقرار و نمایش صحیح را تأیید کرده است.
+- رجیستر Findings از نظر ساختار CSV اصلاح شد: ۱۴۳ ردیف، هر ردیف دقیقاً ۱۶ ستون.
+- سند و اسکریپت read-only برای ممیزی صفحات اصلی و Sitemap/Robots آماده شده‌اند.
+
+### گام اجرایی بعدی
+[Priority Pages + Sitemap/Robots Audit](evidence/priority-pages-sitemap-audit-2026-12-07.md) و [اسکریپت اجرا](scripts/task15-priority-pages-sitemap-audit.ps1).
+
+این اسکریپت هنوز روی Windows مالک اجرا نشده است؛ بنابراین نتایج جدید HTTP، Sitemap coverage یا Metadata برای ۷ دسامبر ادعا نمی‌شود.
+
+### موارد باز مهم
+1. اجرای اسکریپت ممیزی روی Windows و تحلیل خروجی واقعی.
+2. شناسایی Q-002 و انتخاب شش نمونه‌کار از لینک‌های واقعی صفحه Work/Backlog؛ URLها حدس زده نمی‌شوند.
+3. تصمیم مالک درباره باقی‌ماندن یا حذف noindex در چهار صفحه Tala Javaher.
+4. بررسی بصری و لینک داخلی پنج صفحه دارای Canonical اصلاح‌شده.
+5. تکمیل ممیزی Home، Services، Work، Blog Hub و URLهای اولویت‌دار؛ سپس کنترل CWV/موبایل و ممیزی مقایسه‌ای.
+6. بررسی Hash بک‌آپ و Restore آزمایشی فقط روی کپی مستقل؛ Restore آزمایشی هنوز مستند نشده است.
+
+**وضعیت Issue #15 همچنان Open / In Progress است.** هیچ تغییر جدیدی روی Production یا وضعیت Issue انجام نشده است.
