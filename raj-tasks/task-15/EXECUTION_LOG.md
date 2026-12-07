@@ -258,3 +258,16 @@
 - Latest Issue comments confirm Classic's one-H1 correction and Ivan's route/metadata audit have already been completed according to owner-provided live/browser evidence; these are not reopened.
 - Next action: run the new read-only audit from the owner's Windows environment, review the sitemap coverage and Work link inventory, then identify Q-002 and the six case studies from actual evidence. Separately obtain the owner's intent decision for the four Tala subpages' remaining noindex directives.
 - No Production file/config, robots, sitemap, canonical, Issue comment, Issue status or task completion state was changed.
+
+## 2026-12-07 — ثبت اصلاحات Canonical صفحات اصلی و بررسی ادامه‌دار Priority Audit
+
+- مالک تأیید کرد چهار صفحه `services.html`، `cafe-restaurant.html`، `packages.html` و `contact.html` در نسخه محلی از duplicate canonical پاک‌سازی و تست شده‌اند؛ سپس همین تغییرات روی هاست واقعی اعمال شده‌اند.
+- مالک همچنین canonical دمو Mafia را به `https://rajtm.ir/demos/mafia/` تغییر داده، در Local تست کرده و روی Production اعمال کرده است.
+- این موارد با وضعیت **OWNER-CONFIRMED** ثبت شده‌اند. خروجی عددی تست پس از انتشار (HTTP، Redirect، CanonicalCount و مقدار نهایی) در این پیام موجود نبود؛ بنابراین تست مستقل Live یا PASS عددی ادعا نمی‌شود.
+- فایل audit مربوط به 2026-12-07 قبل از این اصلاحات تولید شده بود؛ بنابراین ثبت دو canonical در چهار صفحه و canonical قبلی Mafia در آن، وضعیت pre-change است و با گزارش Deploy بعدی تناقض ندارد.
+- از `same-host-links.csv` شش Case Study واقعی صفحه Work استخراج شدند: rafting-parsi، raika، hamisa، nova-pet، takapo و pari-gold. هر شش در Sitemap و `page-audit.csv` حضور دارند؛ Capture برای هر شش HTTP 200، یک self-canonical، یک H1 و InSitemap=True ثبت می‌کند.
+- جست‌وجوی اسناد Task 15 و کامنت‌های Issue #15، URL تأییدشده Q-002 را پیدا نکرد؛ mapping همچنان unresolved است و URL حدس زده نشد.
+- شمارنده audit تعداد 21 تصویر با `alt=""` را گزارش می‌کند. بازبینی raw HTML نشان داد process/playground brand marks، Tala category thumbnails، Lumea note icons و Aadin hero دارای زمینه تزئینی/متن مجاور/aria-hidden هستند؛ این موارد نباید مکانیکی به alt متنی تبدیل شوند. دو modal placeholder در Poulad (`#lbImage`) و Pari Gold (`#qvImg`) برای بررسی runtime JS باز ماندند.
+- Findings Register با RI7-144 تا RI7-148 تکمیل شد و RI7-036 به‌عنوان اصلاح گزارش‌شده مالک به‌روزرسانی شد؛ هیچ‌کدام به‌عنوان تست مستقل Production PASS علامت‌گذاری نشدند.
+- گزارش تفصیلی: [priority-audit-followup-canonical-alt-work-2026-12-07.md](evidence/priority-audit-followup-canonical-alt-work-2026-12-07.md).
+- گام بعد: (1) read-only Production recheck پنج canonical اصلاح‌شده، (2) بازیابی Q-002 از منبع اصلی، (3) بررسی JS مودال‌های Poulad و Pari Gold، (4) ادامه کنترل indexability و metadata صفحات اصلی. هیچ تغییر دیگری در Production یا Issue انجام نشد.
