@@ -149,13 +149,13 @@ foreach ($url in $targets) {
     if ([string]::IsNullOrWhiteSpace($alt)) { $missingAlt++ }
   }
   $jsonLdTypes = [System.Collections.Generic.List[string]]::new()
-  $jsonLdPattern = '(?is)<script\b[^>]*type\s*=\s*(?:' + [char]39 + 'application/ld\+json' + [char]39 + '|' + [char]34 + 'application/ld\+json' + [char]34 + ')[^>]*>(.*?)</script>'
+  $jsonLdPattern = '(?is)<script\b[^>]*type\s*=\s*(?:' + $singleQuote + 'application/ld\+json' + $singleQuote + '|' + $doubleQuote + 'application/ld\+json' + $doubleQuote + ')[^>]*>(.*?)</script>'
   foreach ($script in [regex]::Matches($raw,$jsonLdPattern)) {
     try {
       $json = $script.Groups[1].Value | ConvertFrom-Json
-      if ($json.'@type') { $jsonLdTypes.Add(($json.'@type' -join "|")) }
+      if ($json.'@type') { $jsonLdTypes.Add(($json.'@type' -join '|')) }
       elseif ($json.'@graph') {
-        foreach ($node in $json.'@graph') { if ($node.'@type') { $jsonLdTypes.Add(($node.'@type' -join "|")) } }
+        foreach ($node in $json.'@graph') { if ($node.'@type') { $jsonLdTypes.Add(($node.'@type' -join '|')) } }
       } else { $jsonLdTypes.Add("JSON-LD_PRESENT_TYPE_UNRESOLVED") }
     } catch { $jsonLdTypes.Add("JSON-LD_PARSE_ERROR") }
   }
@@ -181,7 +181,15 @@ foreach ($url in $targets) {
   $final = [regex]::Match($result.Output,'effective_url=(.+)').Groups[1].Value
   $redirects = [regex]::Match($result.Output,'redirects=(\d+)').Groups[1].Value
 
-  $group = if ($key -in @((Get-UrlKey "$base/"),(Get-UrlKey "$base/services.html"),(Get-UrlKey "$base/work.html"),(Get-UrlKey "$base/blog.html"),(Get-UrlKey "$base/blog/business-growth-barriers.html"),(Get-UrlKey "$base/blog/why-smaller-competitors-get-more-customers.html"))) { "priority-core" } else { "sitemap-discovered" }
+  $priorityKeys = @(
+    (Get-UrlKey ($base + "/")),
+    (Get-UrlKey ($base + "/services.html")),
+    (Get-UrlKey ($base + "/work.html")),
+    (Get-UrlKey ($base + "/blog.html")),
+    (Get-UrlKey ($base + "/blog/business-growth-barriers.html")),
+    (Get-UrlKey ($base + "/blog/why-smaller-competitors-get-more-customers.html"))
+  )
+  if ($key -in $priorityKeys) { $group = "priority-core" } else { $group = "sitemap-discovered" }
   $summary.Add([pscustomobject]@{
     Group=$group; URL=$url; CurlExit=$result.Exit; HttpCode=$http; FinalURL=$final; Redirects=$redirects
     Title=$title; Description=$description; CanonicalCount=$canonicals.Count; Canonical=($canonicals -join " || ")
