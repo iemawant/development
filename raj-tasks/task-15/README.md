@@ -154,3 +154,13 @@ The committed [post-deployment report](https://github.com/iemawant/development/b
 ## Dynamic modal alt source review — 2026-12-07
 
 Source inspection confirms dynamic alt assignments in both modals: Poulad Lightbox assigns `#lbImage.alt = g.alt` from the selected gallery record; Pari Gold Quick View assigns `#qvImg.alt = p.name` from the selected product. Pari Gold also displays `p.name` in `#qvName`. Poulad's gallery data values and runtime accessibility-tree behavior still need verification. See the [source review evidence](evidence/priority-audit-followup-canonical-alt-work-2026-12-07.md).
+
+
+## Poulad gallery/lightbox validation — 2026-12-07
+
+- ده فایل تصویر Gallery روی Production جداگانه بررسی شدند: هر ۱۰ مورد HTTP 200، نوع image/webp و حجم بیش از ۱ KB داشتند (10/10 PASS).
+- مالک سپس صفحه زنده Poulad را در مرورگر بررسی کرد و نمایش تصاویر، altها، دکمه‌ها و عملکرد Lightbox را PASS اعلام کرد.
+- Source review نیز تأیید می‌کند showLightbox() مقدار g.alt را از رکورد انتخاب‌شده به #lbImage.alt منتقل می‌کند.
+- گزارش تفصیلی: [Poulad gallery/lightbox browser validation](evidence/poulad-lightbox-browser-validation-2026-12-07.md).
+- این نتیجه فقط Poulad را می‌بندد؛ Quick View دمو Pari Gold هنوز تست runtime مرورگر در این بسته ندارد. RI7-148 در سطح کلی به‌صورت partially resolved باقی می‌ماند.
+- Task #15 همچنان Open / In Progress است.
