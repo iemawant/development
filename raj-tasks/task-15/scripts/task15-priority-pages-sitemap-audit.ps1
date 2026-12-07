@@ -149,6 +149,8 @@ foreach ($url in $targets) {
     if ([string]::IsNullOrWhiteSpace($alt)) { $missingAlt++ }
   }
   $jsonLdTypes = [System.Collections.Generic.List[string]]::new()
+  $singleQuote = [char]39
+  $doubleQuote = [char]34
   $jsonLdPattern = '(?is)<script\b[^>]*type\s*=\s*(?:' + $singleQuote + 'application/ld\+json' + $singleQuote + '|' + $doubleQuote + 'application/ld\+json' + $doubleQuote + ')[^>]*>(.*?)</script>'
   foreach ($script in [regex]::Matches($raw,$jsonLdPattern)) {
     try {
