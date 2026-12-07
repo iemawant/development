@@ -103,3 +103,10 @@ CSV دقیقاً از آرایه findings گزارش خام ساخته شده ا
 - [Priority pages and sitemap/robots audit preparation](priority-pages-sitemap-audit-2026-12-07.md): scope, Q-001/Q-003 source, unknown Q-002 and six case-study URL gaps, invocation and limitations.
 - [Read-only audit script](../scripts/task15-priority-pages-sitemap-audit.ps1): prepared for Windows execution; not yet run.
 - Findings Register structure check: 143 rows × 16 columns after repair; malformed comma/blank-cell rows normalized. This is a data-integrity check, not validation of all finding outcomes.
+
+## Evidence index — canonical deployment and priority audit follow-up, 2026-12-07
+
+- [Priority audit follow-up — canonical, Work links and image-alt review](priority-audit-followup-canonical-alt-work-2026-12-07.md): owner-confirmed local-test/Production-deployment sequence for four duplicate-canonical pages and Mafia; six Work case studies reconciled against sitemap; Q-002 remains unresolved; 21 empty-alt counters reviewed in raw HTML context.
+- The 2026-12-07 audit capture is pre-change evidence for the five canonical updates. It is not a post-deployment validation.
+- No independent live retest transcript was attached for these five updates. The next verification is a read-only Production check.
+- Runtime JavaScript review remains open for Poulad lightbox `#lbImage` and Pari Gold quick-view `#qvImg`; no alt patch was applied.
