@@ -1,0 +1,78 @@
+﻿Task 15 - post-deployment canonical verification
+Timestamp: 2026-12-07 16:33:10
+Mode: read-only
+
+URL: https://rajtm.ir/services.html
+CurlExit: 0
+HTTP: 200
+FinalURL: https://rajtm.ir/services.html
+Redirects: 0
+CanonicalCount: 1
+CanonicalValues: https://rajtm.ir/services.html
+ExpectedCanonical: https://rajtm.ir/services.html
+Result: PASS
+
+URL: https://rajtm.ir/cafe-restaurant.html
+CurlExit: 0
+HTTP: 200
+FinalURL: https://rajtm.ir/cafe-restaurant.html
+Redirects: 0
+CanonicalCount: 1
+CanonicalValues: https://rajtm.ir/cafe-restaurant.html
+ExpectedCanonical: https://rajtm.ir/cafe-restaurant.html
+Result: PASS
+
+URL: https://rajtm.ir/packages.html
+CurlExit: 0
+HTTP: 200
+FinalURL: https://rajtm.ir/packages.html
+Redirects: 0
+CanonicalCount: 1
+CanonicalValues: https://rajtm.ir/packages.html
+ExpectedCanonical: https://rajtm.ir/packages.html
+Result: PASS
+
+URL: https://rajtm.ir/contact.html
+CurlExit: 0
+HTTP: 200
+FinalURL: https://rajtm.ir/contact.html
+Redirects: 0
+CanonicalCount: 1
+CanonicalValues: https://rajtm.ir/contact.html
+ExpectedCanonical: https://rajtm.ir/contact.html
+Result: PASS
+
+URL: https://rajtm.ir/demos/mafia/
+CurlExit: 0
+HTTP: 200
+FinalURL: https://rajtm.ir/demos/mafia/
+Redirects: 0
+CanonicalCount: 1
+CanonicalValues: https://rajtm.ir/demos/mafia/
+ExpectedCanonical: https://rajtm.ir/demos/mafia/
+Result: PASS
+
+SCRIPT: https://rajtm.ir/demos/poulad/assets/js/app.js
+CurlExit: 0
+HTTP: 200
+FinalURL: https://rajtm.ir/demos/poulad/assets/js/app.js
+lbImage found: True
+lbImage direct .alt assignment found: False
+lbImage setAttribute(''alt'') found: False
+lbTitle found: True
+lbTitle direct .alt assignment found: False
+lbTitle setAttribute(''alt'') found: False
+DownloadedBytes: 62916
+
+SCRIPT: https://rajtm.ir/demos/pari-gold/app.js
+CurlExit: 0
+HTTP: 200
+FinalURL: https://rajtm.ir/demos/pari-gold/app.js
+qvImg found: True
+qvImg direct .alt assignment found: False
+qvImg setAttribute(''alt'') found: False
+qvName found: True
+qvName direct .alt assignment found: False
+qvName setAttribute(''alt'') found: False
+DownloadedBytes: 33998
+
