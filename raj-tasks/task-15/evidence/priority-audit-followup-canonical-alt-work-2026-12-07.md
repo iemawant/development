@@ -76,3 +76,10 @@ The two modal placeholders (`#lbImage` and `#qvImg`) need a targeted check of th
 
 A read-only Windows PowerShell 5.1 script is now available: [task15-postdeploy-canonical-and-alt-js-check.ps1](../scripts/task15-postdeploy-canonical-and-alt-js-check.ps1). It checks the five reported Production canonical updates (HTTP, final URL, redirect count, canonical count/value) and downloads the Poulad/Pari Gold modal scripts to look for direct alt assignments. It does not modify the website. Run it from Windows and return the generated `report.txt` before classifying the Production changes as independently verified or closing the two dynamic-alt review items.
 
+## Production post-deployment verification — 2026-12-07 16:33:10
+
+Owner-generated read-only report: [report.txt](https://github.com/iemawant/development/blob/main/raj-tasks/task-15/Task15-PostDeploy-Check-20261207-163310/report.txt). PASS for all five URLs: services, cafe-restaurant, packages, contact and demos/mafia. Each returned CurlExit=0, HTTP 200, final URL equal to requested URL, zero redirects, exactly one canonical, and the exact expected self-canonical value. The five findings now have production test evidence supplied by the owner and committed to the repository.
+
+The report also confirms HTTP 200 for both JavaScript assets (Poulad app.js and Pari Gold app.js). It found the expected modal identifiers (lbImage, lbTitle, qvImg, qvName) but did not find direct .alt assignments or setAttribute('alt') patterns for those identifiers. This limited scan is inconclusive: it does not rule out helper functions, aria-label, DOM property aliases, templating, or alt assignment through another variable. Do not mark the modal accessibility checks resolved yet.
+
+No Production files were modified by this check. Next action: inspect the actual modal open/update functions and their image data sources in both JS files, then test the accessibility tree if needed.
