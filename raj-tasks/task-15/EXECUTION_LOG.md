@@ -290,3 +290,13 @@ Reviewed the exact committed JavaScript sources supplied under [scripts/js](http
 - Pari Gold `pari-gold-app.js`: `openQv(id)` obtains the product record via `byId(id)`, then assigns `$('#qvImg').src = p.img` and `$('#qvImg').alt = p.name`; the same product name is assigned to `#qvName`. The Quick View image therefore receives the product name as its alt text in source code.
 
 This resolves the earlier automated scan's false negative for direct alt assignment. It does not prove that all alt values are meaningful, nor replace a browser runtime/accessibility-tree check. No code or Production files were changed; source review only. Remaining check: inspect Poulad gallery data for populated, descriptive `alt` values and optionally verify both dialogs in browser.
+
+
+## Poulad gallery and lightbox — 2026-12-07
+
+- کاربر خروجی PowerShell بررسی ۱۰ asset گالری Poulad را ارائه کرد: هر ۱۰ درخواست موفق، HTTP 200، Content-Type برابر image/webp و حجم هر فایل بیش از ۱ KB؛ نتیجه 10/10 PASS.
+- نام فایل‌ها و اندازه‌ها در [گزارش تست مرورگر و تصاویر Poulad](evidence/poulad-lightbox-browser-validation-2026-12-07.md) ثبت شده‌اند.
+- پس از بررسی resourceها، مالک صفحه زنده https://rajtm.ir/demos/poulad/ را دستی بازبینی کرد و نمایش تصاویر، altها، دکمه‌ها و Lightbox را صحیح اعلام کرد. این تست به‌عنوان OWNER-REPORTED BROWSER PASS ثبت می‌شود؛ تست مستقل مرورگر توسط دستیار ادعا نمی‌شود.
+- Source review با این نتیجه سازگار است: showLightbox() تصویر و alt را از رکورد Gallery انتخاب‌شده به #lbImage منتقل می‌کند.
+- نتیجه Poulad بسته شد؛ تست runtime مجزای Pari Gold Quick View هنوز در شواهد این مرحله وجود ندارد، بنابراین RI7-148 فقط partially resolved است.
+- هیچ فایل سایت یا تنظیم Production تغییر نکرد؛ این مرحله فقط بررسی و مستندسازی بود.
