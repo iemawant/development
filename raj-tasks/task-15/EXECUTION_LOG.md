@@ -245,3 +245,16 @@
 - Updated RI7-001, RI7-002 and RI7-003 in `FINDINGS_REGISTER.csv` to `PRODUCTION_LIVE_TEST_PASS / PRODUCTION_HTTP_TEST_PASS / NONE_CURRENT_CAPTURE`. Historical root cause remains UNKNOWN. The separate canonical questions for Chaapkhoneh and the Raj Industrial article remain open for their own intent/equivalence review.
 - No Production files/settings, sitemap, robots, canonical directives or Issue status changed.
 - This is evidence reconciliation, not proof that the original crawler bug is fixed or that the URLs were re-tested today.
+
+
+## 2026-12-07 — Findings Register integrity and next audit preparation
+
+- A structural check found 10 malformed rows in FINDINGS_REGISTER.csv: five rows had unquoted commas that shifted the CSV columns; RI7-029 and RI7-143 had one extra parsed field; RI7-127, RI7-128 and RI7-131 omitted blank cells and shifted later values.
+- Repaired those 10 rows using the documented 16-column header and the available execution/evidence notes. Re-serialized all values with valid CSV quoting. Validation after repair: **143 data rows, 16 columns in every row**.
+- The repair preserves the recorded outcomes while restoring field alignment. Where the source did not contain a rollback procedure or local file, the corresponding cell is explicitly blank or marked not documented; no rollback is claimed.
+- Added read-only [priority pages and sitemap/robots audit script](scripts/task15-priority-pages-sitemap-audit.ps1). It captures the current sitemap/robots, all sitemap URLs up to 500, core pages, raw metadata/H1/Schema/image-alt indicators and same-host link inventory.
+- Added [audit preparation and scope note](evidence/priority-pages-sitemap-audit-2026-12-07.md). Q-001 is identified from Task 12 baseline as /blog/business-growth-barriers.html; Q-003 is identified in Issue #15 as /blog/why-smaller-competitors-get-more-customers.html. Q-002 mapping and the six featured case-study URLs were not present in the Task 12/15 records reviewed and were not guessed.
+- Script static review was performed, but it has **not** been executed against Production. The current assistant web environment cannot directly open rajtm.ir; no current-day HTTP status is claimed.
+- Latest Issue comments confirm Classic's one-H1 correction and Ivan's route/metadata audit have already been completed according to owner-provided live/browser evidence; these are not reopened.
+- Next action: run the new read-only audit from the owner's Windows environment, review the sitemap coverage and Work link inventory, then identify Q-002 and the six case studies from actual evidence. Separately obtain the owner's intent decision for the four Tala subpages' remaining noindex directives.
+- No Production file/config, robots, sitemap, canonical, Issue comment, Issue status or task completion state was changed.
