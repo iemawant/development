@@ -49,7 +49,9 @@ function Invoke-CurlCapture([string]$url,[string]$bodyPath,[string]$headerPath,[
 }
 
 function Get-Attr([string]$tag,[string]$name) {
-  $pattern = "(?is)\b" + [regex]::Escape($name) + "\s*=\s*(?:""([^""]*)""|'([^']*)'|([^\s>]+))"
+  $doubleQuote = [char]34
+  $singleQuote = [char]39
+  $pattern = '(?is)\b' + [regex]::Escape($name) + '\s*=\s*(?:' + $doubleQuote + '([^' + $doubleQuote + ']*)' + $doubleQuote + '|' + $singleQuote + '([^' + $singleQuote + ']*)' + $singleQuote + '|([^\s>]+))'
   $m = [regex]::Match($tag,$pattern)
   if (-not $m.Success) { return "" }
   foreach ($i in 1..3) { if ($m.Groups[$i].Success) { return [System.Net.WebUtility]::HtmlDecode($m.Groups[$i].Value) } }
@@ -147,7 +149,7 @@ foreach ($url in $targets) {
     if ([string]::IsNullOrWhiteSpace($alt)) { $missingAlt++ }
   }
   $jsonLdTypes = [System.Collections.Generic.List[string]]::new()
-  $jsonLdPattern = "(?is)<script\b[^>]*type\s*=\s*['""]application/ld\+json['""][^>]*>(.*?)</script>"
+  $jsonLdPattern = '(?is)<script\b[^>]*type\s*=\s*(?:' + [char]39 + 'application/ld\+json' + [char]39 + '|' + [char]34 + 'application/ld\+json' + [char]34 + ')[^>]*>(.*?)</script>'
   foreach ($script in [regex]::Matches($raw,$jsonLdPattern)) {
     try {
       $json = $script.Groups[1].Value | ConvertFrom-Json
