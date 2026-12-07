@@ -1,0 +1,73 @@
+# Priority audit follow-up — canonical, Work links and image-alt review
+
+**Date:** 2026-12-07  
+**Source capture:** `Task15-Priority-Audit-20261207-160026`  
+**Production change evidence:** owner-confirmed; no independent live retest transcript attached in this update.
+
+## 1. Owner-confirmed Production changes after the audit capture
+
+The owner reports that the following changes were first applied and tested locally, then applied to the live host:
+
+| URL | Change reported by owner | Evidence status |
+|---|---|---|
+| https://rajtm.ir/services.html | Removed duplicate canonical link; retained one canonical | OWNER-CONFIRMED |
+| https://rajtm.ir/cafe-restaurant.html | Removed duplicate canonical link; retained one canonical | OWNER-CONFIRMED |
+| https://rajtm.ir/packages.html | Removed duplicate canonical link; retained one canonical | OWNER-CONFIRMED |
+| https://rajtm.ir/contact.html | Removed duplicate canonical link; retained one canonical | OWNER-CONFIRMED |
+| https://rajtm.ir/demos/mafia/ | Changed canonical to https://rajtm.ir/demos/mafia/ | OWNER-CONFIRMED |
+
+The owner's sequence was: local edit → local tests → Production deployment. The exact test transcript, HTTP status, redirect count, and post-deployment canonical count/value were not included in the message. Therefore these are recorded as **Owner-confirmed Production changes**, not as independently verified live PASS results.
+
+Important timestamp distinction: the audit capture in `page-audit.csv` still records the pre-change state (two canonical tags on the four core pages and the old `/demos/noir-mafia/` target on Mafia). This is expected because the capture predates the reported edits; it must not be presented as a post-deployment failure.
+
+## 2. Six featured case studies identified from the actual Work link inventory
+
+The six case-study links were found in `same-host-links.csv` with source URL `https://rajtm.ir/work.html`; they were not inferred from demo names:
+
+| Case study | Linked from Work | Present in audited sitemap |
+|---|---|---|
+| /case-studies/rafting-parsi.html | Yes | Yes |
+| /case-studies/raika.html | Yes | Yes |
+| /case-studies/hamisa.html | Yes | Yes |
+| /case-studies/nova-pet.html | Yes | Yes |
+| /case-studies/takapo.html | Yes | Yes |
+| /case-studies/pari-gold.html | Yes | Yes |
+
+The six URLs are also present in `page-audit.csv`, each with HTTP 200, one self-canonical, one H1, and `InSitemap=True`. The same capture reports 32 unique sitemap URLs and zero duplicate `loc` entries. These are results from the owner's 2026-12-07 audit capture, not a fresh test run by the assistant.
+
+## 3. Q-002 remains unresolved
+
+Q-001 and Q-003 have source references in the earlier audit preparation. A search of the Task 15 repository records and Issue #15 comments did not identify a confirmed Q-002 URL. No URL is assigned by guess. Q-002 remains an explicit input gap; it must be recovered from the original brief/backlog or confirmed by the owner/Arshia before it is added to the priority set.
+
+## 4. Image-alt counter review — 21 empty-alt instances
+
+The audit counter reports 21 images with an empty `alt` attribute across seven pages. Reviewing the captured raw HTML shows that the counter groups together different use cases; an empty alt is not automatically a defect.
+
+| Page | Empty-alt count | Source-level context | Preliminary interpretation |
+|---|---:|---|---|
+| /process.html | 1 | RAJ brand mark | Likely decorative/adjacent brand text |
+| /playground.html | 2 | RAJ brand marks | Likely decorative/adjacent brand text |
+| /demos/tala-javaher/ | 6 | Category-tile images each followed by a visible category label | Likely redundant/decorative in this component |
+| /demos/poulad/ | 1 | Empty-source image inside a modal lightbox; title is a separate dynamic element | Dynamic placeholder; inspect runtime JS assignment before deciding |
+| /demos/pari-gold/ | 1 | Image inside quick-view modal beside dynamic product name/description | Dynamic placeholder; inspect runtime JS assignment before deciding |
+| /demos/aadin/ | 1 | Hero image inside a container marked `aria-hidden="true"` | Decorative by explicit accessibility treatment |
+| /demos/lumea/ | 9 | Decorative scent-note SVGs with visible adjacent text labels | Likely redundant/decorative |
+
+The six Tala category images are paired with text labels (گردنبند، گوشواره، انگشتر، دستبند، نیم‌ست، ست کامل). Lumea's note icons are paired with visible category/editorial text. Aadin's hero media wrapper is explicitly `aria-hidden="true"`. These are strong reasons not to replace empty alt text mechanically.
+
+The two modal placeholders (`#lbImage` and `#qvImg`) need a targeted check of their JavaScript update paths to determine whether a meaningful alt is assigned when the image opens. No image-alt patch was made.
+
+## 5. Next stage
+
+1. Revalidate the five owner-reported canonical changes on Production using a read-only check: HTTP status, redirects, canonical count and exact canonical value.
+2. Resolve Q-002 from an authoritative original record; do not infer it.
+3. Inspect the Poulad lightbox and Pari Gold quick-view JavaScript to determine dynamic alt behavior. Only then classify any remaining genuine alt defect.
+4. Continue the main-site priority-page review (title/description, robots/indexability, schema and internal-link destinations). The current capture's missing `meta robots` values on some pages are not, by themselves, defects.
+5. Keep visual/mobile, Core Web Vitals, Search Console/indexation and isolated backup-restore validation as separate uncompleted acceptance checks.
+
+## Limitations
+
+- This document combines the owner's report of deployed changes with source-level analysis of the committed audit capture.
+- No new HTTP request to Production was independently executed for the five changes.
+- The image review is based on raw HTML snapshots, not browser accessibility-tree inspection or runtime modal interaction.
+- No Production file, configuration, sitemap, robots rule or Issue state was changed by this documentation update.
