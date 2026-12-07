@@ -150,3 +150,7 @@
 ## Latest verification — 2026-12-07
 
 The committed [post-deployment report](https://github.com/iemawant/development/blob/main/raj-tasks/task-15/Task15-PostDeploy-Check-20261207-163310/report.txt) records PASS for all five canonical checks: HTTP 200, zero redirects, exactly one canonical and exact self-canonical URL. Both modal JS files were fetched successfully (HTTP 200), but the automated scan did not identify direct .alt or setAttribute('alt') assignments; this is inconclusive and the modal runtime logic remains open. Task #15 remains Open / In Progress.
+
+## Dynamic modal alt source review — 2026-12-07
+
+Source inspection confirms dynamic alt assignments in both modals: Poulad Lightbox assigns `#lbImage.alt = g.alt` from the selected gallery record; Pari Gold Quick View assigns `#qvImg.alt = p.name` from the selected product. Pari Gold also displays `p.name` in `#qvName`. Poulad's gallery data values and runtime accessibility-tree behavior still need verification. See the [source review evidence](evidence/priority-audit-followup-canonical-alt-work-2026-12-07.md).
