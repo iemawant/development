@@ -1,6 +1,6 @@
 # Evidence Index — Task 15
 
-**آخرین بررسی:** 2026-12-05
+**آخرین بررسی:** 2026-12-07
 
 ## شواهد موجود
 
@@ -96,3 +96,10 @@ CSV دقیقاً از آرایه findings گزارش خام ساخته شده ا
 - [Three high-priority fetch_failed revalidation](fetch-failed-high-revalidation-2026-12-07.md): RI7-001, RI7-002 and RI7-003 are all present in the owner-run 2026-12-03 27-URL capture and returned HTTP 200 with zero redirects. The original crawler failure cause remains unknown; this is not a new 2026-12-07 live test.
 - [27-URL follow-up validation report](followup-27url-validation-2026-12-03.md): underlying capture timing, response coverage, limitations and the full URL list.
 - Findings Register rows RI7-001 through RI7-003 have been updated to reflect the later capture without asserting the historical cause is fixed.
+
+
+## Evidence index — priority pages/sitemap preparation, 2026-12-07
+
+- [Priority pages and sitemap/robots audit preparation](priority-pages-sitemap-audit-2026-12-07.md): scope, Q-001/Q-003 source, unknown Q-002 and six case-study URL gaps, invocation and limitations.
+- [Read-only audit script](../scripts/task15-priority-pages-sitemap-audit.ps1): prepared for Windows execution; not yet run.
+- Findings Register structure check: 143 rows × 16 columns after repair; malformed comma/blank-cell rows normalized. This is a data-integrity check, not validation of all finding outcomes.
