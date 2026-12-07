@@ -110,3 +110,5 @@ CSV دقیقاً از آرایه findings گزارش خام ساخته شده ا
 - The 2026-12-07 audit capture is pre-change evidence for the five canonical updates. It is not a post-deployment validation.
 - No independent live retest transcript was attached for these five updates. The next verification is a read-only Production check.
 - Runtime JavaScript review remains open for Poulad lightbox `#lbImage` and Pari Gold quick-view `#qvImg`; no alt patch was applied.
+
+- [Read-only post-deployment verification script](../scripts/task15-postdeploy-canonical-and-alt-js-check.ps1): بررسی HTTP، redirect و canonical پنج صفحه اصلاح‌شده + دریافت و بررسی اولیه JavaScript دو modal. هنوز اجرا نشده است.
