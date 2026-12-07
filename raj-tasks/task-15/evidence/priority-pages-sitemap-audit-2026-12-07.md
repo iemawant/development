@@ -49,3 +49,11 @@ Return the generated folder (or at minimum README.txt, robots.txt, sitemap.xml, 
 - It does not provide mobile screenshots, visual regression, Core Web Vitals/Lighthouse, Search Console, Google indexation state, or rich-results validation.
 - It does not decide whether noindex on Tala Javaher pages is intentional.
 - No current Production HTTP result is claimed by this preparation document.
+
+## Execution results and follow-up — 2026-12-07
+
+The owner supplied the audit output folder `Task15-Priority-Audit-20261207-160026`. Its README records 32 unique sitemap URLs, zero duplicate sitemap loc entries, and 32 audited targets. The page audit reports HTTP 200 and zero redirects for all 32 targets. Six case studies linked from Work were identified and all six appear in sitemap. Detailed reconciliation is in [priority-audit-followup-canonical-alt-work-2026-12-07.md](priority-audit-followup-canonical-alt-work-2026-12-07.md).
+
+After the capture, the owner reports local-tested changes deployed to Production for four duplicate canonical pages and the Mafia self-canonical. These are owner-confirmed but the capture itself is pre-change and must not be treated as post-deploy proof.
+
+Q-002 remains unresolved after searching Task 15 records and Issue #15 comments. The 21 empty-alt counters require context-sensitive review; most are likely decorative/redundant, while two dynamic modal placeholders need runtime JS inspection.
