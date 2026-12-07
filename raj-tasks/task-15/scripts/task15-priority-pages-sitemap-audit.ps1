@@ -1,7 +1,7 @@
 # Task 15 — Priority pages + sitemap/robots audit (read-only)
 # Windows PowerShell 5.1+; uses curl.exe only. No website files/settings are modified.
 # Scope: Home, Services, Work, Blog Hub, known Q-001/Q-003, and URLs discovered in sitemap.
-# Q-002 and the six featured case studies are included if they appear in sitemap/work-page links.
+# Q-002 mapping is not yet confirmed; sitemap URLs and Work-page same-host links are exported for review.
 $ErrorActionPreference = "Stop"
 
 $stamp = Get-Date -Format "yyyyMMdd-HHmmss"
@@ -96,7 +96,11 @@ if (Test-Path $sitemapPath) {
     } elseif ($rootName -eq "urlset") { $sitemapKind = "urlset" }
   } catch { $sitemapKind = "xml-parse-failed" }
 }
-$sitemapUrls = @($sitemapUrls | Where-Object { $_ -match '^https?://' } | Select-Object -Unique)
+$sitemapUrls = @($sitemapUrls | Where-Object { $_ -match '^https?://' })
+$sitemapRawCount = $sitemapUrls.Count
+$sitemapUrls = @($sitemapUrls | Select-Object -Unique)
+$sitemapDuplicateCount = $sitemapRawCount - $sitemapUrls.Count
+$sitemapKeys = @($sitemapUrls | ForEach-Object { Get-UrlKey $_ })
 $sitemapUrls | Set-Content (Join-Path $root "sitemap-urls.txt") -Encoding UTF8
 
 # Audit all sitemap URLs (maximum 500), plus the required priority pages.
@@ -158,7 +162,7 @@ foreach ($url in $targets) {
     $href = Get-Attr $anchor.Value "href"
     if ([string]::IsNullOrWhiteSpace($href) -or $href -match '^(?i)(#|mailto:|tel:|javascript:|data:)') { continue }
     try {
-      $abs = if ($href -match '^https?://') { [uri]$href } else { [uri]([uri]$url,$href) }
+      $abs = if ($href -match '^https?://') { [uri]$href } else { [System.Uri]::new([uri]$url,$href) }
       if ($abs.Host -eq "rajtm.ir") {
         $sameHostLinks++
         $linkRows.Add([pscustomobject]@{
@@ -180,7 +184,7 @@ foreach ($url in $targets) {
     Title=$title; Description=$description; CanonicalCount=$canonicals.Count; Canonical=($canonicals -join " || ")
     MetaRobots=$robotsMeta; XRobotsTag=$xRobots; H1Count=$h1.Count; H1Text=($h1 -join " || ")
     ImageCount=$images.Count; ImagesMissingAlt=$missingAlt; JsonLdTypes=($jsonLdTypes -join " || ")
-    SameHostAnchorCount=$sameHostLinks; InSitemap=($sitemapUrls -contains $url)
+    SameHostAnchorCount=$sameHostLinks; InSitemap=($sitemapKeys -contains $key)
     CurlOutput=($result.Output -replace '\s+',' ')
   })
 
@@ -191,7 +195,6 @@ foreach ($url in $targets) {
 $summary | Export-Csv (Join-Path $root "page-audit.csv") -NoTypeInformation -Encoding UTF8
 $linkRows | Export-Csv (Join-Path $root "same-host-links.csv") -NoTypeInformation -Encoding UTF8
 
-$sitemapKeys = @($sitemapUrls | ForEach-Object { Get-UrlKey $_ })
 $coverage = foreach ($u in $coreUrls) {
   [pscustomobject]@{ PriorityURL=$u; InSitemap=($sitemapKeys -contains (Get-UrlKey $u)) }
 }
@@ -202,6 +205,7 @@ $report = @(
   "Timestamp: $(Get-Date -Format o)"
   "Sitemap kind: $sitemapKind"
   "Sitemap URL count (unique): $($sitemapUrls.Count)"
+  "Sitemap duplicate loc count: $sitemapDuplicateCount"
   "Target count audited: $($targets.Count)"
   "Target list truncated at 500: $truncated"
   "robots.txt curl exit: $($robotsMeta.Exit)"
@@ -210,6 +214,7 @@ $report = @(
   "Page results: page-audit.csv"
   "Same-host links: same-host-links.csv"
   "Priority sitemap coverage: priority-sitemap-coverage.csv"
+  "Q-002 label mapping is not confirmed by Task 12/15 records reviewed; use sitemap and Work link inventory to identify it without guessing."
   "All captured HTML and response headers are stored in html/ and headers/."
   "Limitations: regex-based raw-HTML parsing only; this does not replace rendered-DOM, mobile visual, Core Web Vitals, Google indexation, or Search Console checks."
   "No website files or settings were modified."
