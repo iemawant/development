@@ -271,3 +271,5 @@
 - Findings Register با RI7-144 تا RI7-148 تکمیل شد و RI7-036 به‌عنوان اصلاح گزارش‌شده مالک به‌روزرسانی شد؛ هیچ‌کدام به‌عنوان تست مستقل Production PASS علامت‌گذاری نشدند.
 - گزارش تفصیلی: [priority-audit-followup-canonical-alt-work-2026-12-07.md](evidence/priority-audit-followup-canonical-alt-work-2026-12-07.md).
 - گام بعد: (1) read-only Production recheck پنج canonical اصلاح‌شده، (2) بازیابی Q-002 از منبع اصلی، (3) بررسی JS مودال‌های Poulad و Pari Gold، (4) ادامه کنترل indexability و metadata صفحات اصلی. هیچ تغییر دیگری در Production یا Issue انجام نشد.
+
+- اسکریپت [post-deployment canonical and alt JS check](scripts/task15-postdeploy-canonical-and-alt-js-check.ps1) ایجاد شد. این اسکریپت فقط GET انجام می‌دهد؛ پنج URL را از نظر HTTP/redirect/canonical بررسی می‌کند و دو JS مربوط به lightbox/quick-view را برای assignment مستقیم `.alt` دانلود و جست‌وجو می‌کند. اجرای اسکریپت هنوز گزارش نشده است.
