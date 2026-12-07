@@ -146,3 +146,7 @@
 - Task #15 همچنان Open / In Progress است. هیچ Issue comment یا تغییر وضعیت انجام نشده است.
 
 - اسکریپت read-only مرحله بعد آماده شد: [task15-postdeploy-canonical-and-alt-js-check.ps1](scripts/task15-postdeploy-canonical-and-alt-js-check.ps1). این اسکریپت ۵ Canonical اصلاح‌شده را روی Production می‌سنجد و فایل‌های JS دو modal را برای بررسی assignment مربوط به alt دریافت می‌کند. اجرای آن هنوز منتظر خروجی Windows مالک است.
+
+## Latest verification — 2026-12-07
+
+The committed [post-deployment report](https://github.com/iemawant/development/blob/main/raj-tasks/task-15/Task15-PostDeploy-Check-20261207-163310/report.txt) records PASS for all five canonical checks: HTTP 200, zero redirects, exactly one canonical and exact self-canonical URL. Both modal JS files were fetched successfully (HTTP 200), but the automated scan did not identify direct .alt or setAttribute('alt') assignments; this is inconclusive and the modal runtime logic remains open. Task #15 remains Open / In Progress.
