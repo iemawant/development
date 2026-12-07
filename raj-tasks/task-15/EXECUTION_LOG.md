@@ -273,3 +273,11 @@
 - گام بعد: (1) read-only Production recheck پنج canonical اصلاح‌شده، (2) بازیابی Q-002 از منبع اصلی، (3) بررسی JS مودال‌های Poulad و Pari Gold، (4) ادامه کنترل indexability و metadata صفحات اصلی. هیچ تغییر دیگری در Production یا Issue انجام نشد.
 
 - اسکریپت [post-deployment canonical and alt JS check](scripts/task15-postdeploy-canonical-and-alt-js-check.ps1) ایجاد شد. این اسکریپت فقط GET انجام می‌دهد؛ پنج URL را از نظر HTTP/redirect/canonical بررسی می‌کند و دو JS مربوط به lightbox/quick-view را برای assignment مستقیم `.alt` دانلود و جست‌وجو می‌کند. اجرای اسکریپت هنوز گزارش نشده است.
+
+## Production post-deployment verification — 2026-12-07 16:33:10
+
+Owner-generated read-only report: [report.txt](https://github.com/iemawant/development/blob/main/raj-tasks/task-15/Task15-PostDeploy-Check-20261207-163310/report.txt). PASS for all five URLs: services, cafe-restaurant, packages, contact and demos/mafia. Each returned CurlExit=0, HTTP 200, final URL equal to requested URL, zero redirects, exactly one canonical, and the exact expected self-canonical value. The five findings now have production test evidence supplied by the owner and committed to the repository.
+
+The report also confirms HTTP 200 for both JavaScript assets (Poulad app.js and Pari Gold app.js). It found the expected modal identifiers (lbImage, lbTitle, qvImg, qvName) but did not find direct .alt assignments or setAttribute('alt') patterns for those identifiers. This limited scan is inconclusive: it does not rule out helper functions, aria-label, DOM property aliases, templating, or alt assignment through another variable. Do not mark the modal accessibility checks resolved yet.
+
+No Production files were modified by this check. Next action: inspect the actual modal open/update functions and their image data sources in both JS files, then test the accessibility tree if needed.
