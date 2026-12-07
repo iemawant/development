@@ -112,3 +112,9 @@ CSV دقیقاً از آرایه findings گزارش خام ساخته شده ا
 - Runtime JavaScript review remains open for Poulad lightbox `#lbImage` and Pari Gold quick-view `#qvImg`; no alt patch was applied.
 
 - [Read-only post-deployment verification script](../scripts/task15-postdeploy-canonical-and-alt-js-check.ps1): بررسی HTTP، redirect و canonical پنج صفحه اصلاح‌شده + دریافت و بررسی اولیه JavaScript دو modal. هنوز اجرا نشده است.
+
+
+## Evidence index — Poulad gallery/lightbox browser validation, 2026-12-07
+
+- [Poulad gallery and lightbox validation](poulad-lightbox-browser-validation-2026-12-07.md): 10/10 gallery assets returned HTTP 200/image-webp; owner manually confirmed images, alt text, buttons and lightbox work in the live browser.
+- Poulad portion of RI7-148 is verified. Pari Gold Quick View remains pending a separate runtime/browser test; do not close the combined finding completely yet.
