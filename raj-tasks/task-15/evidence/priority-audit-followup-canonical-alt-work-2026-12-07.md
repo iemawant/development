@@ -92,3 +92,14 @@ Reviewed the exact committed JavaScript sources supplied under [scripts/js](http
 - Pari Gold `pari-gold-app.js`: `openQv(id)` obtains the product record via `byId(id)`, then assigns `$('#qvImg').src = p.img` and `$('#qvImg').alt = p.name`; the same product name is assigned to `#qvName`. The Quick View image therefore receives the product name as its alt text in source code.
 
 This resolves the earlier automated scan's false negative for direct alt assignment. It does not prove that all alt values are meaningful, nor replace a browser runtime/accessibility-tree check. No code or Production files were changed; source review only. Remaining check: inspect Poulad gallery data for populated, descriptive `alt` values and optionally verify both dialogs in browser.
+
+
+## Poulad gallery and lightbox — owner browser validation, 2026-12-07
+
+The ten image resources referenced by the Poulad gallery data were individually checked from the live host. Every asset returned HTTP 200, Content-Type image/webp, and a response size above 1 KB (10/10 PASS). The exact asset names and byte sizes are recorded in [Poulad gallery/lightbox browser validation](poulad-lightbox-browser-validation-2026-12-07.md).
+
+After the resource check, the owner manually tested the live page at https://rajtm.ir/demos/poulad/ and confirmed that gallery images, alt text, buttons and lightbox behavior all work correctly. This is classified as **owner-reported browser PASS**, not an assistant-run browser test.
+
+The source review is consistent: Poulad showLightbox() assigns the selected gallery record's g.src and g.alt to the lightbox image. The earlier limited automated scan was therefore a false negative/inconclusive result for this dynamic assignment. No code or Production file was changed during verification.
+
+**Status correction:** the Poulad gallery/lightbox part is verified. The separate Pari Gold Quick View still has source-level alt assignment evidence but no browser result in this batch. Therefore the combined empty-alt finding RI7-148 remains **partially resolved**, not fully closed. No mechanical alt changes were made to decorative images with meaningful adjacent text or explicit aria-hidden treatment.
