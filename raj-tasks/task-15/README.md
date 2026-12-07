@@ -134,3 +134,13 @@
 6. بررسی Hash بک‌آپ و Restore آزمایشی فقط روی کپی مستقل؛ Restore آزمایشی هنوز مستند نشده است.
 
 **وضعیت Issue #15 همچنان Open / In Progress است.** هیچ تغییر جدیدی روی Production یا وضعیت Issue انجام نشده است.
+
+## Priority audit follow-up — 2026-12-07
+
+- مالک تأیید کرد duplicate canonical چهار صفحه Services، Cafe-Restaurant، Packages و Contact را ابتدا در Local حذف و تست کرده، سپس روی هاست Production اعمال کرده است. همچنین canonical دمو Mafia را به self-canonical `https://rajtm.ir/demos/mafia/` تغییر داده و روی Production اعمال کرده است. این نتایج با برچسب Owner-confirmed ثبت شده‌اند؛ transcript تست پس از Deploy در این به‌روزرسانی موجود نیست.
+- Capture ممیزی ۷ دسامبر مربوط به قبل از این تغییرات است و به همین دلیل هنوز دو canonical در چهار صفحه و canonical قدیمی Mafia را نشان می‌دهد.
+- شش Case Study از لینک‌های واقعی صفحه Work شناسایی شدند و هر شش در sitemap و capture با HTTP 200، یک self-canonical و یک H1 حضور دارند: rafting-parsi، raika، hamisa، nova-pet، takapo و pari-gold.
+- Q-002 در اسناد بررسی‌شده و کامنت‌های Issue #15 یافت نشد؛ URL آن عمداً حدس زده نشده است.
+- ۲۱ مورد empty-alt بازبینی اولیه شدند؛ بیشترشان عناصر تزئینی یا دارای متن مجاورند. دو placeholder مربوط به مودال Poulad و Pari Gold برای بررسی runtime JS باز مانده‌اند.
+- جزئیات در [Priority audit follow-up](evidence/priority-audit-followup-canonical-alt-work-2026-12-07.md) ثبت شده است.
+- Task #15 همچنان Open / In Progress است. هیچ Issue comment یا تغییر وضعیت انجام نشده است.
