@@ -234,3 +234,14 @@
 - گزارش جامع، نوع شواهد (Owner-reported Live / Browser tests در برابر Source review)، محدودیت‌ها و rollback در [Ivan Final Technical Audit](ivan/IVAN_FINAL_TECHNICAL_AUDIT_2026-12-05.md) ثبت شد.
 - این گزارش فقط ممیزی Ivan را PASS می‌کند؛ بررسی تمام slugها و تعاملات، CWV، visual regression، Rich Results، Search Console و سایر موارد Task #15 خارج از این بسته باقی است. Task #15 همچنان In progress است و Done اعلام نمی‌شود.
 - هیچ تغییری در robots ریشه، سیاست indexability دامنه یا صفحات دیگر اعمال نشد.
+
+
+## 2026-12-07 — Reconciliation of the three original high-priority fetch_failed findings
+
+- Re-read Issue #15 and its latest comments. The owner-run follow-up capture for 27 URLs dated 2026-12-03 explicitly includes all three original high-priority fetch_failed URLs.
+- The capture report records 27/27 HTTP 200, 27/27 zero redirects, CurlExit=0, and requested/final URL equality. This supersedes the earlier snapshot as evidence of the later observed HTTP state, but it does not explain the original crawler failures.
+- Direct opens of the three Production URLs from the current assistant web environment were inaccessible. No fresh 2026-12-07 HTTP status is claimed.
+- Created [fetch-failed-high-revalidation-2026-12-07.md](evidence/fetch-failed-high-revalidation-2026-12-07.md) with URL-by-URL evidence and explicit limitations.
+- Updated RI7-001, RI7-002 and RI7-003 in `FINDINGS_REGISTER.csv` to `PRODUCTION_LIVE_TEST_PASS / PRODUCTION_HTTP_TEST_PASS / NONE_CURRENT_CAPTURE`. Historical root cause remains UNKNOWN. The separate canonical questions for Chaapkhoneh and the Raj Industrial article remain open for their own intent/equivalence review.
+- No Production files/settings, sitemap, robots, canonical directives or Issue status changed.
+- This is evidence reconciliation, not proof that the original crawler bug is fixed or that the URLs were re-tested today.
