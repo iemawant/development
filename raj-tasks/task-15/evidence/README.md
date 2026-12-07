@@ -89,3 +89,10 @@ CSV دقیقاً از آرایه findings گزارش خام ساخته شده ا
 - [Ivan Final Technical Audit](../ivan/IVAN_FINAL_TECHNICAL_AUDIT_2026-12-05.md): بازبینی source snapshot، تست‌های HTTP و sitemap ارائه‌شده توسط مالک، DOM دو route، route نمونه محصول، Schema policy، محدودیت‌ها و rollback.
 - شواهد Live و Browser Console در این گزارش با برچسب owner-reported ثبت شده‌اند؛ تست مستقل دستیار روی Production ادعا نشده است.
 - RI7-143 finding متادیتای Ivan است؛ RI7-132 اصلی به finding قبلی Volta تعلق دارد.
+
+
+## Evidence index — high-priority fetch_failed revalidation, 2026-12-07
+
+- [Three high-priority fetch_failed revalidation](fetch-failed-high-revalidation-2026-12-07.md): RI7-001, RI7-002 and RI7-003 are all present in the owner-run 2026-12-03 27-URL capture and returned HTTP 200 with zero redirects. The original crawler failure cause remains unknown; this is not a new 2026-12-07 live test.
+- [27-URL follow-up validation report](followup-27url-validation-2026-12-03.md): underlying capture timing, response coverage, limitations and the full URL list.
+- Findings Register rows RI7-001 through RI7-003 have been updated to reflect the later capture without asserting the historical cause is fixed.
