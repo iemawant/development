@@ -300,3 +300,13 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - Source review با این نتیجه سازگار است: showLightbox() تصویر و alt را از رکورد Gallery انتخاب‌شده به #lbImage منتقل می‌کند.
 - نتیجه Poulad بسته شد؛ تست runtime مجزای Pari Gold Quick View هنوز در شواهد این مرحله وجود ندارد، بنابراین RI7-148 فقط partially resolved است.
 - هیچ فایل سایت یا تنظیم Production تغییر نکرد؛ این مرحله فقط بررسی و مستندسازی بود.
+
+
+## Pari Gold Quick View runtime/browser validation — 2026-12-08
+
+- مالک صفحه زنده https://rajtm.ir/demos/pari-gold/ را در مرورگر باز کرد، Quick View محصول «دستبند زنجیری «آریا»» را نمایش داد و اسکریپت read-only بررسی DOM را در Console اجرا کرد.
+- خروجی: `modalVisible=true`; `imageSrc=assets/img/braid.jpg`; `imageAlt=دستبند زنجیری «آریا»`; `productName=دستبند زنجیری «آریا»`; `imageLoaded=true`; `imageNaturalWidth` مثبت.
+- نتیجه: تصویر Quick View بارگذاری شده و alt دقیقاً با نام محصول تطابق دارد (**OWNER-REPORTED BROWSER RUNTIME PASS**).
+- پیام‌های Chrome با عنوان `[Intervention] Slow network ... Fallback font will be used` مربوط به بارگذاری فونت و fallback است؛ خطای تصویر یا Quick View محسوب نمی‌شوند و در خروجی DOM نیز بارگذاری تصویر موفق بوده است.
+- همراه با تست دستی قبلی Poulad، دو placeholder داینامیک `#lbImage` و `#qvImg` در RI7-148 اکنون شواهد Runtime مرورگر دارند. این نتیجه فقط این دو modal را تأیید می‌کند و به معنی رفع مکانیکی تمام ۲۱ شمارنده empty-alt نیست؛ موارد تزئینی/سایر موارد باید جداگانه adjudicate شوند.
+- هیچ فایل سایت یا تنظیم Production تغییر نکرد؛ این مرحله فقط تست مرورگر و مستندسازی بود.
