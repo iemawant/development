@@ -118,3 +118,9 @@ CSV دقیقاً از آرایه findings گزارش خام ساخته شده ا
 
 - [Poulad gallery and lightbox validation](poulad-lightbox-browser-validation-2026-12-07.md): 10/10 gallery assets returned HTTP 200/image-webp; owner manually confirmed images, alt text, buttons and lightbox work in the live browser.
 - Poulad portion of RI7-148 is verified. Pari Gold Quick View remains pending a separate runtime/browser test; do not close the combined finding completely yet.
+
+
+## Evidence index — Pari Gold Quick View runtime validation, 2026-12-08
+
+- [Pari Gold Quick View runtime/browser validation](pari-gold-quick-view-browser-validation-2026-12-08.md): owner-run Console check confirms the Quick View modal is visible, the product image loads, and `#qvImg` alt exactly matches `#qvName` for the tested product.
+- Together with the Poulad browser evidence, both dynamic modal placeholders tracked by RI7-148 have runtime/browser evidence. This does not automatically resolve every empty-alt counter in the original site-wide audit.
