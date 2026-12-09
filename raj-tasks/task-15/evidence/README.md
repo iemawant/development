@@ -176,3 +176,8 @@ CSV دقیقاً از آرایه findings گزارش خام ساخته شده ا
 
 - [PowerShell 5.1 parser status correction](PRIORITY-AUDIT-POWERSHELL51-PARSER-FIX-2026-12-09.md): earlier ASCII-only cleanup is not a verified parser fix. Current script remains UNVERIFIED / DO NOT RUN until the exact Desktop file is compared and a Windows PowerShell 5.1 parser-only check passes.
 - [Updated priority audit scope](PRIORITY-AUDIT-SCRIPT-UPDATE-2026-12-09.md): next verified revision should include three additional Blog Hub article URLs (16 explicit targets total).
+
+
+## Evidence index — contextual internal-link recommendation map, 2026-12-09
+
+- [Contextual internal-link recommendation map](CONTEXTUAL-INTERNAL-LINK-MAP-2026-12-09.md): existing link architecture and prioritized proposed links for Cafe-Restaurant, Services, Q-001/Q-002/Q-003 and three Blog Hub articles; explicitly separates executed Case Studies from conceptual showcases. Recommendation only; no links were implemented.
