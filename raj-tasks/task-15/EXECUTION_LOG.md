@@ -387,3 +387,17 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - گزارش مستقل RI7-144–RI7-147 authorization and rollback review ایجاد/به‌روزرسانی شد و چهار ردیف رجیستر نیز با همین محدودیت‌ها همگام شدند.
 - وضعیت: تست فنی Canonical تأییدشده توسط مالک؛ مرجع مجوز و rollback همچنان NOT EVIDENCED / NOT VERIFIED. هیچ تغییر Production، restore یا Issue comment انجام نشد.
 - قدم بعد: دریافت مرجع مجوز جداگانه (اگر وجود دارد) و فایل/manifest نسخه سالم قبل از ۷ دسامبر؛ در غیر این صورت ارجاع شفاف شکاف به Review مدیریت. هیچ Patch مجدد انجام نشود.
+
+
+## 2026-12-09 — تطبیق Sitemap، Indexability و گراف لینک داخلی
+
+- Capture مالک از ۷ دسامبر (Task15-Priority-Audit-20261207-160026) به‌صورت مجدد و ساختاری بررسی شد: sitemap.xml دارای ۳۲ loc یکتا و بدون duplicate است؛ ۳۲ URL در page-audit.csv دقیقاً با ۳۲ URL در XML تطابق دارند.
+- در همان snapshot، هر ۳۲ صفحه HTTP 200 و صفر redirect دارند. ۲۳ صفحه meta robots صریح index/follow دارند؛ ۹ صفحه meta robots ندارند و هیچ‌یک noindex نیستند. در هدرهای ۳۲ صفحه X-Robots-Tag مشاهده نشد. نبود meta robots به‌تنهایی noindex محسوب نمی‌شود.
+- robots.txt با HTTP 200 دریافت شده و Allow/Disallow/Sitemap directives آن در گزارش مستقل ثبت شد. این شواهد snapshot مورخ ۷ دسامبر هستند، نه Capture تازه ۹ دسامبر.
+- شش Case Study واقعی Work (Rafting Parsi، Raika، Hamisa، Nova Pet، Takapo و Pari Gold) همگی HTTP 200، بدون redirect، یک self-canonical، index/follow، یک H1 و حضور در sitemap دارند. عمق هر شش مورد در گراف raw HTML برابر ۲ است. پنج مورد یک ورودی از Work و Nova Pet دو ورودی از Work و صفحه Demo دارد.
+- گراف same-host-links.csv شامل ۷۶۴ anchor از ۲۹ صفحه منبع و ۱۰۶ مقصد داخلی یکتا است. در محدوده ۳۲ صفحه sitemap، هر ۳۲ صفحه از Home قابل دسترسی‌اند؛ orphan با صفر inlink در این گراف وجود ندارد؛ توزیع depth برابر ۱ صفحه در عمق ۰، ۹ صفحه در عمق ۱ و ۲۲ صفحه در عمق ۲ است. این نتیجه محدود به همان ۳۲ URL و HTML اولیه است.
+- ۷۴ مقصد داخلی یکتا خارج از مجموعه sitemap شناسایی شد؛ خارج‌بودن از sitemap به‌تنهایی Broken Link نیست. وضعیت HTTP این مقصدها هنوز بررسی نشده و باید به‌صورت هدفمند بررسی شوند.
+- سه مقاله Blog Hub در لینک‌های صفحه blog.html دیده شدند (هرکدام دو anchor) اما در sitemap ۳۲تایی snapshot وجود نداشتند: hazine-tarahi-site.html، menu-online-ya-site-cafe.html و sabt-kasbokar-google-map-neshan-balad.html. فایل‌های مرجع مخزن برای هر سه self-canonical، index/follow و یک H1 دارند؛ Last-Modified هدر sitemap برابر ۲۶ نوامبر است. به‌دلیل نبود Capture جدید، این سه مورد به‌عنوان candidate omission با وضعیت pending revalidation در RI7-151 تا RI7-153 ثبت شدند، نه defect قطعی جاری.
+- گزارش [Sitemap, indexability, inlink and depth reconciliation](evidence/SITEMAP-INDEXABILITY-INLINK-DEPTH-RECONCILIATION-2026-12-09.md) ایجاد شد و Findings Register از ۱۵۰ به ۱۵۳ ردیف به‌روزرسانی شد.
+- نتیجه: T-SEO-001/015 برای شش Case Study با شواهد موجود تکمیل‌شده؛ T-SEO-002 در سطح XML integrity و snapshot coverage انجام شده اما سه omission نیازمند Capture جاری‌اند؛ T-SEO-003/004 در محدوده ۳۲ URL تکمیل شده‌اند؛ T-SEO-005/006/007 برای ۷۴ مقصد خارج از sitemap هنوز باز است.
+- هیچ sitemap/robots/Production change یا URL Inspection انجام نشد. این گراف، وضعیت ایندکس موتور جست‌وجو را اثبات نمی‌کند.
