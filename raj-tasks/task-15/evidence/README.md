@@ -189,3 +189,8 @@ CSV دقیقاً از آرایه findings گزارش خام ساخته شده ا
 
 
 - Cross-reference update: 18/74 distinct out-of-sitemap internal targets overlap the earlier 27-URL capture (all 27 captured URLs returned HTTP 200/zero redirects on 2026-12-03); 56 do not overlap that bundle and still require cross-reference against other prior evidence before any new request. The three Blog Hub sitemap candidates had HTTP 200/zero redirects in the 2026-12-03 capture, with pre-update duplicate H1; current repository source has one H1 and valid BlogPosting JSON-LD, while fresh live post-update capture remains pending.
+
+
+## Evidence index — Findings Register status reconciliation, 2026-12-09
+
+- [Findings Register status reconciliation](FINDINGS-REGISTER-STATUS-RECONCILIATION-2026-12-09.md): 153 rows × 16 columns; 102 review-priority findings remain UNVERIFIED (93 canonicalised, 6 redirected, 3 canonical_missing); all 13 high and 4 medium rows have later evidence/status. Full comparable 189-page re-audit remains open.
