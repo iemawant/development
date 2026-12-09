@@ -121,7 +121,7 @@ Updated evidence:
 
 1. Obtain the exact Desktop PowerShell file that generated the parser errors; compare it to the current repository source. Do not run the audit until Windows PowerShell 5.1 parser validation passes.
 2. Re-capture current sitemap.xml and robots.txt read-only; revalidate RI7-151–RI7-153 against current live article URLs.
-3. Check the 74 out-of-sitemap internal link targets with a low-load, deduplicated HTTP check and classify intentional exclusions separately from real broken destinations.
+3. Reconcile the 74 out-of-sitemap internal link targets against the earlier 27-URL capture (18 overlap; 56 do not overlap that bundle) and all other prior live evidence; only then run low-load HTTP checks for uncovered targets. Classify intentional exclusions separately from real broken destinations.
 4. Investigate Bingbot 403 using reproducible user-agent-specific evidence and hosting/security logs.
 5. Produce the contextual internal-link recommendation map; do not deploy links without approval.
 6. Measure CWV with lab/field separation and continue Schema QA on priority pages.
@@ -137,3 +137,12 @@ Updated evidence:
 - T-SEO-012: schema coverage triage records 12/32 pages with detected JSON-LD types and 20/32 without; the latter are not automatically defects. Q-001/Q-002/Q-003 and three new Blog Hub articles have syntactically valid BlogPosting-related JSON-LD in the available evidence. Six Case Studies, Work and Blog Hub are prioritized for optional structured-data review.
 - Schema recommendations and guardrails are documented in SCHEMA-COVERAGE-TRIAGE-2026-12-09.md. No schema patch, Rich Results validation or Production deployment was performed.
 - T-SEO-011 Core Web Vitals lab/field measurements remain open; no score or CrUX result is claimed.
+
+
+## 10. Cross-reference update — prior 27-URL HTTP capture, 2026-12-09
+
+- The 74 distinct out-of-sitemap targets from the 2026-12-07 same-host link inventory were compared with the 2026-12-03 27-URL capture.
+- 18/74 appear in that prior capture; the 27-URL bundle records HTTP 200 and zero redirects for all included URLs at its capture time.
+- 56/74 do not overlap that specific bundle. This is not a claim that all 56 are untested across every other evidence source; cross-reference canonical follow-ups and demo-specific tests before requesting new HTTP checks.
+- The three Blog Hub sitemap candidates had HTTP 200/zero redirects on 2026-12-03, but two H1 elements each in the pre-update capture. Current repository sources have one H1 and valid BlogPosting JSON-LD; owner reports the updated files were deployed. A fresh live HTML capture after that update remains pending.
+- Findings RI7-151–RI7-153 now retain both the older HTTP/H1 evidence and the current source/owner-reported state without conflating them.
