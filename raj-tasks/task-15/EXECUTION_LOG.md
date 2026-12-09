@@ -422,3 +422,12 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - ۲۰ صفحه بدون JSON-LD به‌عنوان نقص قطعی علامت‌گذاری نشدند. اولویت بررسی آتی: شش Case Study، Work، Blog Hub، Services و Packages؛ با تفکیک پروژه‌های اجراشده از Concept Showcase و بدون ساختن ادعا/قیمت/نتیجه.
 - گزارش [Schema Coverage Triage](evidence/SCHEMA-COVERAGE-TRIAGE-2026-12-09.md) ایجاد شد. هیچ Schema/Production patch یا URL Inspection انجام نشد.
 - وضعیت T-SEO-012: coverage triage و اولویت‌بندی تکمیل؛ طراحی نهایی، Rich Results validation و هرگونه patch مجوزدار همچنان باز است.
+
+
+## 2026-12-09 — Cross-reference لینک‌های خارج از Sitemap با Capture قبلی
+
+- ۷۴ مقصد داخلی خارج از sitemap snapshot با گزارش ۲۷ URL مورخ ۳ دسامبر cross-reference شد.
+- ۱۸ مورد از ۷۴ مقصد در آن bundle وجود دارند؛ آن bundle برای هر ۲۷ URL نتیجه HTTP 200 و صفر redirect ثبت کرده بود. این شواهد قدیمی‌تر است و فقط وضعیت زمان capture را ثابت می‌کند.
+- ۵۶ مقصد خارج از sitemap در همان bundle ۲۷ URL حضور ندارند. این عدد به معنی ۵۶ لینک خراب یا حتی ۵۶ مورد قطعاً تست‌نشده در کل تاریخچه نیست؛ باید با سایر گزارش‌های زنده و canonical-specific نیز تطبیق داده شوند.
+- سه مقاله Hazine، Menu Online و Sabt Kasbokar در Capture مورخ ۳ دسامبر HTTP 200/zero redirect داشته‌اند، اما دو H1 قبل از اصلاح داشته‌اند. فایل‌های source فعلی یک H1 و JSON-LD BlogPosting معتبر دارند و مالک انتشار نسخه اصلاح‌شده را گزارش کرده است؛ Capture زنده بعد از اصلاح هنوز موجود نیست.
+- گزارش Sitemap/Link Graph و ردیف‌های RI7-151 تا RI7-153 با این تاریخچه تکمیل شدند. هنوز هیچ مقصدی صرفاً به‌دلیل نبودن در sitemap broken تلقی نشده است.
