@@ -1,0 +1,5 @@
+﻿HTTP_CODE=200
+FINAL_URL=https://rajtm.ir/blog/why-smaller-competitors-get-more-customers.html
+REDIRECT_COUNT=0
+CONTENT_TYPE=text/html
+SIZE_DOWNLOAD=51133

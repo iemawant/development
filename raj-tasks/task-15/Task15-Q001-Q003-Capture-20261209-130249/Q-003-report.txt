@@ -1,0 +1,61 @@
+﻿TASK 15 — Q-003 PRODUCTION CAPTURE
+Captured: 2026-12-09 13:02:54 +03:30
+
+REQUEST
+Requested URL: https://rajtm.ir/blog/why-smaller-competitors-get-more-customers.html
+Curl exit code: 0
+HTTP status: 200
+Final URL: https://rajtm.ir/blog/why-smaller-competitors-get-more-customers.html
+Redirect count: 0
+Content-Type: text/html
+Downloaded bytes: 51133
+
+RESPONSE HEADERS
+Last-Modified: Thu, 26 Nov 2026 16:36:16 GMT
+Content-Length: 51133
+ETag: "6b086000-c7bd"
+
+RAW HTML METADATA
+Title: چرا رقبای کوچک‌تر مشتریان بیشتری جذب می‌کنند؟ | راژ
+Meta description: چرا مشتریان رقیب کوچک‌تر را انتخاب می‌کنند؟ ۸ دلیل، روش تحلیل رقبا و نقشه تشخیص گلوگاه جذب، اعتماد و فروش را بررسی کنید.
+Canonical count: 1
+Canonical value: https://rajtm.ir/blog/why-smaller-competitors-get-more-customers.html
+Canonical matches requested URL: True
+Robots: index, follow
+Viewport: width=device-width, initial-scale=1
+H1 count: 1
+H1 text:
+چرا رقبای کوچک‌تر از من مشتریان بیشتری جذب می‌کنند؟
+
+OPEN GRAPH
+OG URL: https://rajtm.ir/blog/why-smaller-competitors-get-more-customers.html
+OG title: چرا رقبای کوچک‌تر مشتریان بیشتری جذب می‌کنند؟ | راژ
+OG image: https://rajtm.ir/assets/img/blog-pic/why-smaller-competitors-get-more-customers.webp
+
+STRUCTURED DATA
+JSON-LD script count: 1
+JSON-LD #1 : VALID JSON
+
+IMAGES
+Image count: 5
+Empty or missing alt count: 0
+First image samples:
+SRC: /assets/img/raj-mark.png | ALT: لوگوی راژ
+SRC: https://rajtm.ir/assets/img/blog-pic/why-smaller-competitors-get-more-customers.webp | ALT: نمای مفهومی انتخاب رقیب کوچک‌تر به دلیل شفافیت، اعتماد و خرید ساده‌تر
+SRC: https://rajtm.ir/assets/img/blog-pic/eight-reasons-customers-choose-competitors.webp | ALT: هشت دلیل احتمالی انتخاب رقیب از تمرکز بر مشتری تا معرفی مشتریان قبلی
+SRC: https://rajtm.ir/assets/img/blog-pic/customer-acquisition-journey.webp | ALT: پنج مرحله دیده‌شدن، تناسب پیشنهاد، اعتماد، تبدیل و حفظ مشتری
+SRC: /assets/img/raj-mark.png | ALT: لوگوی راژ
+
+LINKS
+Anchor count: 36
+Internal rajtm.ir links: 29
+External links: 4
+Invalid/unresolved links: 0
+
+HREFLANG
+
+
+FILES
+HTML: C:\Users\Rayaneh Pardaz\Desktop\Task15-Q001-Q003-Capture-20261209-130249\Q-003.html
+Headers: C:\Users\Rayaneh Pardaz\Desktop\Task15-Q001-Q003-Capture-20261209-130249\Q-003-headers.txt
+Curl info: C:\Users\Rayaneh Pardaz\Desktop\Task15-Q001-Q003-Capture-20261209-130249\Q-003-curl-info.txt

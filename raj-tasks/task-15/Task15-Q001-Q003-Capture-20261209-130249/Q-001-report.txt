@@ -1,0 +1,62 @@
+﻿TASK 15 — Q-001 PRODUCTION CAPTURE
+Captured: 2026-12-09 13:02:54 +03:30
+
+REQUEST
+Requested URL: https://rajtm.ir/blog/business-growth-barriers.html
+Curl exit code: 0
+HTTP status: 200
+Final URL: https://rajtm.ir/blog/business-growth-barriers.html
+Redirect count: 0
+Content-Type: text/html
+Downloaded bytes: 53546
+
+RESPONSE HEADERS
+Last-Modified: Thu, 26 Nov 2026 06:35:47 GMT
+Content-Length: 53546
+ETag: "6b07d343-d12a"
+
+RAW HTML METADATA
+Title: چرا کسب‌وکار با وجود کیفیت خوب رشد نمی‌کند؟ ۶ دلیل اصلی | راژ
+Meta description: چرا کیفیت خوب همیشه به رشد کسب‌وکار منجر نمی‌شود؟ ۶ مانع رایج رشد، نشانه‌های آن‌ها و یک نقشه عملی برای تشخیص مشکلات فروش، بازاریابی و مدیریت.
+Canonical count: 1
+Canonical value: https://rajtm.ir/blog/business-growth-barriers.html
+Canonical matches requested URL: True
+Robots: index, follow
+Viewport: width=device-width, initial-scale=1
+H1 count: 1
+H1 text:
+چرا بعضی کسب‌وکارها با وجود کیفیت خوب، رشد نمی‌کنند؟
+
+OPEN GRAPH
+OG URL: https://rajtm.ir/blog/business-growth-barriers.html
+OG title: چرا کسب‌وکار با وجود کیفیت خوب رشد نمی‌کند؟ ۶ دلیل اصلی
+OG image: https://rajtm.ir/assets/img/blog-pic/business-growth-barriers.webp
+
+STRUCTURED DATA
+JSON-LD script count: 1
+JSON-LD #1 : VALID JSON
+
+IMAGES
+Image count: 6
+Empty or missing alt count: 0
+First image samples:
+SRC: /assets/img/raj-mark.png | ALT: لوگوی راژ
+SRC: /assets/img/blog-pic/business-growth-barriers.webp | ALT: نمودار شش حلقه رشد کسب‌وکار از شناخت بازار و ارزش پیشنهادی تا جذب، فروش، حفظ مشتری و عملیات
+SRC: /assets/img/blog-pic/quality-vs-perceived-value.webp | ALT: مقایسه کیفیت واقعی محصول یا خدمت با ارزش درک‌شده از نگاه مشتری
+SRC: /assets/img/blog-pic/six-growth-barriers.webp | ALT: شش مانع اصلی رشد کسب‌وکار از شناخت بازار تا ظرفیت عملیاتی
+SRC: /assets/img/blog-pic/growth-bottleneck-map.webp | ALT: نقشه شش‌مرحله‌ای تشخیص گلوگاه رشد کسب‌وکار
+SRC: /assets/img/raj-mark.png | ALT: لوگوی راژ
+
+LINKS
+Anchor count: 41
+Internal rajtm.ir links: 28
+External links: 10
+Invalid/unresolved links: 0
+
+HREFLANG
+
+
+FILES
+HTML: C:\Users\Rayaneh Pardaz\Desktop\Task15-Q001-Q003-Capture-20261209-130249\Q-001.html
+Headers: C:\Users\Rayaneh Pardaz\Desktop\Task15-Q001-Q003-Capture-20261209-130249\Q-001-headers.txt
+Curl info: C:\Users\Rayaneh Pardaz\Desktop\Task15-Q001-Q003-Capture-20261209-130249\Q-001-curl-info.txt

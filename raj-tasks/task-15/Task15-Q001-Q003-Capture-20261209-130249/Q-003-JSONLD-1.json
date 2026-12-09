@@ -1,0 +1,51 @@
+﻿{
+		"@context": "https://schema.org",
+		"@graph": [
+			{
+				"@type": "Organization",
+				"@id": "https://rajtm.ir/#organization",
+				"name": "راژ",
+				"alternateName": "RAJ",
+				"url": "https://rajtm.ir/",
+				"logo": {
+					"@type": "ImageObject",
+					"url": "https://rajtm.ir/assets/img/raj-mark.png"
+				}
+			},
+			{
+				"@type": "BlogPosting",
+				"@id": "https://rajtm.ir/blog/why-smaller-competitors-get-more-customers.html#article",
+				"mainEntityOfPage": {
+					"@type": "WebPage",
+					"@id": "https://rajtm.ir/blog/why-smaller-competitors-get-more-customers.html"
+				},
+				"headline": "چرا رقبای کوچک‌تر از من مشتریان بیشتری جذب می‌کنند؟",
+				"description": "چرا مشتریان رقیب کوچک‌تر را انتخاب می‌کنند؟ ۸ دلیل، روش تحلیل رقبا و نقشه تشخیص گلوگاه جذب، اعتماد و فروش را بررسی کنید.",
+				"image": [
+					"https://rajtm.ir/assets/img/blog-pic/smaller-competitors-customer-acquisition.webp",
+					"https://rajtm.ir/assets/img/blog-pic/eight-reasons-customers-choose-competitors.webp",
+					"https://rajtm.ir/assets/img/blog-pic/customer-acquisition-journey.webp"
+				],
+				"author": {
+					"@type": "Person",
+					"name": "کیانا"
+				},
+				"publisher": {
+					"@id": "https://rajtm.ir/#organization"
+				},
+				"datePublished": "2026-11-26",
+				"dateModified": "2026-11-26",
+				"inLanguage": "fa-IR",
+				"articleSection": "بازاریابی و جذب مشتری"
+			},
+			{
+				"@type": "BreadcrumbList",
+				"@id": "https://rajtm.ir/blog/why-smaller-competitors-get-more-customers.html#breadcrumb",
+				"itemListElement": [
+					{"@type": "ListItem", "position": 1, "name": "خانه", "item": "https://rajtm.ir/"},
+					{"@type": "ListItem", "position": 2, "name": "وبلاگ", "item": "https://rajtm.ir/blog.html"},
+					{"@type": "ListItem", "position": 3, "name": "چرا رقبای کوچک‌تر از من مشتریان بیشتری جذب می‌کنند؟", "item": "https://rajtm.ir/blog/why-smaller-competitors-get-more-customers.html"}
+				]
+			}
+		]
+	}

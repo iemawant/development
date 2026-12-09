@@ -1,0 +1,24 @@
+﻿{
+	  "@context": "https://schema.org",
+	  "@graph": [
+	    {
+	      "@type": "BlogPosting",
+	      "headline": "چرا بعضی کسب‌وکارها با وجود کیفیت خوب، رشد نمی‌کنند؟",
+	      "description": "چرا کیفیت خوب همیشه به رشد کسب‌وکار منجر نمی‌شود؟ ۶ مانع رایج رشد، نشانه‌های آن‌ها و یک نقشه عملی برای تشخیص مشکلات فروش، بازاریابی و مدیریت.",
+	      "inLanguage": "fa-IR",
+	      "mainEntityOfPage": {"@type": "WebPage", "@id": "https://rajtm.ir/blog/business-growth-barriers.html"},
+	      "author": {"@type": "Organization", "name": "راژ"},
+	      "publisher": {"@type": "Organization", "name": "RAJ", "url": "https://rajtm.ir/"},
+	      "image": "https://rajtm.ir/assets/img/blog-pic/business-growth-barriers.webp",
+	      "datePublished": "2026-11-26"
+	    },
+	    {
+	      "@type": "BreadcrumbList",
+	      "itemListElement": [
+	        {"@type": "ListItem", "position": 1, "name": "خانه", "item": "https://rajtm.ir/"},
+	        {"@type": "ListItem", "position": 2, "name": "وبلاگ", "item": "https://rajtm.ir/blog.html"},
+	        {"@type": "ListItem", "position": 3, "name": "چرا بعضی کسب‌وکارها با وجود کیفیت خوب، رشد نمی‌کنند؟", "item": "https://rajtm.ir/blog/business-growth-barriers.html"}
+	      ]
+	    }
+	  ]
+	}

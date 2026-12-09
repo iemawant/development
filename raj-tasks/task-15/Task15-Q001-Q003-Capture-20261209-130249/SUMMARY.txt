@@ -1,0 +1,8 @@
+﻿
+ID    HTTP Redirects CanonicalCount CanonicalSelf H1Count JSONLDCount EmptyAlt InternalLinks Report                    
+--    ---- --------- -------------- ------------- ------- ----------- -------- ------------- ------                    
+Q-001 200  0                      1          True       1           1        0            28 C:\Users\Rayaneh Pardaz...
+Q-003 200  0                      1          True       1           1        0            29 C:\Users\Rayaneh Pardaz...
+
+
+
