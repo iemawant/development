@@ -186,3 +186,6 @@ CSV دقیقاً از آرایه findings گزارش خام ساخته شده ا
 ## Evidence index — Schema.org / JSON-LD coverage triage, 2026-12-09
 
 - [Schema coverage triage](SCHEMA-COVERAGE-TRIAGE-2026-12-09.md): 12/32 sitemap pages have detected JSON-LD types; 20/32 have no detected JSON-LD (not automatically defects). Includes Q-page and three new article source review, plus prioritized schema recommendations for Case Studies, Work, Blog Hub, Services and Packages.
+
+
+- Cross-reference update: 18/74 distinct out-of-sitemap internal targets overlap the earlier 27-URL capture (all 27 captured URLs returned HTTP 200/zero redirects on 2026-12-03); 56 do not overlap that bundle and still require cross-reference against other prior evidence before any new request. The three Blog Hub sitemap candidates had HTTP 200/zero redirects in the 2026-12-03 capture, with pre-update duplicate H1; current repository source has one H1 and valid BlogPosting JSON-LD, while fresh live post-update capture remains pending.
