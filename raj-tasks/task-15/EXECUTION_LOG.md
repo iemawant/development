@@ -401,3 +401,14 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - گزارش [Sitemap, indexability, inlink and depth reconciliation](evidence/SITEMAP-INDEXABILITY-INLINK-DEPTH-RECONCILIATION-2026-12-09.md) ایجاد شد و Findings Register از ۱۵۰ به ۱۵۳ ردیف به‌روزرسانی شد.
 - نتیجه: T-SEO-001/015 برای شش Case Study با شواهد موجود تکمیل‌شده؛ T-SEO-002 در سطح XML integrity و snapshot coverage انجام شده اما سه omission نیازمند Capture جاری‌اند؛ T-SEO-003/004 در محدوده ۳۲ URL تکمیل شده‌اند؛ T-SEO-005/006/007 برای ۷۴ مقصد خارج از sitemap هنوز باز است.
 - هیچ sitemap/robots/Production change یا URL Inspection انجام نشد. این گراف، وضعیت ایندکس موتور جست‌وجو را اثبات نمی‌کند.
+
+
+## 2026-12-09 — تهیه نقشه پیشنهادی لینک‌سازی داخلی زمینه‌ای (T-SEO-010 / T-SEO-019)
+
+- HTML خام Services، Cafe-Restaurant، Blog Hub، Q-001/Q-002/Q-003، سه مقاله جدید Blog Hub و شش Case Study بررسی شد؛ لینک‌های موجود نیز از same-host-links.csv تطبیق داده شدند.
+- روابط واقعی موجود ثبت شد: Blog Hub به مقاله‌های اولویت‌دار و سه مقاله جدید لینک می‌دهد؛ Q-001/Q-002/Q-003 مجموعه‌ای از لینک‌های مرتبط به مقالات جذب مشتری، برندینگ، CRM و اتوماسیون دارند؛ Case Studyها به Work، بخش‌های مرتبط Services و Contact برمی‌گردند.
+- خلأ مهم: Cafe-Restaurant در capture موجود لینک زمینه‌ای مستقیم به Case Studyهای Raika و Hamisa ندارد؛ Services نیز در capture به Case Studyهای منفرد لینک مستقیم ندارد. لینک پیشنهادی Raika/Hamisa در صفحه خدمات کافه/رستوران و Rafting Parsi در Services تهیه شد.
+- پیشنهادهای تکمیلی برای cross-link بین Q-001/Q-002/Q-003 و سه مقاله جدید نیز بر اساس موضوع واقعی متن ثبت شد.
+- تفکیک تحریریه‌ای رعایت شد: Rafting Parsi، Raika و Hamisa پروژه‌های اجراشده‌اند؛ Nova Pet، Takapo و Pari Gold صریحاً Concept Showcase هستند و نباید به‌عنوان پروژه مشتری واقعی معرفی شوند.
+- نقشه در [Contextual Internal Link Map](evidence/CONTEXTUAL-INTERNAL-LINK-MAP-2026-12-09.md) ثبت شد. هیچ لینک یا فایل Production تغییر نکرد.
+- وضعیت T-SEO-010/T-SEO-019: recommendation-ready برای Review مدیریت؛ پیاده‌سازی همچنان نیازمند Diff محلی، تست لینک مقصد/ظاهر و مجوز جداگانه Production است.
