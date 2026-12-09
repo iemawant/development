@@ -21,12 +21,12 @@ $coreUrls = @(
   "$base/blog/business-growth-barriers.html", # Q-001
   "$base/blog/business-development-transformation-signs.html", # Q-002 — confirmed by Arshia 2026-12-09
   "$base/blog/why-smaller-competitors-get-more-customers.html", # Q-003
-  "$base/demos/rafting-parsi/",
-  "$base/demos/raika/",
-  "$base/demos/hamisa/",
-  "$base/demos/nova-pet/",
-  "$base/demos/takapo/",
-  "$base/demos/pari-gold/"
+  "$base/case-studies/rafting-parsi.html",
+  "$base/case-studies/raika.html",
+  "$base/case-studies/hamisa.html",
+  "$base/case-studies/nova-pet.html",
+  "$base/case-studies/takapo.html",
+  "$base/case-studies/pari-gold.html"
 )
 
 function Get-UrlKey([string]$value) {
