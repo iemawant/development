@@ -1,7 +1,8 @@
 # Task 15 — Priority pages + sitemap/robots audit (read-only)
 # Windows PowerShell 5.1+; uses curl.exe only. No website files/settings are modified.
-# Scope: Home, Services, Work, Blog Hub, known Q-001/Q-003, and URLs discovered in sitemap.
-# Q-002 mapping is not yet confirmed; sitemap URLs and Work-page same-host links are exported for review.
+# Scope: Home, Services, Work, Blog Hub, Q-001/Q-002/Q-003, six Work case studies,
+# and every URL discovered in sitemap (maximum 500 total targets).
+# Q-002 and case-study URLs are explicit targets even if missing from sitemap.
 $ErrorActionPreference = "Stop"
 
 $stamp = Get-Date -Format "yyyyMMdd-HHmmss"
@@ -17,8 +18,15 @@ $coreUrls = @(
   "$base/services.html",
   "$base/work.html",
   "$base/blog.html",
-  "$base/blog/business-growth-barriers.html", # Q-001 from Task 12 baseline
-  "$base/blog/why-smaller-competitors-get-more-customers.html" # Q-003 from Task 15
+  "$base/blog/business-growth-barriers.html", # Q-001
+  "$base/blog/business-development-transformation-signs.html", # Q-002 — confirmed by Arshia 2026-12-09
+  "$base/blog/why-smaller-competitors-get-more-customers.html", # Q-003
+  "$base/demos/rafting-parsi/",
+  "$base/demos/raika/",
+  "$base/demos/hamisa/",
+  "$base/demos/nova-pet/",
+  "$base/demos/takapo/",
+  "$base/demos/pari-gold/"
 )
 
 function Get-UrlKey([string]$value) {
@@ -183,14 +191,7 @@ foreach ($url in $targets) {
   $final = [regex]::Match($result.Output,'effective_url=(.+)').Groups[1].Value
   $redirects = [regex]::Match($result.Output,'redirects=(\d+)').Groups[1].Value
 
-  $priorityKeys = @(
-    (Get-UrlKey ($base + "/")),
-    (Get-UrlKey ($base + "/services.html")),
-    (Get-UrlKey ($base + "/work.html")),
-    (Get-UrlKey ($base + "/blog.html")),
-    (Get-UrlKey ($base + "/blog/business-growth-barriers.html")),
-    (Get-UrlKey ($base + "/blog/why-smaller-competitors-get-more-customers.html"))
-  )
+  $priorityKeys = @($coreUrls | ForEach-Object { Get-UrlKey $_ })
   if ($key -in $priorityKeys) { $group = "priority-core" } else { $group = "sitemap-discovered" }
   $summary.Add([pscustomobject]@{
     Group=$group; URL=$url; CurlExit=$result.Exit; HttpCode=$http; FinalURL=$final; Redirects=$redirects
@@ -227,7 +228,7 @@ $report = @(
   "Page results: page-audit.csv"
   "Same-host links: same-host-links.csv"
   "Priority sitemap coverage: priority-sitemap-coverage.csv"
-  "Q-002 label mapping is not confirmed by Task 12/15 records reviewed; use sitemap and Work link inventory to identify it without guessing."
+  "Explicit priority targets include Q-001/Q-002/Q-003 and six Work case studies; each is audited even if absent from sitemap."
   "All captured HTML and response headers are stored in html/ and headers/."
   "Limitations: regex-based raw-HTML parsing only; this does not replace rendered-DOM, mobile visual, Core Web Vitals, Google indexation, or Search Console checks."
   "No website files or settings were modified."
