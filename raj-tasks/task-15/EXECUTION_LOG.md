@@ -412,3 +412,13 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - تفکیک تحریریه‌ای رعایت شد: Rafting Parsi، Raika و Hamisa پروژه‌های اجراشده‌اند؛ Nova Pet، Takapo و Pari Gold صریحاً Concept Showcase هستند و نباید به‌عنوان پروژه مشتری واقعی معرفی شوند.
 - نقشه در [Contextual Internal Link Map](evidence/CONTEXTUAL-INTERNAL-LINK-MAP-2026-12-09.md) ثبت شد. هیچ لینک یا فایل Production تغییر نکرد.
 - وضعیت T-SEO-010/T-SEO-019: recommendation-ready برای Review مدیریت؛ پیاده‌سازی همچنان نیازمند Diff محلی، تست لینک مقصد/ظاهر و مجوز جداگانه Production است.
+
+
+## 2026-12-09 — Schema.org / JSON-LD coverage triage (T-SEO-012)
+
+- page-audit.csv برای ۳۲ URL snapshot مورخ ۷ دسامبر، ۱۲ صفحه با JSON-LD type شناسایی‌شده و ۲۰ صفحه بدون type شناسایی‌شده ثبت می‌کند؛ هیچ marker مربوط به PARSE_ERROR در این ۳۲ ردیف دیده نشد.
+- صفحه Home دارای Organization، صفحه Cafe-Restaurant دارای Service و سه مقاله Q-001/Q-002/Q-003 دارای BlogPosting/BreadcrumbList (Q-002/Q-003 همچنین Organization) هستند. گزارش‌های ۹ دسامبر parse موفق JSON-LD و mainEntityOfPage هم‌راستا با canonical را برای Qها ثبت کرده‌اند.
+- سه مقاله جدید Blog Hub نیز در source مخزن هرکدام یک JSON-LD معتبر BlogPosting دارند؛ headline و mainEntityOfPage با صفحه هم‌راستا، datePublished برابر 2026-10-24 و author/publisher از نوع Organization است. dateModified در هر سه موجود نیست؛ این موضوع فقط policy observation است، نه defect قطعی.
+- ۲۰ صفحه بدون JSON-LD به‌عنوان نقص قطعی علامت‌گذاری نشدند. اولویت بررسی آتی: شش Case Study، Work، Blog Hub، Services و Packages؛ با تفکیک پروژه‌های اجراشده از Concept Showcase و بدون ساختن ادعا/قیمت/نتیجه.
+- گزارش [Schema Coverage Triage](evidence/SCHEMA-COVERAGE-TRIAGE-2026-12-09.md) ایجاد شد. هیچ Schema/Production patch یا URL Inspection انجام نشد.
+- وضعیت T-SEO-012: coverage triage و اولویت‌بندی تکمیل؛ طراحی نهایی، Rich Results validation و هرگونه patch مجوزدار همچنان باز است.
