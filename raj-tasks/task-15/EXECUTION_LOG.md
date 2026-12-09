@@ -310,3 +310,15 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - پیام‌های Chrome با عنوان `[Intervention] Slow network ... Fallback font will be used` مربوط به بارگذاری فونت و fallback است؛ خطای تصویر یا Quick View محسوب نمی‌شوند و در خروجی DOM نیز بارگذاری تصویر موفق بوده است.
 - همراه با تست دستی قبلی Poulad، دو placeholder داینامیک `#lbImage` و `#qvImg` در RI7-148 اکنون شواهد Runtime مرورگر دارند. این نتیجه فقط این دو modal را تأیید می‌کند و به معنی رفع مکانیکی تمام ۲۱ شمارنده empty-alt نیست؛ موارد تزئینی/سایر موارد باید جداگانه adjudicate شوند.
 - هیچ فایل سایت یا تنظیم Production تغییر نکرد؛ این مرحله فقط تست مرورگر و مستندسازی بود.
+
+
+## 2026-12-09 — Q-002 URL identification and Production capture validation
+
+- Arshia's latest Issue #15 response identified Q-002 as `https://rajtm.ir/blog/business-development-transformation-signs.html`. This closes the URL-mapping gap; it does not by itself certify the page's full SEO or content quality.
+- The owner-run read-only PowerShell capture was taken at `2026-12-09 12:45:57 +03:30`. The report records CurlExit=0, HTTP 200, final URL identical to requested URL, zero redirects, `Content-Type: text/html`, and 39,071 downloaded bytes.
+- Response headers show `Last-Modified: Thu, 26 Nov 2026 09:40:40 GMT`, `Content-Length: 39071`, and `ETag: "6b07fe98-989f"`.
+- Captured raw HTML was reviewed from `Task15-Q002/q002.html`: title and meta description are present; exactly one self-referencing canonical exists; robots is `index, follow`; one H1 is present; `og:url` matches the canonical; OG title and image are present.
+- The single JSON-LD script parses as valid JSON and contains Organization, BlogPosting and BreadcrumbList entities. BlogPosting `mainEntityOfPage.@id` matches the page URL; published/modified dates are 2026-11-26. Five image elements in the captured HTML have descriptive non-empty alt text (including logo and article illustrations).
+- Result: **Q-002 URL IDENTIFIED; HTTP/redirect/canonical/robots/H1/OG/JSON-LD source checks PASS** for this capture. Added finding RI7-149 to the Findings Register.
+- Limitations: this is an owner-provided Production capture plus repository source inspection, not an independent assistant-run HTTP request. It does not prove Google/Bing index status, Search Console coverage, rendered/mobile visual quality, Core Web Vitals, internal-link depth, or editorial/content-quality approval. The page's last-modified header is consistent with the structured-data dates but does not independently prove the article's factual freshness.
+- No Production file/configuration changed. No robots, canonical, sitemap or indexability directive was modified. No Issue comment was posted in this step.
