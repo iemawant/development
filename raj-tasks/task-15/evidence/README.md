@@ -149,3 +149,10 @@ CSV دقیقاً از آرایه findings گزارش خام ساخته شده ا
 - [Q-001/Q-003 validation report](Q001-Q003-VALIDATION-2026-12-09.md): current read-only captures and source review for Q-001/Q-003.
 - Q-002 capture/report: [Q002-VALIDATION-2026-12-09.md](../Task15-Q002/Q002-VALIDATION-2026-12-09.md).
 - Note: the private `raj-ops-hub` backlog could not be independently opened by the assignee; the 9-Dec management summary in Issue #15 is used as the current T-SEO work instruction.
+
+## Priority audit script scope update — 2026-12-09
+
+- [Priority audit script update](PRIORITY-AUDIT-SCRIPT-UPDATE-2026-12-09.md) records the explicit Q-001/Q-002/Q-003 and six Case Study target set, the corrected `/case-studies/*.html` paths, and the 13-URL sitemap coverage matrix.
+- Updated script: [task15-priority-pages-sitemap-audit.ps1](../scripts/task15-priority-pages-sitemap-audit.ps1).
+- The old Q-002-unknown note is removed from the current script; Q-002 is confirmed by Arshia's 2026-12-09 direction.
+- No new Production capture has been run yet; owner Windows execution remains pending.
