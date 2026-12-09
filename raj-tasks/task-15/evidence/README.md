@@ -124,3 +124,4 @@ CSV دقیقاً از آرایه findings گزارش خام ساخته شده ا
 
 - [Pari Gold Quick View runtime/browser validation](pari-gold-quick-view-browser-validation-2026-12-08.md): owner-run Console check confirms the Quick View modal is visible, the product image loads, and `#qvImg` alt exactly matches `#qvName` for the tested product.
 - Together with the Poulad browser evidence, both dynamic modal placeholders tracked by RI7-148 have runtime/browser evidence. This does not automatically resolve every empty-alt counter in the original site-wide audit.
+- [Q-002 URL identification and live capture validation](../Task15-Q002/Q002-VALIDATION-2026-12-09.md) — owner-provided Production capture and raw HTML/JSON-LD review.
