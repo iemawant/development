@@ -163,3 +163,10 @@ CSV دقیقاً از آرایه findings گزارش خام ساخته شده ا
 - [Authorization and rollback evidence review](RI7-144-147-authorization-rollback-review-2026-12-09.md): Issue #13 body and management comments reviewed; no explicit 2026-12-07 Production approval reference was found in the reviewed record; exact pre-change Production paths, file-level known-good copies and tested rollback package remain unverified.
 - Owner-provided post-deployment canonical check remains 5/5 PASS across four RI7 findings plus Mafia; this is technical evidence only and does not prove deployment authorization or rollback readiness.
 - RI7-144 through RI7-147 rows in the Findings Register now carry the exact Issue #13 comment references and the NOT READY / NOT VERIFIED rollback disposition.
+
+
+## Evidence index — sitemap, indexability and internal-link graph reconciliation, 2026-12-09
+
+- [Sitemap, indexability, inlink and depth reconciliation](SITEMAP-INDEXABILITY-INLINK-DEPTH-RECONCILIATION-2026-12-09.md): exact match between 32 sitemap locs and 32 audited pages; 32/32 HTTP 200 and zero redirects; six Case Studies verified for robots/canonical/sitemap/inlinks/depth; bounded 32-page graph has no orphan and all pages reachable from Home.
+- Three Blog Hub articles linked from Blog Hub are absent from the 2026-12-07 sitemap snapshot; RI7-151 through RI7-153 record these as candidate omissions pending current live revalidation, not confirmed current defects.
+- The captured graph includes 764 same-host anchors, 29 source pages, 106 distinct internal targets; 74 targets fall outside the 32-URL sitemap set and have not yet had their HTTP destinations checked.
