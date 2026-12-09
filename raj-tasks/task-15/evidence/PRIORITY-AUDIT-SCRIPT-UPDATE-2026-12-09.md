@@ -52,3 +52,15 @@ The priority sitemap coverage CSV now covers all 13 explicit targets, not only t
 ## Next action
 
 Run the updated script from Windows and return the generated output folder/ZIP. Analyze the actual capture before changing findings or claiming current live status.
+
+
+## Post-review scope correction — 2026-12-09
+
+The 2026-12-07 sitemap/link-graph reconciliation identified three additional indexable Blog Hub articles linked from blog.html but absent from the 32-URL sitemap snapshot:
+- https://rajtm.ir/blog/hazine-tarahi-site.html
+- https://rajtm.ir/blog/menu-online-ya-site-cafe.html
+- https://rajtm.ir/blog/sabt-kasbokar-google-map-neshan-balad.html
+
+These three URLs should be added to the explicit priority target list in the next verified script revision (13 existing targets + 3 Blog Hub articles = 16 explicit targets). Findings RI7-151–RI7-153 track them as sitemap-omission candidates pending a fresh current capture.
+
+**Execution gate correction:** the previous ASCII-only source cleanup did not establish PowerShell 5.1 parser compatibility. The current repository script has not passed a Windows PowerShell 5.1 parser test and must not be run yet. The exact Desktop file that produced the owner's parser errors must first be compared byte-for-byte with the repository source. See [PowerShell parser status correction](PRIORITY-AUDIT-POWERSHELL51-PARSER-FIX-2026-12-09.md).
