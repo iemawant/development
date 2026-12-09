@@ -442,3 +442,17 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - ۵۱ ردیف status غیر-UNVERIFIED دارند؛ این عدد به معنی بسته‌شدن قطعی همه آن‌ها نیست. سه ردیف RI7-151 تا RI7-153 candidate sitemap omission و pending current revalidation هستند.
 - گزارش [Findings Register Status Reconciliation](evidence/FINDINGS-REGISTER-STATUS-RECONCILIATION-2026-12-09.md) ایجاد شد.
 - ممیزی مقایسه‌ای کامل با baseline ۱۸۹ URL مورخ ۲۹ نوامبر هنوز انجام نشده؛ Captureهای ۳۲ و ۲۷ URL جایگزین full comparable re-crawl نیستند. هیچ count از defectهای معتبر قبل/بعد جعل یا استنتاج نشد.
+
+
+## 2026-12-09 — اجرای زنده Priority Pages + Sitemap/Robots Audit (PowerShell 5.1)
+
+- نسخه v2 اسکریپت پس از اصلاح بازگشت آرایه، توسط مالک در Windows PowerShell 5.1 اجرا شد؛ خروجی نهایی اجرای موفق ۳۵/۳۵ صفحه HTTP 200 و H1Count=1 را نشان می‌دهد.
+- ZIP شواهد مالک دریافت و بررسی شد: Sitemap و robots.txt هر دو HTTP 200؛ Sitemap از نوع urlset با ۳۲ URL یکتا، صفر duplicate و صفر warning؛ سقف ۵۰۰ URL فعال نشد.
+- ۳۵ صفحه: curl exit=0، HTTP 200، صفر redirect، دقیقاً یک canonical و تطابق canonical با URL درخواست‌شده؛ ۳۵ صفحه دقیقاً یک H1 دارند.
+- سه مقاله Blog Hub در Capture زنده همچنان در Sitemap نیستند (RI7-151 تا RI7-153): hazine-tarahi-site.html، menu-online-ya-site-cafe.html و sabt-kasbokar-google-map-neshan-balad.html. هر سه HTTP 200 و self-canonical هستند. این مورد omission قطعی Sitemap در زمان Capture است؛ وضعیت ایندکس موتور جست‌وجو از آن نتیجه نمی‌شود.
+- ۲۱ تصویر فاقد alt attribute در ۷ صفحه استخراج شد؛ پیش از هر اصلاح باید تصاویر تزئینی از تصاویر محتوایی تفکیک شوند.
+- ۹ صفحه meta robots صریح ندارند؛ این نبودن معادل noindex نیست. در ۳۵ صفحه noindex یا X-Robots-Tag شناسایی نشد.
+- صفحه ریشه Tala Javaher در این Capture حضور دارد، اما چهار زیرصفحه‌ای که طبق دستور مدیریت باید noindex باقی بمانند جداگانه بررسی نشده‌اند؛ وضعیت آن‌ها همچنان UNVERIFIED است.
+- ۸۴۲ same-host anchor از HTML خام استخراج شده‌اند؛ مقصدها به‌صورت مستقل از نظر HTTP status تست نشده‌اند.
+- گزارش کامل و محدودیت‌ها در [Priority Audit Live Capture](evidence/PRIORITY-AUDIT-LIVE-CAPTURE-2026-12-09.md) ثبت شد. ZIP شامل HTML خام، headers، CSVها، robots و sitemap در شواهد مکالمه دریافت و بررسی شد.
+- هیچ تغییری در Production، sitemap، robots یا HTML سایت انجام نشد. Issue #15 هنوز نیازمند تکمیل workstreamهای باز و Review مدیریت است؛ هیچ Issue comment یا تغییر وضعیت انجام نشد.
