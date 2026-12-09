@@ -333,3 +333,14 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - Existing RI7-001 retains its historical 2026-11-29 `fetch_failed` origin and unknown root cause. The 2026-12-09 HTTP 200 capture is added as current successful revalidation, not as proof of the historical cause.
 - Full comparative report: [Q-001/Q-003 validation](Q001-Q003-VALIDATION-2026-12-09.md). Raw captures are preserved in `Task15-Q001-Q003-Capture-20261209-130249/`.
 - Limitations: no Search Console/index coverage, rendered/mobile UX, CWV, editorial-quality or independent live crawl claim. No Production change made. No Issue #15 comment posted; consolidated comment deferred until today's work is complete.
+
+
+## 2026-12-09 — Q-003 JSON-LD image asset availability follow-up
+
+- Owner supplied read-only curl checks for both image URLs found in the Q-003 source review.
+- `smaller-competitors-customer-acquisition.webp`: HTTP 200; final URL unchanged; `Content-Type: image/webp`; 79,960 bytes.
+- `why-smaller-competitors-get-more-customers.webp`: HTTP 200; final URL unchanged; `Content-Type: image/webp`; 71,760 bytes.
+- Both assets are reachable. The JSON-LD `BlogPosting.image[0]` URL differs from OG/first article image, but the difference alone does not establish a broken asset or invalid Schema. No Production patch is indicated by this evidence.
+- Detailed owner-provided evidence: [Q-003 Schema image asset check](evidence/Q003-SCHEMA-IMAGE-ASSET-CHECK-2026-12-09.md).
+- Existing RI7-001 remains a historical crawler `fetch_failed` with unknown cause; current successful page and asset requests do not explain the original crawler failure.
+- Read-only verification only; no site file/configuration changed.
