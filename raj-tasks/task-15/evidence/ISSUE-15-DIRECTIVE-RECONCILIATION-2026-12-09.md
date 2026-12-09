@@ -108,7 +108,7 @@ A second-pass analysis of the committed owner-run 2026-12-07 capture was complet
 - **T-SEO-005 / T-SEO-006 / T-SEO-007 — actual link errors:** 74 distinct internal targets lie outside the 32-URL sitemap set. Their HTTP destinations have not been checked; out-of-sitemap does not mean broken. This workstream remains open.
 - **T-SEO-008 — Bingbot 403:** still open; the captured general-user-agent headers do not establish the cause. Hosting/security logs or reproducible user-agent-specific requests are required.
 - **T-SEO-010 / T-SEO-019 — contextual link map:** remains open; use the actual page content and relationships from the case-study/blog source review. Keep recommendations distinct from deployed links.
-- **T-SEO-011 / T-SEO-012:** CWV lab/field measurement and expanded Schema QA remain open.
+- **T-SEO-011:** CWV lab/field measurement remains open. **T-SEO-012:** Schema coverage triage is complete for the captured 32 pages and three new article sources; schema design, Rich Results validation and any approved implementation remain open.
 - **PowerShell audit script:** the previous “parser fix” wording was corrected. The ASCII cleanup did not prove PowerShell 5.1 syntax. Current source blob is bebae3e4e4cd75211276b0cb77a1654da97dd606; no PowerShell 5.1 parser was available in this review environment and no parse PASS is claimed. Do not ask the owner to run the current file until the exact Desktop file that produced the error is compared with the repository revision and a parser-only test passes.
 - **RI7-144–RI7-147:** the technical post-deployment canonical check remains owner-reported 4/4 PASS; the Issue #13 authorization reference and exact pre-change rollback source remain not evidenced/not verified, as documented separately.
 
@@ -127,3 +127,13 @@ Updated evidence:
 6. Measure CWV with lab/field separation and continue Schema QA on priority pages.
 7. Keep Tala noindex unchanged until the owner decides the intended indexability; perform backup hash/restore rehearsal only on an isolated copy.
 8. After the above, run a comparable low-load re-audit and reconcile valid findings before/after. Do not claim Task #15 complete until the acceptance gaps are reviewed by management.
+
+
+## 9. Execution update — contextual links and Schema coverage, 2026-12-09
+
+- T-SEO-010 / T-SEO-019: actual links and page content were reviewed for Services, Cafe-Restaurant, Blog Hub, Q-001/Q-002/Q-003, three new articles and six Case Studies. A prioritized contextual link map is documented in CONTEXTUAL-INTERNAL-LINK-MAP-2026-12-09.md. Recommendation-ready; no link changes were implemented.
+- The link map identifies relevant Cafe-Restaurant links to the executed Raika and Hamisa case studies, a Services link to Rafting Parsi, related cross-links between Q-001/Q-002/Q-003, and relevant service/article links for the three new Blog Hub articles.
+- Conceptual status is preserved: Nova Pet, Takapo and Pari Gold explicitly identify as concept showcases, not executed customer projects.
+- T-SEO-012: schema coverage triage records 12/32 pages with detected JSON-LD types and 20/32 without; the latter are not automatically defects. Q-001/Q-002/Q-003 and three new Blog Hub articles have syntactically valid BlogPosting-related JSON-LD in the available evidence. Six Case Studies, Work and Blog Hub are prioritized for optional structured-data review.
+- Schema recommendations and guardrails are documented in SCHEMA-COVERAGE-TRIAGE-2026-12-09.md. No schema patch, Rich Results validation or Production deployment was performed.
+- T-SEO-011 Core Web Vitals lab/field measurements remain open; no score or CrUX result is claimed.
