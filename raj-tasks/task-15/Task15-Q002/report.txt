@@ -1,0 +1,37 @@
+﻿TASK 15 â€” Q-002 LIVE CAPTURE
+Captured: 2026-12-09 12:45:57 +03:30
+Requested URL: https://rajtm.ir/blog/business-development-transformation-signs.html
+Curl exit code: 0
+HTTP status: 200
+Final URL: https://rajtm.ir/blog/business-development-transformation-signs.html
+Redirect count: 0
+Content-Type: text/html
+Downloaded bytes: 39071
+
+TITLE:
+۸ نشانه نیاز کسب‌وکار به توسعه و تحول | راژ
+
+CANONICAL COUNT: 1
+CANONICAL TAGS:
+<link rel="canonical" href="https://rajtm.ir/blog/business-development-transformation-signs.html">
+
+
+ROBOTS:
+index, follow
+
+H1 COUNT: 1
+H1 TEXT:
+از کجا بفهمم کسب‌وکارم به توسعه و تحول نیاز دارد؟
+
+OG URL:
+https://rajtm.ir/blog/business-development-transformation-signs.html
+
+OG TITLE:
+۸ نشانه نیاز کسب‌وکار به توسعه و تحول | راژ
+
+JSON-LD SCRIPT COUNT: 1
+
+FILES:
+HTML: C:\Users\Rayaneh Pardaz\Desktop\Task15-Q002-20261209-124556\q002.html
+HEADERS: C:\Users\Rayaneh Pardaz\Desktop\Task15-Q002-20261209-124556\headers.txt
+REPORT: C:\Users\Rayaneh Pardaz\Desktop\Task15-Q002-20261209-124556\report.txt
