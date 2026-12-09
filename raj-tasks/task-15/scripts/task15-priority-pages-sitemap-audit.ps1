@@ -1,4 +1,4 @@
-# Task 15 — Priority pages + sitemap/robots audit (read-only)
+# Task 15 - Priority pages + sitemap/robots audit (read-only)
 # Windows PowerShell 5.1+; uses curl.exe only. No website files/settings are modified.
 # Scope: Home, Services, Work, Blog Hub, Q-001/Q-002/Q-003, six Work case studies,
 # and every URL discovered in sitemap (maximum 500 total targets).
@@ -19,7 +19,7 @@ $coreUrls = @(
   "$base/work.html",
   "$base/blog.html",
   "$base/blog/business-growth-barriers.html", # Q-001
-  "$base/blog/business-development-transformation-signs.html", # Q-002 — confirmed by Arshia 2026-12-09
+  "$base/blog/business-development-transformation-signs.html", # Q-002 - confirmed by Arshia 2026-12-09
   "$base/blog/why-smaller-competitors-get-more-customers.html", # Q-003
   "$base/case-studies/rafting-parsi.html",
   "$base/case-studies/raika.html",
@@ -44,7 +44,7 @@ function Get-LocsFromXml([string]$file) {
     [xml]$doc = Get-Content -Raw -Encoding UTF8 $file
     return @($doc.SelectNodes("//*[local-name()='loc']") | ForEach-Object { $_.InnerText.Trim() } | Where-Object { $_ })
   } catch {
-    Write-Warning "Could not parse XML: $file — $($_.Exception.Message)"
+    Write-Warning "Could not parse XML: $file - $($_.Exception.Message)"
     return @()
   }
 }
