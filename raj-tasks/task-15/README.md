@@ -199,3 +199,8 @@ The updated script has been checked in GitHub, but it has not yet been executed 
 - وضعیت PowerShell: ادعای قبلی parser-fix اصلاح شد. اسکریپت audit هنوز در Windows PowerShell 5.1 parse نشده و نباید تا مقایسه فایل دقیق Desktop و Parser PASS اجرا شود.
 - RI7-144 تا RI7-147 از نظر نتیجه فنی owner-reported PASS هستند، اما مرجع مجوز Production و rollback دقیق هنوز در شواهد بررسی‌شده پیدا نشده است.
 - Task #15 همچنان Open / In Progress است. هیچ Production change، sitemap/robots change، index request یا Issue closure انجام نشده است.
+
+
+- نقشه لینک‌سازی داخلی زمینه‌ای برای T-SEO-010/T-SEO-019 آماده و مستند شده است؛ فقط پیشنهاد است و هیچ لینکی اجرا نشده.
+- T-SEO-012 به مرحله coverage triage رسیده: ۱۲/۳۲ صفحه دارای JSON-LD شناسایی‌شده‌اند؛ ۲۰ صفحه بدون JSON-LD به‌تنهایی defect نیستند. طراحی/اعتبارسنجی نهایی Schema باز است.
+- T-SEO-011 Core Web Vitals هنوز اندازه‌گیری نشده؛ هیچ امتیاز یا داده میدانی ادعا نشده است.
