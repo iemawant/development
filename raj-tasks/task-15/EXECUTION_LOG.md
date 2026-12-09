@@ -356,3 +356,15 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - Remaining priorities: six case-study robots/inspection reconciliation; sitemap/indexability matrix; important-page raw HTML/DOM and orphan/depth; material link errors; Bingbot 403 cause; canonical authorization/rollback references for RI7-144–RI7-147; contextual internal-link plan; lab/field CWV; broader Schema QA; Tala indexability owner decision; isolated backup hash/restore rehearsal; comparable re-audit.
 - T-SEO-014/015/016/017/018 are not to be repeated (016 depth limitation); T-SEO-020 is superseded; T-SEO-021/022 regression-only. RI7-148 modal checks are complete for Poulad and Pari Gold; repeat only if regression. Preserve Tala noindex pending owner decision.
 - No Production files/configuration changed; no indexing request; Task #15 remains Open / In Progress.
+
+## 2026-12-09 — Priority audit script scope corrected
+
+- Updated `scripts/task15-priority-pages-sitemap-audit.ps1` so Q-002 and all six Work-linked Case Studies are explicit targets even if absent from sitemap.
+- Q-002 is now mapped to the URL confirmed by Arshia: `/blog/business-development-transformation-signs.html`; the obsolete script note claiming Q-002 was unknown was removed.
+- The six case-study paths were cross-checked against the 2026-12-07 Work-link inventory and corrected to `/case-studies/*.html`.
+- The priority sitemap coverage export now covers all 13 explicit URLs (Home, Services, Work, Blog Hub, Q-001/Q-002/Q-003 and six Case Studies).
+- All sitemap-discovered URLs remain included; the existing 500-target ceiling, two-second request pause and read-only behavior remain.
+- The updated script was fetched back from GitHub and checked for all expected URLs and the updated Q-002 note.
+- Evidence: [Priority audit script update](evidence/PRIORITY-AUDIT-SCRIPT-UPDATE-2026-12-09.md).
+- No new HTTP capture has yet been run; current Production status is not inferred from this script edit. Owner's Windows execution is the next required action.
+- No Production content/configuration, indexing state, or Issue status was changed.
