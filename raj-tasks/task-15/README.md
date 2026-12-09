@@ -4,7 +4,7 @@
 **وابستگی زیرساخت:** [#12](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/12)  
 **تصمیم/پذیرش زیرساخت:** [#13](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/13)  
 **ارتباط وبلاگ:** [#10](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/10)  
-**آخرین بررسی:** 2026-12-05
+**آخرین بررسی:** 2026-12-09
 
 ## گزارش موجود
 
@@ -188,3 +188,14 @@ The read-only priority audit script was updated to explicitly include Q-001, Q-0
 - [Updated PowerShell script](scripts/task15-priority-pages-sitemap-audit.ps1)
 
 The updated script has been checked in GitHub, but it has not yet been executed against Production. Current HTTP/robots/indexability results remain pending the owner's Windows capture.
+
+
+## وضعیت اجرایی تکمیلی — 2026-12-09
+
+- تطبیق ۳۲ URL در sitemap با capture صفحات، HTTP، robots، canonical و گراف لینک داخلی در گزارش [Sitemap/Indexability/Inlink/Depth Reconciliation](evidence/SITEMAP-INDEXABILITY-INLINK-DEPTH-RECONCILIATION-2026-12-09.md) ثبت شده است.
+- شش Case Study صفحه Work در capture مورخ ۷ دسامبر از نظر HTTP 200، zero redirect، self-canonical، index/follow، یک H1، sitemap، inbound links و depth=2 تأیید شده‌اند.
+- سه مقاله Blog Hub که در Blog Hub لینک شده‌اند اما در sitemap snapshot مورخ ۷ دسامبر حضور ندارند، به‌عنوان candidate omission در RI7-151 تا RI7-153 ثبت شده‌اند؛ وضعیت جاری نیازمند Capture تازه است.
+- تحلیل گراف محدود به ۳۲ URL است: ۷۶۴ anchor داخلی از ۲۹ صفحه، ۳۲/۳۲ صفحه reachable از Home و بدون orphan در همین مجموعه؛ ۷۴ مقصد داخلی خارج از sitemap هنوز از نظر HTTP بررسی نشده‌اند.
+- وضعیت PowerShell: ادعای قبلی parser-fix اصلاح شد. اسکریپت audit هنوز در Windows PowerShell 5.1 parse نشده و نباید تا مقایسه فایل دقیق Desktop و Parser PASS اجرا شود.
+- RI7-144 تا RI7-147 از نظر نتیجه فنی owner-reported PASS هستند، اما مرجع مجوز Production و rollback دقیق هنوز در شواهد بررسی‌شده پیدا نشده است.
+- Task #15 همچنان Open / In Progress است. هیچ Production change، sitemap/robots change، index request یا Issue closure انجام نشده است.
