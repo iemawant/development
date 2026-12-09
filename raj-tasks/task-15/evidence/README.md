@@ -194,3 +194,12 @@ CSV دقیقاً از آرایه findings گزارش خام ساخته شده ا
 ## Evidence index — Findings Register status reconciliation, 2026-12-09
 
 - [Findings Register status reconciliation](FINDINGS-REGISTER-STATUS-RECONCILIATION-2026-12-09.md): 153 rows × 16 columns; 102 review-priority findings remain UNVERIFIED (93 canonicalised, 6 redirected, 3 canonical_missing); all 13 high and 4 medium rows have later evidence/status. Full comparable 189-page re-audit remains open.
+
+
+## Evidence index — live Priority Pages + Sitemap/Robots Audit, 2026-12-09
+
+- [Priority Audit Live Capture](PRIORITY-AUDIT-LIVE-CAPTURE-2026-12-09.md): owner-run Windows PowerShell 5.1 v2 capture; 35/35 pages HTTP 200, zero redirects, one self-canonical and one H1; sitemap and robots HTTP 200; 32 unique sitemap URLs, zero duplicates/warnings.
+- Three Blog Hub articles are confirmed absent from the live sitemap capture while returning HTTP 200 and self-canonical: hazine-tarahi-site.html, menu-online-ya-site-cafe.html and sabt-kasbokar-google-map-neshan-balad.html. This confirms sitemap omission at capture time, not search-engine deindexation.
+- 21 image elements without alt attributes across seven pages are candidates for decorative-vs-informative classification.
+- Four management-designated Tala Javaher subpages were not individually captured; their noindex status remains unverified. No Production or Issue status change was made.
+- Owner-provided ZIP package was inspected in conversation and includes raw HTML, headers, CSV reports, robots.txt and sitemap.xml.
