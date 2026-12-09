@@ -431,3 +431,14 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - ۵۶ مقصد خارج از sitemap در همان bundle ۲۷ URL حضور ندارند. این عدد به معنی ۵۶ لینک خراب یا حتی ۵۶ مورد قطعاً تست‌نشده در کل تاریخچه نیست؛ باید با سایر گزارش‌های زنده و canonical-specific نیز تطبیق داده شوند.
 - سه مقاله Hazine، Menu Online و Sabt Kasbokar در Capture مورخ ۳ دسامبر HTTP 200/zero redirect داشته‌اند، اما دو H1 قبل از اصلاح داشته‌اند. فایل‌های source فعلی یک H1 و JSON-LD BlogPosting معتبر دارند و مالک انتشار نسخه اصلاح‌شده را گزارش کرده است؛ Capture زنده بعد از اصلاح هنوز موجود نیست.
 - گزارش Sitemap/Link Graph و ردیف‌های RI7-151 تا RI7-153 با این تاریخچه تکمیل شدند. هنوز هیچ مقصدی صرفاً به‌دلیل نبودن در sitemap broken تلقی نشده است.
+
+
+## 2026-12-09 — تطبیق وضعیت Findings Register و شمارش موارد باز
+
+- رجیستر جاری با parser ساختاری بررسی شد: ۱۵۳ ردیف داده، ۱۶ ستون در Header و ۱۶ ستون برای تمام ۱۵۳ ردیف.
+- ۱۰۲ مورد همچنان UNVERIFIED هستند؛ تمام آن‌ها priority=review دارند. توزیع kind: ۹۳ canonicalised، شش redirected و سه canonical_missing.
+- هر ۱۳ مورد high و هر چهار مورد medium دارای status/evidence بعدی هستند؛ هیچ high/medium در رجیستر فعلی UNVERIFIED نیست.
+- چهار مورد medium مربوط به H1 دموهای SPA (RI7-004 تا RI7-007) با DOM رندرشده توسط مالک PASS و false positive نسبت به HTML shell خام طبقه‌بندی شده‌اند؛ نباید Patch شوند.
+- ۵۱ ردیف status غیر-UNVERIFIED دارند؛ این عدد به معنی بسته‌شدن قطعی همه آن‌ها نیست. سه ردیف RI7-151 تا RI7-153 candidate sitemap omission و pending current revalidation هستند.
+- گزارش [Findings Register Status Reconciliation](evidence/FINDINGS-REGISTER-STATUS-RECONCILIATION-2026-12-09.md) ایجاد شد.
+- ممیزی مقایسه‌ای کامل با baseline ۱۸۹ URL مورخ ۲۹ نوامبر هنوز انجام نشده؛ Captureهای ۳۲ و ۲۷ URL جایگزین full comparable re-crawl نیستند. هیچ count از defectهای معتبر قبل/بعد جعل یا استنتاج نشد.
