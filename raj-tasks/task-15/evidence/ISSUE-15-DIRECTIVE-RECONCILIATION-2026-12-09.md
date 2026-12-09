@@ -96,3 +96,34 @@ The statuses below distinguish source/repository review, owner-run tests, and ma
 - [Pari Gold Quick View validation](pari-gold-quick-view-browser-validation-2026-12-08.md)
 
 **Final status:** substantial parts of the initial remediation and priority-page validation are evidenced, but Task #15 is not complete. The comparative re-audit and several current backlog workstreams remain open. No Production change or indexing request is authorized by this report.
+
+
+## 7. Execution update — sitemap and link-graph reconciliation, 2026-12-09
+
+A second-pass analysis of the committed owner-run 2026-12-07 capture was completed after this directive reconciliation was first written.
+
+- **T-SEO-001 / T-SEO-015 — six Case Studies:** the six actual Work-linked case studies are each HTTP 200, zero redirects, one self-canonical, meta robots index/follow, one H1 and present in the 32-URL sitemap. Each is depth 2 from Home in the bounded raw-HTML graph; five have one inbound link from Work and Nova Pet has one additional link from its demo. This completes the technical checks supported by the capture; Search Console URL Inspection/indexation is not evidenced.
+- **T-SEO-002 — sitemap:** the XML has 32 unique loc entries, no duplicates, and exactly matches the 32 page-audit records. All 32 returned HTTP 200/zero redirects in that snapshot. However, three indexable articles linked from Blog Hub are absent: hazine-tarahi-site.html, menu-online-ya-site-cafe.html and sabt-kasbokar-google-map-neshan-balad.html. They are registered as RI7-151–RI7-153, pending a fresh current sitemap capture; they are not yet labelled confirmed current Production defects.
+- **T-SEO-003 / T-SEO-004 — HTML links/orphan/depth:** 764 same-host anchor rows from 29 source pages produce 106 distinct internal targets. Within the 32 sitemap pages, all 32 are reachable from Home, there are no zero-inlink pages, and depth distribution is 1/9/22 at levels 0/1/2. This is a bounded graph only, not a whole-site or rendered-DOM crawl.
+- **T-SEO-005 / T-SEO-006 / T-SEO-007 — actual link errors:** 74 distinct internal targets lie outside the 32-URL sitemap set. Their HTTP destinations have not been checked; out-of-sitemap does not mean broken. This workstream remains open.
+- **T-SEO-008 — Bingbot 403:** still open; the captured general-user-agent headers do not establish the cause. Hosting/security logs or reproducible user-agent-specific requests are required.
+- **T-SEO-010 / T-SEO-019 — contextual link map:** remains open; use the actual page content and relationships from the case-study/blog source review. Keep recommendations distinct from deployed links.
+- **T-SEO-011 / T-SEO-012:** CWV lab/field measurement and expanded Schema QA remain open.
+- **PowerShell audit script:** the previous “parser fix” wording was corrected. The ASCII cleanup did not prove PowerShell 5.1 syntax. Current source blob is bebae3e4e4cd75211276b0cb77a1654da97dd606; no PowerShell 5.1 parser was available in this review environment and no parse PASS is claimed. Do not ask the owner to run the current file until the exact Desktop file that produced the error is compared with the repository revision and a parser-only test passes.
+- **RI7-144–RI7-147:** the technical post-deployment canonical check remains owner-reported 4/4 PASS; the Issue #13 authorization reference and exact pre-change rollback source remain not evidenced/not verified, as documented separately.
+
+Updated evidence:
+- [Sitemap/indexability/inlink/depth reconciliation](SITEMAP-INDEXABILITY-INLINK-DEPTH-RECONCILIATION-2026-12-09.md)
+- [RI7-144–RI7-147 authorization/rollback review](RI7-144-147-authorization-rollback-review-2026-12-09.md)
+- [PowerShell parser status correction](PRIORITY-AUDIT-POWERSHELL51-PARSER-FIX-2026-12-09.md)
+
+## 8. Revised next execution order
+
+1. Obtain the exact Desktop PowerShell file that generated the parser errors; compare it to the current repository source. Do not run the audit until Windows PowerShell 5.1 parser validation passes.
+2. Re-capture current sitemap.xml and robots.txt read-only; revalidate RI7-151–RI7-153 against current live article URLs.
+3. Check the 74 out-of-sitemap internal link targets with a low-load, deduplicated HTTP check and classify intentional exclusions separately from real broken destinations.
+4. Investigate Bingbot 403 using reproducible user-agent-specific evidence and hosting/security logs.
+5. Produce the contextual internal-link recommendation map; do not deploy links without approval.
+6. Measure CWV with lab/field separation and continue Schema QA on priority pages.
+7. Keep Tala noindex unchanged until the owner decides the intended indexability; perform backup hash/restore rehearsal only on an isolated copy.
+8. After the above, run a comparable low-load re-audit and reconcile valid findings before/after. Do not claim Task #15 complete until the acceptance gaps are reviewed by management.
