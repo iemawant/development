@@ -64,7 +64,7 @@ A breadth-first traversal of raw-HTML same-host anchors, restricted to the 32 au
 - zero pages with zero inbound links in that captured graph;
 - depth distribution: Home depth 0 (1 page), depth 1 (9 pages), depth 2 (22 pages).
 
-This is a bounded graph result, not a whole-site orphan audit. It excludes URLs outside the 32-page capture, does not model every JavaScript-generated link or search-engine rendering behavior, and does not test the HTTP status of every one of the 106 distinct internal link targets. The 74 out-of-sitemap targets must not be labelled broken solely because they are absent from sitemap.
+This is a bounded graph result, not a whole-site orphan audit. It excludes URLs outside the 32-page capture, does not model every JavaScript-generated link or search-engine rendering behavior, and does not test the HTTP status of every one of the 106 distinct internal link targets. A cross-reference against the 2026-12-03 27-URL follow-up capture finds 18 of these 74 targets in that earlier bundle; all 27 URLs in that bundle returned HTTP 200/zero redirects at capture time. The remaining 56 out-of-sitemap targets do not overlap that particular bundle; other prior evidence must still be cross-referenced before calling any target untested. The 74 out-of-sitemap targets must not be labelled broken solely because they are absent from sitemap.
 
 ## 5. Newly identified sitemap-coverage candidates
 
@@ -76,7 +76,7 @@ The same-host link inventory from Blog Hub includes links to three published art
 | /blog/menu-online-ya-site-cafe.html | 2 | Self-canonical | index, follow | Sitemap omission candidate |
 | /blog/sabt-kasbokar-google-map-neshan-balad.html | 2 | Self-canonical | index, follow | Sitemap omission candidate |
 
-The corresponding article files in the repository's Blog Hub/new directory each contain one self-canonical, index/follow and one H1. The owner previously reported that the updated articles were tested locally and deployed to Production, and the 2026-12-07 Blog Hub capture links to them. The sitemap response's Last-Modified date is 26 November 2026, earlier than the reported article updates.
+The corresponding article files in the repository's Blog Hub/new directory each contain one self-canonical, index/follow, one H1 and one syntactically valid BlogPosting JSON-LD script. The earlier owner-run 27-URL capture from 2026-12-03 recorded HTTP 200/zero redirects for all three articles, but it also recorded two H1 elements per article before the later structural update. The current repository files now contain one H1, and the owner previously reported local QA and Production deployment of the updated files. A fresh live HTML capture after that update is not present. The 2026-12-07 Blog Hub capture links to each article twice. The sitemap response's Last-Modified date is 26 November 2026, earlier than the reported article updates.
 
 These are **candidate sitemap omissions**, not yet a final claim about the current live sitemap: the 2026-12-07 capture is the latest committed sitemap snapshot found in this review, and a fresh current sitemap capture has not succeeded. Findings RI7-151 through RI7-153 were added as pending current revalidation. No sitemap or Production file was changed.
 
