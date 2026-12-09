@@ -140,3 +140,12 @@ CSV دقیقاً از آرایه findings گزارش خام ساخته شده ا
 - [Q-003 JSON-LD image asset availability check](Q003-SCHEMA-IMAGE-ASSET-CHECK-2026-12-09.md): owner-provided curl output confirms both the JSON-LD image URL and the OG/first article image URL return HTTP 200, final URL unchanged, `image/webp`; 79,960 and 71,760 bytes respectively.
 - Both assets are available. Their URL difference alone is not a confirmed Schema defect; no Production patch is indicated.
 - Q-003 historical crawler `fetch_failed` cause remains unknown.
+
+
+## Issue #15 full directive review — 2026-12-09
+
+- [Issue #15 directive reconciliation and remaining-work register](ISSUE-15-DIRECTIVE-RECONCILIATION-2026-12-09.md): reviewed the Issue body and all 14 top-level comments; records completed/partially completed/open work, latest T-SEO directions, sequencing and access limitations.
+- [Q-003 Schema image asset check](Q003-SCHEMA-IMAGE-ASSET-CHECK-2026-12-09.md): both image URLs returned HTTP 200/image-webp based on owner-provided curl output; no patch indicated.
+- [Q-001/Q-003 validation report](Q001-Q003-VALIDATION-2026-12-09.md): current read-only captures and source review for Q-001/Q-003.
+- Q-002 capture/report: [Q002-VALIDATION-2026-12-09.md](../Task15-Q002/Q002-VALIDATION-2026-12-09.md).
+- Note: the private `raj-ops-hub` backlog could not be independently opened by the assignee; the 9-Dec management summary in Issue #15 is used as the current T-SEO work instruction.
