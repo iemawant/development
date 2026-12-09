@@ -179,3 +179,12 @@ A complete review of the Issue #15 body and all 14 top-level comments was record
 Arshia's latest 9-Dec summary is the current backlog instruction because the private raj-ops-hub backlog is not accessible to the assignee. T-SEO-014/015/016/017/018 are complete or decision-ready (016 has a depth limitation); T-SEO-020 is superseded; T-SEO-021/022 are regression-only. Current focus: six case-study robots/inspection reconciliation, sitemap/indexability, raw HTML/DOM + orphan/depth, real link errors, Bingbot 403 cause, priority canonical, contextual internal-link map, lab/field CWV, and broader Schema QA. Preserve Tala noindex pending owner decision. Do not repeat RI7-148 modal tests absent regression. Add authorization and rollback references to RI7-144–RI7-147.
 
 **Task #15 remains Open / In Progress.** No Production change, indexing request, or issue-state change is authorized by this documentation update.
+
+## Priority audit script update — 2026-12-09
+
+The read-only priority audit script was updated to explicitly include Q-001, Q-002, Q-003 and the six Work-linked Case Studies, in addition to Home, Services, Work, Blog Hub and all sitemap-discovered URLs. The six Case Study paths use the verified `/case-studies/*.html` routes from the existing Work-link inventory. The coverage CSV now checks all 13 explicit priority targets for sitemap membership. The 500-target ceiling, request pacing and read-only behavior remain unchanged.
+
+- [Script update evidence](evidence/PRIORITY-AUDIT-SCRIPT-UPDATE-2026-12-09.md)
+- [Updated PowerShell script](scripts/task15-priority-pages-sitemap-audit.ps1)
+
+The updated script has been checked in GitHub, but it has not yet been executed against Production. Current HTTP/robots/indexability results remain pending the owner's Windows capture.
