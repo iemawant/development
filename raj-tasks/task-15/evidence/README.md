@@ -125,3 +125,11 @@ CSV دقیقاً از آرایه findings گزارش خام ساخته شده ا
 - [Pari Gold Quick View runtime/browser validation](pari-gold-quick-view-browser-validation-2026-12-08.md): owner-run Console check confirms the Quick View modal is visible, the product image loads, and `#qvImg` alt exactly matches `#qvName` for the tested product.
 - Together with the Poulad browser evidence, both dynamic modal placeholders tracked by RI7-148 have runtime/browser evidence. This does not automatically resolve every empty-alt counter in the original site-wide audit.
 - [Q-002 URL identification and live capture validation](../Task15-Q002/Q002-VALIDATION-2026-12-09.md) — owner-provided Production capture and raw HTML/JSON-LD review.
+
+## Evidence index — Q-001 and Q-003 Production capture/source review, 2026-12-09
+
+- [Q-001 and Q-003 validation report](Q001-Q003-VALIDATION-2026-12-09.md): owner-run capture and committed raw HTML/JSON-LD review for both priority pages.
+- Raw capture package: [Task15-Q001-Q003-Capture-20261209-130249](../Task15-Q001-Q003-Capture-20261209-130249/).
+- Both pages returned HTTP 200 with zero redirects, one self-canonical, `index, follow`, one H1, one syntactically valid JSON-LD script, and no empty/missing alt among captured image tags.
+- Q-003 has a JSON-LD first image URL that differs from OG/first article image; actual asset availability is unverified and requires follow-up. Q-001's absent `dateModified` is recorded as a schema-policy observation, not a confirmed defect.
+- Existing RI7-001 historical fetch_failed cause remains unknown despite current successful HTTP capture. No Production patch and no Issue #15 comment were made.
