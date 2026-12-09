@@ -1,6 +1,6 @@
 # Evidence Index — Task 15
 
-**آخرین بررسی:** 2026-12-07
+**آخرین بررسی:** 2026-12-09
 
 ## شواهد موجود
 
@@ -170,3 +170,9 @@ CSV دقیقاً از آرایه findings گزارش خام ساخته شده ا
 - [Sitemap, indexability, inlink and depth reconciliation](SITEMAP-INDEXABILITY-INLINK-DEPTH-RECONCILIATION-2026-12-09.md): exact match between 32 sitemap locs and 32 audited pages; 32/32 HTTP 200 and zero redirects; six Case Studies verified for robots/canonical/sitemap/inlinks/depth; bounded 32-page graph has no orphan and all pages reachable from Home.
 - Three Blog Hub articles linked from Blog Hub are absent from the 2026-12-07 sitemap snapshot; RI7-151 through RI7-153 record these as candidate omissions pending current live revalidation, not confirmed current defects.
 - The captured graph includes 764 same-host anchors, 29 source pages, 106 distinct internal targets; 74 targets fall outside the 32-URL sitemap set and have not yet had their HTTP destinations checked.
+
+
+## Evidence index — PowerShell parser status correction, 2026-12-09
+
+- [PowerShell 5.1 parser status correction](PRIORITY-AUDIT-POWERSHELL51-PARSER-FIX-2026-12-09.md): earlier ASCII-only cleanup is not a verified parser fix. Current script remains UNVERIFIED / DO NOT RUN until the exact Desktop file is compared and a Windows PowerShell 5.1 parser-only check passes.
+- [Updated priority audit scope](PRIORITY-AUDIT-SCRIPT-UPDATE-2026-12-09.md): next verified revision should include three additional Blog Hub article URLs (16 explicit targets total).
