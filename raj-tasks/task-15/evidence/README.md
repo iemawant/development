@@ -133,3 +133,10 @@ CSV دقیقاً از آرایه findings گزارش خام ساخته شده ا
 - Both pages returned HTTP 200 with zero redirects, one self-canonical, `index, follow`, one H1, one syntactically valid JSON-LD script, and no empty/missing alt among captured image tags.
 - Q-003 has a JSON-LD first image URL that differs from OG/first article image; actual asset availability is unverified and requires follow-up. Q-001's absent `dateModified` is recorded as a schema-policy observation, not a confirmed defect.
 - Existing RI7-001 historical fetch_failed cause remains unknown despite current successful HTTP capture. No Production patch and no Issue #15 comment were made.
+
+
+## Evidence index — Q-003 Schema image asset check, 2026-12-09
+
+- [Q-003 JSON-LD image asset availability check](Q003-SCHEMA-IMAGE-ASSET-CHECK-2026-12-09.md): owner-provided curl output confirms both the JSON-LD image URL and the OG/first article image URL return HTTP 200, final URL unchanged, `image/webp`; 79,960 and 71,760 bytes respectively.
+- Both assets are available. Their URL difference alone is not a confirmed Schema defect; no Production patch is indicated.
+- Q-003 historical crawler `fetch_failed` cause remains unknown.
