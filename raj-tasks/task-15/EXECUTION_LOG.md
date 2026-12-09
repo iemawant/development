@@ -344,3 +344,15 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - Detailed owner-provided evidence: [Q-003 Schema image asset check](evidence/Q003-SCHEMA-IMAGE-ASSET-CHECK-2026-12-09.md).
 - Existing RI7-001 remains a historical crawler `fetch_failed` with unknown cause; current successful page and asset requests do not explain the original crawler failure.
 - Read-only verification only; no site file/configuration changed.
+
+
+## 2026-12-09 — Q-page capture follow-up and Issue #15 reconciliation
+
+- Q-002 was identified by Arshia in the 9-Dec Issue comment and validated using the owner's read-only capture: HTTP 200, zero redirects, self-canonical, index/follow, one H1, matching OG URL and valid JSON-LD. Finding RI7-149 is recorded.
+- Q-001 and Q-003 owner-run captures at 13:02:54 +03:30 both returned HTTP 200 with zero redirects, one self-canonical, index/follow, one H1 and valid JSON-LD. Q-001 is RI7-150; Q-003 remains historically RI7-001 with its original crawler failure cause unknown.
+- The owner separately checked both Q-003 image URLs. Both returned HTTP 200, unchanged final URL, image/webp; 79,960 and 71,760 bytes. This resolves asset reachability only; URL difference alone does not establish a Schema defect and no patch is indicated.
+- Detailed image evidence: [Q003-SCHEMA-IMAGE-ASSET-CHECK-2026-12-09.md](evidence/Q003-SCHEMA-IMAGE-ASSET-CHECK-2026-12-09.md). Q-page report: [Q001-Q003-VALIDATION-2026-12-09.md](evidence/Q001-Q003-VALIDATION-2026-12-09.md).
+- Reviewed the Issue #15 body and all 14 top-level comments, then reconciled completed work and remaining work against Arshia's 9-Dec instructions in [ISSUE-15-DIRECTIVE-RECONCILIATION-2026-12-09.md](evidence/ISSUE-15-DIRECTIVE-RECONCILIATION-2026-12-09.md).
+- Remaining priorities: six case-study robots/inspection reconciliation; sitemap/indexability matrix; important-page raw HTML/DOM and orphan/depth; material link errors; Bingbot 403 cause; canonical authorization/rollback references for RI7-144–RI7-147; contextual internal-link plan; lab/field CWV; broader Schema QA; Tala indexability owner decision; isolated backup hash/restore rehearsal; comparable re-audit.
+- T-SEO-014/015/016/017/018 are not to be repeated (016 depth limitation); T-SEO-020 is superseded; T-SEO-021/022 regression-only. RI7-148 modal checks are complete for Poulad and Pari Gold; repeat only if regression. Preserve Tala noindex pending owner decision.
+- No Production files/configuration changed; no indexing request; Task #15 remains Open / In Progress.
