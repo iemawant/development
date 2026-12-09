@@ -206,3 +206,5 @@ The updated script has been checked in GitHub, but it has not yet been executed 
 - T-SEO-011 Core Web Vitals هنوز اندازه‌گیری نشده؛ هیچ امتیاز یا داده میدانی ادعا نشده است.
 
 - از ۷۴ مقصد داخلی خارج از sitemap، ۱۸ مورد با Capture قبلی ۲۷ URL (۳ دسامبر، HTTP 200/zero redirect) هم‌پوشانی دارند؛ ۵۶ مورد در آن bundle نیستند و باید با سایر شواهد قبلی تطبیق داده شوند، نه اینکه یک‌باره ۵۶ تست تازه اجرا شود.
+
+- رجیستر جاری ۱۵۳ ردیف × ۱۶ ستون معتبر دارد. ۱۰۲ مورد UNVERIFIED باقی است که همگی review priority هستند (۹۳ canonicalised، ۶ redirected، ۳ canonical_missing)؛ هیچ مورد high/medium در وضعیت UNVERIFIED نیست. ممیزی مقایسه‌ای کامل با baseline ۱۸۹ URL هنوز انجام نشده است.
