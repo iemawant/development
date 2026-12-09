@@ -164,3 +164,18 @@ Source inspection confirms dynamic alt assignments in both modals: Poulad Lightb
 - گزارش تفصیلی: [Poulad gallery/lightbox browser validation](evidence/poulad-lightbox-browser-validation-2026-12-07.md).
 - این نتیجه فقط Poulad را می‌بندد؛ Quick View دمو Pari Gold هنوز تست runtime مرورگر در این بسته ندارد. RI7-148 در سطح کلی به‌صورت partially resolved باقی می‌ماند.
 - Task #15 همچنان Open / In Progress است.
+
+
+## Reconciliation of Issue #15 and current work status — 2026-12-09
+
+A complete review of the Issue #15 body and all 14 top-level comments was recorded in [Issue 15 directive reconciliation](evidence/ISSUE-15-DIRECTIVE-RECONCILIATION-2026-12-09.md). This supersedes older open-item notes where later evidence has closed an item (notably Q-002 identification/capture and the two dynamic modal checks in RI7-148); historical entries remain as dated history.
+
+### Q-page status as of 2026-12-09
+- Q-002 is identified from Arshia's 9-Dec instruction and owner-captured: HTTP 200, no redirects, one self-canonical, index/follow, one H1, matching OG URL and valid JSON-LD. See [Q-002 validation](Task15-Q002/Q002-VALIDATION-2026-12-09.md).
+- Q-001 and Q-003 were owner-captured at 13:02:54 +03:30; both HTTP 200, no redirects, one self-canonical, index/follow, one H1 and valid JSON-LD. See [Q-001/Q-003 validation](evidence/Q001-Q003-VALIDATION-2026-12-09.md).
+- Both Q-003 image assets referenced by JSON-LD and OG/lead image independently returned HTTP 200/image-webp. The URL difference alone is not a confirmed defect; no patch is indicated. See [asset check](evidence/Q003-SCHEMA-IMAGE-ASSET-CHECK-2026-12-09.md).
+
+### Current direction
+Arshia's latest 9-Dec summary is the current backlog instruction because the private raj-ops-hub backlog is not accessible to the assignee. T-SEO-014/015/016/017/018 are complete or decision-ready (016 has a depth limitation); T-SEO-020 is superseded; T-SEO-021/022 are regression-only. Current focus: six case-study robots/inspection reconciliation, sitemap/indexability, raw HTML/DOM + orphan/depth, real link errors, Bingbot 403 cause, priority canonical, contextual internal-link map, lab/field CWV, and broader Schema QA. Preserve Tala noindex pending owner decision. Do not repeat RI7-148 modal tests absent regression. Add authorization and rollback references to RI7-144–RI7-147.
+
+**Task #15 remains Open / In Progress.** No Production change, indexing request, or issue-state change is authorized by this documentation update.
