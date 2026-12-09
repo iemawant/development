@@ -368,3 +368,11 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - Evidence: [Priority audit script update](evidence/PRIORITY-AUDIT-SCRIPT-UPDATE-2026-12-09.md).
 - No new HTTP capture has yet been run; current Production status is not inferred from this script edit. Owner's Windows execution is the next required action.
 - No Production content/configuration, indexing state, or Issue status was changed.
+
+## 2026-12-09 — PowerShell 5.1 parser failure and correction
+
+- Owner's first run of the priority audit stopped at parse time with cascading string/brace diagnostics; no HTTP audit loop ran.
+- Inspected the repository script and removed its only non-ASCII character (em dash), eliminating a code-page dependency for raw UTF-8 downloads in Windows PowerShell 5.1.
+- Fix commit: `96bcbaec6fb07b41ddac4fce5eb399fef0cb29cd`.
+- Detailed evidence: [PowerShell 5.1 parser fix](evidence/PRIORITY-AUDIT-POWERSHELL51-PARSER-FIX-2026-12-09.md).
+- Local parse and successful Production capture are still pending. No site files/settings or indexation controls were changed.
