@@ -156,3 +156,10 @@ CSV دقیقاً از آرایه findings گزارش خام ساخته شده ا
 - Updated script: [task15-priority-pages-sitemap-audit.ps1](../scripts/task15-priority-pages-sitemap-audit.ps1).
 - The old Q-002-unknown note is removed from the current script; Q-002 is confirmed by Arshia's 2026-12-09 direction.
 - No new Production capture has been run yet; owner Windows execution remains pending.
+
+
+## Evidence index — RI7-144–RI7-147 authorization and rollback review, 2026-12-09
+
+- [Authorization and rollback evidence review](RI7-144-147-authorization-rollback-review-2026-12-09.md): Issue #13 body and management comments reviewed; no explicit 2026-12-07 Production approval reference was found in the reviewed record; exact pre-change Production paths, file-level known-good copies and tested rollback package remain unverified.
+- Owner-provided post-deployment canonical check remains 5/5 PASS across four RI7 findings plus Mafia; this is technical evidence only and does not prove deployment authorization or rollback readiness.
+- RI7-144 through RI7-147 rows in the Findings Register now carry the exact Issue #13 comment references and the NOT READY / NOT VERIFIED rollback disposition.
