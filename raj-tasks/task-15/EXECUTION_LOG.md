@@ -376,3 +376,14 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - Fix commit: `96bcbaec6fb07b41ddac4fce5eb399fef0cb29cd`.
 - Detailed evidence: [PowerShell 5.1 parser fix](evidence/PRIORITY-AUDIT-POWERSHELL51-PARSER-FIX-2026-12-09.md).
 - Local parse and successful Production capture are still pending. No site files/settings or indexation controls were changed.
+
+
+## 2026-12-09 — بازبینی مجوز و Rollback برای RI7-144 تا RI7-147
+
+- متن Issue #13 و تمام کامنت‌های مدیریتی مرتبط تا ۹ دسامبر بازخوانی شد؛ از جمله کامنت‌های 7270592716، 7335263575، 7338885933 و 7545968184.
+- در سوابق بررسی‌شده، مجوز صریح Production برای بسته تغییرات گزارش‌شده در ۷ دسامبر پیدا نشد. کامنت ۹ دسامبر آرشیا فقط درخواست مرجع مجوز و مسیر rollback است و صریحاً مجوز تغییر تازه صادر نمی‌کند.
+- تست پس از انتشار مالک برای پنج URL (Services، Cafe-Restaurant، Packages، Contact و Mafia) نتیجه HTTP 200، بدون redirect، یک canonical و self-canonical را ثبت می‌کند. برای RI7-144 تا RI7-147 نتیجه فنی owner-reported برابر 4/4 PASS است؛ این نتیجه جایگزین مجوز قبلی نیست.
+- شواهد فعلی، مسیر دقیق فایل‌های Production، نسخه سالم قبل از تغییرات ۷ دسامبر، hash فایل‌ها یا بسته rollback قابل آزمایش را مشخص نمی‌کند. بک‌آپ ۳ دسامبر برای تغییرات ۷ دسامبر به‌عنوان known-good اثبات نشده است.
+- گزارش مستقل RI7-144–RI7-147 authorization and rollback review ایجاد/به‌روزرسانی شد و چهار ردیف رجیستر نیز با همین محدودیت‌ها همگام شدند.
+- وضعیت: تست فنی Canonical تأییدشده توسط مالک؛ مرجع مجوز و rollback همچنان NOT EVIDENCED / NOT VERIFIED. هیچ تغییر Production، restore یا Issue comment انجام نشد.
+- قدم بعد: دریافت مرجع مجوز جداگانه (اگر وجود دارد) و فایل/manifest نسخه سالم قبل از ۷ دسامبر؛ در غیر این صورت ارجاع شفاف شکاف به Review مدیریت. هیچ Patch مجدد انجام نشود.
