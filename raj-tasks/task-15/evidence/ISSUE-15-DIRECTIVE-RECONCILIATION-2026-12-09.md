@@ -146,3 +146,28 @@ Updated evidence:
 - 56/74 do not overlap that specific bundle. This is not a claim that all 56 are untested across every other evidence source; cross-reference canonical follow-ups and demo-specific tests before requesting new HTTP checks.
 - The three Blog Hub sitemap candidates had HTTP 200/zero redirects on 2026-12-03, but two H1 elements each in the pre-update capture. Current repository sources have one H1 and valid BlogPosting JSON-LD; owner reports the updated files were deployed. A fresh live HTML capture after that update remains pending.
 - Findings RI7-151–RI7-153 now retain both the older HTTP/H1 evidence and the current source/owner-reported state without conflating them.
+
+
+## 11. Latest owner report in Issue #15 — comment 7547035960
+
+The latest owner comment (2026-12-09 09:49:05Z) records the Q-001/Q-002/Q-003 captures, Q-003 image asset checks, the prior 14-comment directive review, and the same remaining T-SEO workstreams. The issue now has 15 top-level comments including that owner report. This reconciliation incorporates its scope and the follow-up evidence recorded below it.
+
+### Progress against that latest owner report
+
+| Workstream | Current result after this reconciliation |
+|---|---|
+| T-SEO-001 / T-SEO-015 | Six Case Studies reconciled from 2026-12-07 capture: HTTP 200, zero redirects, self-canonical, index/follow, one H1, sitemap membership, inbound links and bounded depth. Search Console URL Inspection/indexation not evidenced. |
+| T-SEO-002 | XML integrity complete for 2026-12-07 snapshot (32 unique locs; exact match to 32 page-audit rows). Three linked, indexable Blog Hub articles absent from that snapshot; RI7-151–RI7-153 pending current live revalidation. |
+| T-SEO-003 / T-SEO-004 | Bounded raw-HTML graph for 32 sitemap pages complete: 764 anchors, 29 source pages, all 32 reachable from Home, no orphan within set, depth 0/1/2 distribution 1/9/22. Not a full rendered-DOM crawl. |
+| T-SEO-005 / T-SEO-006 / T-SEO-007 | 74 distinct internal targets outside sitemap identified; 18 overlap the 2026-12-03 27-URL capture (HTTP 200/zero redirects there), 56 do not overlap that bundle. Cross-reference all other evidence before checking only the remaining important targets. |
+| T-SEO-008 | Bingbot 403 cause remains open; general-user-agent capture does not establish cause. |
+| T-SEO-009 / T-SEO-023 | RI7-144–RI7-147 technical canonical outcome owner-reported 4/4 PASS; authorization reference and exact pre-change rollback source remain not evidenced/not verified. No re-patch. |
+| T-SEO-010 / T-SEO-019 | Contextual internal-link recommendation map completed and documented; implementation not performed. |
+| T-SEO-011 | Core Web Vitals lab/field measurement remains open; no score or CrUX result is claimed. |
+| T-SEO-012 | Schema coverage triage complete for 32-page snapshot plus three new article sources; schema design, Rich Results validation and any approved implementation remain open. |
+| Findings Register | 153 rows × 16 columns validated. 102 review-priority findings remain UNVERIFIED (93 canonicalised, 6 redirected, 3 canonical_missing); all high/medium priority rows have later evidence/status. |
+| Full comparative audit | Not complete. The 32-page sitemap capture and 27-URL follow-up capture do not replace a comparable full re-crawl against the 189-page baseline. |
+
+### Latest acceptance boundary
+
+The current work materially advances sitemap/indexability, six Case Studies, bounded orphan/depth, contextual link planning, Schema coverage and findings quantification. It does **not** close Task #15: the important link-target checks, Bingbot 403 evidence, CWV lab/field data, current sitemap revalidation, canonical intent review, isolated backup/restore rehearsal and comparable full re-audit remain open. No Production change, index request or Issue closure was made.
