@@ -181,3 +181,8 @@ CSV دقیقاً از آرایه findings گزارش خام ساخته شده ا
 ## Evidence index — contextual internal-link recommendation map, 2026-12-09
 
 - [Contextual internal-link recommendation map](CONTEXTUAL-INTERNAL-LINK-MAP-2026-12-09.md): existing link architecture and prioritized proposed links for Cafe-Restaurant, Services, Q-001/Q-002/Q-003 and three Blog Hub articles; explicitly separates executed Case Studies from conceptual showcases. Recommendation only; no links were implemented.
+
+
+## Evidence index — Schema.org / JSON-LD coverage triage, 2026-12-09
+
+- [Schema coverage triage](SCHEMA-COVERAGE-TRIAGE-2026-12-09.md): 12/32 sitemap pages have detected JSON-LD types; 20/32 have no detected JSON-LD (not automatically defects). Includes Q-page and three new article source review, plus prioritized schema recommendations for Case Studies, Work, Blog Hub, Services and Packages.
