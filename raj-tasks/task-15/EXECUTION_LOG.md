@@ -513,3 +513,16 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - Evidence: [Step 3 Tala Javaher read-only live recheck](evidence/STEP3-TALA-INDEXABILITY-RECHECK-2026-12-10.md); raw owner capture: [Task15-Tala-Recheck-20261210-122129](Task15-Tala-Recheck-20261210-122129/).
 - Plan item 3 technical recheck is complete for 4/4 pages; final indexability decision remains pending. Next active plan item: 4 — reconcile and check important internal-link destinations without duplicating adequate prior evidence.
 - Task #15 remains IN PROGRESS; Issue #15 remains open. No Issue comment or workflow status change was made.
+
+
+## 2026-12-10 — Tala Javaher management approval and indexability implementation (owner-reported)
+
+- Owner reported that management directly approved making all four designated Tala Javaher subpages indexable, superseding the earlier temporary instruction to preserve `noindex`.
+- Owner confirmed that all four HTML pages received the `RAJ PORTFOLIO DEMO` source comment explicitly stating that the site is a fictional RAJ portfolio demo, not a real business, and that no real products, orders or payments are processed.
+- Owner confirmed that all four robots directives were changed from `noindex` to `index, follow`.
+- Scope: `about.html`, `contact.html`, `gems.html`, and `shop.html` under `https://rajtm.ir/demos/tala-javaher/`.
+- This is recorded as OWNER-REPORTED implementation. No post-change Production fetch, response-header inspection, sitemap check or Search Console URL Inspection was performed by the assistant in this step.
+- The HTML comment is source-level documentation, not a visible user-facing notice or a guaranteed search-engine signal. No Schema, visible copy, JavaScript, or business contact information was changed in this step.
+- Evidence: [Step 3 Tala indexability and demo disclosure](evidence/STEP3-TALA-INDEXABILITY-AND-DEMO-DISCLOSURE-2026-12-10.md).
+- Remaining acceptance checks: fresh live capture for HTTP/redirect/canonical/robots and `X-Robots-Tag`; check whether all four URLs are in the live sitemap and add/resubmit only if required by the approved scope; URL Inspection in Search Console where access permits. Sitemap inclusion/submission does not guarantee Google indexation.
+- Plan item 3 source-edit stage is complete by owner report. Technical acceptance remains pending. Task #15 and Issue #15 remain open / In progress.
