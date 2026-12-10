@@ -599,3 +599,14 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - Detailed report: evidence/FINDINGS-REGISTER-ITEM6-REVIEW-2026-12-10.md.
 - Plan item 6 marked complete; next active item is 7 (RI7-144–RI7-147 authorization/rollback gap).
 - No Production or indexation setting changed; no indexing request submitted.
+
+
+## 2026-12-10 — Task 15 Item 7: authorization and rollback evidence search
+
+- Re-fetched Issue #13 body and all six comments. No separate written Production approval for the 2026-12-07 batch was found. Management comments 7270592172, 7335261336 and 7338885133 explicitly withhold deployment authorization; latest comment 7545968184 asks for the approval and rollback references and does not authorize new Production changes.
+- Reused committed owner post-deployment evidence: `Task15-PostDeploy-Check-20261207-163310/report.txt`; RI7-144–RI7-147 technical state remains owner-provided PASS 4/4.
+- Discovered `raj-tasks/task-12/evidence/rajtm-sha256-manifest.csv`, which includes basename-only hashes for all four page files. Recorded exact hash/length values in the Item 7 review. Manifest lacks per-file timestamp, absolute hosting paths and proof it represents the immediate pre-Dec 7 state; it is not accepted as a rollback source.
+- Confirmed Task15 pre-change capture folder contains audit HTML/header/page-audit data, but no committed exact pre-change production HTML copies or Dec 7 backup artifact/manifest linking bytes to host paths.
+- No isolated restore rehearsal is evidenced. No Production change, restore or new live request was made.
+- Updated RI7-144–RI7-147 evidence notes, Item 7 review addendum and plan with precise outstanding owner inputs.
+- **Item 7 remains BLOCKED / NOT COMPLETE** until separate written approval (if any), actual Dec 7 pre-change files/backup provenance, exact DirectAdmin paths and verified hashes are supplied. Restore rehearsal must occur only on an isolated copy.
