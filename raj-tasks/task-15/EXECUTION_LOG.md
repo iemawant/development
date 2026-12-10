@@ -679,3 +679,15 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - Current local XAMPP source files have not yet been hash-matched. No local source patch has been applied yet.
 - Updated Item 11 report and remaining-work plan. No Issue #15 comment posted.
 - **Item 11 IN PROGRESS.** Next gates: fresh destination preflight, current local source package/hash verification, then narrow local-only patch and functional/visual/keyboard tests.
+
+
+## 2026-12-10 — Item 11 owner-run live link audit reviewed
+
+- Reviewed Task15-Item11-Live-Audit.zip, audit timestamp 2026-12-10T19:04:20.5126571+03:30.
+- Corrected the approved map scope: 18 directed relationships across 12 unique destinations, not 14. The prior 14-destination figure in the Item 11 review note was inaccurate.
+- Owner-run capture: 8/8 source pages HTTP 200 and zero redirects; 12/12 destination pages HTTP 200 and zero redirects; all 12 destination canonicals matched the final URL.
+- 15/18 relations were not found; R10, R11 and R16 produced 2, 4 and 2 matching anchors respectively. The capture did not retain DOM placement/parent/heading/paragraph context and Persian anchors were incorrectly decoded, so these results are provisional. They do not prove all matching anchors are body-context links or that missing relations are definitively absent.
+- /packages.html had no robots meta value in the capture; this is not by itself a noindex directive. Need header-complete verification of X-Robots-Tag and Content-Type/charset.
+- The owner no longer has the previous local backup after deploying the pilot. Next safe path is to download current live source HTML into an isolated local staging folder (read-only GET), inspect contextual placement and rebuild a local-only candidate patch there. Do not edit Production; Arshia's approval excludes Production deployment.
+- No site source files, host settings or Issue #15 comments were changed.
+- Item 11 remains IN PROGRESS.
