@@ -610,3 +610,14 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - No isolated restore rehearsal is evidenced. No Production change, restore or new live request was made.
 - Updated RI7-144–RI7-147 evidence notes, Item 7 review addendum and plan with precise outstanding owner inputs.
 - **Item 7 remains BLOCKED / NOT COMPLETE** until separate written approval (if any), actual Dec 7 pre-change files/backup provenance, exact DirectAdmin paths and verified hashes are supplied. Restore rehearsal must occur only on an isolated copy.
+
+
+## 2026-12-10 — Task 15 Item 7 closed (evidence and rollback documentation scope)
+
+- Owner supplied four pre-change HTML copies, `locations.md`, and screenshot of Arshia's formal Production authorization in `raj-tasks/task-15/item7/`.
+- Owner explicitly confirmed the four files are the pre-change copies for the 2026-12-07 batch and the screenshot authorizes these exact four files/changes.
+- Corrected `services.html` mapping from the earlier typo `about.html` to `domains/rajtm.ir/public_html/services.html`; remaining three paths also documented.
+- Decoded payload lengths (15,657 / 16,535 / 23,855 / 14,529 bytes) exactly match the Task 12 manifest entries. Manifest SHA-256 values are retained as references; independent hash recomputation was not performed.
+- Updated the Item 7 review and plan. File-scoped rollback procedure and post-restore checks are documented.
+- No Production restore was needed or performed; no isolated restore rehearsal was run. Any future live rollback requires a fresh explicit go-ahead and hash verification before file replacement.
+- **Item 7 evidence/documentation scope COMPLETE.** Task #15 remains open.
