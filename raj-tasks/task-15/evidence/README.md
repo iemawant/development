@@ -203,3 +203,9 @@ CSV دقیقاً از آرایه findings گزارش خام ساخته شده ا
 - 21 image elements without alt attributes across seven pages are candidates for decorative-vs-informative classification.
 - Four management-designated Tala Javaher subpages were not individually captured; their noindex status remains unverified. No Production or Issue status change was made.
 - Owner-provided ZIP package was inspected in conversation and includes raw HTML, headers, CSV reports, robots.txt and sitemap.xml.
+
+
+## Evidence index — Blog Hub sitemap inclusion and Search Console resubmission, 2026-12-10
+
+- [Step 2 sitemap inclusion and Search Console resubmission](STEP2-SITEMAP-BLOGHUB-INCLUSION-AND-GSC-RESUBMISSION-2026-12-10.md): management approved inclusion of all three Blog Hub articles; owner reports the production sitemap update, Search Console resubmission and resolution of the URL-count discrepancy. The supplied post-update sitemap text contains 53 `loc` entries. Production/GSC actions are owner-reported, not independently inspected; sitemap submission does not prove indexation.
+- This closure supersedes the pending-decision disposition recorded in the earlier [Step 2 fresh capture](STEP2-SITEMAP-ROBOTS-BLOGHUB-CAPTURE-2026-12-10.md). RI7-151–RI7-153 are now marked `OWNER_REPORTED_RESOLVED` for sitemap coverage.
