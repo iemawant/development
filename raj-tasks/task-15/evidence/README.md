@@ -253,3 +253,11 @@ The report reconciles 68 prior-evidence targets and 70 live-checked targets. It 
 - [Bingbot 403 investigation report](BINGBOT-403-INVESTIGATION-2026-12-10.md): robots policy review, response-header evidence, live retrieval limitation, root-cause decision tree and precise owner evidence request.
 - [Read-only PowerShell 5.1 diagnostic script](../scripts/task15-bingbot-403-diagnostic.ps1): controlled browser/Bingbot/Googlebot User-Agent comparison for homepage, robots.txt and sitemap.xml.
 - Status: BLOCKED pending owner-run test and matching DirectAdmin/WAF/CDN logs. No root cause or fix is claimed.
+
+
+## 2026-12-10 — Item 5: Bingbot 403 controlled test
+
+- [گزارش تحلیل و نتیجه](BINGBOT-403-INVESTIGATION-2026-12-10.md): ماتریس کنترل‌شده 9/9 پاسخ HTTP 200؛ 403 وابسته به User-Agent بازتولید نشد؛ علت رخداد Bingbot واقعی همچنان نیازمند لاگ میزبان/WAF/CDN و اعتبارسنجی IP است.
+- [خروجی CSV مالک](../Task15-Bingbot-403/bingbot-ua-results-20261210-135934.csv)
+- [خلاصه اجرای مالک](../Task15-Bingbot-403/bingbot-ua-run-20261210-135934.txt)
+- محدودیت: User-Agent شبیه‌سازی‌شده است و اثبات‌کننده درخواست از IP واقعی Microsoft Bingbot نیست.
