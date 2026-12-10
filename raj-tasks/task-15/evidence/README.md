@@ -236,3 +236,13 @@ CSV دقیقاً از آرایه findings گزارش خام ساخته شده ا
 - Live and Search Console results are explicitly owner-confirmed, not independently executed by the assistant. The exact URL Inspection indexed/not-indexed result was not supplied; no indexation claim is made.
 - Sitemap inclusion is intentionally out of scope: the four pages are subpages of a fictional portfolio demo and, by agreement, are not added to the main RAJ sitemap; no separate sitemap is created.
 - This closure supersedes earlier Step 3 entries that described post-change live checks, sitemap membership and URL Inspection as pending. Item 3 is complete for the agreed scope; Task #15 remains in progress. Next active item: 4 — important internal-link destination checks.
+
+
+## 2026-12-10 — Item 4 internal-link destination audit
+
+- [Item 4 final reconciliation](../Task15-Internal-Links-Audit/ITEM4-FINAL-RECONCILIATION-2026-12-10.md)
+- [Complete 138-target disposition ledger](../Task15-Internal-Links-Audit/target-disposition-138.csv)
+- [Item 4 run summary](../Task15-Internal-Links-Audit/ITEM4-RUN-SUMMARY-2026-12-10.txt)
+- [Rajico owner-reported indexability update](../Task15-Internal-Links-Audit/RAJICO-INDEXABILITY-OWNER-UPDATE-2026-12-10.md)
+
+The report reconciles 68 prior-evidence targets and 70 live-checked targets. It documents the trailing-slash normalization false positives, two functional redirects, fourteen query-canonical consolidations, and the owner-reported Rajico robots change whose independent post-change verification remains unverified.
