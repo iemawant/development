@@ -2,20 +2,16 @@
 
 **Date:** 2026-12-10  
 **Finding / workstream:** T-SEO-008  
-**Disposition:** INVESTIGATION DOCUMENTED — ROOT CAUSE UNRESOLVED / OWNER EVIDENCE REQUIRED  
+**Disposition:** CONTROLLED USER-AGENT TEST PASS — ORIGINAL REAL-BINGBOT 403 ROOT CAUSE UNRESOLVED  
 **Production changes:** None.
 
-## 1. Scope
+## 1. Scope and acceptance
 
-Investigate reports of HTTP 403 responses affecting Bingbot. The acceptance criteria require either a cause supported by reproducible evidence, or an explicit blocked status caused by unavailable logs/access with a precise owner action.
+Investigate the reported HTTP 403 responses affecting Bingbot. The work distinguishes a User-Agent-dependent block from a restriction affecting genuine Microsoft crawler source IPs. The controlled test is complete; assigning the original 403 root cause still requires the timestamp-matched server/WAF/CDN records for the genuine request.
 
-## 2. Existing evidence reviewed
+## 2. Existing robots.txt evidence
 
-The repository's 2026-12-07 and 2026-12-10 priority audit captures were inspected.
-
-### robots.txt
-
-Both captures contain the same robots policy:
+The 2026-12-07 and 2026-12-10 captures contain the same policy:
 
 ```text
 User-agent: *
@@ -30,80 +26,68 @@ Disallow: /demos/24frame/README.md
 Sitemap: https://rajtm.ir/sitemap.xml
 ```
 
-There is no Bingbot-specific group and no rule disallowing Bingbot from ordinary public pages. The wildcard group allows the rest of the site. Therefore, the captured robots.txt does **not** explain a 403 for normal public pages.
+There is no Bingbot-specific group and no rule disallowing Bingbot from ordinary public pages. The wildcard group allows the rest of the site. The captured robots policy does not explain a 403 for normal public pages.
 
-### Captured robots.txt response headers
+Both captured robots.txt responses were HTTP 200 from Nginx and included `Vary: Accept-Encoding,User-Agent`. That header permits response variation; it does not prove a bot block.
 
-- 2026-12-07: HTTP 200, `Server: nginx`, `Vary: Accept-Encoding,User-Agent`.
-- 2026-12-10: HTTP 200, `Server: nginx`, `Vary: Accept-Encoding,User-Agent`.
+## 3. Controlled live User-Agent comparison — owner run
 
-The `Vary: User-Agent` response header means the response may vary by User-Agent; it does not prove that Bingbot is blocked and is not evidence of the cause of a 403.
+The owner ran the read-only PowerShell diagnostic script on 2026-12-10. Raw outputs are preserved in:
 
-## 3. Controlled live request limitation
+- [CSV results](../Task15-Bingbot-403/bingbot-ua-results-20261210-135934.csv)
+- [Run summary](../Task15-Bingbot-403/bingbot-ua-run-20261210-135934.txt)
 
-A direct live open of `https://rajtm.ir/` and `https://rajtm.ir/robots.txt` through the available read-only web retrieval path returned an internal access error ("URL is not accessible via this tool"). This is **not** a verified HTTP 403 from the origin and must not be reported as one.
+**Run window:** 2026-12-10 10:29:34.8738308Z–10:30:02.1774753Z  
+**Requests:** 9 sequential GET requests; 2-second configured delay.  
+**Server header:** nginx for all responses.  
+**Transport errors:** 0.  
+**Redirects:** 0.
 
-No direct controlled request matrix (browser vs Bingbot vs Googlebot from the same client/IP), no Bing Webmaster Tools Fetch as Bingbot / URL Inspection result, and no matching DirectAdmin access/error log or WAF/CDN security event were available in the repository or current connected access.
+| Target | Browser UA | Bingbot UA | Googlebot UA |
+|---|---:|---:|---:|
+| Homepage `/` | 200 | 200 | 200 |
+| `/robots.txt` | 200 | 200 | 200 |
+| `/sitemap.xml` | 200 | 200 | 200 |
 
-Consequently, there is not enough evidence to attribute the reported 403 to Nginx, Apache, ModSecurity/WAF, CDN, rate limiting, application code, or a crawler-IP allowlist.
+All nine requests returned HTTP 200 OK. For each target, all three User-Agent variants returned the same body byte count and SHA-256:
 
-## 4. Read-only diagnostic script prepared
+| Target | Body bytes | SHA-256 (same for all three UAs) |
+|---|---:|---|
+| Homepage | 27,213 | `4fdb3053dfd96900d9c12ee178bbe520b8175242dd9344920cacb5028ee2f750` |
+| robots.txt | 237 | `6a26bb44712ae3b32f70d51e818d6220e1ba18c9d8e67893776f6828e82b5e51` |
+| sitemap.xml | 9,849 | `9e323f0d5ca307b34676fd07ab9da0c6ebb9e72be74ab1dae5ca228f8aad8603` |
 
-A low-rate PowerShell 5.1-compatible script has been added:
+**Interpretation:** the reported 403 was not reproduced for these three endpoints from the owner's client IP. No User-Agent-dependent deny behavior was observed in this run. Identical bodies and HTTP 200 responses are positive evidence for this test context only.
 
-[`task15-bingbot-403-diagnostic.ps1`](../scripts/task15-bingbot-403-diagnostic.ps1)
+**Important limitation:** the script changes the User-Agent header; it does not originate from a verified Microsoft Bingbot IP. A successful simulated Bingbot request cannot establish that genuine Bingbot source IPs are allowed, and it cannot identify the cause of an earlier 403 on a different URL/time.
 
-It sends sequential GET requests to the homepage, `robots.txt`, and `sitemap.xml` with three User-Agent values:
-- Normal Chrome browser
-- Bingbot
-- Googlebot
+## 4. Root-cause status and remaining evidence
 
-It records UTC timestamps, status, redirect Location, Server, Retry-After, Content-Type, response byte count, SHA-256, elapsed time, and transport errors. It waits between requests, disables automatic redirects so the first response is visible, and makes no hosting/security/Production configuration changes.
+The controlled User-Agent matrix is now complete. The original reported 403 remains unresolved because the evidence package does not yet include the exact affected URL, event timestamp/timezone, verified source IP, matching DirectAdmin access/error log entry, or matching WAF/ModSecurity/CDN security event.
 
-**Important limitation:** this is a User-Agent simulation from the owner's client IP. A 403 for the simulated Bingbot string proves a User-Agent-sensitive response from that test context, but does not by itself prove what genuine Microsoft Bingbot IPs receive. A 200 likewise does not prove that the real crawler is allowed.
+It is therefore not valid to attribute the original report to Nginx, Apache, ModSecurity/WAF, CDN, rate limiting, application code, or a crawler-IP allowlist. The available web retrieval path previously failed to access rajtm.ir; that tool-side error is not an origin HTTP 403.
 
-## 5. Exact owner actions required to unblock root-cause analysis
+## 5. Precise owner/host follow-up
 
-1. Run the script from Windows PowerShell 5.1:
+1. In DirectAdmin, export the access log and error log for the original reported Bingbot 403 time window. Include the exact URL, timestamp and timezone, source IP, User-Agent, status, and response size. Do not publish credentials, cookies, authorization headers, or unrelated visitor data.
+2. Ask the hosting provider for the corresponding ModSecurity/WAF/security event for the same timestamp and source IP. Request the rule ID/message, action, and whether the request was blocked at the edge or origin. If a CDN/proxy is in use, obtain the matching edge event.
+3. In Bing Webmaster Tools, provide the exact affected URL and Fetch as Bingbot / URL Inspection result, including test time and status. Correlate it with the server/WAF log window.
+4. Verify each candidate source IP using Microsoft's recommended reverse DNS PTR check (ending in `search.msn.com`) followed by forward DNS confirming the same IP, or Microsoft's Verify Bingbot tool. Do not trust the User-Agent string alone and do not hardcode a static Bingbot IP allowlist.
 
-   ```powershell
-   powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$env:USERPROFILE\Desktop\task15-bingbot-403-diagnostic.ps1"
-   ```
+## 6. Decision guide after logs arrive
 
-   First download/copy the repository script to the Desktop under that exact filename. If it is run from another path, use that exact path in the command.
-
-2. Upload the generated `bingbot-ua-results-*.csv` and `bingbot-ua-run-*.txt` files to this evidence folder.
-
-3. In DirectAdmin, export the access log and error log for the time window of the original Bingbot 403, including the requested URL, timestamp with timezone, source IP, User-Agent, status, and response size. Do not publish credentials, cookies, authorization headers, or unrelated visitor data.
-
-4. Ask the hosting provider for the corresponding ModSecurity/WAF/security-event record for the same timestamp and source IP. Specifically request the rule ID / rule message, action, and whether the request was blocked at the edge or origin. If a CDN/proxy is in use, obtain the corresponding edge event too.
-
-5. In Bing Webmaster Tools, provide the exact affected URL and the Fetch as Bingbot / URL Inspection result, including test time and status. Match it to the server/WAF log window.
-
-6. For each IP in the real Bingbot log entries, verify authenticity using Microsoft's recommended reverse DNS lookup (PTR ending in `search.msn.com`) followed by forward DNS lookup confirming the same IP, or Microsoft's Verify Bingbot tool. Do not trust the User-Agent string alone and do not hardcode a static Bingbot IP allowlist.
-
-## 6. Root-cause decision tree after evidence arrives
-
-- Browser 200 + simulated Bingbot 403 from the same client: a User-Agent-dependent rule is likely; correlate with WAF and origin logs before assigning a rule owner.
-- All User-Agents 403: investigate a general access restriction, IP reputation/geoblocking, path permissions, or upstream block.
-- Browser and simulated agents all 200, while verified real Bingbot receives 403: investigate source-IP policy, stale IP allowlists, WAF bot verification, and edge events.
-- WAF event shows a deny rule and no corresponding origin request: block occurred at WAF/CDN edge.
-- Origin access log shows the 403 and no WAF deny event: inspect Nginx/Apache configuration, application authorization, and origin error logs.
-- 429 or 503 instead of 403: investigate rate limiting or resource/availability behavior rather than labeling it a 403 issue.
+- Verified Bingbot IP + WAF deny event + no origin request: investigate the specific WAF/CDN rule and request a narrowly scoped exception only if approved.
+- Verified Bingbot IP + origin access log shows 403 without a WAF deny event: inspect Nginx/Apache configuration, application authorization, and origin error logs.
+- Browser and simulated agents all 200, but verified real Bingbot receives 403: investigate source-IP policy, stale allowlists, bot verification, and edge events.
+- All User-Agents 403 for the affected URL: investigate path permissions, general access restrictions, IP reputation/geoblocking, or upstream blocks.
+- 429/503 rather than 403: investigate rate limiting or availability behavior rather than labeling it a 403.
 
 No security control should be disabled globally. Any rule change requires explicit owner/management authorization, a narrow rule-specific change, and a rollback plan.
 
-## 7. Conclusion and acceptance status
+## 7. Conclusion and acceptance
 
-**What is established:**
-- Captured robots.txt allows ordinary public crawling under `User-agent: *` and does not disallow Bingbot.
-- robots.txt itself is not the evidenced cause of the reported 403.
-- The captured robots.txt endpoint returned HTTP 200 from the owner's earlier test captures.
-- A repeatable, low-rate, read-only User-Agent comparison script is prepared.
+**Completed:** robots.txt policy review; low-rate controlled User-Agent comparison; preservation of raw CSV/TXT output; interpretation of all nine responses. The controlled test shows HTTP 200 for Browser, simulated Bingbot, and Googlebot on the homepage, robots.txt, and sitemap.xml, with identical response bodies per target.
 
-**What is not established:**
-- Whether the reported 403 is reproducible today.
-- Whether genuine Microsoft Bingbot IPs receive 403.
-- Which component issues the 403 or which security rule triggers it.
+**Still unresolved:** whether genuine Microsoft Bingbot received 403 on the originally reported URL/time, and which component (if any) issued that response. Matching host/WAF/CDN logs and source-IP verification are still required to assign that root cause.
 
-**Final status:** BLOCKED — the root cause cannot be assigned without the owner's controlled request output and matching host/WAF/CDN logs. The owner actions above are the precise unblock requirements. This satisfies the plan's documented-blocker path, not a claim that the 403 has been fixed. Task #15 remains Open / In Progress.
+**Final status:** CONTROLLED TEST COMPLETE — ORIGINAL INCIDENT ROOT CAUSE UNRESOLVED / HOST LOG EVIDENCE REQUIRED. The User-Agent test portion of Item 5 is complete; do not claim the historical 403 is fixed or that genuine Bingbot has been independently verified. No Production or security configuration was changed. Task #15 remains Open / In Progress.
