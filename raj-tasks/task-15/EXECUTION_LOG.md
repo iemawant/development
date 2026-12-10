@@ -481,3 +481,21 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - Evidence: [STEP2-SITEMAP-ROBOTS-BLOGHUB-CAPTURE-2026-12-10.md](evidence/STEP2-SITEMAP-ROBOTS-BLOGHUB-CAPTURE-2026-12-10.md).
 - Item 2 technical capture is complete; acceptance remains blocked until the three-article sitemap inclusion/exclusion decision is recorded. Do not start item 3 until that decision resolves item 2.
 - No Issue #15 comment or status change was made.
+
+
+## 2026-12-10 — Plan item 2 closed: approved Blog Hub sitemap inclusion and Search Console resubmission
+
+- Management explicitly approved adding all three Blog Hub article URLs to the production sitemap.
+- The owner supplied the complete updated `sitemap.xml` text. Counting the `<loc>` entries in that supplied XML gives 53 URLs: 10 main-site pages, 8 demo landing pages, 26 earlier blog articles, 3 newly included Blog Hub articles and 6 Case Studies.
+- Added URLs:
+  - `https://rajtm.ir/blog/hazine-tarahi-site.html` (RI7-151)
+  - `https://rajtm.ir/blog/menu-online-ya-site-cafe.html` (RI7-152)
+  - `https://rajtm.ir/blog/sabt-kasbokar-google-map-neshan-balad.html` (RI7-153)
+- The owner reports publishing the updated production sitemap, resubmitting `sitemap.xml` in Google Search Console and confirming that the previously observed URL-count discrepancy was resolved.
+- These production and Search Console actions are explicitly classified as owner-confirmed/reported. No assistant-side live HTTP fetch, independent XML parse of the post-deployment response, or Search Console account inspection is claimed.
+- The three entries follow the site's existing `url`, `loc`, `lastmod`, `changefreq` and `priority` structure. The supplied `lastmod` value for these entries is `2026-10-24`; its correspondence to each page's actual last content modification date was not independently verified.
+- RI7-151–RI7-153 were updated to `OWNER_REPORTED_RESOLVED` for sitemap coverage. This does not assert Google indexation; URL Inspection remains separate.
+- No changes were made to robots.txt, article HTML, canonical tags, robots directives, schema or other production settings.
+- Evidence: [Step 2 sitemap inclusion and Search Console resubmission](evidence/STEP2-SITEMAP-BLOGHUB-INCLUSION-AND-GSC-RESUBMISSION-2026-12-10.md); pre-change capture: [Step 2 fresh capture](evidence/STEP2-SITEMAP-ROBOTS-BLOGHUB-CAPTURE-2026-12-10.md).
+- Plan item 2 is complete for its defined scope. Next active item: item 3 — read-only recheck of the four Tala Javaher subpages, preserving `noindex` until explicit indexability approval.
+- Task #15 remains IN PROGRESS. No Issue closure or Done transition was made.
