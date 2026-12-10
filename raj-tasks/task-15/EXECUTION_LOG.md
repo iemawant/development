@@ -456,3 +456,14 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - ۸۴۲ same-host anchor از HTML خام استخراج شده‌اند؛ مقصدها به‌صورت مستقل از نظر HTTP status تست نشده‌اند.
 - گزارش کامل و محدودیت‌ها در [Priority Audit Live Capture](evidence/PRIORITY-AUDIT-LIVE-CAPTURE-2026-12-09.md) ثبت شد. ZIP شامل HTML خام، headers، CSVها، robots و sitemap در شواهد مکالمه دریافت و بررسی شد.
 - هیچ تغییری در Production، sitemap، robots یا HTML سایت انجام نشد. Issue #15 هنوز نیازمند تکمیل workstreamهای باز و Review مدیریت است؛ هیچ Issue comment یا تغییر وضعیت انجام نشد.
+
+
+## 2026-12-10 — Plan item 1: PowerShell audit artifact reconciliation
+
+- Reconciled the 2026-12-09 owner-run report and latest Issue #15 comment: the successful `final-candidates-v2` script passed the owner's Windows PowerShell 5.1 parser check and completed the 35-page read-only capture.
+- Retrieved the exact successful v2 script from the user's Library artifact and preserved it unchanged in `raj-tasks/task-15/scripts/task15-priority-pages-sitemap-audit-final-candidates-v2.ps1`.
+- Recorded its GitHub blob SHA as `f1c5435837ff11dea76b3d160a78f29b98470067`. No assistant-side PowerShell execution is claimed.
+- The exact earlier Desktop file that produced parser diagnostics was not available for byte-for-byte comparison; this remains a provenance limitation, not a reason to repeat the successful v2 capture.
+- No Production change and no Issue comment/status change were made.
+- Next active plan item: fresh read-only capture of sitemap.xml, robots.txt and the three Blog Hub article URLs.
+- Evidence: [Step 1 PowerShell audit artifact reconciliation](evidence/STEP1-POWERSHELL-AUDIT-ARTIFACT-RECONCILIATION-2026-12-10.md).
