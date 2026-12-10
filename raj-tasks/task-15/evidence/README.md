@@ -217,3 +217,9 @@ CSV دقیقاً از آرایه findings گزارش خام ساخته شده ا
 - The prior duplicate robots declarations on `gems.html` and `shop.html` are absent in the current capture. RI7-123–RI7-131 were reconciled where covered; RI7-129 (`index.html` redirect) was outside scope.
 - The current noindex directives are retained under the existing management instruction. Final page-by-page indexability policy remains pending; no Production change, sitemap addition or indexing request was made.
 - Raw owner capture: [Task15-Tala-Recheck-20261210-122129](../Task15-Tala-Recheck-20261210-122129/).
+
+
+## Evidence index — Tala Javaher indexability approval and implementation, 2026-12-10
+
+- [Step 3 management-approved indexability and demo disclosure](STEP3-TALA-INDEXABILITY-AND-DEMO-DISCLOSURE-2026-12-10.md): owner reports management approved indexation of all four pages; the RAJ PORTFOLIO DEMO source comment and `index, follow` were applied to about, contact, gems and shop.
+- This decision supersedes the earlier temporary instruction to preserve `noindex`. Source edits are owner-reported; post-change live HTTP/header/canonical verification, sitemap membership and Google URL Inspection remain pending.
