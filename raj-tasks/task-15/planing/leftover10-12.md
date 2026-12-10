@@ -212,3 +212,10 @@ Task #15 is **not complete** until, at minimum:
 - [ ] Final evidence and Issue #15 handoff are reviewed and explicitly accepted by the responsible approver.
 
 **Current overall status:** IN PROGRESS — substantial implementation and audit evidence exists, but the comparative re-audit and several acceptance workstreams remain open. No Production change, indexing request or Issue closure is authorized by this file.
+
+
+## Status reconciliation — 2026-12-10
+
+**Item 1 (PowerShell audit-script execution blocker): operationally resolved for the successful v2 artifact; historical failed-file provenance remains open.** The 2026-12-09 owner-run capture and Issue #15 comment report a Windows PowerShell 5.1 parser result of `FINAL SCRIPT SYNTAX: PASS` and a completed 35-page read-only capture. The exact successful script was preserved unchanged at [`scripts/task15-priority-pages-sitemap-audit-final-candidates-v2.ps1`](../scripts/task15-priority-pages-sitemap-audit-final-candidates-v2.ps1). The earlier exact Desktop file that produced parser diagnostics is not present in the available Library artifacts, so no byte-for-byte comparison with that failed copy is claimed. Do not repeat the successful 35-page audit solely to redo this step. See [Step 1 artifact reconciliation](../evidence/STEP1-POWERSHELL-AUDIT-ARTIFACT-RECONCILIATION-2026-12-10.md).
+
+**Next active item: 2 — fresh read-only Sitemap/Robots/three-article capture.** The 2026-12-09 capture already established a 32-URL sitemap and the three article omissions at that capture time, but it is not a fresh 2026-12-10 capture. No Production sitemap/indexability change is authorized by this status note.
