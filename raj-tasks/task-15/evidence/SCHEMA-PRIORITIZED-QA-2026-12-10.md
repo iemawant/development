@@ -6,7 +6,7 @@
 
 ## 1. Executive result
 
-**Item 10 QA scope is complete.** The review found no reason to add JSON-LD indiscriminately to pages without it. It did identify two confirmed structured-data/content mismatches on concept demos and one additional entity-model review item:
+**Item 10 QA scope is complete.** The earlier 2026-12-09 coverage triage found detected JSON-LD on 12/32 pages in its bounded sitemap snapshot; the other 20 pages were not automatically classified as defective. This review found no reason to add JSON-LD indiscriminately to pages without it. It did identify two confirmed structured-data/content mismatches on concept demos and one additional entity-model review item:
 
 - **RI7-155 — Nova Pet:** the demo page is described visibly as a concept demo with no real booking/payment, but its JSON-LD declares a `LocalBusiness` and supplies phone, address, price range and opening hours as if it were an operating business.
 - **RI7-156 — Pari Gold:** the associated Case Study explicitly calls Pari Gold a conceptual showcase, while the demo JSON-LD declares a `JewelryStore` and supplies a telephone, street address, opening hours and an Instagram `sameAs` identity. The captured demo page does not clearly disclose the concept status in the visible text reviewed.
