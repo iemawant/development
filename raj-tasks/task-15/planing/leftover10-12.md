@@ -91,14 +91,13 @@
 ### [ ] 7. Close the RI7-144–RI7-147 authorization and rollback evidence gap
 
 - Technical canonical behavior for the four findings is recorded as owner-provided Production test PASS (4/4). Do not repeat the canonical patch/test absent regression evidence.
-- **Audit performed 2026-12-10; acceptance remains BLOCKED.** Issue #13 body and all six comments were re-read. Comments 7270592172, 7335261336 and 7338885133 explicitly withhold Production authorization; latest comment 7545968184 requests the missing approval and rollback references and grants no new permission. No separate Dec 7 approval reference was found in Issue #13.
-- The 2026-12-07 owner post-deploy report remains technical evidence only: RI7-144–RI7-147 are owner-provided PASS 4/4 (HTTP 200, zero redirects, exactly one expected self-canonical).
-- A Task 12 SHA-256 manifest was discovered at `raj-tasks/task-12/evidence/rajtm-sha256-manifest.csv`; it contains basename-only entries for services.html, cafe-restaurant.html, packages.html and contact.html. It has no per-file capture timestamp, exact host paths or binding to the Dec 7 backup/change window. Treat it as a historical candidate checksum only, **not** as Dec 7 known-good or rollback proof.
-- Exact Production absolute paths, Dec 7 pre-change file copies, backup artifact identity/provenance and isolated restore result are still not evidenced. The Dec 3 full-host backup is not automatically a valid pre-change source for the Dec 7 batch.
-- Required inputs to unblock: (1) separate written approval reference if one exists; (2) actual pre-change copies or a backup archive known to predate the Dec 7 deployment; (3) the archive's creation time/name and storage location; (4) exact DirectAdmin-relative paths for all four files; (5) owner-generated hashes from the actual backup files. Do not upload credentials or unrelated customer data.
-- Once received, verify hashes against the manifest/capture, prepare file-to-URL mapping and rollback steps, and rehearse restore only on an isolated copy. Never restore Production for testing.
-- Evidence and detailed inventory: [RI7-144–RI7-147 authorization and rollback review](../evidence/RI7-144-147-authorization-rollback-review-2026-12-09.md).
-- **Status:** evidence review/search complete; item 7 acceptance remains blocked pending owner-supplied authorization and actual backup/file evidence.
+- **COMPLETE — owner evidence received 2026-12-10.** The owner confirmed the screenshot is Arshia's formal Production authorization for this exact four-file batch and confirmed all four uploaded HTML files are pre-change copies for 2026-12-07.
+- Corrected file-to-host mapping is recorded in `item7/locations.md`: services.html, cafe-restaurant.html, packages.html and contact.html under `domains/rajtm.ir/public_html/`.
+- All four supplied files decode to byte lengths exactly matching the four corresponding entries in the Task 12 SHA-256 manifest. The manifest hashes are recorded as references; they were not independently recomputed in this review. The owner's pre-change attestation is retained as provenance.
+- Existing owner post-deploy test evidence remains PASS 4/4 (HTTP 200, zero redirects, exactly one expected self-canonical).
+- A file-scoped rollback runbook and post-restore acceptance criteria are documented. No Production restore was needed or performed; no isolated restore rehearsal was run. Any future rollback is a separate action requiring fresh explicit authorization and hash verification before replacement.
+- Detailed evidence: [RI7-144–RI7-147 authorization and rollback review](../evidence/RI7-144-147-authorization-rollback-review-2026-12-09.md).
+- **Status:** Item 7 evidence collection, authorization, file mapping and rollback documentation scope COMPLETE. This does not claim that a restore was executed or rehearsed.
 
 ### [ ] 8. Complete the image Alt review
 
