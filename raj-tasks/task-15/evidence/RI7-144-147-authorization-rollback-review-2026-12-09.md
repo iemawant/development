@@ -63,3 +63,45 @@ Ask the owner to supply the separate written approval reference (if one exists) 
 
 ---
 **Conclusion:** canonical behavior is owner-tested PASS for 4/4 findings; authorization and rollback readiness are not established. These are separate acceptance dimensions and must remain separately reported.
+
+
+## Addendum — 2026-12-10: further repository and authorization evidence search
+
+### 1. Issue #13 decision is conclusive for the reviewed record
+
+Issue #13 was fetched again, including its body and all six comments. The latest management comment remains [7545968184](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/13#issuecomment-7545968184), dated 2026-12-09. It asks for the authorization reference and before-version/rollback path and explicitly states that it does **not** authorize any new Production change. Earlier controlling comments [7270592716](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/13#issuecomment-7270592716), [7335261336](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/13#issuecomment-7335261336), and [7338885133](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/13#issuecomment-7338885133) also explicitly withhold deployment authorization. No separate 2026-12-07 approval reference was found in Issue #13.
+
+### 2. Additional SHA-256 manifest discovered — useful but insufficient
+
+A repository-wide search of the Task 12 evidence folder found `raj-tasks/task-12/evidence/rajtm-sha256-manifest.csv`. It has a `RelativePath, SHA256, Length, Status` schema and includes these four basename-only entries:
+
+| Relative path | SHA-256 | Length |
+|---|---|---:|
+| `services.html` | `A35A2D357BD7F3FA80E402F1174DCA94F843746AD821314EB15D27AADA97A77A` | 15657 |
+| `cafe-restaurant.html` | `0024E8D2B29A946056EFDE1FC778FAF8720FEC6165CB858104CA9E22D1C16432` | 16535 |
+| `packages.html` | `5AC37416C428B5A076AC0AF50B3CBCBCCD6B237CF20C28F581B35308DB48A7E3` | 23855 |
+| `contact.html` | `98537734F0548BFFDCAEDB49C3BF3A9EAF709805B1EC3C9530871C285E10B905` | 14529 |
+
+This is a real manifest and the prior statement that no SHA manifest exists anywhere in the repository is too broad. However, the manifest does **not** record a per-file capture timestamp, exact hosting absolute paths, backup artifact ID, or proof that these are the immediate pre-change versions from 2026-12-07. The manifest is associated with the earlier Task 12 inventory and cannot be promoted to the Dec 7 known-good rollback source without proving provenance and matching the actual pre-change bytes. It is therefore recorded as a **candidate historical checksum reference — not a verified rollback artifact**.
+
+### 3. Exact current repository evidence inventory
+
+- The committed post-deployment report exists at `raj-tasks/task-15/Task15-PostDeploy-Check-20261207-163310/report.txt`. It records the owner-run 5-URL test; four target pages correspond to RI7-144–RI7-147 and are HTTP 200, zero redirects, one expected self-canonical.
+- The pre-change capture is under `raj-tasks/task-15/Task15-Priority-Audit-20261207-160026/`; it contains HTML/header captures and a page audit showing two duplicate self-canonical elements on the four target pages.
+- The repository does not currently contain a committed copy of the exact four pre-change Production HTML files or a Dec 7 backup archive/manifest that binds those file bytes to the host paths and change window.
+- The Task 12 manifest has only basename paths for these four files. It does not establish the hosting path or prove that its hash values match the Dec 7 pre-change capture.
+- No isolated restore rehearsal or post-restore file/hash verification for these four files is evidenced.
+
+### 4. Updated disposition
+
+| Gate | Result |
+|---|---|
+| Technical post-deployment canonical check | OWNER-PROVIDED PASS 4/4 |
+| Separate written authorization for Dec 7 batch | NOT FOUND in Issue #13; owner must provide another authoritative approval reference if one exists |
+| Exact Production absolute file paths | NOT VERIFIED |
+| Exact Dec 7 pre-change file copies | NOT FOUND in committed Task 15 evidence |
+| Candidate historical SHA manifest | FOUND in Task 12; provenance insufficient for Dec 7 rollback |
+| Rollback sequence | Can be drafted conceptually, but cannot be made executable/safe until exact paths and verified pre-change copies are supplied |
+| Isolated restore rehearsal | NOT PERFORMED; requires the actual backup/copy set |
+
+**Item 7 remains BLOCKED / NOT COMPLETE.** The audit and evidence search portion is complete. The acceptance gate cannot be closed by documentation alone because the approval reference and actual pre-change artifacts are missing. No Production change, restore, or additional live test was performed.
