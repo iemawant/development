@@ -643,3 +643,17 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - Added Finding RI7-154 to Findings Register.
 - No source, hosting or Production changes made. Remediation remains behind separate approval.
 - **Item 9 COMPLETE for the defined representative measurement scope.** Task #15 remains open.
+
+
+## 2026-12-10 — Task 15 Item 10: prioritized Schema.org QA completed
+
+- Reviewed the six Case Study pages, Work/portfolio, Blog Hub listing, six priority Blog Hub articles, and optional Services, Packages, Contact, About and Process pages from the owner-provided 2026-12-10 HTML/header capture.
+- Six Case Studies have self-canonicals and no JSON-LD. No schema absence was treated as a defect. Work visibly separates three executed projects (Rafting Parsi, Raika, Hamisa) from three concept showcases (Nova Pet, Takapo, Pari Gold).
+- Parsed nine JSON-LD scripts with JSON.parse: six BlogPosting-related scripts and three concept-demo scripts; 9/9 valid JSON, zero syntax errors. Reviewed page title/H1, authorship, publication date, canonical/mainEntityOfPage and image/OG parity where present.
+- The three new Blog Hub articles align headline, canonical, visible datePublished (2026-10-24) and JSON-LD/OG image URL. dateModified is absent and was not invented. HTTP reachability of those three image URLs remains unverified.
+- Recorded semantic concern RI7-155: Nova Pet concept demo is represented as LocalBusiness with operational fields; RI7-156: Pari Gold concept showcase is represented as JewelryStore with operational identity/contact fields; RI7-157: Takapo Organization/OnlineStore model requires owner decision despite its explicit demo/simulation description.
+- Documented safe structured-data candidates for Work/Blog and optional page-type decisions. Missing JSON-LD on those pages is not automatically a defect.
+- Google Rich Results Test and Schema.org Markup Validator were not executed because the available read-only browser could not submit their interactive inputs; no external validator PASS is claimed. Search Console and image-asset reachability were not independently checked.
+- Added RI7-155–RI7-157 to Findings Register and created `evidence/SCHEMA-PRIORITIZED-QA-2026-12-10.md`. Updated the plan and Evidence Index.
+- No website HTML/JS/schema source changes, Production deployment or indexing requests were made. Any remediation requires separate explicit approval under Issue #13.
+- **Item 10 COMPLETE for the defined prioritized QA/design-review scope.** RI7-155–RI7-157 remain open for approved remediation/owner decision; Task #15 remains Open.
