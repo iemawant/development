@@ -276,3 +276,10 @@ The report reconciles 68 prior-evidence targets and 70 live-checked targets. It 
 - Task 12's SHA-256 manifest was found and its four basename-only page hashes recorded; provenance is insufficient to establish the immediate pre-2026-12-07 known-good files.
 - Issue #13 still has no evidenced separate authorization for the Dec 7 batch; exact host paths, Dec 7 pre-change files and isolated restore evidence remain missing.
 - Item 7 remains blocked; no Production change or restore performed.
+
+
+## 2026-12-10 — Item 7 closure
+
+- [Item 7 authorization and rollback review](RI7-144-147-authorization-rollback-review-2026-12-09.md) records owner-confirmed Arshia approval, four pre-change HTML copies, corrected host paths, manifest byte-length cross-check and file-scoped rollback runbook.
+- Source evidence: `../item7/` (four HTML files, `locations.md`, and authorization screenshot).
+- Item 7 evidence/documentation scope is complete; no Production restore or isolated rehearsal was performed.
