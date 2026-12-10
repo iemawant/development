@@ -537,3 +537,15 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - Google Search Console URL Inspection is also not performed. Sitemap membership and URL Inspection remain separate acceptance checks; no indexation claim is made.
 - A Windows PowerShell 5.1 read-only capture is still required to close the live-verification gap. The prepared script could not be delivered as a verified downloadable file in this turn; do not treat it as a user-runnable artifact.
 - **Item 3 status: PARTIALLY COMPLETE — source mirror synchronized; Production verification and sitemap/URL Inspection pending.** No Issue #15 comment was added, per the owner's instruction to comment only after the item is complete. Task #15 remains IN PROGRESS.
+
+
+## 2026-12-10 — Plan item 3 closure: Tala Javaher indexability and demo disclosure
+
+- Management's explicit approval to index all four Tala Javaher subpages supersedes the earlier temporary `noindex` instruction.
+- The owner confirms that About, Contact, Gems and Shop were updated with the exact `RAJ PORTFOLIO DEMO` source disclosure and `index, follow` robots directive.
+- Re-fetched all four tracked repository HTML mirrors after synchronization. All four contain the disclosure comment and exactly one `<meta name="robots" content="index, follow">` declaration.
+- The owner manually confirmed post-change Production checks for all four URLs: HTTP 200, no unexpected redirects, expected canonical, `index, follow`, no `X-Robots-Tag: noindex`, and the disclosure comment present in live HTML. These results are owner-confirmed; no independent post-change Production request was performed by the assistant in this session.
+- The owner also confirmed performing Google Search Console URL Inspection for the four URLs. The precise indexed/not-indexed result and selected-canonical details were not supplied; this log does not claim Google indexation.
+- Sitemap inclusion was explicitly excluded from this item's acceptance scope by agreement: the pages are subpages of a fictional RAJ portfolio demo, will not be added to the main RAJ sitemap, and will not receive a separate sitemap. No sitemap change was made for item 3.
+- Updated the Step 3 evidence record, Evidence README, plan and related Findings Register rows. Findings reflect owner-confirmed live verification and the intentional sitemap scope decision; RI7-129 (the separate `index.html` redirect) remains outside item 3 and untouched.
+- **Plan item 3: COMPLETE (4/4) for the agreed scope.** This does not claim Google indexation and does not close Task #15. Next active plan item: 4 — important internal-link destination checks, reusing existing captures to avoid duplicate requests.
