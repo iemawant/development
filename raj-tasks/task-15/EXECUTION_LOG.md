@@ -549,3 +549,18 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - Sitemap inclusion was explicitly excluded from this item's acceptance scope by agreement: the pages are subpages of a fictional RAJ portfolio demo, will not be added to the main RAJ sitemap, and will not receive a separate sitemap. No sitemap change was made for item 3.
 - Updated the Step 3 evidence record, Evidence README, plan and related Findings Register rows. Findings reflect owner-confirmed live verification and the intentional sitemap scope decision; RI7-129 (the separate `index.html` redirect) remains outside item 3 and untouched.
 - **Plan item 3: COMPLETE (4/4) for the agreed scope.** This does not claim Google indexation and does not close Task #15. Next active plan item: 4 — important internal-link destination checks, reusing existing captures to avoid duplicate requests.
+
+
+## 2026-12-10 — Item 4: Internal-link destination reconciliation completed
+
+- Audited inventory: 1,386 same-host link rows, 50 source pages, 138 unique destinations.
+- Exact prior-evidence crosswalk: 68/68 targets previously classified EXISTING-CAPTURE.
+- Fresh low-load live capture: 70/70 HTTP 200; no blocked requests and no 4xx/5xx results.
+- Reconciled 52 apparent redirect flags to a trailing-slash normalization defect in the audit request construction; raw hrefs include the trailing slash and match the final destination. Original raw CSVs were not modified.
+- Classified two functional aliases (/demos/pari-gold/index.html to its demo root; /demos to /work.html) and 14 query-filter canonical consolidations (6 Lumea, 8 Tala Javaher).
+- Rajico's previous noindex capture is retained as historical evidence. Owner reports the live robots change to index, follow; independent post-change verification remains blocked/unverified and is explicitly not claimed as a technical PASS.
+- No confirmed broken destination found. No Production change made.
+- Full report: `Task15-Internal-Links-Audit/ITEM4-FINAL-RECONCILIATION-2026-12-10.md`.
+- Complete per-target ledger: `Task15-Internal-Links-Audit/target-disposition-138.csv`.
+- Run summary: `Task15-Internal-Links-Audit/ITEM4-RUN-SUMMARY-2026-12-10.txt`.
+- Item 4 is complete for the defined reconciliation/check scope; Task #15 remains Open / In Progress.
