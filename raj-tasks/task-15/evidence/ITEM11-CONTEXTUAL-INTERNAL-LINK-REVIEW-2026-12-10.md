@@ -11,14 +11,14 @@ The recommendation map is coherent enough to present for management review, and 
 
 1. No explicit management approval for these proposed source→destination relationships and page placements was found in the reviewed Issue #15 or Issue #13 discussions.
 2. The plan explicitly requires management/owner approval before implementation.
-3. A fresh pre-implementation check of destination status and canonical could not be completed through the available read-only web retrieval path; direct page opens for the 13 URLs returned inaccessible-tool responses. This is not evidence that the site URLs themselves are down.
+3. A fresh pre-implementation check of destination status and canonical could not be completed through the available read-only web retrieval path; direct page opens for the 14 URLs returned inaccessible-tool responses. This is not evidence that the site URLs themselves are down.
 4. The Item 4 ledger's historical capture is not a substitute for the fresh preflight required immediately before implementation.
 
 Therefore **no local HTML patch, no link addition, no Production change, and no completion comment have been made**. Item 11 remains open and blocked pending the approval and preflight gates below.
 
 ## 2. Reviewed recommendation set
 
-The existing map contains 13 unique destination URLs and 16 source→destination relationships:
+The existing map contains 14 unique destination URLs and 16 source→destination relationships:
 
 | Source | Destination | Proposed placement / purpose | Map priority |
 |---|---|---|---|
@@ -50,9 +50,9 @@ Note: the table above groups the six Q-001/Q-002/Q-003 cross-links as three sour
 
 ## 4. Destination preflight evidence
 
-The Item 4 ledger `Task15-Internal-Links-Audit/target-disposition-138.csv` contains historical records for all 13 proposed destinations:
+The Item 4 ledger `Task15-Internal-Links-Audit/target-disposition-138.csv` contains historical records for all 14 proposed destinations:
 
-- 13/13 have `PASS_HISTORICAL_CAPTURE`.
+- 14/14 have `PASS_HISTORICAL_CAPTURE`.
 - Recorded HTTP status: 200 at the historical capture.
 - Recorded redirect count: 0 at the historical capture.
 - The ledger refers canonical and robots details back to the capture (`see capture`); the detailed page-audit capture must be consulted during the fresh preflight.
@@ -81,7 +81,7 @@ Local patch approval does not grant Production deployment permission. Production
 ## 7. Change log and limitations
 
 - Reviewed recommendation map, Item 11 plan, Issue #15 discussion and Issue #13 approval gate.
-- Cross-referenced 13 unique destinations against the Item 4 ledger; all 13 had historical HTTP 200/zero-redirect records.
+- Cross-referenced 14 unique destinations against the Item 4 ledger; all 13 had historical HTTP 200/zero-redirect records.
 - Fresh preflight could not be performed through the current read-only web retrieval path.
 - No source HTML, JavaScript, CSS, sitemap, robots, or Production content was changed.
 - No GitHub issue comment was posted because Item 11 is not complete.
