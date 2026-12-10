@@ -3,7 +3,7 @@
 **File:** `raj-tasks/task-15/planing/leftover10-12.md`  
 **Repository:** `iemawant/development`  
 **Issue:** [RAJ Web Ops #15](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/15)  
-**Evidence cutoff:** latest repository evidence reviewed through 2026-12-09. Revalidate live state before acting.  
+**Evidence cutoff:** updated through 2026-12-10, including owner-run controlled Bingbot User-Agent results. Revalidate live state before acting.  
 **Purpose:** single execution-oriented checklist of the work still required before Task #15 can be submitted for final review.
 
 > **Status rule:** “Open” means the acceptance evidence is incomplete. It does not automatically mean a confirmed defect exists. Do not patch Production, change indexability, submit indexing requests, or perform destructive/irreversible operations without the explicit approval required by the relevant team gate (including Issue #13 where applicable).
@@ -280,4 +280,4 @@ The owner also confirmed manually verifying all four live pages after the change
 
 Detailed evidence: [Step 3 indexability and demo-disclosure closure](../evidence/STEP3-TALA-INDEXABILITY-AND-DEMO-DISCLOSURE-2026-12-10.md).
 
-**Next active item: 4 — important internal-link destination checks.** Reuse the prior 27-URL capture and all existing demo/article/page evidence before issuing any new requests; do not duplicate adequately covered tests. Task #15 remains IN PROGRESS and must not be marked Done until the responsible approver explicitly accepts the full task.
+**Next active item: 6 — review and disposition the remaining Findings Register items.** Items 1–5 have been completed or documented under their stated acceptance paths; Item 5's controlled test passed, while the original real-Bingbot incident remains unresolved pending host/WAF/CDN logs. Task #15 remains IN PROGRESS and must not be marked Done until the responsible approver explicitly accepts the full task.
