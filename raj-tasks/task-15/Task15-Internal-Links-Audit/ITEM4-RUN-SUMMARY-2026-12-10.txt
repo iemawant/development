@@ -1,0 +1,31 @@
+Task 15 Item 4 final reconciliation — 2026-12-10
+Inventory rows: 1386
+Source pages: 50
+Unique targets: 138
+Existing evidence targets crosswalked: 68/68
+New live checks: 70/70
+HTTP 200: 70
+False redirect flags due trailing-slash normalization: 52
+Functional alias redirects: 2
+Intentional query canonical consolidations: 14
+Owner-reported Rajico robots update; independent post-change recheck blocked: 1
+Confirmed broken destinations: 0
+Blocked HTTP requests: 0
+
+Raw evidence preserved unchanged:
+- raj-tasks/task-15/Task15-Internal-Links-Audit/target-reconciliation.csv
+- raj-tasks/task-15/Task15-Internal-Links-Audit/target-live-results.csv
+- raj-tasks/task-15/Task15-Priority-Audit-20261210-115124/same-host-links.csv
+- raj-tasks/task-15/Task15-Priority-Audit-20261210-115124/page-audit.csv
+- raj-tasks/task-15/Task15-Priority-Audit-20261207-160026/page-audit.csv
+- raj-tasks/task-15/evidence/followup-27url-validation-2026-12-03.md
+
+Final disposition:
+PASS_HISTORICAL_CAPTURE: 68
+PASS: 2
+INTENTIONAL_REDIRECT: 2
+INTENTIONAL_CANONICAL_CONSOLIDATION: 14
+PASS_FALSE_REDIRECT_NORMALIZATION: 51
+OWNER_REPORTED_CHANGE_RECHECK_BLOCKED: 1
+
+No Production changes made. Item 4 is reconciled and documented. Overall Task #15 remains Open / In Progress.
