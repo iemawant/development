@@ -209,3 +209,11 @@ CSV دقیقاً از آرایه findings گزارش خام ساخته شده ا
 
 - [Step 2 sitemap inclusion and Search Console resubmission](STEP2-SITEMAP-BLOGHUB-INCLUSION-AND-GSC-RESUBMISSION-2026-12-10.md): management approved inclusion of all three Blog Hub articles; owner reports the production sitemap update, Search Console resubmission and resolution of the URL-count discrepancy. The supplied post-update sitemap text contains 53 `loc` entries. Production/GSC actions are owner-reported, not independently inspected; sitemap submission does not prove indexation.
 - This closure supersedes the pending-decision disposition recorded in the earlier [Step 2 fresh capture](STEP2-SITEMAP-ROBOTS-BLOGHUB-CAPTURE-2026-12-10.md). RI7-151–RI7-153 are now marked `OWNER_REPORTED_RESOLVED` for sitemap coverage.
+
+
+## Evidence index — Tala Javaher read-only live recheck, 2026-12-10
+
+- [Step 3 Tala Javaher indexability recheck](STEP3-TALA-INDEXABILITY-RECHECK-2026-12-10.md): owner-run capture of four subpages; all returned HTTP 200, zero redirects, one exact self-canonical and one `noindex, follow` directive; no `X-Robots-Tag` header.
+- The prior duplicate robots declarations on `gems.html` and `shop.html` are absent in the current capture. RI7-123–RI7-131 were reconciled where covered; RI7-129 (`index.html` redirect) was outside scope.
+- The current noindex directives are retained under the existing management instruction. Final page-by-page indexability policy remains pending; no Production change, sitemap addition or indexing request was made.
+- Raw owner capture: [Task15-Tala-Recheck-20261210-122129](../Task15-Tala-Recheck-20261210-122129/).
