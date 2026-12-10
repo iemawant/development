@@ -111,14 +111,21 @@
 - Full 21-row classification and evidence: [Item 8 individual image Alt review](../evidence/IMAGE-ALT-REVIEW-2026-12-10.md).
 - **Acceptance:** all 21/21 candidates have an explicit classification and disposition. Item 8 is COMPLETE for this defined audit scope; this does not assert that every site image has been audited.
 
-### [ ] 9. Measure Core Web Vitals
+### [x] 9. Measure Core Web Vitals
 
-- Collect and report lab and field data separately; do not conflate Lighthouse/lab results with CrUX/field data.
-- Prioritize representative high-value page templates and mobile conditions.
-- Record URL/template, date/time, device/emulation, network/throttling conditions, tool/version, sample limitations and raw report references.
-- Report LCP, INP and CLS only when the corresponding measurement source actually provides them. If field data is unavailable or has insufficient samples, state that explicitly.
-- Identify reproducible bottlenecks and propose scoped remediation; do not optimize based on unsupported assumptions.
-- **Acceptance:** reproducible measurements and prioritized findings are documented; any proposed Production performance change remains behind the approval gate.
+**COMPLETE — representative lab baseline and prioritized findings documented (2026-12-10).**
+
+- Completed mobile and desktop Lighthouse lab measurements for 10 distinct URLs covering Home, About, Services, Work, Blog listing, Blog article, Cafe/Restaurant, Case Study and Tala Javaher demo templates.
+- Repeated Blog listing and Tala Javaher demo on both form factors. Repeated runs reproduced Blog mobile LCP 5.72–5.82 s and Tala mobile CLS 0.289–0.349.
+- Reported LCP and CLS only where returned; lab INP was not provided (`null`). No lab result is presented as field data.
+- CrUX/field LCP, INP and CLS were not retrieved in this run. Search Console is not connected to the OpenSEO project and no CrUX API key was configured; this is a retrieval limitation, not proof that CrUX has no data.
+- Exact audit IDs and UTC execution windows are recorded. Provider did not expose exact Lighthouse version/build, device model/viewport, or CPU/network throttling profile; these remain explicitly unknown rather than inferred.
+- Prioritized findings: Blog listing mobile image delivery and unused GTM JS; Tala Javaher mobile layout shift; mobile LCP on Home/About/Contact/Work; shared CSS/chatbot/font payload; Blog article hero image dimensions.
+- Lighthouse redirect diagnostics conflict with URL-crawl captures showing HTTP 200 and zero redirects on several pages; redirect changes are not recommended until independently traced.
+- Full metrics, methodology, limitations and audit references: [Core Web Vitals baseline](../evidence/CORE-WEB-VITALS-2026-12-10.md).
+- Findings Register: RI7-154.
+- No local source or Production changes were made. Any optimization remains subject to separate explicit Production approval.
+- **Acceptance:** reproducible lab measurements and prioritized findings are documented for the defined representative sample. Field-data and provider-configuration limitations are explicitly disclosed. This is not a full-site census or remediation completion.
 
 ### [ ] 10. Complete prioritized Schema.org QA
 
