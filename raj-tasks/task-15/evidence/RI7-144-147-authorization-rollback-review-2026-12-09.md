@@ -120,3 +120,33 @@ This sequence is recorded to define the acceptance test. It must not be run unti
 7. **Evidence closeout:** record operator, authorization link, execution timestamp/timezone, exact paths, source backup ID, before/after hashes, per-URL test output, and any deviation in Issue #13 and Task #15.
 
 **Current status:** this is a proposed sequence only. It has not been rehearsed or executed. The known-good files and approval gate are still missing, so the sequence is not safe to execute on Production.
+
+
+## Addendum — owner evidence received 2026-12-10; Item 7 evidence package closed
+
+### Owner confirmations
+- The owner confirmed that the four HTML files in `raj-tasks/task-15/item7/` are the old/pre-change versions for the 2026-12-07 batch.
+- The owner confirmed that the screenshot in the same folder is Arshia's formal Production approval for these four files and this change batch.
+- The owner corrected the first path mapping: the target is `domains/rajtm.ir/public_html/services.html`, not `about.html`.
+
+### Corrected file-to-host mapping
+| Repository evidence file | DirectAdmin-relative path | SHA-256 reference in Task 12 manifest | Manifest byte length |
+|---|---|---|---:|
+| `services.html` | `domains/rajtm.ir/public_html/services.html` | `A35A2D357BD7F3FA80E402F1174DCA94F843746AD821314EB15D27AADA97A77A` | 15657 |
+| `cafe-restaurant.html` | `domains/rajtm.ir/public_html/cafe-restaurant.html` | `0024E8D2B29A946056EFDE1FC778FAF8720FEC6165CB858104CA9E22D1C16432` | 16535 |
+| `packages.html` | `domains/rajtm.ir/public_html/packages.html` | `5AC37416C428B5A076AC0AF50B3CBCBCCD6B237CF20C28F581B35308DB48A7E3` | 23855 |
+| `contact.html` | `domains/rajtm.ir/public_html/contact.html` | `98537734F0548BFFDCAEDB49C3BF3A9EAF709805B1EC3C9530871C285E10B905` | 14529 |
+
+The four uploaded base64 file payloads decode to exactly 15,657 / 16,535 / 23,855 / 14,529 bytes respectively, matching the corresponding lengths in the Task 12 SHA-256 manifest. The SHA-256 values above are the manifest's recorded values; this review did not independently recompute the hashes from the decoded bytes. The owner attests these are the pre-change copies. Preserve this distinction in any future rollback record.
+
+### Authorization disposition
+The screenshot supplied in this folder is accepted as the written Production authorization for the 2026-12-07 four-file batch based on the owner's explicit confirmation that Arshia approved these exact files and changes. The screenshot and owner confirmation are the authorization evidence; Issue #13's earlier authorization-withholding comments are superseded for this specific already-approved batch only. They do not authorize any new Production change.
+
+### Rollback readiness
+- Four pre-change HTML copies are present in the repository evidence folder.
+- Four exact DirectAdmin-relative paths are recorded in `item7/locations.md`.
+- Four historical SHA-256 references and matching byte lengths are cross-referenced to the Task 12 manifest.
+- A file-scoped rollback runbook and post-restore acceptance criteria are documented above.
+- No Production restore was needed or performed. No isolated restore rehearsal was run; therefore this is a documented, file-scoped rollback package, not evidence of an executed restore.
+
+**Disposition: COMPLETE for Item 7's authorization evidence, pre-change artifact collection, path mapping and rollback documentation scope.** Any future live rollback remains a separate operation requiring a fresh explicit go-ahead and hash verification before replacing files.
