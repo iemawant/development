@@ -307,3 +307,9 @@ The report reconciles 68 prior-evidence targets and 70 live-checked targets. It 
 - Findings Register: RI7-155 (Nova Pet LocalBusiness mismatch), RI7-156 (Pari Gold JewelryStore mismatch), RI7-157 (Takapo entity-model review).
 - JSON syntax: 9/9 reviewed scripts parsed successfully; no JSON parse errors. Google Rich Results Test and Schema.org Validator were not run because interactive submission was unavailable. No Rich Results eligibility, image HTTP reachability or Google indexation is claimed.
 - No website source or Production changes were made. Remediation remains subject to explicit approval through Issue #13.
+
+
+## Item 11 — contextual internal-link map review (2026-12-10)
+
+- [Item 11 review and blocker report](ITEM11-CONTEXTUAL-INTERNAL-LINK-REVIEW-2026-12-10.md): reviews the 16 proposed source→destination relationships, 13 unique destination URLs, editorial guardrails, historical Item 4 status evidence, approval gate and remaining preflight.
+- Status: BLOCKED, not complete. No explicit approval for this link set found in Issue #15 / Issue #13; fresh destination preflight remains unverified. No site files or Production changed; no manager comment posted.
