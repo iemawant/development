@@ -298,3 +298,12 @@ The report reconciles 68 prior-evidence targets and 70 live-checked targets. It 
 - Finding Register entry: RI7-154.
 - Lab data is separated from CrUX field data; field data was not retrieved in this run. No Production remediation was performed.
 - Item 9 complete for the representative sample.
+
+
+## Evidence index — prioritized Schema.org QA, 2026-12-10
+
+- [Prioritized Schema.org QA report](SCHEMA-PRIORITIZED-QA-2026-12-10.md): six Case Studies, Work/portfolio, Blog Hub listing and six articles, optional page types, concept-demo semantic review, nine JSON-LD parse results, recommendations and explicit validation limitations.
+- Source capture: [Task15-Priority-Audit-20261210-115124](../Task15-Priority-Audit-20261210-115124/). Owner-provided Production HTML/header captures; not an independently initiated assistant-side crawl.
+- Findings Register: RI7-155 (Nova Pet LocalBusiness mismatch), RI7-156 (Pari Gold JewelryStore mismatch), RI7-157 (Takapo entity-model review).
+- JSON syntax: 9/9 reviewed scripts parsed successfully; no JSON parse errors. Google Rich Results Test and Schema.org Validator were not run because interactive submission was unavailable. No Rich Results eligibility, image HTTP reachability or Google indexation is claimed.
+- No website source or Production changes were made. Remediation remains subject to explicit approval through Issue #13.
