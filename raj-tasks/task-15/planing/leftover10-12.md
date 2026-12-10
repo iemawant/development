@@ -60,17 +60,16 @@
 - Run summary: [Item 4 run summary](../Task15-Internal-Links-Audit/ITEM4-RUN-SUMMARY-2026-12-10.txt).
 - Raw evidence folder: [Task15-Internal-Links-Audit](../Task15-Internal-Links-Audit/).
 
-### [x] 5. Investigate the Bingbot 403 — documented blocker
+### [x] 5. Investigate the Bingbot 403 — controlled test completed; original incident unresolved
 
-- Reviewed the 2026-12-07 and 2026-12-10 robots.txt captures: `User-agent: *` + `Allow: /`; no Bingbot-specific disallow rule exists for ordinary public pages. robots.txt is not the evidenced cause.
-- Both captured robots.txt responses were HTTP 200 from Nginx and included `Vary: Accept-Encoding,User-Agent`; this header alone does not establish a bot block.
-- Direct live retrieval of rajtm.ir from the available read-only web path was inaccessible. This is not a verified origin HTTP 403.
-- No controlled same-client User-Agent matrix or timestamp-matched DirectAdmin / WAF / CDN logs were available. Therefore, root cause remains UNKNOWN; do not attribute it to WAF, ModSecurity, Nginx, CDN, rate limiting, or application code without those records.
-- Added a low-rate, read-only PowerShell 5.1 diagnostic script: [task15-bingbot-403-diagnostic.ps1](../scripts/task15-bingbot-403-diagnostic.ps1).
-- Exact owner unblock actions and root-cause decision tree: [Bingbot 403 investigation report](../evidence/BINGBOT-403-INVESTIGATION-2026-12-10.md).
-- **Disposition:** BLOCKED / OWNER EVIDENCE REQUIRED. The plan's blocker acceptance path is met; the 403 is not claimed fixed and the root cause is not claimed identified.
-- **Owner action:** run the script; provide its CSV/TXT outputs; export the matching DirectAdmin access/error logs and host WAF/ModSecurity/CDN event for the real Bingbot request; provide Bing Webmaster Tools Fetch as Bingbot / URL Inspection result; verify the source IP via Microsoft's reverse+forward DNS method or Verify Bingbot tool.
-- No security settings or Production configuration were changed. Any future allow-rule or WAF adjustment requires explicit approval and a scoped rollback plan.
+- Reviewed the 2026-12-07 and 2026-12-10 robots.txt captures: `User-agent: *` + `Allow: /`; no Bingbot-specific disallow rule exists for ordinary public pages.
+- Owner-run controlled User-Agent matrix completed on 2026-12-10: 9/9 GET requests returned HTTP 200 across Browser, simulated Bingbot and Googlebot for homepage, robots.txt and sitemap.xml.
+- All three User-Agent variants returned identical body byte counts and SHA-256 values for each target; zero redirects and zero transport errors. No User-Agent-dependent 403 was reproduced from the owner's client IP in this test.
+- Raw owner outputs: [CSV](../Task15-Bingbot-403/bingbot-ua-results-20261210-135934.csv) and [run summary](../Task15-Bingbot-403/bingbot-ua-run-20261210-135934.txt).
+- **Limitation:** User-Agent simulation is not a request from a verified Microsoft Bingbot IP. It does not prove that genuine Bingbot requests are allowed and does not identify the source of the historical 403.
+- **Disposition:** controlled test complete; original incident root cause unresolved pending exact affected URL/time, verified source IP, matching DirectAdmin access/error logs and host WAF/ModSecurity/CDN event.
+- No Production, WAF, firewall, CDN or security settings were changed. Do not claim the historical 403 fixed; any security-rule change requires explicit authorization and a scoped rollback plan.
+- Full analysis and decision guide: [Bingbot 403 investigation report](../evidence/BINGBOT-403-INVESTIGATION-2026-12-10.md).
 
 ---
 
