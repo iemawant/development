@@ -99,15 +99,17 @@
 - Detailed evidence: [RI7-144–RI7-147 authorization and rollback review](../evidence/RI7-144-147-authorization-rollback-review-2026-12-09.md).
 - **Status:** Item 7 evidence collection, authorization, file mapping and rollback documentation scope COMPLETE. This does not claim that a restore was executed or rehearsed.
 
-### [ ] 8. Complete the image Alt review
+### [x] 8. Complete the image Alt review
 
-- Review the 21 images previously identified as missing `alt` individually.
-- Preserve the already owner-browser-verified Poulad and Pari Gold Lightbox/Quick View work; do not repeat unless regression evidence appears.
-- Classify each image as informative, functional or decorative.
-- Propose concise, context-accurate alternative text for informative/functional images; use empty alt for purely decorative images where appropriate.
-- Verify that text does not invent content and that decorative images are not given redundant keyword-stuffed alt text.
-- Make changes locally first, capture before/after diffs and rendered checks, and obtain Production approval before deployment.
-- **Acceptance:** all 21 candidates have an explicit classification and disposition, with any approved changes tested and documented.
+**COMPLETE — 21/21 candidates individually reviewed and dispositioned (2026-12-10).**
+
+- Reconciled the 21 empty-alt instances against the owner-run 2026-12-10 HTML capture across seven pages.
+- Classified every instance: 3 RAJ brand marks and 9 Lumea note illustrations are decorative/redundant; 6 Tala category images are inside links with visible text labels supplying the link names; Aadin's hero is within an `aria-hidden="true"` wrapper; Poulad lightbox and Pari Gold Quick View are dynamic informative placeholders whose runtime alt values are assigned when opened.
+- Preserved valid `alt=""` values; no invented or keyword-stuffed descriptions were added.
+- Poulad and Pari Gold runtime evidence was reused as instructed: owner-browser validation exists for both; no duplicate test was needed.
+- No local patch was warranted, so no artificial before/after diff was created. No Production change or deployment occurred.
+- Full 21-row classification and evidence: [Item 8 individual image Alt review](../evidence/IMAGE-ALT-REVIEW-2026-12-10.md).
+- **Acceptance:** all 21/21 candidates have an explicit classification and disposition. Item 8 is COMPLETE for this defined audit scope; this does not assert that every site image has been audited.
 
 ### [ ] 9. Measure Core Web Vitals
 
