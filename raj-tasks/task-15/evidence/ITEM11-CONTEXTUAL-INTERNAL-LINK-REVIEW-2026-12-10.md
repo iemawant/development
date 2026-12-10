@@ -1,79 +1,82 @@
 # Task 15 — Item 11: Contextual Internal-Link Implementation
 
 **Updated:** 2026-12-10  
-**Status:** IN PROGRESS — Arshia's written approval for local implementation received; fresh live destination preflight and local working-copy files are still required before patching.  
-**Approval provenance:** The owner pasted Arshia's response in this conversation on 2026-12-10. It expressly approves experimental implementation of all 18 relationships in the local environment only, subject to semantic relevance, natural anchors, UX/content integrity, GEO/AEO alignment, destination checks, responsive/layout preservation, and a complete implementation report.  
-**Scope source:** `evidence/CONTEXTUAL-INTERNAL-LINK-MAP-2026-12-09.md` and Item 11 in `planing/leftover10-12.md`.
+**Status:** IN PROGRESS — local candidate patch and static checks prepared; owner-side local HTTP, responsive visual and keyboard acceptance remain outstanding.  
+**Authorization:** Arshia's written approval permits experimental local implementation of all 18 relationships only. Production deployment is expressly excluded and requires separate final authorization.
 
-## 1. Management decision and boundaries
+## 1. Scope and source of truth
 
-Arshia approved:
-- Experimental implementation of **all 18 proposed source→destination relationships** in the local environment.
-- Editorial adjustments to anchor text or placement where a better option is found, provided the reason is documented.
-- Validation of destination validity, HTTP status, canonical path, unnecessary redirects and crawlability.
-- Preservation of page content, visual structure and responsive behavior.
-- A final record of all 18 relationships, source/destination URLs, final anchors, placements and test results.
+Implementation follows [the approved recommendation map](CONTEXTUAL-INTERNAL-LINK-MAP-2026-12-09.md): 18 directed relationships across 8 source pages and 12 unique destinations. The map is the source of truth for scope and editorial intent.
 
-**Not approved:** any Production/hosting deployment. Publication requires a separate final approval. No Production HTML, JS, CSS, sitemap, robots, redirect or hosting configuration may be changed under this approval.
+The owner-run enriched live capture was received as `Task15-Item11-Enriched-20261210-192305.zip`, audit timestamp `2026-12-10T19:23:21.9710035+03:30`. It contains raw HTML for all 8 source pages and response metadata for all 12 destinations. This live capture is not the user's former local backup and is not hash evidence for the current XAMPP files.
 
-## 2. Scope and relationship count
+## 2. Live destination preflight
 
-The recommendation map contains **18 directed source→destination relationships across 12 unique destination URLs**. The six Q-001/Q-002/Q-003 cross-links are six separate directed links, not three grouped relationships.
+- 12/12 unique destinations returned HTTP 200.
+- 12/12 final URLs equal the requested URL (zero redirects).
+- 12/12 canonical URLs matched the final URL.
+- All 12 were served as `text/html` with UTF-8 detected.
+- 11/12 explicitly contained `meta name=robots` = `index, follow`; `/packages.html` had no robots meta value. No `X-Robots-Tag` value was returned for any destination. An absent robots meta is not a noindex directive.
+- This is a timestamped fetchability/canonical check, not a Google/Bing indexation result.
 
-The approved source groups are:
-- `cafe-restaurant.html` → Raika and Hamisa Case Studies (2).
-- `services.html` → Rafting Parsi Case Study (1).
-- Q-001, Q-002 and Q-003 cross-link to the other two pages in that group (6).
-- Hazine Tarahi Site article → Services, Packages and Business Website Type Guide (3).
-- Menu Online/Cafe article → Cafe-Restaurant, Raika Case Study and Hazine article (3).
-- Maps/Neshan/Balad article → Services, Customer Acquisition & Conversion Guide and Q-001 (3).
+## 3. Final relationship map
 
-Use the recommendation map as the source of truth for the exact URLs, anchor intent and contextual rationale. Do not add links to Nova Pet, Takapo or Pari Gold; those remain concept showcases and must not be presented as executed client projects.
+| ID | Source → destination | Final contextual anchor | Placement |
+|---|---|---|---|
+| R01 | `/cafe-restaurant.html` → `/case-studies/raika.html` | مطالعه موردی منوی دیجیتال کافه رایکا | زیر توضیح پروژه کافه رایکا |
+| R02 | `/cafe-restaurant.html` → `/case-studies/hamisa.html` | مطالعه موردی وب‌سایت چندبخشی و هویت بصری باغ همیسا | زیر توضیح پروژه باغ همیسا |
+| R03 | `/services.html` → `/case-studies/rafting-parsi.html` | نمونه اجرای وب‌سایت برای کسب‌وکار گردشگری | پاراگراف معرفی حضور دیجیتال |
+| R04 | `/blog/business-growth-barriers.html` → `/blog/business-development-transformation-signs.html` | راهنمای تشخیص نیاز به توسعه و تحول کسب‌وکار | جمع‌بندی موانع رشد |
+| R05 | `/blog/business-growth-barriers.html` → `/blog/why-smaller-competitors-get-more-customers.html` | راهنمای علت جذب مشتری بیشتر توسط رقبای کوچک‌تر | بررسی مسیر مشتری |
+| R06 | `/blog/business-development-transformation-signs.html` → `/blog/business-growth-barriers.html` | راهنمای موانع رشد کسب‌وکارهای باکیفیت | بخش تفاوت رشد فروش و سود |
+| R07 | `/blog/business-development-transformation-signs.html` → `/blog/why-smaller-competitors-get-more-customers.html` | راهنمای جذب مشتری در مقایسه با رقبای کوچک‌تر | بخش فروش و جذب مشتری |
+| R08 | `/blog/why-smaller-competitors-get-more-customers.html` → `/blog/business-growth-barriers.html` | مقاله چرا بعضی کسب‌وکارها با وجود کیفیت خوب رشد نمی‌کنند | جمع‌بندی مقاله |
+| R09 | `/blog/why-smaller-competitors-get-more-customers.html` → `/blog/business-development-transformation-signs.html` | راهنمای توسعه و تحول کسب‌وکار | اقدام بعدی مقاله |
+| R10 | `/blog/hazine-tarahi-site.html` → `/services.html` | خدمات طراحی و توسعه راژ | بخش قیمت‌های راژ |
+| R11 | `/blog/hazine-tarahi-site.html` → `/packages.html` | بسته‌های همکاری راژ | CTA «قدم بعدی»؛ یک لینک توصیفی حفظ شد و لینک بدنه مجاورِ تکراری به متن ساده تبدیل شد |
+| R12 | `/blog/hazine-tarahi-site.html` → `/blog/business-website-type-guide.html` | راهنمای انواع وب‌سایت برای کسب‌وکارها | بخش تعداد و نوع صفحه‌ها |
+| R13 | `/blog/menu-online-ya-site-cafe.html` → `/cafe-restaurant.html` | صفحه خدمات کافه و رستوران راژ | بخش نیاز کافه به سایت |
+| R14 | `/blog/menu-online-ya-site-cafe.html` → `/case-studies/raika.html` | مطالعه موردی کافه رایکا | بخش نمونه‌های راژ |
+| R15 | `/blog/menu-online-ya-site-cafe.html` → `/blog/hazine-tarahi-site.html` | راهنمای هزینه طراحی سایت برای کسب‌وکار کوچک | جمع‌بندی انتخاب منو یا سایت |
+| R16 | `/blog/sabt-kasbokar-google-map-neshan-balad.html` → `/services.html` | خدمات راژ | بخش نقش سایت در حضور محلی |
+| R17 | `/blog/sabt-kasbokar-google-map-neshan-balad.html` → `/blog/website-customer-acquisition-conversion-guide.html` | راهنمای جذب و تبدیل مشتری از طریق وب‌سایت | بخش نقش سایت در حضور محلی |
+| R18 | `/blog/sabt-kasbokar-google-map-neshan-balad.html` → `/blog/business-growth-barriers.html` | راهنمای موانع رشد کسب‌وکار | CTA قدم بعدی |
 
-## 3. Live audit evidence supplied by the owner
+## 4. Implementation and static validation
 
-Owner-run read-only live audit ZIP received 2026-12-10 (audit timestamp `2026-12-10T19:04:20.5126571+03:30`). The capture covered 8 source pages and **12 unique destinations** (the earlier report's 14-destination count was incorrect; the map itself resolves to 12 unique target URLs).
+- 17 contextual links were added to the 8 source HTML files.
+- R11 already existed in the body. One descriptive contextual link was retained; the adjacent generic duplicate body anchor was changed to plain text. Navigation links were not counted as contextual links.
+- Candidate HTML now contains exactly one contextual body anchor for each of the 18 approved relationships.
+- All anchors are ordinary `<a href>` links with descriptive Persian text; no `target=_blank` was added.
+- The distinction between executed projects (Raika, Hamisa, Rafting Parsi) and conceptual showcases (Nova Pet, Takapo, Pari Gold) is preserved.
+- Static relationship test: **18/18 PASS** (one contextual paragraph anchor per relationship).
+- Source structure: **8/8 PASS** for title and H1-count preservation.
+- Per-file SHA-256 and unified diffs are included in the local staging package.
+- Candidate files are mirrored under `item11-local-staging/patched-site-root/` for review.
 
-- Source pages: 8/8 HTTP 200, zero redirects; all 8 reported `index, follow`.
-- Destinations: 12/12 HTTP 200, zero redirects; all 12 canonical URLs matched the final URL.
-- Meta robots: 11/12 destinations explicitly reported `index, follow`; `/packages.html` had no `meta name=robots` value in the capture. Absence of a robots meta tag is not by itself a noindex directive; X-Robots-Tag and response headers must be confirmed from a header-complete capture.
-- Expected relationships: 15/18 were not found by the script; 3/18 had multiple matching anchors (R10: 2, R11: 4, R16: 2). No relationship was classified as exactly one matching anchor.
-- The current CSV/JSON capture does not retain parent element, nearest heading, surrounding paragraph, DOM location, response Content-Type or a reliable UTF-8 decode of Persian anchors. Therefore, the three multi-match results cannot yet be distinguished as contextual body links versus navigation/footer/template links. The 15 missing results should be treated as “not found by this URL-normalization audit”, not yet as confirmed editorial omissions, until the source HTML and extraction logic are inspected.
+## 5. Local acceptance still required
 
-The audit's destination CSV filename says `14-destinations.csv`, but the actual CSV/JSON contains 12 records. The filename was not treated as evidence of 14 destinations. A fresh enriched source capture is required before deciding whether any of the 18 relationships are complete or require edits.
+The candidate was reconstructed from the live HTML capture because the previous local backup is unavailable. It is not safe to claim acceptance in the owner's local browser environment yet.
 
-## 4. Current source evidence and local-copy gate
+Owner-side acceptance:
+1. Keep a separate backup of the current isolated local site.
+2. Copy the contents of `patched-site-root/` into the corresponding paths in the isolated local site only.
+3. Run `verify-item11-local.ps1` against the local base URL; require 18/18 relationships and 12/12 destinations to pass.
+4. Open all eight pages at desktop and mobile widths; verify link placement, wrapping, no clipping/overflow and no disruption to page content.
+5. Keyboard-test tab order, visible focus and Enter activation for the added links.
+6. Save screenshots and local CSV test reports under Task 15 evidence and return them for final review.
 
-The repository contains an owner-provided 2026-12-10 HTML snapshot in `Task15-Priority-Audit-20261210-115124/html/`, including the seven article/service source captures required for content-context review. The captured snapshot is useful for editorial review but is not proof that the owner's current XAMPP working files are byte-identical.
+The current execution environment has no installed Playwright browser binary and no Windows PowerShell runtime. Therefore rendered desktop/mobile checks, keyboard interaction, and Windows PowerShell parser/runtime validation are not claimed as PASS.
 
-Before writing any local file:
-1. Obtain the current local copies of the eight source pages: `cafe-restaurant.html`, `services.html`, and the six articles listed in the recommendation map.
-2. Record SHA-256 hashes and confirm the local files correspond to the current intended working tree.
-3. Match every insertion to the actual paragraph in the local copy. Do not blindly patch against a historical capture.
-4. Create file-level backups and a narrow before/after diff before applying the 18 links.
+## 6. Rollback and change control
 
-## 5. Acceptance tests still required
+- The local package contains original live-capture snapshots, candidate copies, per-file diffs and SHA-256 hashes.
+- Rollback in the isolated local environment: restore the owner's own pre-patch local files. Use the package's `original-site-root/` only if the owner confirms the live capture is the intended baseline for that local environment.
+- No Production file, hosting setting, sitemap, robots, redirect or indexability directive was modified.
+- Production deployment remains explicitly unauthorized.
 
-For each of the 18 relationships:
-- Exact source URL/file, destination URL, final anchor text and placement.
-- One contextual link per approved relationship; no duplicate or sitewide link inflation.
-- Destination GET result, final URL and redirect chain; canonical target; meta robots and X-Robots-Tag; crawlable ordinary anchor `href`.
-- Semantic fit and truthful description of the destination; preserve executed-project vs concept-showcase distinction.
-- No broken markup, malformed nesting, duplicate insertion or accidental link replacement.
-- Desktop and mobile rendered checks; keyboard focus and activation; no clipping, overflow, layout shift or content disruption.
-- Before/after SHA-256, diff, backup/rollback source and test transcript.
+## 7. Deliverable and disposition
 
-The owner must run or provide the local browser/rendered checks because the assistant cannot directly operate the owner's Windows/XAMPP browser session.
+The owner received `Task15-Item11-Local-Staging-Patch.zip`, containing original and patched HTML, diffs, destination preflight, relationship tests, file hashes, a PowerShell local verification script and rollback instructions.
 
-## 6. Change log and current disposition
-
-- Arshia's written local-only approval received and recorded 2026-12-10.
-- All 18 relationships / 14 unique destinations retained in scope.
-- Historical Item 4 destination evidence cross-referenced: 14/14 HTTP 200 and zero redirects at historical capture.
-- Current live preflight has not yet been freshly captured.
-- Current local XAMPP source files have not yet been supplied or hash-matched.
-- No local source file has been patched in the owner's environment.
-- No Production change has been made; Production publication remains explicitly unapproved.
-- No Issue #15 comment has been posted.
-
-**Item 11 remains IN PROGRESS, not complete.** Resume with the fresh destination preflight and current local source package. Only after the local patch and all acceptance tests pass may the item be marked complete and a manager-facing completion comment be posted.
+**Item 11 remains IN PROGRESS.** The candidate implementation and static evidence are prepared, but local HTTP/rendered desktop-mobile/keyboard acceptance must be returned and reviewed before the item is complete. No Issue #15 completion comment is posted before that gate passes.
