@@ -85,3 +85,17 @@ Cannot conclude:
 6. Only after the evidence gaps above, run a comparable full re-audit against the original baseline and report valid/resolved/new/remaining findings.
 
 **Status:** register reconciliation complete; full comparative RAJ Intelligence re-audit remains open. No Production change, index request or Issue closure was made.
+
+
+## 7. Item 6 update — 2026-12-10
+
+The current register was reviewed after T-SEO-008 was added. Current shape at review start: **154 data rows × 16 columns**; 102 rows were literally `UNVERIFIED`. Item 6 then reviewed all 102:
+
+- 2 redirect rows are now `REVIEWED_DISPOSITIONED` as intentional functional aliases (RI7-011 and RI7-040), based on Item 4 evidence.
+- 100 rows are now `REVIEWED_UNVERIFIED`, each with an explicit row-level classification, reason, evidence reference and next action.
+- Remaining families: 4 redirects; 73 cross-domain rajindustrial.ir canonical mappings; 19 same-host demo canonical mappings; 1 cross-subdomain canonical mapping; 3 canonical-missing pages.
+- No High/Medium findings were changed; no Production edits or indexing requests were made.
+
+Detailed record: [Item 6 Findings Register review](FINDINGS-REGISTER-ITEM6-REVIEW-2026-12-10.md).
+
+The old tables above are retained as a dated 2026-12-09 snapshot, not current status. Current post-review status: 154 rows × 16 columns; 2 of the former 102 unverified rows dispositioned; 100 reviewed but still unverified; 52 rows carried forward with their prior statuses.
