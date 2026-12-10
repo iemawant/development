@@ -18,7 +18,7 @@ Arshia approved:
 
 ## 2. Scope and relationship count
 
-The recommendation map contains **18 directed source→destination relationships across 14 unique destination URLs**. The six Q-001/Q-002/Q-003 cross-links are six separate directed links, not three grouped relationships.
+The recommendation map contains **18 directed source→destination relationships across 12 unique destination URLs**. The six Q-001/Q-002/Q-003 cross-links are six separate directed links, not three grouped relationships.
 
 The approved source groups are:
 - `cafe-restaurant.html` → Raika and Hamisa Case Studies (2).
@@ -30,11 +30,17 @@ The approved source groups are:
 
 Use the recommendation map as the source of truth for the exact URLs, anchor intent and contextual rationale. Do not add links to Nova Pet, Takapo or Pari Gold; those remain concept showcases and must not be presented as executed client projects.
 
-## 3. Destination evidence already available
+## 3. Live audit evidence supplied by the owner
 
-The Item 4 ledger `Task15-Internal-Links-Audit/target-disposition-138.csv` contains historical records for **14/14 unique destinations**, each marked `PASS_HISTORICAL_CAPTURE` with HTTP 200 and zero redirects at its recorded capture.
+Owner-run read-only live audit ZIP received 2026-12-10 (audit timestamp `2026-12-10T19:04:20.5126571+03:30`). The capture covered 8 source pages and **12 unique destinations** (the earlier report's 14-destination count was incorrect; the map itself resolves to 12 unique target URLs).
 
-This is historical evidence only. It does **not** satisfy the fresh pre-implementation check required for Item 11. Current HTTP status, final URL/redirect chain, canonical, meta robots and X-Robots-Tag must still be captured immediately before the local patch. A prior browser-reader access failure is a tool limitation, not an HTTP error from rajtm.ir.
+- Source pages: 8/8 HTTP 200, zero redirects; all 8 reported `index, follow`.
+- Destinations: 12/12 HTTP 200, zero redirects; all 12 canonical URLs matched the final URL.
+- Meta robots: 11/12 destinations explicitly reported `index, follow`; `/packages.html` had no `meta name=robots` value in the capture. Absence of a robots meta tag is not by itself a noindex directive; X-Robots-Tag and response headers must be confirmed from a header-complete capture.
+- Expected relationships: 15/18 were not found by the script; 3/18 had multiple matching anchors (R10: 2, R11: 4, R16: 2). No relationship was classified as exactly one matching anchor.
+- The current CSV/JSON capture does not retain parent element, nearest heading, surrounding paragraph, DOM location, response Content-Type or a reliable UTF-8 decode of Persian anchors. Therefore, the three multi-match results cannot yet be distinguished as contextual body links versus navigation/footer/template links. The 15 missing results should be treated as “not found by this URL-normalization audit”, not yet as confirmed editorial omissions, until the source HTML and extraction logic are inspected.
+
+The audit's destination CSV filename says `14-destinations.csv`, but the actual CSV/JSON contains 12 records. The filename was not treated as evidence of 14 destinations. A fresh enriched source capture is required before deciding whether any of the 18 relationships are complete or require edits.
 
 ## 4. Current source evidence and local-copy gate
 
