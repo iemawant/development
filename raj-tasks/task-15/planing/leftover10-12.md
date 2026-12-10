@@ -143,23 +143,24 @@
 - No HTML/JS/schema source change, Production deployment or indexing request was made. Remediation remains subject to explicit approval through Issue #13.
 - **Acceptance:** prioritized design review and source-level JSON validation are complete; the three demo-entity findings remain open for owner-approved remediation. This does not claim that all schema is fixed or Google rich-result eligibility is established.
 
-### [ ] 11. Review the contextual internal-link recommendation map
+### [ ] 11. Implement and validate the contextual internal-link recommendation map
 
-**Status (2026-12-10): IN PROGRESS — written local-only approval received from Arshia.** Arshia explicitly approved experimental implementation of all 18 source→destination relationships in the local environment, subject to semantic relevance, natural anchors, UX/content integrity, GEO/AEO alignment and destination checks. The approval expressly excludes Production deployment, which requires separate final authorization. Corrected map count: 18 directed relationships across 12 unique destination URLs (not 14). The owner-run live audit dated 2026-12-10 reports 8/8 source pages and 12/12 destinations HTTP 200 with zero redirects; all 12 destination canonicals matched the final URL. 15 relationships were not found and 3 were multi-match (R10, R11, R16); because the capture omitted DOM context and Persian anchor text was mojibaked, these are provisional classifications, not final proof of contextual link absence/duplication. The previous local XAMPP source copy is unavailable. An enriched live HTML/header capture and a separate local staging implementation are still required. No Production links were changed. See [Item 11 implementation report](../evidence/ITEM11-CONTEXTUAL-INTERNAL-LINK-REVIEW-2026-12-10.md).
+**Status (2026-12-10): IN PROGRESS — approved local-only candidate patch prepared; owner-side local HTTP, desktop/mobile visual and keyboard acceptance still pending.** Arshia's written approval covers experimental implementation of all 18 relationships in the local environment only. Production publication is expressly excluded and requires separate final authorization.
 
-- The recommendation map is complete and ready for review; no links have been changed or deployed.
-- Management approval received 2026-12-10 for all 18 relationships and local-only implementation. Production remains excluded pending separate final approval.
-- Before implementation, obtain a fresh read-only preflight for all 12 destinations (HTTP, final URL/redirects, canonical, meta robots, X-Robots-Tag).
-- Obtain/hash-match the current eight local source HTML files; apply narrow, backed-up local-only changes against exact current paragraphs.
-- Use descriptive, natural anchors; document any improved anchor or placement with its rationale. Avoid exact-match repetition and sitewide link inflation.
-- Preserve the editorial distinction between executed client work and conceptual showcases.
-- Test all 18 links, desktop/mobile rendering, keyboard interaction, content integrity and rollback; document exact before/after diffs.
-- Deploy only with separate explicit Production authorization.
-- Evidence: [Contextual internal-link map](../evidence/CONTEXTUAL-INTERNAL-LINK-MAP-2026-12-09.md).
+- Scope: 18 directed relationships across 8 source pages and 12 unique destinations, exactly as defined in [the recommendation map](../evidence/CONTEXTUAL-INTERNAL-LINK-MAP-2026-12-09.md).
+- Owner-run enriched live capture: `Task15-Item11-Enriched-20261210-192305.zip`, timestamp 2026-12-10 19:23:21 +03:30. It includes all 8 source HTML pages and metadata for all 12 destinations.
+- Fresh destination preflight: 12/12 HTTP 200, zero redirects, final URL matches requested URL, and 12/12 canonicals match final URL. 11/12 have explicit `index, follow`; `/packages.html` has no robots meta tag. No X-Robots-Tag was returned. Absence of a robots meta is not a noindex directive.
+- HTML inspection clarified the earlier link audit: R10 and R16's matches were navigation-only; R11 already had two body links. Final candidate retains one descriptive R11 body link and de-links the adjacent generic duplicate. Navigation links are not counted as contextual relationships.
+- Candidate patch: 17 contextual links added; one existing relationship retained/normalized. The patched 8-page candidate has exactly one contextual paragraph anchor for each of 18 relationships.
+- Static acceptance: 18/18 relationship checks PASS; 8/8 source pages preserve title and H1 count. Exact before/after diffs and SHA-256 manifest are included in the local package.
+- Candidate HTML mirror: `item11-local-staging/patched-site-root/`; package and local test instructions are attached to the execution evidence.
+- **Still required from owner:** apply candidate only to an isolated local copy; run `verify-item11-local.ps1` and return 18/18 relationship + 12/12 destination results; perform desktop/mobile visual and keyboard checks; save screenshots. The previous local backup is unavailable, so live-capture originals are not assumed to be the owner's known-good rollback source.
+- No Production files, hosting settings, sitemap, robots or indexability controls changed. Production deployment remains unauthorized.
+- Evidence: [Item 11 implementation report](../evidence/ITEM11-CONTEXTUAL-INTERNAL-LINK-REVIEW-2026-12-10.md).
+
+**Acceptance gate:** do not mark Item 11 complete or post a manager-facing completion comment until the owner-side local HTTP, responsive visual and keyboard evidence is reviewed and passes.
 
 ---
-
-## 3. Comparative audit and acceptance
 
 ### [ ] 12. Perform a comparable full RAJ Intelligence re-audit
 
