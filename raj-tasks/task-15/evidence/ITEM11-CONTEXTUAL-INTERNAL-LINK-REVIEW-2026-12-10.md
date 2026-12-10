@@ -1,87 +1,73 @@
-# Task 15 — Item 11: Contextual Internal-Link Map Review
+# Task 15 — Item 11: Contextual Internal-Link Implementation
 
-**Date:** 2026-12-10  
-**Status:** BLOCKED — recommendation review documented; management approval and fresh destination preflight are still required.  
-**Scope source:** `evidence/CONTEXTUAL-INTERNAL-LINK-MAP-2026-12-09.md` and Item 11 in `planing/leftover10-12.md`.  
-**Issue review:** Issue #15 and its full comment history; approval gate Issue #13 and its full comment history.
+**Updated:** 2026-12-10  
+**Status:** IN PROGRESS — Arshia's written approval for local implementation received; fresh live destination preflight and local working-copy files are still required before patching.  
+**Approval provenance:** The owner pasted Arshia's response in this conversation on 2026-12-10. It expressly approves experimental implementation of all 18 relationships in the local environment only, subject to semantic relevance, natural anchors, UX/content integrity, GEO/AEO alignment, destination checks, responsive/layout preservation, and a complete implementation report.  
+**Scope source:** `evidence/CONTEXTUAL-INTERNAL-LINK-MAP-2026-12-09.md` and Item 11 in `planing/leftover10-12.md`.
 
-## 1. Decision
+## 1. Management decision and boundaries
 
-The recommendation map is coherent enough to present for management review, and all 13 unique proposed destination URLs have a prior historical PASS record in the Item 4 destination ledger (HTTP 200 and zero redirects at the recorded capture). However:
+Arshia approved:
+- Experimental implementation of **all 18 proposed source→destination relationships** in the local environment.
+- Editorial adjustments to anchor text or placement where a better option is found, provided the reason is documented.
+- Validation of destination validity, HTTP status, canonical path, unnecessary redirects and crawlability.
+- Preservation of page content, visual structure and responsive behavior.
+- A final record of all 18 relationships, source/destination URLs, final anchors, placements and test results.
 
-1. No explicit management approval for these proposed source→destination relationships and page placements was found in the reviewed Issue #15 or Issue #13 discussions.
-2. The plan explicitly requires management/owner approval before implementation.
-3. A fresh pre-implementation check of destination status and canonical could not be completed through the available read-only web retrieval path; direct page opens for the 14 URLs returned inaccessible-tool responses. This is not evidence that the site URLs themselves are down.
-4. The Item 4 ledger's historical capture is not a substitute for the fresh preflight required immediately before implementation.
+**Not approved:** any Production/hosting deployment. Publication requires a separate final approval. No Production HTML, JS, CSS, sitemap, robots, redirect or hosting configuration may be changed under this approval.
 
-Therefore **no local HTML patch, no link addition, no Production change, and no completion comment have been made**. Item 11 remains open and blocked pending the approval and preflight gates below.
+## 2. Scope and relationship count
 
-## 2. Reviewed recommendation set
+The recommendation map contains **18 directed source→destination relationships across 14 unique destination URLs**. The six Q-001/Q-002/Q-003 cross-links are six separate directed links, not three grouped relationships.
 
-The existing map contains 14 unique destination URLs and 16 source→destination relationships:
+The approved source groups are:
+- `cafe-restaurant.html` → Raika and Hamisa Case Studies (2).
+- `services.html` → Rafting Parsi Case Study (1).
+- Q-001, Q-002 and Q-003 cross-link to the other two pages in that group (6).
+- Hazine Tarahi Site article → Services, Packages and Business Website Type Guide (3).
+- Menu Online/Cafe article → Cafe-Restaurant, Raika Case Study and Hazine article (3).
+- Maps/Neshan/Balad article → Services, Customer Acquisition & Conversion Guide and Q-001 (3).
 
-| Source | Destination | Proposed placement / purpose | Map priority |
-|---|---|---|---|
-| `cafe-restaurant.html` | `case-studies/raika.html` | Cafe/restaurant work examples; digital-menu case study | High |
-| `cafe-restaurant.html` | `case-studies/hamisa.html` | Project examples; multi-section venue website and visual identity | High |
-| `services.html` | `case-studies/rafting-parsi.html` | Digital-presence examples; executed tourism website | Medium |
-| Q-001 `business-growth-barriers.html` | Q-002 and Q-003 | Growth diagnosis → business transformation and customer acquisition | Medium |
-| Q-002 `business-development-transformation-signs.html` | Q-001 and Q-003 | Self-assessment/decision section → growth barriers and acquisition | Medium |
-| Q-003 `why-smaller-competitors-get-more-customers.html` | Q-001 and Q-002 | Customer-acquisition bottleneck → wider growth/change diagnosis | Medium |
-| `hazine-tarahi-site.html` | `services.html`, `packages.html` | Scope, deliverables and continuing-cost discussion → services/packages | High |
-| `hazine-tarahi-site.html` | `business-website-type-guide.html` | Website type as a driver of price and project scope | Medium |
-| `menu-online-ya-site-cafe.html` | `cafe-restaurant.html` | Menu-vs-full-site decision → matching service page | High |
-| `menu-online-ya-site-cafe.html` | `case-studies/raika.html` | Real cafe digital-menu implementation example | High |
-| `menu-online-ya-site-cafe.html` | `hazine-tarahi-site.html` | Cost implications of choosing a full website | Medium |
-| `sabt-kasbokar-google-map-neshan-balad.html` | `services.html` | Broader digital presence beyond map listings | Medium |
-| `sabt-kasbokar-google-map-neshan-balad.html` | `website-customer-acquisition-conversion-guide.html` | Local discovery and the customer journey | Medium |
-| `sabt-kasbokar-google-map-neshan-balad.html` | `business-growth-barriers.html` | Visibility/customer-acquisition diagnostic context | Low |
+Use the recommendation map as the source of truth for the exact URLs, anchor intent and contextual rationale. Do not add links to Nova Pet, Takapo or Pari Gold; those remain concept showcases and must not be presented as executed client projects.
 
-Note: the table above groups the six Q-001/Q-002/Q-003 cross-links as three source groups; the original recommendation map remains the detailed source of truth for exact anchor wording and paragraph placement. The map contains 16 source→destination edges across these 13 destinations.
+## 3. Destination evidence already available
 
-## 3. Editorial and implementation review
+The Item 4 ledger `Task15-Internal-Links-Audit/target-disposition-138.csv` contains historical records for **14/14 unique destinations**, each marked `PASS_HISTORICAL_CAPTURE` with HTTP 200 and zero redirects at its recorded capture.
 
-- The Raika and Hamisa destinations are executed client work; the Rafting Parsi destination is also an executed project. These may be described as case studies, not as concept demos.
-- No new link to Nova Pet, Takapo or Pari Gold is recommended by this map. Preserve their existing concept-showcase labeling and do not conflate them with executed client work.
-- The recommended anchors are descriptive and context-specific. On implementation, use one link for each approved relationship, in the paragraph/section identified by the map. Do not add sitewide links or repeat exact-match anchors unnaturally.
-- The six reciprocal article cross-links should only be inserted where the specified concepts are actually discussed in the source article; do not force links into unrelated paragraphs.
-- The three newer articles (Hazine, Menu/Cafe, Maps/Neshan/Balad) are absent from the previously captured sitemap, but sitemap inclusion is outside Item 11 and must not be changed as part of this link patch.
-- The source pages and exact paragraphs must be matched against the current local copies before any patch. The map is based on captured content, not a guarantee that the current working tree is byte-identical.
+This is historical evidence only. It does **not** satisfy the fresh pre-implementation check required for Item 11. Current HTTP status, final URL/redirect chain, canonical, meta robots and X-Robots-Tag must still be captured immediately before the local patch. A prior browser-reader access failure is a tool limitation, not an HTTP error from rajtm.ir.
 
-## 4. Destination preflight evidence
+## 4. Current source evidence and local-copy gate
 
-The Item 4 ledger `Task15-Internal-Links-Audit/target-disposition-138.csv` contains historical records for all 14 proposed destinations:
+The repository contains an owner-provided 2026-12-10 HTML snapshot in `Task15-Priority-Audit-20261210-115124/html/`, including the seven article/service source captures required for content-context review. The captured snapshot is useful for editorial review but is not proof that the owner's current XAMPP working files are byte-identical.
 
-- 14/14 have `PASS_HISTORICAL_CAPTURE`.
-- Recorded HTTP status: 200 at the historical capture.
-- Recorded redirect count: 0 at the historical capture.
-- The ledger refers canonical and robots details back to the capture (`see capture`); the detailed page-audit capture must be consulted during the fresh preflight.
+Before writing any local file:
+1. Obtain the current local copies of the eight source pages: `cafe-restaurant.html`, `services.html`, and the six articles listed in the recommendation map.
+2. Record SHA-256 hashes and confirm the local files correspond to the current intended working tree.
+3. Match every insertion to the actual paragraph in the local copy. Do not blindly patch against a historical capture.
+4. Create file-level backups and a narrow before/after diff before applying the 18 links.
 
-The current read-only web retrieval path could not open any of the 13 exact destination URLs. These tool-access failures are not HTTP responses from rajtm.ir and must not be classified as 4xx/5xx or site outages. Accordingly, the fresh Item 11 preflight (HTTP status, final URL, redirect chain, canonical, robots/X-Robots-Tag) remains **NOT VERIFIED**.
+## 5. Acceptance tests still required
 
-## 5. Approval gate
+For each of the 18 relationships:
+- Exact source URL/file, destination URL, final anchor text and placement.
+- One contextual link per approved relationship; no duplicate or sitewide link inflation.
+- Destination GET result, final URL and redirect chain; canonical target; meta robots and X-Robots-Tag; crawlable ordinary anchor `href`.
+- Semantic fit and truthful description of the destination; preserve executed-project vs concept-showcase distinction.
+- No broken markup, malformed nesting, duplicate insertion or accidental link replacement.
+- Desktop and mobile rendered checks; keyboard focus and activation; no clipping, overflow, layout shift or content disruption.
+- Before/after SHA-256, diff, backup/rollback source and test transcript.
 
-Issue #13 explicitly requires a separate management decision before any Production deployment; its latest comments do not authorize deployment. More importantly, Item 11 itself says to obtain management/owner approval for the proposed relationships and page placements before implementation. No approval covering this specific 13-destination recommendation set was found in Issue #15 or Issue #13.
+The owner must run or provide the local browser/rendered checks because the assistant cannot directly operate the owner's Windows/XAMPP browser session.
 
-Required approval should identify:
-- approval of the 16 source→destination relationships in the 2026-12-09 contextual link map;
-- approval to prepare and test those additions in the local working copy;
-- any exclusions or changes to suggested anchor/placement.
+## 6. Change log and current disposition
 
-Local patch approval does not grant Production deployment permission. Production deployment remains a separate explicit authorization under the Issue #13 gate, with exact file scope, backup/known-good, test and rollback plan.
+- Arshia's written local-only approval received and recorded 2026-12-10.
+- All 18 relationships / 14 unique destinations retained in scope.
+- Historical Item 4 destination evidence cross-referenced: 14/14 HTTP 200 and zero redirects at historical capture.
+- Current live preflight has not yet been freshly captured.
+- Current local XAMPP source files have not yet been supplied or hash-matched.
+- No local source file has been patched in the owner's environment.
+- No Production change has been made; Production publication remains explicitly unapproved.
+- No Issue #15 comment has been posted.
 
-## 6. Next steps to unblock
-
-1. Obtain written Arshia/management approval for the proposed source→destination relationships and local implementation scope.
-2. Run a fresh low-load read-only preflight for all 13 destination URLs; record HTTP status, final URL, redirects, canonical, meta robots and X-Robots-Tag.
-3. Inspect current local source HTML and exact paragraph placements; record before-state hashes and prepare a narrow diff only for approved links.
-4. Test all new hrefs, anchor text, rendered desktop/mobile placement, keyboard focus and link behavior; verify no content/editorial misrepresentation and no visual regression.
-5. Record exact before/after diffs, local test output and rollback source. Only then mark Item 11 complete and post the manager-facing comment. Production deployment is excluded unless separately authorized.
-
-## 7. Change log and limitations
-
-- Reviewed recommendation map, Item 11 plan, Issue #15 discussion and Issue #13 approval gate.
-- Cross-referenced 14 unique destinations against the Item 4 ledger; all 13 had historical HTTP 200/zero-redirect records.
-- Fresh preflight could not be performed through the current read-only web retrieval path.
-- No source HTML, JavaScript, CSS, sitemap, robots, or Production content was changed.
-- No GitHub issue comment was posted because Item 11 is not complete.
+**Item 11 remains IN PROGRESS, not complete.** Resume with the fresh destination preflight and current local source package. Only after the local patch and all acceptance tests pass may the item be marked complete and a manager-facing completion comment be posted.
