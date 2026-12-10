@@ -127,16 +127,21 @@
 - No local source or Production changes were made. Any optimization remains subject to separate explicit Production approval.
 - **Acceptance:** reproducible lab measurements and prioritized findings are documented for the defined representative sample. Field-data and provider-configuration limitations are explicitly disclosed. This is not a full-site census or remediation completion.
 
-### [ ] 10. Complete prioritized Schema.org QA
+### [x] 10. Complete prioritized Schema.org QA
 
-- Coverage triage is already documented for the 32-page snapshot and three newer Blog Hub article source files: 12/32 pages had detected JSON-LD; 20/32 had none. Missing JSON-LD is not automatically a defect.
-- Continue the prioritized design review for the six Case Studies, Work/portfolio and Blog Hub pages.
-- Verify structured data against visible content, entity identity, canonical URL, dates, image URLs and page purpose.
-- Preserve the distinction between executed customer projects and conceptual showcases (Nova Pet, Takapo and Pari Gold). Do not invent customer outcomes, reviews, offers, prices or operational-business claims.
-- Review optional types for Services, Packages, Contact, About and Process only where justified by visible content.
-- Run JSON parsing and the relevant schema/Rich Results validation where available; retain the exact test output and limitations.
-- No schema deployment is authorized by this triage. The existing evidence points to the required approval gate (Issue #13) before Production changes.
-- Evidence: [Schema coverage triage](../evidence/SCHEMA-COVERAGE-TRIAGE-2026-12-09.md).
+**COMPLETE — prioritized design review and source-level validation recorded (2026-12-10).**
+
+- Reviewed all six Case Study pages, Work/portfolio, Blog Hub listing, six priority articles, and optional Services, Packages, Contact, About and Process pages in the 2026-12-10 owner-provided HTML/header capture.
+- All six Case Study pages have self-canonicals and no JSON-LD. This is not automatically a defect. The three executed projects (Rafting Parsi, Raika, Hamisa) are explicitly separated from the three concept showcases (Nova Pet, Takapo, Pari Gold) on Work.
+- Work and Blog Hub listing have no JSON-LD; documented a safe CollectionPage/ItemList design that preserves the two portfolio categories and matches visible article links.
+- Parsed 9 JSON-LD scripts (three older priority articles, three new Blog Hub articles, three concept demo pages): **9/9 valid JSON, zero parse errors**. Reviewed headline, author, publication date, canonical/mainEntityOfPage and image/OG parity where present.
+- The three new Blog Hub article schemas match visible headline, canonical, publication date (2026-10-24) and OG image URL. dateModified is absent; no unsupported modification date was invented. The new image URLs' HTTP reachability remains unverified.
+- Found two confirmed semantic mismatches on concept demos: RI7-155 Nova Pet is marked LocalBusiness with operational contact/location/hours/price fields; RI7-156 Pari Gold is marked JewelryStore with operational contact/location/hours/Instagram identity despite its associated Case Study being a concept. RI7-157 Takapo's Organization/OnlineStore entity model requires owner decision; its schema itself discloses a demo/simulated payment.
+- Optional type decisions: Service candidates on Services; no fixed-price Offer until price/availability semantics are unambiguous on Packages; ContactPage + only the displayed email; AboutPage + verified RAJ identity; Process should not be HowTo.
+- Google Rich Results Test and Schema.org Validator were not executed: the available reader could not submit the interactive tests or return a result. No external validator PASS, image HTTP PASS or Search Console result is claimed.
+- Findings Register added RI7-155–RI7-157. Full page-by-page findings, recommendations, validation output and limitations: [Prioritized Schema.org QA](../evidence/SCHEMA-PRIORITIZED-QA-2026-12-10.md).
+- No HTML/JS/schema source change, Production deployment or indexing request was made. Remediation remains subject to explicit approval through Issue #13.
+- **Acceptance:** prioritized design review and source-level JSON validation are complete; the three demo-entity findings remain open for owner-approved remediation. This does not claim that all schema is fixed or Google rich-result eligibility is established.
 
 ### [ ] 11. Review the contextual internal-link recommendation map
 
