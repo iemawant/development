@@ -60,14 +60,17 @@
 - Run summary: [Item 4 run summary](../Task15-Internal-Links-Audit/ITEM4-RUN-SUMMARY-2026-12-10.txt).
 - Raw evidence folder: [Task15-Internal-Links-Audit](../Task15-Internal-Links-Audit/).
 
-### [ ] 5. Investigate the Bingbot 403
+### [x] 5. Investigate the Bingbot 403 — documented blocker
 
-- Reproduce the response using controlled, documented User-Agent-specific requests; compare with a normal browser/crawler request from the same test context.
-- Where available, inspect hosting, WAF, CDN and security logs for the matching request window and response reason.
-- Record request headers, timestamps, response headers/status and any relevant rule/log evidence without publishing secrets.
-- Determine whether the response is caused by hosting/WAF policy, rate limiting, bot protection, application behavior or another evidenced cause.
-- Do not weaken security rules or change Production configuration without explicit authorization.
-- **Acceptance:** cause is supported by reproducible evidence, or the item is clearly blocked by unavailable logs/access with a precise owner action.
+- Reviewed the 2026-12-07 and 2026-12-10 robots.txt captures: `User-agent: *` + `Allow: /`; no Bingbot-specific disallow rule exists for ordinary public pages. robots.txt is not the evidenced cause.
+- Both captured robots.txt responses were HTTP 200 from Nginx and included `Vary: Accept-Encoding,User-Agent`; this header alone does not establish a bot block.
+- Direct live retrieval of rajtm.ir from the available read-only web path was inaccessible. This is not a verified origin HTTP 403.
+- No controlled same-client User-Agent matrix or timestamp-matched DirectAdmin / WAF / CDN logs were available. Therefore, root cause remains UNKNOWN; do not attribute it to WAF, ModSecurity, Nginx, CDN, rate limiting, or application code without those records.
+- Added a low-rate, read-only PowerShell 5.1 diagnostic script: [task15-bingbot-403-diagnostic.ps1](../scripts/task15-bingbot-403-diagnostic.ps1).
+- Exact owner unblock actions and root-cause decision tree: [Bingbot 403 investigation report](../evidence/BINGBOT-403-INVESTIGATION-2026-12-10.md).
+- **Disposition:** BLOCKED / OWNER EVIDENCE REQUIRED. The plan's blocker acceptance path is met; the 403 is not claimed fixed and the root cause is not claimed identified.
+- **Owner action:** run the script; provide its CSV/TXT outputs; export the matching DirectAdmin access/error logs and host WAF/ModSecurity/CDN event for the real Bingbot request; provide Bing Webmaster Tools Fetch as Bingbot / URL Inspection result; verify the source IP via Microsoft's reverse+forward DNS method or Verify Bingbot tool.
+- No security settings or Production configuration were changed. Any future allow-rule or WAF adjustment requires explicit approval and a scoped rollback plan.
 
 ---
 
