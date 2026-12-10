@@ -283,3 +283,10 @@ The report reconciles 68 prior-evidence targets and 70 live-checked targets. It 
 - [Item 7 authorization and rollback review](RI7-144-147-authorization-rollback-review-2026-12-09.md) records owner-confirmed Arshia approval, four pre-change HTML copies, corrected host paths, manifest byte-length cross-check and file-scoped rollback runbook.
 - Source evidence: `../item7/` (four HTML files, `locations.md`, and authorization screenshot).
 - Item 7 evidence/documentation scope is complete; no Production restore or isolated rehearsal was performed.
+
+
+## 2026-12-10 — Item 8 image Alt review
+
+- [Individual 21-image Alt review](IMAGE-ALT-REVIEW-2026-12-10.md): every candidate classified and dispositioned.
+- No patch or Production deployment was warranted; valid decorative empty-alt and dynamic modal-alt behavior were preserved.
+- Item 8 complete for the 21-candidate audit scope.
