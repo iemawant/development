@@ -268,3 +268,11 @@ The report reconciles 68 prior-evidence targets and 70 live-checked targets. It 
 - [Item 6 review report](FINDINGS-REGISTER-ITEM6-REVIEW-2026-12-10.md): all 102 formerly UNVERIFIED rows reviewed; 2 intentional functional aliases dispositioned; 100 retained as reviewed-unverified with exact evidence gaps and next actions.
 - Current register structure: 154 data rows × 16 columns. The older 153-row count predates T-SEO-008.
 - No Production changes or indexing requests.
+
+
+## 2026-12-10 — Item 7 authorization and rollback evidence review
+
+- [RI7-144–RI7-147 authorization and rollback review](RI7-144-147-authorization-rollback-review-2026-12-09.md) includes the 2026-12-10 repository search addendum.
+- Task 12's SHA-256 manifest was found and its four basename-only page hashes recorded; provenance is insufficient to establish the immediate pre-2026-12-07 known-good files.
+- Issue #13 still has no evidenced separate authorization for the Dec 7 batch; exact host paths, Dec 7 pre-change files and isolated restore evidence remain missing.
+- Item 7 remains blocked; no Production change or restore performed.
