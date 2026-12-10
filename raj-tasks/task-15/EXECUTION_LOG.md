@@ -499,3 +499,17 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - Evidence: [Step 2 sitemap inclusion and Search Console resubmission](evidence/STEP2-SITEMAP-BLOGHUB-INCLUSION-AND-GSC-RESUBMISSION-2026-12-10.md); pre-change capture: [Step 2 fresh capture](evidence/STEP2-SITEMAP-ROBOTS-BLOGHUB-CAPTURE-2026-12-10.md).
 - Plan item 2 is complete for its defined scope. Next active item: item 3 — read-only recheck of the four Tala Javaher subpages, preserving `noindex` until explicit indexability approval.
 - Task #15 remains IN PROGRESS. No Issue closure or Done transition was made.
+
+
+## 2026-12-10 — Plan item 3: Tala Javaher read-only live recheck
+
+- Reviewed the owner-uploaded GitHub capture `Task15-Tala-Recheck-20261210-122129` (capture timestamp 12:21:38 +03:30), including README, summary CSV, four raw HTML responses and four response-header files.
+- All four requested pages returned curl exit 0, HTTP 200, final URL equal to requested URL and zero redirects.
+- Each page has exactly one canonical matching its requested URL, exactly one `noindex, follow` meta directive, and no `X-Robots-Tag` response header.
+- The duplicate robots meta condition previously observed on `gems.html` and `shop.html` is absent in this capture; each now has one directive. The current capture also reconfirms the exact self-canonical for `gems.html`.
+- Reconciled RI7-123, RI7-124, RI7-125, RI7-126, RI7-127, RI7-128, RI7-130 and RI7-131 against the fresh capture. RI7-129 (`index.html` redirect) was outside this four-page scope and was not changed.
+- Latest Issue #15 instruction to preserve noindex remains the controlling guardrail. No explicit final page-by-page indexability decision was found in the reviewed issue/comments. Final policy therefore remains BLOCKED / PENDING; preserve noindex, do not add sitemap entries and do not request indexing.
+- No Production files/settings, canonical tags, robots directives, sitemap or Search Console entries were changed. The capture is owner-executed; no assistant-side Production HTTP request or Search Console inspection is claimed.
+- Evidence: [Step 3 Tala Javaher read-only live recheck](evidence/STEP3-TALA-INDEXABILITY-RECHECK-2026-12-10.md); raw owner capture: [Task15-Tala-Recheck-20261210-122129](Task15-Tala-Recheck-20261210-122129/).
+- Plan item 3 technical recheck is complete for 4/4 pages; final indexability decision remains pending. Next active plan item: 4 — reconcile and check important internal-link destinations without duplicating adequate prior evidence.
+- Task #15 remains IN PROGRESS; Issue #15 remains open. No Issue comment or workflow status change was made.
