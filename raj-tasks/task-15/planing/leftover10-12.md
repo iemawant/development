@@ -44,13 +44,18 @@
 
 ### [ ] 4. Finish important internal-link destination checks
 
-- Reuse the 2026-12-07 link inventory: 764 same-host anchor rows from 29 source pages, 106 distinct internal targets and 74 distinct targets outside the 32-URL sitemap set.
-- Reconcile the 74 targets against the earlier 27-URL capture and all demo-, article- and page-specific evidence before running any new requests.
-- 18 of the 74 overlap the 27-URL capture; 56 do not overlap that particular bundle. This does **not** prove the other 56 are untested by every other evidence source.
-- Run low-load HTTP checks only for important destinations without adequate existing evidence. Classify intentionally excluded URLs separately from broken links.
-- Check final URL, status, redirect chain, same-host destination and relevant canonical/indexability state.
-- **Acceptance:** important destinations have a documented PASS, intentional-exclusion rationale, confirmed defect, or explicit blocked status. Do not treat “outside sitemap” as “broken”.
-- Evidence: [Sitemap/indexability/inlink/depth reconciliation](../evidence/SITEMAP-INDEXABILITY-INLINK-DEPTH-RECONCILIATION-2026-12-09.md).
+- **Updated execution evidence (2026-12-10):** latest inventory contains 1,386 same-host link rows from 50 source pages and 138 distinct targets. Reconciliation identified 68 targets with existing capture evidence and 70 targets checked live; do not repeat those requests without a specific evidence gap or regression reason.
+- The 70-target live capture returned HTTP 200 for all 70; 0 confirmed defects and 0 blocked requests were reported by the run. Raw classifications require the documented normalization correction and contextual review before acceptance.
+- A normalization defect in the test script removed trailing slashes before requesting URLs. Of 54 `REVIEW-REDIRECT` rows, 52 are false-positive redirect classifications caused by this normalization. Preserve the raw CSV and record corrected interpretations in the disposition report; do not alter source evidence.
+- Two redirect cases remain for contextual review:
+  - `/demos/pari-gold/index.html` → `/demos/pari-gold/`
+  - `/demos` → `/work.html`
+- Fourteen query-string targets in Lumea/Tala Javaher have non-self canonicals to their base collection pages. Treat these as canonical-review cases, not confirmed defects, until their intended behavior is established.
+- **Rajico owner update (2026-12-10):** owner confirms `/demos/rajico/` is a portfolio demo intended to be indexable and reports manually changing its live robots directive from `noindex,nofollow` to `index, follow`. This supersedes the earlier capture only as an owner-reported change; the original CSV remains unchanged. A fresh read-only live recheck of HTTP/final URL, robots meta, X-Robots-Tag and canonical is still required. See [Rajico indexability owner update](../Task15-Internal-Links-Audit/RAJICO-INDEXABILITY-OWNER-UPDATE-2026-12-10.md).
+- Reconcile the 68 existing-evidence targets against exact source captures and dates; do not treat `EXISTING-CAPTURE` as an automatic PASS without a traceable URL-to-evidence crosswalk.
+- Correct the classification of slash-normalization false positives, review the two redirects and fourteen canonical cases, and document the final disposition for all 70 live-checked targets plus the 68 reused-evidence targets.
+- **Acceptance:** every important destination has a documented PASS, intentional-exclusion rationale, confirmed defect, or explicit blocked/owner-decision status. Sitemap absence alone is not a broken link.
+- Evidence: [2026-12-10 Internal Links Audit folder](../Task15-Internal-Links-Audit/) and [Sitemap/indexability/inlink/depth reconciliation](../evidence/SITEMAP-INDEXABILITY-INLINK-DEPTH-RECONCILIATION-2026-12-09.md).
 
 ### [ ] 5. Investigate the Bingbot 403
 
