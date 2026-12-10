@@ -313,5 +313,5 @@ The report reconciles 68 prior-evidence targets and 70 live-checked targets. It 
 
 - [Item 11 implementation report](ITEM11-CONTEXTUAL-INTERNAL-LINK-REVIEW-2026-12-10.md): 18 directed relationships across 8 sources and 12 destinations; 17 contextual links added to the local candidate and one existing relation normalized.
 - Owner-run live preflight: 12/12 destinations HTTP 200, zero redirects, canonical matches final URL. Static relationship validation 18/18 PASS; title/H1 preservation 8/8 PASS.
-- Candidate HTML: `../item11-local-staging/patched-site-root/`; local package includes originals, patched files, diffs, SHA-256 manifest and a PowerShell verification script.
+- Candidate HTML, originals, diffs, SHA-256 manifest and PowerShell verification script are included in the local staging ZIP delivered to the owner in this conversation.
 - Owner-side local HTTP, desktop/mobile visual and keyboard checks remain pending. Arshia's authorization is local-only; no Production deployment is authorized. Item 11 remains IN PROGRESS; no Issue #15 completion comment posted.
