@@ -311,5 +311,5 @@ The report reconciles 68 prior-evidence targets and 70 live-checked targets. It 
 
 ## Item 11 — contextual internal-link map review (2026-12-10)
 
-- [Item 11 review and blocker report](ITEM11-CONTEXTUAL-INTERNAL-LINK-REVIEW-2026-12-10.md): reviews the 16 proposed source→destination relationships, 13 unique destination URLs, editorial guardrails, historical Item 4 status evidence, approval gate and remaining preflight.
+- [Item 11 review and blocker report](ITEM11-CONTEXTUAL-INTERNAL-LINK-REVIEW-2026-12-10.md): reviews the 18 proposed source→destination relationships, 14 unique destination URLs, editorial guardrails, historical Item 4 status evidence, approval gate and remaining preflight.
 - Status: BLOCKED, not complete. No explicit approval for this link set found in Issue #15 / Issue #13; fresh destination preflight remains unverified. No site files or Production changed; no manager comment posted.
