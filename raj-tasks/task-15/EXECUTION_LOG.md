@@ -564,3 +564,14 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - Complete per-target ledger: `Task15-Internal-Links-Audit/target-disposition-138.csv`.
 - Run summary: `Task15-Internal-Links-Audit/ITEM4-RUN-SUMMARY-2026-12-10.txt`.
 - Item 4 is complete for the defined reconciliation/check scope; Task #15 remains Open / In Progress.
+
+
+## 2026-12-10 — Item 5: Bingbot 403 investigation (blocked pending owner evidence)
+
+- Reviewed captured robots.txt from 2026-12-07 and 2026-12-10: wildcard group allows the site; no Bingbot-specific disallow rule exists for public pages.
+- Both robots.txt response captures were HTTP 200 from Nginx and had Vary: Accept-Encoding,User-Agent. This is not proof of bot blocking.
+- Direct live web retrieval of rajtm.ir was inaccessible through the available read-only path; this is not reported as an origin 403.
+- No controlled browser/Bingbot/Googlebot same-client matrix or timestamp-matched DirectAdmin/WAF/CDN logs were available; root cause remains unknown.
+- Added read-only low-rate PowerShell 5.1 script: `scripts/task15-bingbot-403-diagnostic.ps1`.
+- Full evidence, limitations, decision tree and owner unblock actions: `evidence/BINGBOT-403-INVESTIGATION-2026-12-10.md`.
+- No Production/security setting changed. Item meets the documented-blocker acceptance path; root cause is not claimed fixed or identified.
