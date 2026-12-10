@@ -40,7 +40,7 @@
 - The existing instruction is to preserve `noindex` until the owner decides the intended indexability.
 - Ask the owner for a page-by-page indexability decision if it is not already recorded in a newer authoritative comment.
 - Do not remove `noindex`, add sitemap entries, or deploy changes without that decision and the required Production authorization.
-- **Acceptance:** each of the four pages has an explicit intended indexability state and matching technical directives, or remains clearly blocked pending owner decision.
+- **Acceptance:** all four pages have an explicit management-approved indexability state, matching technical directives and owner-confirmed post-change live checks. Sitemap inclusion is excluded from this demo-page item's scope by explicit agreement.
 
 ### [ ] 4. Finish important internal-link destination checks
 
@@ -258,3 +258,16 @@ The four repository HTML mirrors under `raj-tasks/task-15/tala-javaher/` were fo
 - `shop.html`
 
 Each now has the exact `RAJ PORTFOLIO DEMO` source comment and exactly one `index, follow` robots meta declaration. This repository synchronization does **not** prove the live host has the same bytes or directives. The assistant's direct live URL fetch attempts were unavailable in this session; post-change Production HTTP/redirect/header/canonical checks and sitemap membership remain pending. Do not advance to item 4 or comment on Issue #15 until item 3's remaining acceptance checks are resolved or explicitly documented as blocked by the owner/manager.
+
+
+### Item 3 closure — 2026-12-10
+
+**COMPLETE (4/4) for the agreed scope.** Management explicitly approved indexability for all four Tala Javaher subpages. The owner reports applying the exact `RAJ PORTFOLIO DEMO` source disclosure and `index, follow` directive to About, Contact, Gems and Shop. The four repository mirrors were fetched and checked after synchronization: each contains the disclosure comment and exactly one `index, follow` robots meta declaration.
+
+The owner also confirmed manually verifying all four live pages after the changes: HTTP 200, no unexpected redirects, expected canonical, `index, follow`, no `X-Robots-Tag: noindex`, and the demo comment in live HTML. The owner confirmed URL Inspection was performed in Google Search Console; the precise indexed/not-indexed state was not provided, so no Google-indexation claim is made. These live and Search Console checks are owner-confirmed, not independently executed by the assistant.
+
+**Sitemap decision:** sitemap inclusion is deliberately excluded from this item. These are subpages of a fictional portfolio demo; by agreement, they will not be added to the main RAJ sitemap and no separate demo sitemap will be created. This is an explicit scope decision, not a failed test.
+
+Detailed evidence: [Step 3 indexability and demo-disclosure closure](../evidence/STEP3-TALA-INDEXABILITY-AND-DEMO-DISCLOSURE-2026-12-10.md).
+
+**Next active item: 4 — important internal-link destination checks.** Reuse the prior 27-URL capture and all existing demo/article/page evidence before issuing any new requests; do not duplicate adequately covered tests. Task #15 remains IN PROGRESS and must not be marked Done until the responsible approver explicitly accepts the full task.
