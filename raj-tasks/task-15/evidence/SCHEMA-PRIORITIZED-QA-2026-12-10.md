@@ -25,7 +25,7 @@ All six captured pages returned HTTP 200 in the owner-provided header set, use t
 | `/case-studies/rafting-parsi.html` | Executed customer project; tourism website redesign/development | Candidate for `Article` or `CreativeWork` + `BreadcrumbList`; do not invent exact publication date or outcomes |
 | `/case-studies/raika.html` | Executed customer project; café website and digital menu | Candidate for `Article` or `CreativeWork` + `BreadcrumbList`; preserve only claims visible in the case study |
 | `/case-studies/hamisa.html` | Executed customer project; visual identity and multi-section website | Candidate for `Article` or `CreativeWork` + `BreadcrumbList`; no unsupported metrics/reviews |
-| `/case-studies/nova-pet.html` | Concept showcase; explicitly not an operating business or client-delivered project | Use a concept `CreativeWork`/`WebPage) model only if markup is added; never `LocalBusiness`, store, offer or review claims |
+| `/case-studies/nova-pet.html` | Concept showcase; explicitly not an operating business or client-delivered project | Use a concept `CreativeWork`/`WebPage` model only if markup is added; never `LocalBusiness`, store, offer or review claims |
 | `/case-studies/takapo.html` | Concept showcase; not a real customer store | Use a concept `CreativeWork`/`WebPage` model only if markup is added; do not identify a real operating retailer |
 | `/case-studies/pari-gold.html` | Concept showcase; not a real customer store | Use a concept `CreativeWork`/`WebPage` model only if markup is added; no real jewelry-store, pricing or transaction claims |
 
