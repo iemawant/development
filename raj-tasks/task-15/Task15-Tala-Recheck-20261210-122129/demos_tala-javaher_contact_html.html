@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>مشاوره | زرنگار</title>
+	<meta name="description" content="وقت مشاوره در گالری زرنگار. تماس، واتساپ و فرم نمایشی.">
+	<link rel="icon" href="favicon.svg" type="image/svg+xml">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link
+		href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Vazirmatn:wght@300;400;500;600;700;800&display=swap"
+		rel="stylesheet">
+	<link rel="stylesheet" href="css/styles.css">
+	<meta name="robots" content="noindex, follow">
+	<link rel="canonical" href="https://rajtm.ir/demos/tala-javaher/contact.html" />
+</head>
+
+<body data-page="contact">
+	<a class="skip" href="#main">پرش به محتوا</a>
+	<div id="ticker"></div>
+	<header id="site-header"></header>
+	<main id="main">
+		<div class="page-hero">
+			<div class="wrap">
+				<div class="crumbs"><a href="index.html">خانه</a> / مشاوره</div>
+				<p class="kicker">CONSULT</p>
+				<h1 class="section-title">قبل از خرید، وزن را بپرسید</h1>
+				<p class="section-lead">فرم زیر نمایشی است. در دنیای واقعی، مشاوره یعنی دیدن قطعه زیر نور و شنیدن اجرت.
+				</p>
+			</div>
+		</div>
+		<section class="section">
+			<div class="wrap contact-grid">
+				<form class="form" id="cform" novalidate>
+					<label>نام
+            <input name="name" required placeholder="نام شما">
+          </label>
+					<label>موبایل
+            <input name="phone" required inputmode="tel" placeholder="۰۹۱۲…">
+          </label>
+					<label>موضوع
+            <select name="topic">
+              <option>انتخاب قطعه</option>
+              <option>ست عروس</option>
+              <option>سفارش ساخت</option>
+              <option>سنگ قیمتی</option>
+            </select>
+          </label>
+					<label>پیام
+            <textarea name="msg" placeholder="وزن، بودجه یا سنگی که در ذهن دارید…"></textarea>
+          </label>
+					<button class="btn btn-gold" type="submit">ارسال پیام نمایشی</button>
+					<p class="demo-note" id="cnote"></p>
+				</form>
+				<div>
+					<div class="trust-item">
+						<h3>گالری</h3>
+						<p>تهران، خیابان ولیعصر، نرسیده به پارک وی، برج زرنگار، طبقهٔ پنج</p>
+						<p>تلفن: ۰۲۱-۹۱۰۰-۱۸۱۸</p>
+						<p>هر روز ۱۰ تا ۲۱ · جمعه ۱۲ تا ۲۰</p>
+					</div>
+					<div class="map-fake" style="margin-top:20px">
+						<div>
+							<p class="kicker">MAP</p>
+							<p>نقشهٔ نمایشی · ولیعصر، تهران</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<section class="section" style="padding-top:0">
+			<div class="wrap faq">
+				<h2 class="section-title">پرسش‌های پرتکرار</h2>
+				<details open>
+					<summary>قیمت محصولات چطور حساب می‌شود؟</summary>
+					<p>قیمت لحظه‌ای = (وزن × نرخ طلای ۱۸ عیار) + اجرت ساخت + ارزش سنگ. نرخ طلا روی سایت به‌صورت دمو
+						نوسان می‌کند.</p>
+				</details>
+				<details>
+					<summary>اجرت چیست؟</summary>
+					<p>دستمزد ساخت، درصدی از ارزش طلا. قطعات مینیمال ظریف معمولاً اجرت بالاتری دارند.</p>
+				</details>
+				<details>
+					<summary>آیا این فروشگاه واقعی است؟</summary>
+					<p>خیر. زرنگار یک دموی پرتفولیو است. خرید و پرداخت فعال نیست.</p>
+				</details>
+				<details>
+					<summary>فیروزه اصل است؟</summary>
+					<p>در روایت کالکشن میراث، فیروزه با رگهٔ عنکبوتی از نیشابور انتخاب می‌شود. در دمو فروش واقعی رخ
+						نمی‌دهد.</p>
+				</details>
+			</div>
+		</section>
+	</main>
+	<footer id="site-footer"></footer>
+	<script src="js/config.js"></script>
+	<script src="js/data.js"></script>
+	<script src="js/gold.js"></script>
+	<script src="js/app.js"></script>
+	<script>
+		document.getElementById("cform").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const f = e.target;
+      if (!f.name.value.trim() || !f.phone.value.trim()) {
+        document.getElementById("cnote").textContent = "نام و موبایل را کامل کنید.";
+        return;
+      }
+      document.getElementById("cnote").textContent = "پیام در نسخهٔ دمو ذخیره نمی‌شود. سپاس که فرم را آزمودید.";
+      f.reset();
+    });
+	</script>
+</body>
+
+</html>
