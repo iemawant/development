@@ -1,0 +1,21 @@
+﻿Task 15 - Important Internal Link Destination Audit
+Run date: 2026-12-10 13:40:54 +03:30
+Link rows: 1386
+Unique targets: 138
+Targets with existing capture evidence: 68
+Targets checked live: 70
+PASS: 2
+DEFECT: 0
+BLOCKED: 0
+REVIEW: 68
+
+Notes:
+- Fragments were removed before HTTP deduplication.
+- Query strings were retained as separate targets.
+- Fragment/anchor existence is not validated by this HTTP test.
+- Sitemap absence alone is not classified as a broken link.
+- Historical evidence does not guarantee current live status.
+- REVIEW classifications require contextual/owner review.
+- No website files or settings were modified.
+
+Output folder: C:\Users\Rayaneh Pardaz\Desktop\Task15-Internal-Links-Audit\20261210-134014
