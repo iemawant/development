@@ -1,0 +1,214 @@
+# Task 15 — Remaining Work Register
+
+**File:** `raj-tasks/task-15/planing/leftover10-12.md`  
+**Repository:** `iemawant/development`  
+**Issue:** [RAJ Web Ops #15](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/15)  
+**Evidence cutoff:** latest repository evidence reviewed through 2026-12-09. Revalidate live state before acting.  
+**Purpose:** single execution-oriented checklist of the work still required before Task #15 can be submitted for final review.
+
+> **Status rule:** “Open” means the acceptance evidence is incomplete. It does not automatically mean a confirmed defect exists. Do not patch Production, change indexability, submit indexing requests, or perform destructive/irreversible operations without the explicit approval required by the relevant team gate (including Issue #13 where applicable).
+
+---
+
+## 1. Immediate execution sequence
+
+### [ ] 1. Resolve the PowerShell audit-script execution blocker
+
+- Obtain the exact Desktop copy of the script that produced the PowerShell parser error; compare it byte-for-byte or by SHA-256 with the current repository version.
+- Inspect the actual source and correct only the demonstrated syntax/compatibility issue.
+- Run a parser-only validation under **Windows PowerShell 5.1**. Record the exact executable/version, script path, parser result and timestamp.
+- Only after parser validation passes, run the script in read-only/low-load mode and retain its raw output.
+- Reconcile any URL results with existing captures before requesting duplicate tests.
+- **Guardrail:** the 2026-12-09 evidence explicitly corrects the earlier “parser fix” claim: ASCII cleanup did not prove PowerShell 5.1 syntax, and no parser PASS was established. Do not ask the owner to run the current file until this gate passes.
+- Evidence: [PowerShell 5.1 parser status correction](../evidence/PRIORITY-AUDIT-POWERSHELL51-PARSER-FIX-2026-12-09.md).
+
+### [ ] 2. Refresh Sitemap, Robots and the three Blog Hub candidates
+
+- Perform a fresh read-only capture of `https://rajtm.ir/sitemap.xml` and `https://rajtm.ir/robots.txt`.
+- Revalidate current live HTML/HTTP/canonical/robots state for:
+  - `/blog/hazine-tarahi-site.html`
+  - `/blog/menu-online-ya-site-cafe.html`
+  - `/blog/sabt-kasbokar-google-map-neshan-balad.html`
+- Reconcile results with RI7-151, RI7-152 and RI7-153 and the 2026-12-07 32-URL snapshot. Distinguish current Production evidence from repository-source checks and owner-reported deployment.
+- Confirm whether each page is intended to be indexable and whether it should be included in the sitemap. Do not add URLs solely because they return 200.
+- Record XML validity, unique URL count, URL membership, response status, redirects, canonical target and robots directives.
+- **Acceptance:** current evidence supports an explicit disposition for all three candidates and the sitemap is internally consistent.
+
+### [ ] 3. Obtain and apply the Tala Javaher indexability decision
+
+- Recheck the four relevant Tala Javaher subpages and record current HTTP, canonical and robots directives.
+- The existing instruction is to preserve `noindex` until the owner decides the intended indexability.
+- Ask the owner for a page-by-page indexability decision if it is not already recorded in a newer authoritative comment.
+- Do not remove `noindex`, add sitemap entries, or deploy changes without that decision and the required Production authorization.
+- **Acceptance:** each of the four pages has an explicit intended indexability state and matching technical directives, or remains clearly blocked pending owner decision.
+
+### [ ] 4. Finish important internal-link destination checks
+
+- Reuse the 2026-12-07 link inventory: 764 same-host anchor rows from 29 source pages, 106 distinct internal targets and 74 distinct targets outside the 32-URL sitemap set.
+- Reconcile the 74 targets against the earlier 27-URL capture and all demo-, article- and page-specific evidence before running any new requests.
+- 18 of the 74 overlap the 27-URL capture; 56 do not overlap that particular bundle. This does **not** prove the other 56 are untested by every other evidence source.
+- Run low-load HTTP checks only for important destinations without adequate existing evidence. Classify intentionally excluded URLs separately from broken links.
+- Check final URL, status, redirect chain, same-host destination and relevant canonical/indexability state.
+- **Acceptance:** important destinations have a documented PASS, intentional-exclusion rationale, confirmed defect, or explicit blocked status. Do not treat “outside sitemap” as “broken”.
+- Evidence: [Sitemap/indexability/inlink/depth reconciliation](../evidence/SITEMAP-INDEXABILITY-INLINK-DEPTH-RECONCILIATION-2026-12-09.md).
+
+### [ ] 5. Investigate the Bingbot 403
+
+- Reproduce the response using controlled, documented User-Agent-specific requests; compare with a normal browser/crawler request from the same test context.
+- Where available, inspect hosting, WAF, CDN and security logs for the matching request window and response reason.
+- Record request headers, timestamps, response headers/status and any relevant rule/log evidence without publishing secrets.
+- Determine whether the response is caused by hosting/WAF policy, rate limiting, bot protection, application behavior or another evidenced cause.
+- Do not weaken security rules or change Production configuration without explicit authorization.
+- **Acceptance:** cause is supported by reproducible evidence, or the item is clearly blocked by unavailable logs/access with a precise owner action.
+
+---
+
+## 2. Technical quality workstreams
+
+### [ ] 6. Review and disposition the remaining Findings Register items
+
+- Preserve the register's verified structural result: 153 data rows × 16 columns.
+- Current reconciliation reports 102 rows with status `UNVERIFIED`: 93 `canonicalised`, 6 `redirected`, 3 `canonical_missing`. These are review-priority raw findings, **not 102 confirmed defects**.
+- All High and Medium priority rows already have later evidence/status; do not repeat successful tests without regression evidence.
+- Review remaining items by URL intent, expected canonical target, target equivalence, redirect purpose, owner intent and available live evidence.
+- Reconcile against the 27-URL capture, demo-specific tests and all newer evidence before scheduling fresh checks.
+- Do not bulk-edit canonical tags or redirect behavior. No patch should be proposed solely from a crawler label.
+- Update each row with a precise evidence-backed status and source reference; retain unresolved items as unresolved.
+- **Acceptance:** every remaining review item has a defensible disposition or a clearly documented reason it remains unverified.
+- Evidence: [Findings Register reconciliation](../evidence/FINDINGS-REGISTER-STATUS-RECONCILIATION-2026-12-09.md).
+
+### [ ] 7. Close the RI7-144–RI7-147 authorization and rollback evidence gap
+
+- Technical canonical behavior for the four findings is recorded as owner-provided Production test PASS (4/4). Do not repeat the canonical patch/test absent regression evidence.
+- Locate and link the separate written Production authorization for the 2026-12-07 change batch, if it exists. Issue #13's reviewed comments do not evidence that approval.
+- Obtain the exact Production file paths and URL-to-file mapping for the changed pages.
+- Obtain the pre-change known-good copies and SHA-256 manifest for the **2026-12-07** batch. The 2026-12-03 full-host backup is not automatically proof of the exact pre-change state for this later batch.
+- Document a rollback sequence and verification criteria.
+- If a rollback rehearsal is required, use an isolated copy only; never restore or alter the live site merely to test rollback.
+- If authorization or backup evidence does not exist, record it as a governance/rollback gap for management decision. Do not infer approval from a successful post-deployment test.
+- Evidence: [RI7-144–RI7-147 authorization and rollback review](../evidence/RI7-144-147-authorization-rollback-review-2026-12-09.md).
+
+### [ ] 8. Complete the image Alt review
+
+- Review the 21 images previously identified as missing `alt` individually.
+- Preserve the already owner-browser-verified Poulad and Pari Gold Lightbox/Quick View work; do not repeat unless regression evidence appears.
+- Classify each image as informative, functional or decorative.
+- Propose concise, context-accurate alternative text for informative/functional images; use empty alt for purely decorative images where appropriate.
+- Verify that text does not invent content and that decorative images are not given redundant keyword-stuffed alt text.
+- Make changes locally first, capture before/after diffs and rendered checks, and obtain Production approval before deployment.
+- **Acceptance:** all 21 candidates have an explicit classification and disposition, with any approved changes tested and documented.
+
+### [ ] 9. Measure Core Web Vitals
+
+- Collect and report lab and field data separately; do not conflate Lighthouse/lab results with CrUX/field data.
+- Prioritize representative high-value page templates and mobile conditions.
+- Record URL/template, date/time, device/emulation, network/throttling conditions, tool/version, sample limitations and raw report references.
+- Report LCP, INP and CLS only when the corresponding measurement source actually provides them. If field data is unavailable or has insufficient samples, state that explicitly.
+- Identify reproducible bottlenecks and propose scoped remediation; do not optimize based on unsupported assumptions.
+- **Acceptance:** reproducible measurements and prioritized findings are documented; any proposed Production performance change remains behind the approval gate.
+
+### [ ] 10. Complete prioritized Schema.org QA
+
+- Coverage triage is already documented for the 32-page snapshot and three newer Blog Hub article source files: 12/32 pages had detected JSON-LD; 20/32 had none. Missing JSON-LD is not automatically a defect.
+- Continue the prioritized design review for the six Case Studies, Work/portfolio and Blog Hub pages.
+- Verify structured data against visible content, entity identity, canonical URL, dates, image URLs and page purpose.
+- Preserve the distinction between executed customer projects and conceptual showcases (Nova Pet, Takapo and Pari Gold). Do not invent customer outcomes, reviews, offers, prices or operational-business claims.
+- Review optional types for Services, Packages, Contact, About and Process only where justified by visible content.
+- Run JSON parsing and the relevant schema/Rich Results validation where available; retain the exact test output and limitations.
+- No schema deployment is authorized by this triage. The existing evidence points to the required approval gate (Issue #13) before Production changes.
+- Evidence: [Schema coverage triage](../evidence/SCHEMA-COVERAGE-TRIAGE-2026-12-09.md).
+
+### [ ] 11. Review the contextual internal-link recommendation map
+
+- The recommendation map is complete and ready for review; no links have been changed or deployed.
+- Obtain management/owner approval for the proposed relationships and page placements.
+- Before implementation, recheck destination availability and canonical state.
+- Implement approved links locally with descriptive, natural anchors; avoid repetitive exact-match anchors or sitewide links added merely to increase counts.
+- Preserve the editorial distinction between executed client work and conceptual showcases.
+- Test destination status, rendered desktop/mobile placement and link behavior; document exact before/after diffs.
+- Deploy only with separate explicit Production authorization.
+- Evidence: [Contextual internal-link map](../evidence/CONTEXTUAL-INTERNAL-LINK-MAP-2026-12-09.md).
+
+---
+
+## 3. Comparative audit and acceptance
+
+### [ ] 12. Perform a comparable full RAJ Intelligence re-audit
+
+- The initial RAJ Intelligence 7.0 baseline contains 189 URLs (2026-11-29). The 32-URL sitemap capture and 27-URL follow-up capture do not replace a comparable full re-crawl.
+- Confirm the crawler/tool version and configuration. Resolve the reported version-label discrepancy (`7.0` versus internal JSON value `raj-local/0.9`) before comparing outputs.
+- Reuse comparable crawl settings, scope, User-Agent, rendering mode, exclusions and request limits wherever possible; document unavoidable differences.
+- Run read-only and low-load. Retain the raw export, timestamp, configuration and summary.
+- Reconcile findings into valid, resolved, new, recurring, intentional and unverified categories. Compare by stable URL/finding identity rather than raw totals alone.
+- Revisit all High/Medium findings only where regression or missing acceptance evidence warrants it; prioritize the remaining Review findings without assuming they are defects.
+- **Acceptance:** a reproducible baseline-to-current comparison exists, with limitations and every material change explained.
+
+### [ ] 13. Verify search indexation evidence where access permits
+
+- HTTP 200, self-canonical, index/follow and sitemap membership do not prove that Google or Bing has indexed a URL.
+- Use authorized Search Console/Bing Webmaster Tools URL Inspection or equivalent evidence for the priority pages where connected access is available.
+- Record inspection date, indexed/not-indexed state, declared and selected canonical where provided, crawl status and any reported reason.
+- If account access is unavailable, mark indexation verification as blocked; do not infer indexation from a successful HTTP response or crawler report.
+- Submit indexing requests only when explicitly authorized and technically appropriate.
+
+### [ ] 14. Backup integrity and isolated restore rehearsal
+
+- Identify the actual backup artifact(s), creation time, scope and storage location.
+- Generate/verify file hashes for the relevant backup and changed-file set; retain a manifest without credentials or secrets.
+- Confirm the backup contains the exact required pre-change files before treating it as a rollback source.
+- Rehearse restore on an isolated copy and verify the restored files/hashes and relevant site behavior.
+- Do not run restore tests against Production. Do not represent the 2026-12-03 backup as a verified rollback for the 2026-12-07 changes unless exact contents and hashes prove that relationship.
+
+### [ ] 15. Final acceptance review and Issue #15 handoff
+
+- Reconcile all workstreams against the actual Issue #15 acceptance criteria and latest management comments.
+- Update `EXECUTION_LOG.md`, `FINDINGS_REGISTER.csv`, relevant evidence documents and this plan with outcomes, exact paths, commit links and test references.
+- Ensure every claim is labelled accurately: independently tested, owner-tested, owner-reported, recommendation-only, blocked or not yet tested.
+- Check that no files outside `raj-tasks/` were changed and that no unauthorized Production operation occurred.
+- Prepare one structured final Issue #15 comment with completed work, acceptance evidence, unresolved risks, blockers and exact next actions.
+- Request Review only when the evidence package is ready. Do not mark the Issue Done until the responsible approver explicitly accepts it.
+
+---
+
+## 4. Already completed or recommendation-ready — do not redo by default
+
+The following work has existing evidence and should be treated as completed for its documented scope, subject to regression checks:
+
+- 2026-12-07 sitemap XML integrity and 32-URL snapshot validation; **current** sitemap state and three article candidates still need refresh.
+- Six Case Studies: HTTP 200, zero redirects, self-canonical, index/follow, one H1, sitemap membership and bounded graph depth in the 2026-12-07 capture; Search Console indexation is not thereby proven.
+- Bounded internal-link graph: 764 same-host anchor rows, 29 source pages; all 32 pages in the captured sitemap set reachable from Home, no orphan within that bounded set, depth distribution 1/9/22 at levels 0/1/2. This is not a whole-site rendered-DOM crawl.
+- Contextual internal-link recommendation map: prepared, not implemented.
+- Schema coverage triage: prepared, not a complete schema implementation or Rich Results validation.
+- Q-001/Q-002/Q-003 validation and Q-003 image asset checks: existing evidence should be reused.
+- Owner-reported canonical post-deployment check for RI7-144–RI7-147: 4/4 PASS; authorization and rollback evidence remain open.
+- Previously verified HTTP/H1/canonical/demo results: regression-only unless new evidence contradicts them.
+
+---
+
+## 5. Global execution guardrails
+
+1. **No unapproved Production changes.** Issue #13 is the relevant approval gate; a technical PASS or past deployment is not proof of authorization.
+2. **No blind fixes.** Validate URL intent, target equivalence, page content and owner decision before canonical, redirect, robots, sitemap, schema or link changes.
+3. **No false closure.** A crawler label, absent schema, URL outside sitemap, or missing field is not automatically a defect.
+4. **No duplicate testing.** Reuse prior captures and test only uncovered scope or regressions.
+5. **Evidence-first.** Keep raw output, timestamps, exact commands/tool versions, file paths, hashes and before/after diffs where applicable.
+6. **Protect secrets.** Never commit credentials, tokens, private keys, session cookies or sensitive hosting data.
+7. **Scope discipline.** All Task 15 repository changes remain under `raj-tasks/`; preserve existing files and history.
+8. **Status discipline.** Keep the Issue in its current workflow state until the work is genuinely ready for Review; only the responsible approver can authorize Done.
+
+---
+
+## 6. Final completion gate
+
+Task #15 is **not complete** until, at minimum:
+
+- [ ] The current sitemap/article/Tala indexability decisions are evidenced.
+- [ ] Important internal-link destinations and Bingbot 403 have evidence-backed dispositions.
+- [ ] The PowerShell audit path is validated and the comparative re-audit is reproducible.
+- [ ] Remaining Findings Register review items are classified without treating raw crawler findings as confirmed defects.
+- [ ] RI7-144–RI7-147 authorization and rollback gaps are resolved or formally accepted as governance exceptions.
+- [ ] Alt, CWV and prioritized Schema work have documented results and approvals where changes are proposed.
+- [ ] Backup integrity/isolated restore evidence is complete where required.
+- [ ] Final evidence and Issue #15 handoff are reviewed and explicitly accepted by the responsible approver.
+
+**Current overall status:** IN PROGRESS — substantial implementation and audit evidence exists, but the comparative re-audit and several acceptance workstreams remain open. No Production change, indexing request or Issue closure is authorized by this file.
