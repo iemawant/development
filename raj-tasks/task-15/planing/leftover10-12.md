@@ -34,7 +34,7 @@
 - Record XML validity, unique URL count, URL membership, response status, redirects, canonical target and robots directives.
 - **Acceptance:** current evidence supports an explicit disposition for all three candidates and the sitemap is internally consistent.
 
-### [ ] 3. Obtain and apply the Tala Javaher indexability decision
+### [x] 3. Complete the Tala Javaher read-only recheck; final indexability decision remains pending
 
 - Recheck the four relevant Tala Javaher subpages and record current HTTP, canonical and robots directives.
 - The existing instruction is to preserve `noindex` until the owner decides the intended indexability.
