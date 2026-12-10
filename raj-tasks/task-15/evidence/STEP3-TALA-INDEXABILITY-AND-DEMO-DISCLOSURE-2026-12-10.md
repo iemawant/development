@@ -2,7 +2,7 @@
 
 **Date recorded:** 2026-12-10  
 **Scope:** Four Tala Javaher subpages designated by management for indexation  
-**Implementation provenance:** Changes were performed by the site owner and explicitly reported in this conversation. The assistant has not independently fetched the post-change Production HTML or response headers.
+**Implementation provenance:** Changes were performed by the site owner and explicitly reported in this conversation. The assistant has not independently fetched the post-change Production HTML or response headers. A repository-source mirror synchronization was subsequently completed on 2026-12-10; this does not establish that Production matches the repository.
 
 ## Management decision
 
@@ -41,8 +41,9 @@ No claim is made here that Google has indexed these URLs. Changing a robots meta
 
 ## Verification status
 
-- **Source edits:** OWNER-REPORTED COMPLETE (4/4).
-- **Live HTTP and rendered/source verification after change:** PENDING. A fresh capture should confirm HTTP 200, zero unexpected redirects, exactly one self-canonical, exactly one `index, follow` directive, and absence of `X-Robots-Tag: noindex`.
+- **Owner-reported Production source edits:** COMPLETE (4/4), as reported by the owner.
+- **Repository mirror:** synchronized on 2026-12-10; all four tracked HTML files now contain the demo comment and exactly one `index, follow` directive.
+- **Live HTTP and rendered/source verification after change:** PENDING. A fresh capture must confirm HTTP 200, zero unexpected redirects, exactly one self-canonical, exactly one `index, follow` directive, presence of the demo comment in the live HTML, and absence of `X-Robots-Tag: noindex`. Direct live fetch attempts in this session were unavailable; no post-change Production result is claimed.
 - **Sitemap inclusion:** NOT CONFIRMED / NOT REPORTED. Check the live sitemap and add the four URLs if this is part of the manager's acceptance requirement; sitemap submission is not proof of indexation.
 - **Google Search Console URL Inspection:** PENDING. Inspect the four URLs after the live deployment is verified.
 - **Structured data / visible demo disclosure:** This step did not modify Schema, business contact details, visible page copy or JavaScript. The explicit source comment is the owner-selected disclosure measure. Review for contradictory real-business claims only if required by the manager's acceptance criteria.
@@ -54,6 +55,6 @@ No assistant-side Production change was made. The owner performed the edits. No 
 ## Outcome
 
 **Implementation stage:** COMPLETE as reported by the owner (4/4 pages).  
-**Technical acceptance:** PENDING post-change live capture and sitemap/URL Inspection checks as applicable.  
+**Technical acceptance:** PENDING post-change live capture, sitemap membership and Google Search Console URL Inspection where access permits. Repository mirror synchronization is not Production verification.  
 **Task #15:** remains IN PROGRESS; this evidence does not authorize closing the Issue or setting it to Done.
 
