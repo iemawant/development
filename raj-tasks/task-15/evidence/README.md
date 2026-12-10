@@ -228,3 +228,11 @@ CSV دقیقاً از آرایه findings گزارش خام ساخته شده ا
 ## Evidence index — Tala Javaher repository mirror synchronization, 2026-12-10
 
 - [Step 3 management-approved indexability and demo disclosure](STEP3-TALA-INDEXABILITY-AND-DEMO-DISCLOSURE-2026-12-10.md): tracked repository copies of about, contact, gems and shop were synchronized to include the RAJ PORTFOLIO DEMO source comment and a single `index, follow` directive. This is repository evidence only; live Production verification, sitemap membership and Search Console URL Inspection remain pending.
+
+
+## Evidence index — Tala Javaher item 3 closure, 2026-12-10
+
+- [Step 3 management-approved indexability and demo disclosure — closure](STEP3-TALA-INDEXABILITY-AND-DEMO-DISCLOSURE-2026-12-10.md): all four pages have the exact RAJ PORTFOLIO DEMO source comment and `index, follow` directive in the repository mirrors. Owner confirms live HTTP 200, no unexpected redirects, expected canonical, index/follow, no `X-Robots-Tag: noindex`, live comment presence and Search Console URL Inspection.
+- Live and Search Console results are explicitly owner-confirmed, not independently executed by the assistant. The exact URL Inspection indexed/not-indexed result was not supplied; no indexation claim is made.
+- Sitemap inclusion is intentionally out of scope: the four pages are subpages of a fictional portfolio demo and, by agreement, are not added to the main RAJ sitemap; no separate sitemap is created.
+- This closure supersedes earlier Step 3 entries that described post-change live checks, sitemap membership and URL Inspection as pending. Item 3 is complete for the agreed scope; Task #15 remains in progress. Next active item: 4 — important internal-link destination checks.
