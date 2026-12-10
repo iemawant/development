@@ -105,3 +105,18 @@ This is a real manifest and the prior statement that no SHA manifest exists anyw
 | Isolated restore rehearsal | NOT PERFORMED; requires the actual backup/copy set |
 
 **Item 7 remains BLOCKED / NOT COMPLETE.** The audit and evidence search portion is complete. The acceptance gate cannot be closed by documentation alone because the approval reference and actual pre-change artifacts are missing. No Production change, restore, or additional live test was performed.
+
+
+### 5. Conceptual rollback runbook — documentation only, NOT executable yet
+
+This sequence is recorded to define the acceptance test. It must not be run until the exact host paths, verified pre-change files and explicit management authorization are available.
+
+1. **Preflight / stop gate:** confirm the approved change scope and window in Issue #13; confirm all four file-to-URL mappings; verify that each rollback source is from immediately before the 2026-12-07 deployment and its SHA-256 matches the approved manifest. If any mapping, hash, permission or provenance check fails, stop.
+2. **Preserve current state:** before any future authorized rollback, download the currently deployed four files into a separately named evidence folder and compute SHA-256 so the post-change state remains recoverable. Do not overwrite the only copy.
+3. **Isolated rehearsal first:** restore the four known-good files into a separate local/isolated copy that mirrors the relevant directory structure. Verify the copied file hashes against the known-good manifest. Do not point the rehearsal at Production databases or live credentials.
+4. **Apply only the four approved files:** if management later authorizes a live rollback, replace only the exact mapped files, preserving existing ownership/permissions and avoiding unrelated files or settings. Use the hosting control panel's safe file replacement workflow; no recursive directory restore and no full-host restore.
+5. **Post-restore acceptance:** for each URL — `/services.html`, `/cafe-restaurant.html`, `/packages.html`, and `/contact.html` — verify HTTP 200, final URL unchanged, zero redirects, exactly one canonical tag, and canonical equal to the exact self URL. Re-download each restored file and compare SHA-256 to the approved known-good value. Check the primary page links still load.
+6. **Failure handling:** if any page is not HTTP 200, redirects unexpectedly, has zero/multiple/wrong canonical tags, or restored file hash differs, stop further operations, preserve outputs and escalate to the owner/host support. Do not attempt a second broad restore without a new decision.
+7. **Evidence closeout:** record operator, authorization link, execution timestamp/timezone, exact paths, source backup ID, before/after hashes, per-URL test output, and any deviation in Issue #13 and Task #15.
+
+**Current status:** this is a proposed sequence only. It has not been rehearsed or executed. The known-good files and approval gate are still missing, so the sequence is not safe to execute on Production.
