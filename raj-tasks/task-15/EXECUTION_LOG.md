@@ -575,3 +575,14 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - Added read-only low-rate PowerShell 5.1 script: `scripts/task15-bingbot-403-diagnostic.ps1`.
 - Full evidence, limitations, decision tree and owner unblock actions: `evidence/BINGBOT-403-INVESTIGATION-2026-12-10.md`.
 - No Production/security setting changed. Item meets the documented-blocker acceptance path; root cause is not claimed fixed or identified.
+
+
+## 2026-12-10 — Task 15 Item 5: controlled Bingbot User-Agent test results reviewed
+
+- دریافت و بررسی هر دو خروجی اجرای مالک از مسیر `raj-tasks/task-15/Task15-Bingbot-403/`.
+- بازه اجرای ثبت‌شده: `2026-12-10T10:29:34.8738308Z` تا `2026-12-10T10:30:02.1774753Z`؛ مجموع 9 درخواست GET ترتیبی.
+- ماتریس Browser / Bingbot (شبیه‌سازی User-Agent) / Googlebot برای صفحه اصلی، robots.txt و sitemap.xml: هر 9 درخواست HTTP 200؛ بدون redirect و بدون transport error؛ Server برابر nginx.
+- برای هر مقصد، سه پاسخ User-Agent از نظر BodyBytes و SHA-256 یکسان‌اند: homepage 27213 bytes؛ robots.txt 237 bytes؛ sitemap.xml 9849 bytes.
+- نتیجه: در این تست، 403 مبتنی بر User-Agent بازتولید نشد. این آزمایش از IP کاربر انجام شده و صرفاً User-Agent را شبیه‌سازی می‌کند؛ بنابراین اجازه دسترسی IPهای واقعی Microsoft Bingbot یا علت رخداد تاریخی را ثابت نمی‌کند.
+- مستندات تحقیق، محدودیت‌ها و اقدام باقی‌مانده برای لاگ‌های DirectAdmin و WAF/CDN در [BINGBOT-403-INVESTIGATION-2026-12-10.md](evidence/BINGBOT-403-INVESTIGATION-2026-12-10.md) به‌روزرسانی شد. خروجی خام CSV و TXT بدون تغییر حفظ شدند.
+- هیچ تنظیم Production، WAF، firewall یا CDN تغییر نکرد. وضعیت آیتم: controlled test completed؛ root cause رخداد اصلی unresolved و نیازمند لاگ میزبان/تأیید IP واقعی Bingbot است.
