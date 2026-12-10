@@ -235,3 +235,10 @@ Task #15 is **not complete** until, at minimum:
 - Full closure evidence: [Step 2 sitemap inclusion and Search Console resubmission](../evidence/STEP2-SITEMAP-BLOGHUB-INCLUSION-AND-GSC-RESUBMISSION-2026-12-10.md), alongside [Step 2 fresh capture](../evidence/STEP2-SITEMAP-ROBOTS-BLOGHUB-CAPTURE-2026-12-10.md).
 
 **Next action:** proceed sequentially to item 3. Recheck the four Tala Javaher subpages read-only and preserve their existing `noindex` directives until a separate explicit owner/management indexability decision is recorded.
+
+
+### Item 3 technical recheck — 2026-12-10
+
+**TECHNICAL RECHECK COMPLETE (4/4); FINAL INDEXABILITY POLICY BLOCKED / PENDING.** The owner-run capture `Task15-Tala-Recheck-20261210-122129` was reviewed. All four requested pages returned HTTP 200, zero redirects, one exact self-canonical, and exactly one `noindex, follow` meta directive; no `X-Robots-Tag` header was present. The former duplicate robots declarations on `gems.html` and `shop.html` are absent in this capture. The existing instruction to preserve noindex is therefore being followed. No page-by-page final indexability decision was found in the latest reviewed Issue #15 record; do not remove noindex, add sitemap entries or submit indexing requests until that decision is explicit. `RI7-123`–`RI7-131` were reconciled where covered; `RI7-129` (`index.html` redirect) was outside this capture and remains untouched. See [Step 3 Tala recheck evidence](../evidence/STEP3-TALA-INDEXABILITY-RECHECK-2026-12-10.md).
+
+**Next active item:** 4 — important internal-link destination checks, reusing prior captures and avoiding duplicate requests.
