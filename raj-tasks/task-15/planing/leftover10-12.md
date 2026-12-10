@@ -42,20 +42,23 @@
 - Do not remove `noindex`, add sitemap entries, or deploy changes without that decision and the required Production authorization.
 - **Acceptance:** all four pages have an explicit management-approved indexability state, matching technical directives and owner-confirmed post-change live checks. Sitemap inclusion is excluded from this demo-page item's scope by explicit agreement.
 
-### [ ] 4. Finish important internal-link destination checks
+### [x] 4. Finish important internal-link destination checks
 
-- **Updated execution evidence (2026-12-10):** latest inventory contains 1,386 same-host link rows from 50 source pages and 138 distinct targets. Reconciliation identified 68 targets with existing capture evidence and 70 targets checked live; do not repeat those requests without a specific evidence gap or regression reason.
-- The 70-target live capture returned HTTP 200 for all 70; 0 confirmed defects and 0 blocked requests were reported by the run. Raw classifications require the documented normalization correction and contextual review before acceptance.
-- A normalization defect in the test script removed trailing slashes before requesting URLs. Of 54 `REVIEW-REDIRECT` rows, 52 are false-positive redirect classifications caused by this normalization. Preserve the raw CSV and record corrected interpretations in the disposition report; do not alter source evidence.
-- Two redirect cases remain for contextual review:
-  - `/demos/pari-gold/index.html` → `/demos/pari-gold/`
-  - `/demos` → `/work.html`
-- Fourteen query-string targets in Lumea/Tala Javaher have non-self canonicals to their base collection pages. Treat these as canonical-review cases, not confirmed defects, until their intended behavior is established.
-- **Rajico owner update (2026-12-10):** owner confirms `/demos/rajico/` is a portfolio demo intended to be indexable and reports manually changing its live robots directive from `noindex,nofollow` to `index, follow`. This supersedes the earlier capture only as an owner-reported change; the original CSV remains unchanged. A fresh read-only live recheck of HTTP/final URL, robots meta, X-Robots-Tag and canonical is still required. See [Rajico indexability owner update](../Task15-Internal-Links-Audit/RAJICO-INDEXABILITY-OWNER-UPDATE-2026-12-10.md).
-- Reconcile the 68 existing-evidence targets against exact source captures and dates; do not treat `EXISTING-CAPTURE` as an automatic PASS without a traceable URL-to-evidence crosswalk.
-- Correct the classification of slash-normalization false positives, review the two redirects and fourteen canonical cases, and document the final disposition for all 70 live-checked targets plus the 68 reused-evidence targets.
-- **Acceptance:** every important destination has a documented PASS, intentional-exclusion rationale, confirmed defect, or explicit blocked/owner-decision status. Sitemap absence alone is not a broken link.
-- Evidence: [2026-12-10 Internal Links Audit folder](../Task15-Internal-Links-Audit/) and [Sitemap/indexability/inlink/depth reconciliation](../evidence/SITEMAP-INDEXABILITY-INLINK-DEPTH-RECONCILIATION-2026-12-09.md).
+- **Completed 2026-12-10:** reconciled the full 1,386-row same-host link inventory from 50 source pages, covering 138 distinct targets.
+- Reused and crosswalked prior capture evidence for 68/68 targets previously marked `EXISTING-CAPTURE`; no duplicate HTTP requests were made for those targets.
+- Performed/reconciled the 70-target low-load live capture: all 70 returned HTTP 200; no request was blocked and no 4xx/5xx destination was recorded.
+- Corrected the interpretation of 52 apparent redirects caused by the audit normalizer stripping trailing slashes. Raw source hrefs confirm the actual links retain the slash and already match the captured final URL. The original CSVs remain unchanged.
+- Dispositioned the two genuine redirect behaviors as functional aliases:
+  - `/demos/pari-gold/index.html` → `/demos/pari-gold/` (demo homepage alias).
+  - `/demos` → `/work.html` (portfolio/demo-listing alias).
+- Dispositioned 14 Lumea/Tala query-filter URLs as intentional canonical consolidation to their clean base listing URLs.
+- Rajico: owner confirms the demo should be indexable and reports changing robots to `index, follow`. Its actual internal href already includes the trailing slash. The pre-change capture is preserved; independent post-change HTTP/HTML/header verification is explicitly recorded as blocked/unverified, not falsely marked PASS.
+- No confirmed broken destination was found; no Production files or settings were changed.
+- **Acceptance:** all 138 targets have a traceable disposition; 68 prior-evidence targets have exact crosswalks, and all 70 new checks have recorded HTTP results and contextual dispositions. The Rajico post-change indexability recheck remains a documented owner-reported limitation.
+- Final report: [Item 4 final reconciliation](../Task15-Internal-Links-Audit/ITEM4-FINAL-RECONCILIATION-2026-12-10.md).
+- Per-target ledger: [138-target disposition CSV](../Task15-Internal-Links-Audit/target-disposition-138.csv).
+- Run summary: [Item 4 run summary](../Task15-Internal-Links-Audit/ITEM4-RUN-SUMMARY-2026-12-10.txt).
+- Raw evidence folder: [Task15-Internal-Links-Audit](../Task15-Internal-Links-Audit/).
 
 ### [ ] 5. Investigate the Bingbot 403
 
