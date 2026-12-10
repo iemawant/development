@@ -247,3 +247,14 @@ Task #15 is **not complete** until, at minimum:
 ### Item 3 — management decision and owner-reported implementation update (2026-12-10)
 
 Management explicitly approved indexation of all four Tala Javaher subpages. The owner reports adding the `RAJ PORTFOLIO DEMO` source comment and changing each page from `noindex` to `index, follow`. This supersedes the earlier temporary instruction to preserve `noindex`. The source-edit stage is complete by owner report; post-change live HTTP/header/canonical verification, sitemap membership and Google URL Inspection are still pending. See [Step 3 indexability and demo-disclosure record](../evidence/STEP3-TALA-INDEXABILITY-AND-DEMO-DISCLOSURE-2026-12-10.md).
+
+### Item 3 source mirror synchronization — 2026-12-10
+
+The four repository HTML mirrors under `raj-tasks/task-15/tala-javaher/` were found to be stale: each still contained `noindex, follow` and lacked the reported demo comment. To keep the Task 15 source package aligned with the owner's reported implementation and the explicit management decision, the four files were updated in the repository only:
+
+- `about.html`
+- `contact.html`
+- `gems.html`
+- `shop.html`
+
+Each now has the exact `RAJ PORTFOLIO DEMO` source comment and exactly one `index, follow` robots meta declaration. This repository synchronization does **not** prove the live host has the same bytes or directives. The assistant's direct live URL fetch attempts were unavailable in this session; post-change Production HTTP/redirect/header/canonical checks and sitemap membership remain pending. Do not advance to item 4 or comment on Issue #15 until item 3's remaining acceptance checks are resolved or explicitly documented as blocked by the owner/manager.
