@@ -631,3 +631,15 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - Reused existing owner-browser validation for Poulad and Pari Gold; no duplicate runtime test was run.
 - No source patch was warranted; valid empty alt values were preserved. No local or Production source changes were made.
 - **Item 8 COMPLETE (21/21 dispositioned).** This is limited to the identified candidates and does not close Task #15.
+
+
+## 2026-12-10 — Task 15 Item 9 completed: Core Web Vitals lab baseline
+
+- Completed Lighthouse mobile and desktop lab measurements for 10 distinct URLs across 8 page templates; Blog listing and Tala Javaher were repeated on both form factors to check reproducibility.
+- Repeated findings: Blog listing mobile LCP 5.72–5.82 s; Tala Javaher mobile CLS 0.289–0.349. Other mobile LCP issues and all page/form-factor values are in `evidence/CORE-WEB-VITALS-2026-12-10.md`.
+- Field CrUX values were not retrieved. OpenSEO project Search Console is not connected; no CrUX API key was configured. This is a retrieval limitation, not a conclusion that CrUX has no data. Lighthouse INP was null and is not reported as a lab metric.
+- Exact audit IDs and UTC time windows are documented. Provider did not expose Lighthouse version/build or CPU/network throttling profile; marked unknown.
+- Redirect audit flags conflict with URL-level crawl captures on several pages; no redirect change recommended until independent request-chain verification.
+- Added Finding RI7-154 to Findings Register.
+- No source, hosting or Production changes made. Remediation remains behind separate approval.
+- **Item 9 COMPLETE for the defined representative measurement scope.** Task #15 remains open.
