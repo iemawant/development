@@ -145,14 +145,15 @@
 
 ### [ ] 11. Review the contextual internal-link recommendation map
 
-**Status (2026-12-10): BLOCKED — review documented; do not mark complete yet.** The recommendation map is coherent and 14/14 unique destinations have historical HTTP 200 / zero-redirect records in the Item 4 ledger. However, no explicit management approval for these proposed source→destination relationships was found in Issue #15 or the Issue #13 approval discussion, and the fresh pre-implementation HTTP/canonical preflight remains unverified. No local or Production links were changed. See [Item 11 review and blocker report](../evidence/ITEM11-CONTEXTUAL-INTERNAL-LINK-REVIEW-2026-12-10.md). Resume only after written management approval and fresh destination preflight.
+**Status (2026-12-10): IN PROGRESS — written local-only approval received from Arshia.** Arshia explicitly approved experimental implementation of all 18 source→destination relationships in the local environment, subject to semantic relevance, natural anchors, UX/content integrity, GEO/AEO alignment and destination checks. The approval expressly excludes Production deployment, which requires separate final authorization. All 14 unique destinations have historical HTTP 200 / zero-redirect records, but a fresh pre-implementation preflight is still required. Current local XAMPP source files must also be obtained and hash-matched before patching. No Production links were changed. See [Item 11 implementation report](../evidence/ITEM11-CONTEXTUAL-INTERNAL-LINK-REVIEW-2026-12-10.md).
 
 - The recommendation map is complete and ready for review; no links have been changed or deployed.
-- Obtain management/owner approval for the proposed relationships and page placements.
-- Before implementation, recheck destination availability and canonical state.
-- Implement approved links locally with descriptive, natural anchors; avoid repetitive exact-match anchors or sitewide links added merely to increase counts.
+- Management approval received 2026-12-10 for all 18 relationships and local-only implementation. Production remains excluded pending separate final approval.
+- Before implementation, obtain a fresh read-only preflight for all 14 destinations (HTTP, final URL/redirects, canonical, meta robots, X-Robots-Tag).
+- Obtain/hash-match the current eight local source HTML files; apply narrow, backed-up local-only changes against exact current paragraphs.
+- Use descriptive, natural anchors; document any improved anchor or placement with its rationale. Avoid exact-match repetition and sitewide link inflation.
 - Preserve the editorial distinction between executed client work and conceptual showcases.
-- Test destination status, rendered desktop/mobile placement and link behavior; document exact before/after diffs.
+- Test all 18 links, desktop/mobile rendering, keyboard interaction, content integrity and rollback; document exact before/after diffs.
 - Deploy only with separate explicit Production authorization.
 - Evidence: [Contextual internal-link map](../evidence/CONTEXTUAL-INTERNAL-LINK-MAP-2026-12-09.md).
 
