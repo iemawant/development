@@ -586,3 +586,16 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - نتیجه: در این تست، 403 مبتنی بر User-Agent بازتولید نشد. این آزمایش از IP کاربر انجام شده و صرفاً User-Agent را شبیه‌سازی می‌کند؛ بنابراین اجازه دسترسی IPهای واقعی Microsoft Bingbot یا علت رخداد تاریخی را ثابت نمی‌کند.
 - مستندات تحقیق، محدودیت‌ها و اقدام باقی‌مانده برای لاگ‌های DirectAdmin و WAF/CDN در [BINGBOT-403-INVESTIGATION-2026-12-10.md](evidence/BINGBOT-403-INVESTIGATION-2026-12-10.md) به‌روزرسانی شد. خروجی خام CSV و TXT بدون تغییر حفظ شدند.
 - هیچ تنظیم Production، WAF، firewall یا CDN تغییر نکرد. وضعیت آیتم: controlled test completed؛ root cause رخداد اصلی unresolved و نیازمند لاگ میزبان/تأیید IP واقعی Bingbot است.
+
+
+## 2026-12-10 — Task 15 Item 6: Findings Register review and disposition
+
+- Reviewed all 102 rows that were literally UNVERIFIED at start; register shape is 154 data rows × 16 columns (prior 153-row reconciliation predated T-SEO-008).
+- Item 4 evidence confirms two functional aliases: RI7-011 (/demos → /work.html) and RI7-040 (Pari Gold index.html → demo directory homepage). Both were marked REVIEWED_DISPOSITIONED with no fix required.
+- Remaining 4 redirects, 93 canonicalised findings and 3 canonical_missing findings were reviewed by evidence family and retained as REVIEWED_UNVERIFIED where current target equivalence, owner intent, or exact raw HTML/header proof is missing.
+- 93 canonicalized: 73 rajindustrial.ir path-parity mappings; 19 same-host demo mappings with source HTTP 200 and canonical target evidence from Item 4 but no content-equivalence/owner-intent proof; 1 demos.rajtm.ir cross-subdomain mapping.
+- Three canonical-missing findings: Cherie, Classic, Mahrokh; current exact canonical presence remains unverified.
+- Updated all 102 affected rows with specific classification, severity disposition, root-cause statement, evidence source and next action. No finding was falsely labelled a confirmed defect; no bulk canonical or redirect edit.
+- Detailed report: evidence/FINDINGS-REGISTER-ITEM6-REVIEW-2026-12-10.md.
+- Plan item 6 marked complete; next active item is 7 (RI7-144–RI7-147 authorization/rollback gap).
+- No Production or indexation setting changed; no indexing request submitted.
