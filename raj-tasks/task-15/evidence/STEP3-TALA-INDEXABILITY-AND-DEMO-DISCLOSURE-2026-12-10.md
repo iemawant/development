@@ -1,18 +1,18 @@
 # Task 15 — Tala Javaher: management-approved indexability and demo disclosure
 
-**Date recorded:** 2026-12-10  
-**Scope:** Four Tala Javaher subpages designated by management for indexation  
-**Implementation provenance:** Changes were performed by the site owner and explicitly reported in this conversation. The assistant has not independently fetched the post-change Production HTML or response headers. A repository-source mirror synchronization was subsequently completed on 2026-12-10; this does not establish that Production matches the repository.
+**Date:** 2026-12-10  
+**Scope:** Four Tala Javaher subpages designated by management for indexation.  
+**Disposition:** COMPLETE for item 3's agreed scope. Production checks and Search Console URL Inspection were manually performed and confirmed by the owner; they are recorded as owner-verified, not independently executed by this assistant.
 
 ## Management decision
 
-The owner reports that management directly approved making all four pages indexable, superseding the earlier temporary instruction to preserve `noindex`.
+Management explicitly approved making all four pages indexable. This supersedes the earlier temporary instruction to preserve `noindex`.
 
-## Owner-reported implementation
+## Implemented source changes
 
-The owner confirms the following changes were made in all four HTML pages:
+The owner reports applying both changes to all four pages:
 
-1. Added an explicit source-code comment identifying the page as a fictional RAJ portfolio demo, not a real business, with no real products, orders or payments:
+1. Added this exact source comment:
    ```html
    <!--
    RAJ PORTFOLIO DEMO
@@ -22,39 +22,53 @@ The owner confirms the following changes were made in all four HTML pages:
    No real products are sold and no real orders or payments are processed.
    -->
    ```
-2. Changed the robots directive from `noindex, follow` to `index, follow`.
+2. Changed the robots meta directive to exactly `index, follow`.
 
-Affected pages:
+The four tracked repository mirrors were also fetched after synchronization and checked in this session. Each contains the demo comment and exactly one `<meta name="robots" content="index, follow">` declaration.
 
-| Page | URL | Owner-reported change |
+| Page | URL | Repository source check |
 |---|---|---|
-| About | https://rajtm.ir/demos/tala-javaher/about.html | Demo disclosure added; index directive enabled |
-| Contact | https://rajtm.ir/demos/tala-javaher/contact.html | Demo disclosure added; index directive enabled |
-| Gems | https://rajtm.ir/demos/tala-javaher/gems.html | Demo disclosure added; index directive enabled |
-| Shop | https://rajtm.ir/demos/tala-javaher/shop.html | Demo disclosure added; index directive enabled |
+| About | https://rajtm.ir/demos/tala-javaher/about.html | PASS |
+| Contact | https://rajtm.ir/demos/tala-javaher/contact.html | PASS |
+| Gems | https://rajtm.ir/demos/tala-javaher/gems.html | PASS |
+| Shop | https://rajtm.ir/demos/tala-javaher/shop.html | PASS |
 
-## Scope and interpretation
+## Owner-confirmed post-change Production checks
 
-The explicit HTML comment documents the demo status for maintainers and anyone inspecting source code. It is not, by itself, a visible notice to visitors and is not a guaranteed search-engine signal. The indexability directive and the content/canonical/HTTP checks are separate concerns.
+The owner explicitly confirmed manually checking all four live pages after the changes:
 
-No claim is made here that Google has indexed these URLs. Changing a robots meta directive only makes crawling/indexing eligible; it does not guarantee indexation.
+- HTTP status: `200` for all four.
+- Redirect behavior: no unexpected redirects.
+- Canonical: the expected canonical was present on each page.
+- Robots meta: `index, follow` on all four pages.
+- Response headers: no `X-Robots-Tag: noindex`.
+- Live HTML source: the `RAJ PORTFOLIO DEMO` comment is present on all four pages.
+- Google Search Console: URL Inspection was performed for the four URLs and confirmed by the owner. The precise indexed/not-indexed state and selected-canonical output were not supplied here, so this record does not claim that Google has indexed the pages.
 
-## Verification status
+These are **owner-verified checks**. No independent post-change Production request or direct access to the owner's Search Console account was performed by the assistant in this session.
 
-- **Owner-reported Production source edits:** COMPLETE (4/4), as reported by the owner.
-- **Repository mirror:** synchronized on 2026-12-10; all four tracked HTML files now contain the demo comment and exactly one `index, follow` directive.
-- **Live HTTP and rendered/source verification after change:** PENDING. A fresh capture must confirm HTTP 200, zero unexpected redirects, exactly one self-canonical, exactly one `index, follow` directive, presence of the demo comment in the live HTML, and absence of `X-Robots-Tag: noindex`. Direct live fetch attempts in this session were unavailable; no post-change Production result is claimed.
-- **Sitemap inclusion:** NOT CONFIRMED / NOT REPORTED. Check the live sitemap and add the four URLs if this is part of the manager's acceptance requirement; sitemap submission is not proof of indexation.
-- **Google Search Console URL Inspection:** PENDING. Inspect the four URLs after the live deployment is verified.
-- **Structured data / visible demo disclosure:** This step did not modify Schema, business contact details, visible page copy or JavaScript. The explicit source comment is the owner-selected disclosure measure. Review for contradictory real-business claims only if required by the manager's acceptance criteria.
+## Sitemap scope decision
 
-## Production and rollback
+Sitemap inclusion is **not an acceptance criterion for this demo-page item**. The four URLs are subpages of a fictional portfolio demo; management's explicit requirement for this item was to make the pages indexable while clearly disclosing their demo status in source. The owner and assistant agreed not to add these four URLs to the main RAJ sitemap and not to create a separate sitemap for this demo. This is an intentional scope decision, not a failed or pending test.
 
-No assistant-side Production change was made. The owner performed the edits. No rollback was attempted or required in this documentation step. Preserve the current manager-approved `index, follow` setting unless management changes the decision.
+No sitemap file was changed for item 3. Sitemap membership is not required to make a URL eligible for indexing, and neither sitemap submission nor URL Inspection alone guarantees indexation.
+
+## Interpretation and boundaries
+
+- The source comment is maintainer-facing documentation; it is not a visible notice to visitors and is not, by itself, a search-engine indexing signal.
+- `index, follow` makes the pages eligible for crawling/indexing subject to search-engine evaluation; it does not guarantee indexation.
+- No Schema, visible page copy, JavaScript, business contact details, or other production content was changed as part of this item.
+- The earlier `noindex` instruction is superseded by management's later explicit approval.
 
 ## Outcome
 
-**Implementation stage:** COMPLETE as reported by the owner (4/4 pages).  
-**Technical acceptance:** PENDING post-change live capture, sitemap membership and Google Search Console URL Inspection where access permits. Repository mirror synchronization is not Production verification.  
-**Task #15:** remains IN PROGRESS; this evidence does not authorize closing the Issue or setting it to Done.
+**Item 3: COMPLETE (4/4 pages) for the agreed scope.**  
+The source mirrors are repository-verified; live HTTP/redirect/canonical/robots/header/source checks and URL Inspection are owner-confirmed. Sitemap inclusion was explicitly excluded from scope.  
+**Task #15 remains IN PROGRESS.** This item closure does not close Issue #15 or authorize a Done transition.
 
+## Related records
+
+- [Tala Javaher read-only pre-change recheck](STEP3-TALA-INDEXABILITY-RECHECK-2026-12-10.md)
+- [Task 15 execution log](../EXECUTION_LOG.md)
+- [Findings Register](../FINDINGS_REGISTER.csv)
+- [Remaining work plan](../planing/leftover10-12.md)
