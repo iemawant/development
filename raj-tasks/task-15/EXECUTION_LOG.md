@@ -621,3 +621,13 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - Updated the Item 7 review and plan. File-scoped rollback procedure and post-restore checks are documented.
 - No Production restore was needed or performed; no isolated restore rehearsal was run. Any future live rollback requires a fresh explicit go-ahead and hash verification before file replacement.
 - **Item 7 evidence/documentation scope COMPLETE.** Task #15 remains open.
+
+
+## 2026-12-10 — Task 15 Item 8 completed: 21-image Alt review
+
+- Reviewed all 21 empty-alt candidates from the 2026-12-07 counter against the owner-run 2026-12-10 raw HTML capture.
+- Per-instance classification and disposition are recorded in `evidence/IMAGE-ALT-REVIEW-2026-12-10.md`.
+- 3 RAJ brand marks and 9 Lumea note icons are decorative/redundant; 6 Tala category tile images have visible text link names; Aadin's hero is within an `aria-hidden` wrapper; Poulad and Pari Gold modal images receive dynamic alt values when opened.
+- Reused existing owner-browser validation for Poulad and Pari Gold; no duplicate runtime test was run.
+- No source patch was warranted; valid empty alt values were preserved. No local or Production source changes were made.
+- **Item 8 COMPLETE (21/21 dispositioned).** This is limited to the identified candidates and does not close Task #15.
