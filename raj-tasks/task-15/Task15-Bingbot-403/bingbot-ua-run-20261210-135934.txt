@@ -1,0 +1,26 @@
+﻿Task 15 Bingbot controlled User-Agent comparison
+StartedUtc=2026-12-10T10:29:34.8738308Z
+FinishedUtc=2026-12-10T10:30:02.1774753Z
+BaseUrl=https://rajtm.ir
+DelaySeconds=2
+TimeoutSeconds=20
+Requests=9
+Note=User-Agent simulation only; this does NOT prove the request originated from Microsoft's Bingbot IP ranges.
+Note=No hosting, WAF, CDN, DNS, robots.txt, or Production settings were changed.
+CSV=C:\Users\Rayaneh Pardaz\Desktop\Task15-Bingbot-403\bingbot-ua-results-20261210-135934.csv
+
+
+TimestampUtc                 Target   UserAgent              HTTPStatus RedirectLocation Server ElapsedMs Error
+------------                 ------   ---------              ---------- ---------------- ------ --------- -----
+2026-12-10T10:29:34.8738308Z Homepage Browser-Chrome-Windows        200                  nginx       1854      
+2026-12-10T10:29:38.7426458Z Homepage Bingbot                       200                  nginx       1125      
+2026-12-10T10:29:41.8813313Z Homepage Googlebot                     200                  nginx       1012      
+2026-12-10T10:29:44.8962548Z Robots   Browser-Chrome-Windows        200                  nginx        814      
+2026-12-10T10:29:47.7216297Z Robots   Bingbot                       200                  nginx       1105      
+2026-12-10T10:29:50.8321165Z Robots   Googlebot                     200                  nginx        787      
+2026-12-10T10:29:53.6281816Z Sitemap  Browser-Chrome-Windows        200                  nginx        802      
+2026-12-10T10:29:56.4338977Z Sitemap  Bingbot                       200                  nginx        870      
+2026-12-10T10:29:59.3077157Z Sitemap  Googlebot                     200                  nginx        848      
+
+
+
