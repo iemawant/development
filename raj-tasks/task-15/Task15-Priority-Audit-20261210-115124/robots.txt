@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /404.html
+Disallow: /blogmaker/posts.json
+Disallow: /demos/24frame/robots.txt
+Disallow: /demos/24frame/sitemap.xml
+Disallow: /demos/24frame/README.md
+
+Sitemap: https://rajtm.ir/sitemap.xml
