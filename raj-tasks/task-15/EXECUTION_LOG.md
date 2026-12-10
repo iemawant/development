@@ -467,3 +467,17 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - No Production change and no Issue comment/status change were made.
 - Next active plan item: fresh read-only capture of sitemap.xml, robots.txt and the three Blog Hub article URLs.
 - Evidence: [Step 1 PowerShell audit artifact reconciliation](evidence/STEP1-POWERSHELL-AUDIT-ARTIFACT-RECONCILIATION-2026-12-10.md).
+
+
+## 2026-12-10 — Plan item 2: fresh Sitemap/Robots/Blog Hub capture
+
+- Reviewed the owner-uploaded GitHub artifact folder `Task15-Priority-Audit-20261210-115124`, including README, page-audit.csv, priority-sitemap-coverage.csv, same-host-links.csv, robots.txt, sitemap.xml, all 53 raw HTML snapshots and captured response headers.
+- Capture timestamp: 2026-12-10 11:53:37 +03:30. This was owner-executed; no assistant-side HTTP/PowerShell execution is claimed.
+- Sitemap response HTTP 200; raw XML is a urlset with 50 loc and 50 lastmod elements. README reports 50 unique URLs, zero duplicate locs and zero warnings. The referenced sitemap-warnings.txt is missing from the uploaded folder, so the zero-warning value is treated as README-reported only.
+- robots.txt response HTTP 200. Captured directives allow the site generally, disallow /api/, /404.html, /blogmaker/posts.json and three 24frame files, and declare https://rajtm.ir/sitemap.xml. No blanket disallow was found.
+- page-audit.csv has 53 rows; all 53 are HTTP 200, zero redirects and exactly one canonical. Three target articles each have one H1, index/follow and one BlogPosting JSON-LD type. Each remains absent from the 50-URL sitemap.
+- Same-host-links.csv confirms all three articles are linked from /blog.html; Hazine and Menu also have contextual cross-links. This supports crawl discovery but does not prove search-engine indexation or intended sitemap inclusion.
+- RI7-151–RI7-153 observations are refreshed; intended sitemap disposition remains UNCONFIRMED pending explicit owner/management decision. No sitemap/robots/HTML Production change was made.
+- Evidence: [STEP2-SITEMAP-ROBOTS-BLOGHUB-CAPTURE-2026-12-10.md](evidence/STEP2-SITEMAP-ROBOTS-BLOGHUB-CAPTURE-2026-12-10.md).
+- Item 2 technical capture is complete; acceptance remains blocked until the three-article sitemap inclusion/exclusion decision is recorded. Do not start item 3 until that decision resolves item 2.
+- No Issue #15 comment or status change was made.
