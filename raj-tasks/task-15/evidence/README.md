@@ -309,15 +309,9 @@ The report reconciles 68 prior-evidence targets and 70 live-checked targets. It 
 - No website source or Production changes were made. Remediation remains subject to explicit approval through Issue #13.
 
 
-## Item 11 — contextual internal-link map review (2026-12-10)
+## Item 11 — contextual internal-link implementation (2026-12-10)
 
-- [Item 11 review and blocker report](ITEM11-CONTEXTUAL-INTERNAL-LINK-REVIEW-2026-12-10.md): reviews the 18 proposed source→destination relationships, 14 unique destination URLs, editorial guardrails, historical Item 4 status evidence, approval gate and remaining preflight.
-- Status: BLOCKED, not complete. No explicit approval for this link set found in Issue #15 / Issue #13; fresh destination preflight remains unverified. No site files or Production changed; no manager comment posted.
-
-
-## 2026-12-10 — Item 11 management approval update
-
-- [Item 11 implementation report](ITEM11-CONTEXTUAL-INTERNAL-LINK-REVIEW-2026-12-10.md) updated after Arshia's written approval for local-only experimental implementation of all 18 relationships across 14 destinations.
-- Production publication remains explicitly outside the approval and requires a separate final authorization.
-- Historical Item 4 destination evidence exists for 14/14 URLs; fresh preflight and current local XAMPP source-file hash verification remain pending.
-- No site source patch or Issue #15 comment has been made. Item 11 remains IN PROGRESS.
+- [Item 11 implementation report](ITEM11-CONTEXTUAL-INTERNAL-LINK-REVIEW-2026-12-10.md): 18 directed relationships across 8 sources and 12 destinations; 17 contextual links added to the local candidate and one existing relation normalized.
+- Owner-run live preflight: 12/12 destinations HTTP 200, zero redirects, canonical matches final URL. Static relationship validation 18/18 PASS; title/H1 preservation 8/8 PASS.
+- Candidate HTML: `../item11-local-staging/patched-site-root/`; local package includes originals, patched files, diffs, SHA-256 manifest and a PowerShell verification script.
+- Owner-side local HTTP, desktop/mobile visual and keyboard checks remain pending. Arshia's authorization is local-only; no Production deployment is authorized. Item 11 remains IN PROGRESS; no Issue #15 completion comment posted.
