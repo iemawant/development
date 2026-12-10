@@ -701,7 +701,7 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - Full HTML inspection established R10 and R16 matches were navigation-only; R11 already had two body anchors. The candidate retains one descriptive R11 contextual link and changes the adjacent generic duplicate anchor to plain text.
 - Prepared an isolated candidate based on the live source capture: 17 contextual links added, one existing relation retained/normalized; static test confirms exactly one contextual paragraph link for each of 18 relations (18/18 PASS).
 - All 8 source pages preserve their existing title and H1 count (8/8 PASS). Per-file diffs, SHA-256 manifest, source snapshots, patched copies and local PowerShell verification instructions are packaged in `Task15-Item11-Local-Staging-Patch.zip`.
-- Candidate copies are mirrored under `item11-local-staging/patched-site-root/` for review.
+- Candidate HTML files, source snapshots, diffs and local test instructions are included in `Task15-Item11-Local-Staging-Patch.zip`, delivered to the owner in this conversation; no website source files were changed in the repository's site tree.
 - Environment limitation: no browser binary or Windows PowerShell runtime is available here; rendered desktop/mobile and keyboard tests, and Windows PowerShell parser/runtime validation, are not claimed as PASS.
 - No Production files or settings were modified. Arshia's approval remains local-only; Production requires separate final authorization.
 - **Item 11 remains IN PROGRESS** until owner applies the candidate to an isolated local copy, returns 18/18 + 12/12 local test results and desktop/mobile/keyboard screenshots for review. No Issue #15 completion comment has been posted.
