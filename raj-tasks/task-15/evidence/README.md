@@ -246,3 +246,10 @@ CSV دقیقاً از آرایه findings گزارش خام ساخته شده ا
 - [Rajico owner-reported indexability update](../Task15-Internal-Links-Audit/RAJICO-INDEXABILITY-OWNER-UPDATE-2026-12-10.md)
 
 The report reconciles 68 prior-evidence targets and 70 live-checked targets. It documents the trailing-slash normalization false positives, two functional redirects, fourteen query-canonical consolidations, and the owner-reported Rajico robots change whose independent post-change verification remains unverified.
+
+
+## 2026-12-10 — Bingbot 403 investigation
+
+- [Bingbot 403 investigation report](BINGBOT-403-INVESTIGATION-2026-12-10.md): robots policy review, response-header evidence, live retrieval limitation, root-cause decision tree and precise owner evidence request.
+- [Read-only PowerShell 5.1 diagnostic script](../scripts/task15-bingbot-403-diagnostic.ps1): controlled browser/Bingbot/Googlebot User-Agent comparison for homepage, robots.txt and sitemap.xml.
+- Status: BLOCKED pending owner-run test and matching DirectAdmin/WAF/CDN logs. No root cause or fix is claimed.
