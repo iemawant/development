@@ -119,7 +119,7 @@ This sequence is recorded to define the acceptance test. It must not be run unti
 6. **Failure handling:** if any page is not HTTP 200, redirects unexpectedly, has zero/multiple/wrong canonical tags, or restored file hash differs, stop further operations, preserve outputs and escalate to the owner/host support. Do not attempt a second broad restore without a new decision.
 7. **Evidence closeout:** record operator, authorization link, execution timestamp/timezone, exact paths, source backup ID, before/after hashes, per-URL test output, and any deviation in Issue #13 and Task #15.
 
-**Current status:** this is a proposed sequence only. It has not been rehearsed or executed. The known-good files and approval gate are still missing, so the sequence is not safe to execute on Production.
+**Current status:** authorization evidence, four owner-attested pre-change files, corrected host paths and file-scoped rollback instructions are now documented. No restore was required or performed and no isolated rehearsal was run. The SHA-256 values are carried forward from the historical manifest and were not independently recomputed in this review. A future live rollback remains a separate operation requiring fresh explicit approval and pre-replacement hash verification.
 
 
 ## Addendum — owner evidence received 2026-12-10; Item 7 evidence package closed
