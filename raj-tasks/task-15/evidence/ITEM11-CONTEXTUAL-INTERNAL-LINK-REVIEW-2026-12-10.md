@@ -52,7 +52,7 @@ The owner-run enriched live capture was received as `Task15-Item11-Enriched-2026
 - Static relationship test: **18/18 PASS** (one contextual paragraph anchor per relationship).
 - Source structure: **8/8 PASS** for title and H1-count preservation.
 - Per-file SHA-256 and unified diffs are included in the local staging package.
-- Candidate files are mirrored under `item11-local-staging/patched-site-root/` for review.
+- The candidate HTML files are included in the ZIP package delivered to the owner in this conversation; they have not been copied into the site's Production tree or separately mirrored as repository source files.
 
 ## 5. Local acceptance still required
 
