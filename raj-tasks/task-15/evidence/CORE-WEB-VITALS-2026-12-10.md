@@ -1,7 +1,7 @@
 # Task 15 Item 9 — Core Web Vitals and Lighthouse performance baseline
 
 **Measurement date:** 2026-12-10  
-**Finding:** RI7-150  
+**Finding:** RI7-154  
 **Scope:** representative RAJ page templates, mobile and desktop lab measurements, plus explicit field-data availability assessment.  
 **No source, hosting, CDN, analytics or Production configuration was changed.**
 
