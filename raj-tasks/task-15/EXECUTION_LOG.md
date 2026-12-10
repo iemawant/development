@@ -526,3 +526,14 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - Evidence: [Step 3 Tala indexability and demo disclosure](evidence/STEP3-TALA-INDEXABILITY-AND-DEMO-DISCLOSURE-2026-12-10.md).
 - Remaining acceptance checks: fresh live capture for HTTP/redirect/canonical/robots and `X-Robots-Tag`; check whether all four URLs are in the live sitemap and add/resubmit only if required by the approved scope; URL Inspection in Search Console where access permits. Sitemap inclusion/submission does not guarantee Google indexation.
 - Plan item 3 source-edit stage is complete by owner report. Technical acceptance remains pending. Task #15 and Issue #15 remain open / In progress.
+
+
+## 2026-12-10 — Plan item 3: repository source mirror synchronization; live acceptance still pending
+
+- Reviewed the four tracked source files in `raj-tasks/task-15/tala-javaher/` and found they did not yet reflect the owner's reported production edits: all four still had `noindex, follow` and lacked the `RAJ PORTFOLIO DEMO` source comment.
+- Synchronized the repository copies of `about.html`, `contact.html`, `gems.html` and `shop.html` with the approved decision: inserted the exact demo disclosure comment and changed the single robots meta declaration in each file to `index, follow`.
+- GitHub update operations succeeded for all four files. This is a repository-source change only; no Production hosting files were modified.
+- Direct live fetch attempts for the four pages, `sitemap.xml` and `robots.txt` were unavailable in this session. Therefore no post-change HTTP status, redirect, canonical, robots response-header, sitemap membership or live comment-presence result is claimed.
+- Google Search Console URL Inspection is also not performed. Sitemap membership and URL Inspection remain separate acceptance checks; no indexation claim is made.
+- A Windows PowerShell 5.1 read-only capture is still required to close the live-verification gap. The prepared script could not be delivered as a verified downloadable file in this turn; do not treat it as a user-runnable artifact.
+- **Item 3 status: PARTIALLY COMPLETE — source mirror synchronized; Production verification and sitemap/URL Inspection pending.** No Issue #15 comment was added, per the owner's instruction to comment only after the item is complete. Task #15 remains IN PROGRESS.
