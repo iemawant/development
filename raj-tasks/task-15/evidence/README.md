@@ -261,3 +261,10 @@ The report reconciles 68 prior-evidence targets and 70 live-checked targets. It 
 - [خروجی CSV مالک](../Task15-Bingbot-403/bingbot-ua-results-20261210-135934.csv)
 - [خلاصه اجرای مالک](../Task15-Bingbot-403/bingbot-ua-run-20261210-135934.txt)
 - محدودیت: User-Agent شبیه‌سازی‌شده است و اثبات‌کننده درخواست از IP واقعی Microsoft Bingbot نیست.
+
+
+## 2026-12-10 — Item 6 Findings Register review
+
+- [Item 6 review report](FINDINGS-REGISTER-ITEM6-REVIEW-2026-12-10.md): all 102 formerly UNVERIFIED rows reviewed; 2 intentional functional aliases dispositioned; 100 retained as reviewed-unverified with exact evidence gaps and next actions.
+- Current register structure: 154 data rows × 16 columns. The older 153-row count predates T-SEO-008.
+- No Production changes or indexing requests.
