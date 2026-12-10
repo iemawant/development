@@ -75,17 +75,18 @@
 
 ## 2. Technical quality workstreams
 
-### [ ] 6. Review and disposition the remaining Findings Register items
+### [x] 6. Review and disposition the remaining Findings Register items
 
-- Preserve the register's verified structural result: 153 data rows × 16 columns.
-- Current reconciliation reports 102 rows with status `UNVERIFIED`: 93 `canonicalised`, 6 `redirected`, 3 `canonical_missing`. These are review-priority raw findings, **not 102 confirmed defects**.
-- All High and Medium priority rows already have later evidence/status; do not repeat successful tests without regression evidence.
-- Review remaining items by URL intent, expected canonical target, target equivalence, redirect purpose, owner intent and available live evidence.
-- Reconcile against the 27-URL capture, demo-specific tests and all newer evidence before scheduling fresh checks.
-- Do not bulk-edit canonical tags or redirect behavior. No patch should be proposed solely from a crawler label.
-- Update each row with a precise evidence-backed status and source reference; retain unresolved items as unresolved.
-- **Acceptance:** every remaining review item has a defensible disposition or a clearly documented reason it remains unverified.
-- Evidence: [Findings Register reconciliation](../evidence/FINDINGS-REGISTER-STATUS-RECONCILIATION-2026-12-09.md).
+- Reviewed all 102 rows that were `UNVERIFIED` at the start of this workstream.
+- Corrected the structural baseline: the current register contains 154 data rows × 16 columns (not 153); the later T-SEO-008 row explains the one-row difference from the 2026-12-09 reconciliation.
+- 2 redirect rows (RI7-011 `/demos`, RI7-040 Pari Gold `index.html`) are dispositioned as intentional functional aliases using Item 4's source-link and live-destination evidence.
+- The other 4 redirects remain `REVIEWED_UNVERIFIED` because current response/source-link/owner-purpose evidence is incomplete.
+- 93 canonicalised rows were reviewed by target family: 73 cross-domain rajindustrial.ir path-parity mappings, 19 same-host demo mappings with Item 4 source HTTP 200/canonical evidence but no proven content equivalence or owner intent, and 1 cross-subdomain mapping. No bulk canonical changes.
+- 3 canonical-missing rows (Cherie, Classic, Mahrokh) remain unverified because no current exact raw-HTML/header canonical check was found for those URLs.
+- Updated all 102 rows in `FINDINGS_REGISTER.csv` with row-specific status, classification, verified-severity disposition, root-cause explanation, evidence reference and next action. Two are `REVIEWED_DISPOSITIONED`; 100 are `REVIEWED_UNVERIFIED`.
+- Full row-family analysis, exact finding IDs, evidence boundaries and owner actions: [Item 6 Findings Register review](../evidence/FINDINGS-REGISTER-ITEM6-REVIEW-2026-12-10.md).
+- No Production files, canonicals, redirects, robots rules, sitemap or indexing controls were changed. No indexing request was submitted.
+- **Acceptance:** every formerly unverified review row now has a defensible disposition or a clearly documented reason it remains unverified. This closes the review-and-disposition scope, not the underlying owner-intent/live-validation gaps.
 
 ### [ ] 7. Close the RI7-144–RI7-147 authorization and rollback evidence gap
 
@@ -280,4 +281,4 @@ The owner also confirmed manually verifying all four live pages after the change
 
 Detailed evidence: [Step 3 indexability and demo-disclosure closure](../evidence/STEP3-TALA-INDEXABILITY-AND-DEMO-DISCLOSURE-2026-12-10.md).
 
-**Next active item: 6 — review and disposition the remaining Findings Register items.** Items 1–5 have been completed or documented under their stated acceptance paths; Item 5's controlled test passed, while the original real-Bingbot incident remains unresolved pending host/WAF/CDN logs. Task #15 remains IN PROGRESS and must not be marked Done until the responsible approver explicitly accepts the full task.
+**Next active item: 7 — close the RI7-144–RI7-147 authorization and rollback evidence gap.** Item 6's row-by-row review is complete; 100 findings remain explicitly unverified pending target/owner evidence. Item 5's controlled test passed, while the original real-Bingbot incident remains unresolved pending host/WAF/CDN logs. Task #15 remains IN PROGRESS and must not be marked Done until the responsible approver explicitly accepts the full task.
