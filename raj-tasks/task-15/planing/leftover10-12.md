@@ -153,7 +153,7 @@
 - HTML inspection clarified the earlier link audit: R10 and R16's matches were navigation-only; R11 already had two body links. Final candidate retains one descriptive R11 body link and de-links the adjacent generic duplicate. Navigation links are not counted as contextual relationships.
 - Candidate patch: 17 contextual links added; one existing relationship retained/normalized. The patched 8-page candidate has exactly one contextual paragraph anchor for each of 18 relationships.
 - Static acceptance: 18/18 relationship checks PASS; 8/8 source pages preserve title and H1 count. Exact before/after diffs and SHA-256 manifest are included in the local package.
-- Candidate HTML mirror: `item11-local-staging/patched-site-root/`; package and local test instructions are attached to the execution evidence.
+- Candidate HTML files, source snapshots, diffs and local test instructions are included in `Task15-Item11-Local-Staging-Patch.zip`, delivered to the owner in this conversation; no website source files were changed in the repository's site tree.
 - **Still required from owner:** apply candidate only to an isolated local copy; run `verify-item11-local.ps1` and return 18/18 relationship + 12/12 destination results; perform desktop/mobile visual and keyboard checks; save screenshots. The previous local backup is unavailable, so live-capture originals are not assumed to be the owner's known-good rollback source.
 - No Production files, hosting settings, sitemap, robots or indexability controls changed. Production deployment remains unauthorized.
 - Evidence: [Item 11 implementation report](../evidence/ITEM11-CONTEXTUAL-INTERNAL-LINK-REVIEW-2026-12-10.md).
