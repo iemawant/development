@@ -22,7 +22,7 @@
 - **Guardrail:** the 2026-12-09 evidence explicitly corrects the earlier “parser fix” claim: ASCII cleanup did not prove PowerShell 5.1 syntax, and no parser PASS was established. Do not ask the owner to run the current file until this gate passes.
 - Evidence: [PowerShell 5.1 parser status correction](../evidence/PRIORITY-AUDIT-POWERSHELL51-PARSER-FIX-2026-12-09.md).
 
-### [ ] 2. Refresh Sitemap, Robots and the three Blog Hub candidates
+### [x] 2. Refresh Sitemap, Robots and the three Blog Hub candidates
 
 - Perform a fresh read-only capture of `https://rajtm.ir/sitemap.xml` and `https://rajtm.ir/robots.txt`.
 - Revalidate current live HTML/HTTP/canonical/robots state for:
@@ -218,13 +218,20 @@ Task #15 is **not complete** until, at minimum:
 
 **Item 1 (PowerShell audit-script execution blocker): operationally resolved for the successful v2 artifact; historical failed-file provenance remains open.** The 2026-12-09 owner-run capture and Issue #15 comment report a Windows PowerShell 5.1 parser result of `FINAL SCRIPT SYNTAX: PASS` and a completed 35-page read-only capture. The exact successful script was preserved unchanged at [`scripts/task15-priority-pages-sitemap-audit-final-candidates-v2.ps1`](../scripts/task15-priority-pages-sitemap-audit-final-candidates-v2.ps1). The earlier exact Desktop file that produced parser diagnostics is not present in the available Library artifacts, so no byte-for-byte comparison with that failed copy is claimed. Do not repeat the successful 35-page audit solely to redo this step. See [Step 1 artifact reconciliation](../evidence/STEP1-POWERSHELL-AUDIT-ARTIFACT-RECONCILIATION-2026-12-10.md).
 
-**Next active item: 2 — fresh read-only Sitemap/Robots/three-article capture.** The 2026-12-09 capture already established a 32-URL sitemap and the three article omissions at that capture time, but it is not a fresh 2026-12-10 capture. No Production sitemap/indexability change is authorized by this status note.
+**Next active item: 3 — Obtain and apply the Tala Javaher indexability decision.** Item 2 has been completed for its defined scope; the historical PowerShell provenance limitation under item 1 remains documented separately.
 
+### Item 2 closure — 2026-12-10
 
-### Item 2 status reconciliation — 2026-12-10
+**COMPLETE — technical capture, management disposition, owner-reported production update and Search Console resubmission recorded.**
 
-**Technical capture completed; final disposition is blocked pending owner/management decision.** The owner-run capture at `Task15-Priority-Audit-20261210-115124` was reviewed and archived. It contains 53 page-audit rows (all HTTP 200, zero redirects, exactly one canonical), a live `urlset` sitemap with 50 unique URLs and zero duplicates as reported by the capture README, and a live robots.txt response with HTTP 200. The three Blog Hub candidates each return HTTP 200, zero redirects, one self-canonical, `index, follow`, one H1 and one detected BlogPosting JSON-LD type, but remain absent from the sitemap. They are linked from `/blog.html`; two also have contextual cross-links in other articles. These facts do not establish whether sitemap exclusion is intentional. **Do not edit Production.** Ask the owner/management to explicitly decide whether the three articles should be included or intentionally excluded. RI7-151–RI7-153 remain unresolved pending that decision. Full evidence: [Step 2 fresh capture](../evidence/STEP2-SITEMAP-ROBOTS-BLOGHUB-CAPTURE-2026-12-10.md).
+- The owner-run capture `Task15-Priority-Audit-20261210-115124` was reviewed and archived. It established the pre-change sitemap state (50 unique URLs per capture README; raw XML had 50 `loc` and 50 `lastmod` elements) and HTTP 200 for sitemap.xml and robots.txt.
+- All three Blog Hub candidates were verified in that capture as HTTP 200, zero redirects, one self-canonical, `index, follow`, one H1 and one detected BlogPosting JSON-LD type. They were linked from `/blog.html`; Hazine and Menu also had contextual article cross-links.
+- Management explicitly approved inclusion of all three articles. The owner then reports adding the three entries to production `sitemap.xml`, resubmitting `sitemap.xml` in Google Search Console and resolving the displayed URL-count discrepancy.
+- The complete sitemap text supplied by the owner after the change contains 53 `loc` entries: 10 main-site pages, 8 demo landing pages, 26 earlier blog articles, 3 newly included Blog Hub articles and 6 Case Studies.
+- RI7-151–RI7-153 are updated to **OWNER_REPORTED_RESOLVED** for sitemap coverage. The production deployment and Search Console processing are owner-reported, not independently fetched or inspected by the assistant.
+- Sitemap submission and membership do not prove Google indexation. URL Inspection remains a separate workstream.
+- The README refers to `sitemap-warnings.txt`, but that file was absent from the committed capture directory; its reported zero-warning count is treated as README-reported only. The prior capture was raw-HTML/regex-based, not a rendered-DOM or search-engine indexation test.
+- No robots.txt, article HTML, canonical, robots directive, schema or other production setting was changed in this step.
+- Full closure evidence: [Step 2 sitemap inclusion and Search Console resubmission](../evidence/STEP2-SITEMAP-BLOGHUB-INCLUSION-AND-GSC-RESUBMISSION-2026-12-10.md), alongside [Step 2 fresh capture](../evidence/STEP2-SITEMAP-ROBOTS-BLOGHUB-CAPTURE-2026-12-10.md).
 
-The README refers to `sitemap-warnings.txt`, but that file is absent from the committed capture directory; its reported zero-warning count is therefore not independently inspectable. The raw sitemap contains 50 `loc` and 50 `lastmod` elements. The capture is raw-HTML/regex-based and is not a rendered-DOM or search-engine indexation test.
-
-**Next action:** obtain the explicit sitemap inclusion/exclusion decision for the three articles. Only after recording it can item 2 be marked complete and item 3 begin.
+**Next action:** proceed sequentially to item 3. Recheck the four Tala Javaher subpages read-only and preserve their existing `noindex` directives until a separate explicit owner/management indexability decision is recorded.
