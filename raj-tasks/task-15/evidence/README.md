@@ -290,3 +290,11 @@ The report reconciles 68 prior-evidence targets and 70 live-checked targets. It 
 - [Individual 21-image Alt review](IMAGE-ALT-REVIEW-2026-12-10.md): every candidate classified and dispositioned.
 - No patch or Production deployment was warranted; valid decorative empty-alt and dynamic modal-alt behavior were preserved.
 - Item 8 complete for the 21-candidate audit scope.
+
+
+## 2026-12-10 — Item 9 Core Web Vitals
+
+- [Core Web Vitals lab baseline and prioritized findings](CORE-WEB-VITALS-2026-12-10.md): 10 distinct URLs, mobile and desktop, repeat runs for Blog listing and Tala Javaher, exact audit IDs, metric tables and limitations.
+- Finding Register entry: RI7-154.
+- Lab data is separated from CrUX field data; field data was not retrieved in this run. No Production remediation was performed.
+- Item 9 complete for the representative sample.
