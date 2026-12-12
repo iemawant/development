@@ -369,3 +369,10 @@ The report reconciles 68 prior-evidence targets and 70 live-checked targets. It 
 - [گزارش تکمیل فعالیت ۱ — اعتبارسنجی H1 در ۱۸ مقاله](ACTIVITY1-BLOG-H1-VERIFICATION-2026-12-12.md): شمارش تگ H1 و متن H1 باقی‌مانده برای ۱۸ فایل هدف؛ نتیجه 18/18 PASS و محدودیت DOM capture.
 - [فایل‌های HTML دریافت‌شده از هاست](../ALL-left-evidence/Task15-H1-18-LiveCapture/all-blogs/): مجموعهٔ ۲۹ فایل؛ ۱۸ مقالهٔ هدف در گزارش بالا بررسی شده‌اند.
 - نتیجه محدود به فایل‌های HTML آرشیوشده است؛ DOM رندرشده Chrome با خروجی صفر بایت ثبت شد و ادعای تست DOM موفق مطرح نشده است.
+
+
+## 2026-12-12 — Activity 7 Core Web Vitals field and lab review
+
+- [Activity 7 — Core Web Vitals field-data availability and lab remediation review](ACTIVITY7-CORE-WEB-VITALS-FIELD-AND-LAB-REVIEW-2026-12-12.md): records the CrUX/GSC/PSI access limitation, field metrics as NOT RETRIEVED, the repeated Lighthouse lab signals, prioritized trace-first local proposals, and change-control boundary.
+- Existing baseline: [CORE-WEB-VITALS-2026-12-10.md](CORE-WEB-VITALS-2026-12-10.md).
+- **Status:** COMPLETE for field-data availability assessment and lab-opportunity prioritization; no field CWV values invented and no Production/source change made.
