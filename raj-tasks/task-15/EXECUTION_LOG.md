@@ -905,3 +905,12 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - Updated `evidence/BINGBOT-403-INVESTIGATION-2026-12-10.md` with the evidence inventory, exact unblock inputs and change-control boundary.
 - Updated Activity 4 in `planing/leftover-12-12.md` to BLOCKED, not COMPLETE. Required next inputs are incident URL/time, source IP/UA, DirectAdmin logs and provider WAF/CDN event records.
 - No WAF, firewall, CDN, Nginx, Apache, application or Production changes; no allowlist. No Issue #15 comment for Activity 4.
+
+
+## 2026-12-12 — Activity 5: Schema semantic review and owner decision gate
+
+- Re-read the three captured demo HTML files (Nova Pet, Pari Gold, Takapo) and their matching Case Study captures from the 2026-12-10 owner-provided audit package.
+- Confirmed the existing report's distinctions: Nova Pet and Pari Gold contain operational LocalBusiness/JewelryStore claims inconsistent with concept-showcase identity; Takapo uses Organization/OnlineStore plus placeholder `.example` email and generic demos-directory `sameAs`, while its SearchAction requires functional verification.
+- Added a per-finding recommendation and exact owner-decision checklist to `evidence/SCHEMA-PRIORITIZED-QA-2026-12-10.md`; updated Activity 5 in `planing/leftover-12-12.md` to BLOCKED pending explicit owner/manager decisions.
+- No source schema was changed and no local patch was prepared because the execution plan requires identity decisions before patching. No Rich Results/Schema.org validator PASS is claimed.
+- No Production deployment, Search Console mutation, or Issue #15 comment. Required owner decisions: confirm concept-only identity for Nova Pet and Pari Gold; confirm concept-only Takapo identity and whether its hash search route is functional.
