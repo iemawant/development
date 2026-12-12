@@ -840,3 +840,13 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - No Production restore, overwrite, deploy, hosting configuration change, database import, mailbox operation, DNS or cron change occurred. No archive, extracted account data, raw manifest or secrets were uploaded.
 - Updated the Item 14 plan, detailed report and Dec-03 audit report. No Issue #15 comment, issue-state change or Team Board update was made.
 - **Item 14 COMPLETE for the agreed scope**, with provider-assisted service recovery and the untested service-level runtime boundary explicitly owner-accepted. Task #15 remains open/in progress; final task acceptance is separate.
+
+
+## 2026-12-12 — تکمیل فعالیت ۱: اصلاح H1 در ۱۸ مقاله وبلاگ
+
+- ۲۹ فایل HTML در پوشهٔ `ALL-left-evidence/Task15-H1-18-LiveCapture/all-blogs` موجود بود؛ ۱۸ فایل دقیقاً متناظر با فهرست مقالات هدف فعالیت ۱ بررسی شدند.
+- شمارش تگ‌های `<h1>` در هر یک از ۱۸ فایل: دقیقاً یک مورد؛ نتیجه 18/18 PASS. متن H1 باقی‌مانده نیز برای هر مقاله استخراج و ثبت شد.
+- گزارش پذیرش: `evidence/ACTIVITY1-BLOG-H1-VERIFICATION-2026-12-12.md`.
+- تلاش Chrome `--dump-dom` خروجی صفر بایت تولید کرد؛ به همین دلیل DOM رندرشده به‌عنوان آزمون موفق ادعا نشده است. این محدودیت در گزارش حفظ شد و مبنای پذیرش H1، HTMLهای دریافت‌شده از هاست و آرشیوشده در ریپو است.
+- بخش فعالیت ۱ در `planing/leftover-12-12.md` به COMPLETE برای دامنهٔ اصلاح و اعتبارسنجی H1 در ۱۸ مقاله به‌روزرسانی شد.
+- وضعیت Change Control مجوز Production به‌عنوان تأیید مدیریتی مفروض گرفته نشده؛ در جریان مستندسازی هیچ تغییری در Production انجام نشد.
