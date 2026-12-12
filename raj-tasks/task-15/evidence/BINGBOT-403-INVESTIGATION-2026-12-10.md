@@ -91,3 +91,41 @@ No security control should be disabled globally. Any rule change requires explic
 **Still unresolved:** whether genuine Microsoft Bingbot received 403 on the originally reported URL/time, and which component (if any) issued that response. Matching host/WAF/CDN logs and source-IP verification are still required to assign that root cause.
 
 **Final status:** CONTROLLED TEST COMPLETE — ORIGINAL INCIDENT ROOT CAUSE UNRESOLVED / HOST LOG EVIDENCE REQUIRED. The User-Agent test portion of Item 5 is complete; do not claim the historical 403 is fixed or that genuine Bingbot has been independently verified. No Production or security configuration was changed. Task #15 remains Open / In Progress.
+
+
+---
+
+## 8. Activity 4 follow-up — formal evidence-availability disposition (2026-12-12)
+
+**Activity 4 status:** BLOCKED — evidence-unavailable blocker formally documented; original genuine-Bingbot 403 root cause remains undetermined.
+
+### Evidence inventory rechecked
+
+The current Task 15 evidence package and prior conversation record were rechecked. They contain:
+- The 2026-12-10 controlled 9-request User-Agent comparison (Browser / simulated Bingbot / Googlebot × homepage / robots.txt / sitemap.xml), all HTTP 200.
+- Captured robots.txt policy from Dec 7 and Dec 10, with no Bingbot-specific disallow rule for ordinary public pages.
+- The controlled test CSV and run summary.
+- No exact original affected URL, incident timestamp/timezone, source IP, matching DirectAdmin access/error log entry, origin error-log event, WAF/ModSecurity rule event, or CDN/edge event.
+
+The controlled test does not originate from a verified Microsoft Bingbot IP and cannot establish the behavior of genuine Bingbot. The absence of a Bingbot-specific robots rule also does not exclude WAF, firewall, edge, rate-limit, origin authorization or application-layer causes.
+
+### Formal disposition
+
+The acceptance alternative "formally recorded evidence-unavailable blocker" is met. Root cause is **UNDETERMINED — INSUFFICIENT INCIDENT-LEVEL EVIDENCE**. This is not a root-cause fix, not proof that Bingbot is currently allowed from Microsoft's crawler IP ranges, and not a finding that any particular security component caused the historical 403.
+
+### Exact evidence required to unblock
+
+1. Original incident URL and timestamp including timezone (or a narrow time window).
+2. Source IP and full User-Agent from the original request, if present in the report/log.
+3. Matching DirectAdmin access and error log lines with status and response size.
+4. Matching hosting-provider WAF/ModSecurity event: rule ID, message, action and whether the request was blocked at edge or origin.
+5. If a CDN/proxy is in use, the matching edge event/request ID.
+6. Verify candidate source IP as genuine Bingbot by Microsoft's verification method or reverse DNS ending in `search.msn.com` followed by forward DNS confirmation.
+
+Do not send credentials, cookies, authorization headers, or unrelated visitor records. If the host cannot retrieve historical logs, obtain an explicit provider response stating log retention/availability and preserve that as the final evidence-unavailable record.
+
+### Change-control boundary
+
+No WAF, ModSecurity, firewall, CDN, Nginx, Apache, application access-control, or bot-protection rule was changed. No allowlist was added. Any future change requires a specific correlated event, a narrow rule-level proposal, rollback plan and explicit authorization.
+
+**Activity 4 acceptance:** BLOCKED — formal evidence-unavailable disposition complete; technical root-cause investigation cannot proceed until incident identifiers and host security/origin logs are supplied.
