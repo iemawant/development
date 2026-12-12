@@ -176,24 +176,26 @@ Each patched page retains only page-level name, description, canonical URL, lang
 
 ## 7. P2 — Obtain Core Web Vitals field data and decide whether to remediate lab findings
 
-**Status:** PARTIAL — lab baseline complete; field metrics unavailable in the current evidence.  
-**Evidence:** `evidence/CORE-WEB-VITALS-2026-12-10.md`.
+**Status:** COMPLETE for the evidence-based field-data availability assessment and lab-opportunity prioritization. Field CWV metrics remain NOT RETRIEVED; this is not a claim that CrUX has no data.  
+**Evidence:** `evidence/ACTIVITY7-CORE-WEB-VITALS-FIELD-AND-LAB-REVIEW-2026-12-12.md`; existing baseline `evidence/CORE-WEB-VITALS-2026-12-10.md`.
 
-Representative Lighthouse lab measurements exist for 10 URL templates, including repeated runs. Field LCP/INP/CLS from CrUX/real-user data were not retrieved; lab INP was not provided. The lab findings include repeated Blog listing mobile LCP of approximately 5.72–5.82 seconds and Tala demo mobile CLS of approximately 0.289–0.349. These are lab diagnostics, not field percentiles.
+### Executed and verified
 
-### Execution steps
+- Re-opened the existing OpenSEO project context and confirmed the project does not expose a connected Search Console field-data source. The original baseline also records that Search Console was not connected and no CrUX API key was configured.
+- Checked the official data-access requirements: CrUX API requires a Google Cloud API key; PSI page retrieval was unavailable through the current retrieval path; no authorized API key or GSC CWV export/screenshot was supplied.
+- Therefore field p75 LCP, INP and CLS are explicitly **NOT RETRIEVED / ACCESS NOT CONFIGURED**. Missing values are not treated as zero and no lab value is presented as field data.
+- Re-read the available URL-scoped Lighthouse mobile results for Home, About, Blog listing, Tala Javaher, Work and the Blog article from the existing completed audit jobs.
+- Preserved the representative 10-template mobile/desktop lab baseline and repeat runs. Repeated Blog listing mobile LCP remains 5.725–5.817 s; repeated Tala mobile CLS remains 0.289–0.349. Lab INP remains null/not measured.
+- Prioritized concrete, testable local proposals for Blog listing image delivery/GTM, Tala layout shifts, Home/About/Contact/Work mobile LCP, shared CSS/chatbot/font payload and Blog article hero dimensions.
+- Recorded the exact trace-first requirement: identify actual LCP and layout-shift elements before any code changes. Unconfirmed Lighthouse redirect diagnostics are not treated as proof of redirect defects.
 
-- [ ] Check whether CrUX field data is available for the origin and relevant URL groups through an authorized source (Search Console Core Web Vitals report, PageSpeed Insights/CrUX or approved API access).
-- [ ] Record field LCP, INP and CLS separately from Lighthouse lab results, including date range, p75/sample limitations and URL grouping.
-- [ ] If field data is unavailable or insufficient, document the exact access/data limitation; do not invent values or treat missing data as zero.
-- [ ] Review the existing lab opportunities in priority order: Blog listing image delivery/unused GTM; Tala demo layout shifts; mobile LCP on Home/About/Contact/Work; shared CSS/chatbot/font payload; Blog article hero dimensions.
-- [ ] For any proposed optimization, identify the actual LCP/shift element with browser traces and exact assets before changing code. Prepare local-only diffs, visual/responsive checks and rollback references.
-- [ ] Obtain separate approval before Production optimization, analytics/tag changes or deployment.
+### Change-control boundary
 
-**Acceptance:** field data retrieved and interpreted, or an evidence-backed unavailable disposition; lab findings prioritized with concrete, testable local proposals. No claim that lab data is field CWV.
+No source files, images, analytics tags, cache headers, CDN, hosting or Production configuration were changed. No GTM tag was removed. No local patch was prepared because element-level browser traces were not supplied; any source change or deployment requires separate explicit approval.
+
+**Acceptance:** field data retrieval was attempted through the available authorized project context and its exact access limitation is documented; lab findings are prioritized with concrete, testable local proposals; lab and field data remain separate. Activity 7 is COMPLETE for this defined assessment scope. Field metrics and actual remediation remain NOT RETRIEVED / NOT PERFORMED, respectively.
 
 ---
-
 ## 8. P2 — Complete Search Console follow-up dispositions from Item 13
 
 **Status:** COMPLETE for owner decisions, remediation and evidence-based disposition as of 2026-12-12. Independent post-deployment recapture and Google's subsequent recrawl remain explicit external-evidence limitations, not unrecorded PASS claims.  
