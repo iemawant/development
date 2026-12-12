@@ -200,3 +200,31 @@ This materially changes the rollback-source assessment: **the 3-Dec archive cont
 ## 12. Dec-03 isolated restore script prepared
 
 A dedicated WSL2/Python standard-library extractor and verifier is committed at `item14/scripts/task15-item14-dec03-isolated-restore.py`. It pins the expected archive SHA-256, rejects unsafe/duplicate paths and unsupported hardlink/special entries, extracts regular files into a new isolated WSL home directory, validates relative symlink targets before creating links, hashes every extracted file and checks the four pre-change references. It has not yet been executed against the owner-local archive; Item 14 remains open pending owner execution and provider/service-level evidence. See `ITEM14-DEC03-ARCHIVE-AUDIT-2026-12-12.md`.
+
+
+## 13. Owner-run 2026-12-03 isolated extraction and verification — 2026-12-12
+
+**Result: PASS for archive integrity and the bounded four-file rollback restore rehearsal. Item 14 remains OPEN / PARTIAL pending provenance and service-level scope decisions.**
+
+The owner downloaded and executed `item14/scripts/task15-item14-dec03-isolated-restore.py` in Ubuntu 24.04 / WSL2. The supplied terminal output records:
+
+- Archive size: **184,823,316 bytes**.
+- SHA-256: `e8893e9ef9c6435a48fb4d67af852a9ede4d199923f85a72bea67bc9818162b6` — exact match to the expected Dec-03 digest.
+- **4,319/4,319** regular files extracted and hashed.
+- The single symlink `domains/rajtm.ir/private_html -> ./public_html` was created and resolved to the extracted `domains/rajtm.ir/public_html` directory.
+- Four approved pre-change HTML files matched expected sizes and SHA-256 values: **4/4**.
+- Terminal result: `STATUS = PASS`.
+
+Local outputs reported by the script:
+
+- Restore directory: `/home/rayaneh_pardaz/task15-item14-dec03-isolated-restore-20261212`
+- JSON report: `/home/rayaneh_pardaz/task15-item14-dec03-restore-report.json`
+- CSV manifest: `/home/rayaneh_pardaz/task15-item14-dec03-restore-manifest.csv`
+
+The report and manifest remain on the owner's machine and were not uploaded; this entry is based on the terminal output supplied by the owner. The extracted tree and raw manifest may contain sensitive account paths and must not be committed.
+
+### Updated disposition
+
+The 3-Dec archive has now passed the bounded technical checks required to establish that it is readable, extractable into an isolated directory, internally hash-consistent after extraction, has a resolving in-root symlink, and contains the exact four approved pre-change files. It is therefore a verified candidate for restoring those four HTML files if an authorized rollback is later required.
+
+Still unresolved: provider-generated backup creation time, backup job identifier and authoritative account scope; whether database/mail/DNS/cron/configuration service-level restore testing is required and feasible; and explicit acceptance of these boundaries by the responsible approver. No live restore, Production change, or Issue #15 comment was made.
