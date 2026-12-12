@@ -718,3 +718,18 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - Full report: `evidence/ITEM11-FINAL-IMPLEMENTATION-AND-ACCEPTANCE-2026-12-12.md`. Plan and Item 11 review updated.
 - No Production files, host settings, sitemap, robots, canonical, redirect or indexability controls were changed; no indexing request was submitted. Production publication remains unauthorized.
 - **Item 11 COMPLETE for the approved local scope. Next active item: 12. Task #15 remains OPEN / IN PROGRESS.**
+
+
+## 2026-12-12 — Task 15 Item 12 interim comparative RAJ Intelligence review
+
+- Re-parsed the original full RAJ Intelligence JSON (2026-11-29) and the second historical full JSON export (2026-12-02). Both contain the same 189 URL identities.
+- Baseline: 202 requests; 180 HTTP 200, 6 HTTP 301, 3 no-status; 134 findings (3 high, 4 medium, 127 review).
+- Second run: 209 requests; 175 HTTP 200, 6 HTTP 301, 8 no-status; 140 findings (8 high, 4 medium, 128 review).
+- Eleven status values changed between runs: 3 prior no-status URLs became HTTP 200; 8 prior HTTP 200 URLs became no-status. The second run's request interval increased 500→1,000 ms and parallelDeep changed true→false; no site regression is inferred from this difference.
+- Both JSON files record `tool_version=raj-local/0.9`, while the product is identified as RAJ Intelligence 7.0. This discrepancy remains open.
+- Reviewed the owner-run 2026-12-10 PowerShell priority/sitemap capture: 53 targets, all HTTP 200, zero redirects, one canonical each. This is not a full RAJ Intelligence crawl.
+- The 3 previously tracked Blog Hub H1 pages RI7-008–RI7-010 each show one H1 in the 2026-12-10 capture. Eighteen additional Blog Hub article URLs not present in the original 189-URL baseline show two identical H1 elements in raw HTML; two representative source files were inspected. These are review candidates pending rendered-DOM/template validation, not automatic defects.
+- The 21 empty-alt detections overlap Item 8's already reviewed 21 candidates; no duplicate findings were created.
+- Full interim report: `evidence/ITEM12-COMPARABLE-RAJ-INTELLIGENCE-REAUDIT-INTERIM-2026-12-12.md`.
+- **Blocker:** a fresh full JSON export from the user's Windows-local RAJ Intelligence 7.0 app is still required. This assistant session cannot launch that local app. No alternate crawler was substituted or represented as RAJ Intelligence.
+- Item 12 remains IN PROGRESS; no Production changes, indexation requests, Team Board updates or Issue comments were made.
