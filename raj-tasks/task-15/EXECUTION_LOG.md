@@ -749,6 +749,17 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - No Production changes or remediation were performed. Item 12 marked complete in the execution plan. The Item 12 completion summary was subsequently posted to Task #15; see the issue thread.
 
 
+## 2026-12-12 — Task 15 Item 14: backup integrity and isolated restore rehearsal
+
+- Reviewed the Task #15 issue discussion (29 comments available in the repository issue thread) and the Item 14 acceptance requirements in `planing/leftover10-12.md`.
+- Reviewed the Task 7 pre-change copies, file-to-host mapping, owner authorization/rollback review and the Task 12 SHA-256 manifest (317 data rows; all 317 marked `OK`).
+- Created `item14/isolated-restore/restore-set/` with four independent copies of the pre-change HTML snapshots: `services.html`, `cafe-restaurant.html`, `packages.html`, `contact.html`.
+- Re-read the staged copies from GitHub and independently recomputed SHA-256. All four hashes exactly match the corresponding Task 12 manifest entries (4/4 PASS). SHA-256 implementation was checked against the standard `abc` test vector.
+- Added `item14/ISOLATED-RESTORE-MANIFEST.csv` and the detailed report `item14/ITEM14-BACKUP-INTEGRITY-AND-RESTORE-REHEARSAL-2026-12-12.md`.
+- The actual 2026-12-03 full-account backup archive and authoritative provider metadata were not available in the accessible evidence context. Archive digest, integrity, internal membership, full extraction, database/mail restore and runtime behavior therefore remain unverified. The historical 317-row manifest is not a substitute for the archive.
+- No Production files, hosting settings, databases, mailboxes, DNS or account state were changed. No restore was run against Production. No Issue #15 comment or Team Board update was posted.
+- **Status: PARTIAL / BLOCKED — Item 14 remains open** until the actual archive is supplied and archive-level verification plus isolated extraction/restore validation are completed.
+
 ## 2026-12-12 — Task 15 Item 13: indexation verification access check
 
 - Identified OpenSEO project `RAJ Website Performance — Task 15` for `rajtm.ir`, project ID `6b0c1a3c-ae03-4255-92d1-c07c5b71ceeb`.
