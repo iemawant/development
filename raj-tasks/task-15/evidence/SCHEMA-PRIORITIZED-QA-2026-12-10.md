@@ -162,3 +162,40 @@ Please confirm the following three decisions before a local-only patch is prepar
 3. Takapo: confirm concept-only representation; remove `Organization`/`OnlineStore` merchant identity and placeholder `.example` email/generic `sameAs`; state whether the demo search route is actually functional so the `SearchAction` can be retained or removed accurately.
 
 **Acceptance remains OPEN/BLOCKED pending these decisions.** After approval, prepare local-only diffs, validate JSON syntax and Schema.org semantics against visible content, capture validator results where available, and request separate Production authorization. No Production change is authorized by this activity.
+
+
+---
+
+## 7. Activity 5 — approved local schema remediation (2026-12-12)
+
+**Owner decision:** The owner explicitly confirmed that Nova Pet, Pari Gold and Takapo are concept-only demonstrations, not verified operating customer businesses. This approval authorizes preparation of local repository patches only; it does not authorize deployment or changes to Production.
+
+### Applied patch artifacts
+
+The original 2026-12-10 owner-provided HTML captures remain unchanged as evidence. Three proposed patched HTML copies were created:
+
+- `activity5/patches/nova-pet.html` — source capture SHA `e213bd07e532ba0dd7d34f23a3a12b2a13645f4b`.
+- `activity5/patches/pari-gold.html` — source capture SHA `d71cf638466f837cd43f8275f997cd079ac707c4`.
+- `activity5/patches/takapo.html` — source capture SHA `e0d436390ee952ff3cf27c9bb6fca596a2978a1f`.
+
+Each patch replaces its sole JSON-LD script with a minimal `WebPage` entity containing only the page name, concept-demo description, canonical URL, Persian language and page image URL. The page's existing visible HTML, title, canonical, robots directives, layout, assets and JavaScript were otherwise retained from the archived capture.
+
+### Finding dispositions
+
+- **RI7-155 Nova Pet:** `LocalBusiness` removed; telephone, priceRange, address and openingHours removed.
+- **RI7-156 Pari Gold:** `JewelryStore` removed; telephone, priceRange, address, openingHours and Instagram `sameAs` removed.
+- **RI7-157 Takapo:** `Organization`, `OnlineStore`, placeholder `.example` email, generic `sameAs`, `WebSite` and `SearchAction` removed. The archived evidence contains only the HTML reference to external JavaScript files, not their source or a runtime test. Therefore the hash search route was not proven functional and no `SearchAction` is asserted.
+
+### Validation results
+
+- Exactly one JSON-LD script found and replaced in each source capture: **3/3**.
+- JSON parsed with `JSON.parse` after patch construction: **3/3 PASS**.
+- Expected `@type=WebPage`, canonical URL and required page fields checked in each patched payload: **3/3 PASS**.
+- Forbidden merchant/operating identity and unverified contact/social fields absent from all three patched JSON-LD payloads: **3/3 PASS**.
+- The original source captures and all non-JSON-LD page markup were preserved in the patch copies.
+
+### Validation limits and acceptance boundary
+
+The patches are proposed source artifacts based on the 2026-12-10 owner-provided captures, not a fresh 2026-12-12 live fetch. Google Rich Results Test and Schema.org Validator were not run; no external validator PASS, rich-result eligibility or Search Console enhancement outcome is claimed. No browser/runtime test of Takapo's search route was possible from the archived HTML alone. The visible page copy of Pari Gold and Takapo still contains storefront/purchase-oriented language; the schema no longer claims a real merchant, but a separate content-copy review may be appropriate if the owner wants the visible demo disclaimer to be more prominent.
+
+**Activity 5 status: COMPLETE for owner-approved local schema remediation and JSON syntax/semantic guard checks. Production deployment remains NOT AUTHORIZED and requires separate explicit approval plus live-page regression and external validation.**
