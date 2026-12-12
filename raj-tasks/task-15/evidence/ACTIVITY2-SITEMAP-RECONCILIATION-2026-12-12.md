@@ -105,3 +105,31 @@ Activity 2 can be marked COMPLETE only when all are true:
 ## 7. Current conclusion
 
 **Activity 2 is not yet accepted as complete.** The historical evidence explains the intended 53-URL post-addition set, but the exact 52-vs-53 discrepancy cannot be closed without the current live capture and the exact 52-URL parser output. The read-only capture script is ready in the repository. No Production change and no Issue/Team Board comment has been made.
+
+
+## 8. New primary evidence supplied on 2026-12-12: downloaded production sitemap
+
+The owner supplied the exact repository copy of the sitemap downloaded directly from the hosting account: [`ALL-left-evidence/sitemap.xml`](../ALL-left-evidence/sitemap.xml).
+
+- Git blob SHA: `118f6e358a12fd7c13b2302b358147a1d5dbbd51`.
+- Parsed XML root: `urlset`.
+- Parsed `<loc>` count: **53**; unique normalized URL count: **53**; duplicates: **0**.
+- All entries use the expected `https://rajtm.ir/` origin.
+- Compared with the archived 2026-12-10 pre-change list: **50/50 baseline URLs retained, zero missing, exactly three additions**.
+
+The only additions are:
+1. `https://rajtm.ir/blog/hazine-tarahi-site.html`
+2. `https://rajtm.ir/blog/menu-online-ya-site-cafe.html`
+3. `https://rajtm.ir/blog/sabt-kasbokar-google-map-neshan-balad.html`
+
+This confirms the owner-downloaded production sitemap copy contains the intended 53 unique URL entries. It aligns with the owner's Search Console report: Status=Success, Last read=Dec 10, 2026, Discovered pages=53.
+
+### Updated interpretation of 52-vs-53
+
+The 53-entry sitemap and Search Console's 53 discovered pages are now corroborated by two evidence artifacts. The remaining discrepancy is narrowed to the RAJ Intelligence audit's sitemap parser/reporting layer: Item 12 reports 52 discovered and checked but does not preserve the exact 52 URL identities or raw response body. We cannot identify which URL was omitted or claim a confirmed parser defect. The 52 figure is not evidence that the submitted sitemap contains only 52 entries.
+
+### What is closed and what remains
+
+- **Closed with evidence:** downloaded sitemap parses as a `urlset`; 53 loc / 53 unique / 0 duplicates; all 50 baseline URLs retained; exactly three approved articles added; Search Console owner-provided status/count agrees at 53.
+- **Still outstanding for full technical reconciliation:** obtain the exact 52 URL identities or raw sitemap payload consumed by RAJ Intelligence run `98794879-95e5-4d94-8639-58bded0f02bc`. Without it, the one-URL parser delta cannot be named or diagnosed.
+- No Production mutation and no GitHub Issue/Team Board comment.
