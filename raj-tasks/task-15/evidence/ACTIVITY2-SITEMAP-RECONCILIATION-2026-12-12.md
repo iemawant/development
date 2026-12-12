@@ -133,3 +133,27 @@ The 53-entry sitemap and Search Console's 53 discovered pages are now corroborat
 - **Closed with evidence:** downloaded sitemap parses as a `urlset`; 53 loc / 53 unique / 0 duplicates; all 50 baseline URLs retained; exactly three approved articles added; Search Console owner-provided status/count agrees at 53.
 - **Still outstanding for full technical reconciliation:** obtain the exact 52 URL identities or raw sitemap payload consumed by RAJ Intelligence run `98794879-95e5-4d94-8639-58bded0f02bc`. Without it, the one-URL parser delta cannot be named or diagnosed.
 - No Production mutation and no GitHub Issue/Team Board comment.
+
+
+## 9. Final disposition — Activity 2 COMPLETE for sitemap inventory reconciliation
+
+**Disposition date:** 2026-12-12  
+**Status:** COMPLETE — the current sitemap inventory and approved Blog Hub additions are reconciled.  
+**Production / Search Console changes:** None performed during this activity.  
+**Issue / Team Board comment:** Not posted, per owner instruction.
+
+### Evidence-backed result
+
+1. The owner-downloaded production sitemap archived at `ALL-left-evidence/sitemap.xml` was parsed: XML root `urlset`, **53 raw `loc` entries, 53 unique URLs, zero duplicates**, and all entries on the expected `https://rajtm.ir/` origin.
+2. Comparison against the archived 50-URL pre-addition baseline found **50/50 retained**, no missing baseline URLs, and exactly three additions: the three approved Blog Hub articles RI7-151, RI7-152 and RI7-153.
+3. The owner-provided Google Search Console record for `https://rajtm.ir/sitemap.xml` shows **Success**, submitted Dec 10, 2026, last read Dec 10, 2026, and **53 discovered pages**. This independently agrees with the downloaded sitemap's 53 unique URL entries.
+4. The Dec 12 RAJ Intelligence report records a successful sitemap HTTP 200 response and 52 discovered/checked URLs. Its archived report does not include the exact 52 URL identities or raw parser response. The one-URL delta is therefore recorded as an **unresolved historical parser/reporting-count discrepancy**, not as a confirmed sitemap defect. It does not overturn the directly parsed 53-entry production file corroborated by Search Console.
+
+### Scope boundary and limitations
+
+- **Accepted and closed:** sitemap inventory count, uniqueness, expected host, retention of the 50 baseline URLs, inclusion of the three approved Blog Hub additions, and agreement with the Search Console discovered-page count.
+- **Not claimed:** that the RAJ Intelligence parser's omitted identity has been diagnosed; that Search Console has indexed all 53 pages; or that every page-level canonical/robots directive has been independently re-fetched in this activity.
+- The prepared read-only 53-page HTTP/canonical/robots script was not executed, so no page-level PASS is claimed. This is a separate page-level QA follow-up and is not represented as a sitemap inventory mismatch or a reason to alter the already corroborated sitemap.
+- No Production sitemap, page, robots, hosting or Search Console settings were changed.
+
+**Final acceptance:** PASS for the stated Activity 2 objective — reconcile the sitemap inventory after the approved Blog Hub additions. The historical RAJ Intelligence 52-count limitation remains transparently recorded; no unsupported root cause is asserted.
