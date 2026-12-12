@@ -949,4 +949,17 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - Owner reports applying the page-level `WebSite` + `WebPage` schema to Roastkhaneh, Aniline and Volta. These concept demos are not to assert unsupported merchant, Product, Offer, Review or AggregateRating claims.
 - The assistant could not retrieve the three live pages in this run because DNS resolution failed. The exact deployed JSON-LD and post-change canonical/redirect set were not independently inspected. Rich Results Test / Schema.org Validator output was not supplied; no external validator PASS is claimed.
 - Updated `evidence/ACTIVITY6-SEARCH-CONSOLE-FOLLOWUP-2026-12-12.md` and Workstream 8 in `planing/leftover-12-12.md` to COMPLETE for owner decisions, reported remediation and evidence-based disposition, with recrawl and independent verification limits explicit.
-- No new Production changes by the assistant, no indexing requests, no Issue #15 comment, no Team Board update and no issue-state change. Task #15 remains In Progress.
+- No new Production changes by the assistant, no indexing requests and no Team Board update. After the owner explicitly requested it, the full Activity 6 report comment was posted to Issue #15 as comment ID 7653809858. No issue-state change was made. Task #15 remains In Progress.
+
+
+## 2026-12-12 — Activity 7 COMPLETE: Core Web Vitals field-data availability and lab-opportunity review
+
+- Re-read the 2026-12-10 Lighthouse baseline and the completed URL-scoped Lighthouse mobile results for Home, About, Blog listing, Tala Javaher, Work and the Blog article.
+- Field p75 LCP/INP/CLS could not be retrieved: the project context has no connected Search Console field-data source, the existing baseline records no configured CrUX API key, and the CrUX API requires a Google Cloud API key. PSI page retrieval was unavailable through the current retrieval path. No field metric is invented and no Lighthouse lab value is represented as CrUX.
+- Reproduced the priority lab signals from existing records: Blog listing mobile LCP 5.725–5.817 s; Tala mobile CLS 0.289–0.349 across repeats; Home/About/Contact/Work mobile LCP 3.004–3.822 s; blog article CLS 0.105.
+- Recorded testable local proposals and trace-first requirements for blog image delivery/GTM, Tala layout shifts, mobile LCP, shared CSS/chatbot/font payload and blog article hero dimensions. The exact LCP/shift element must be identified before editing.
+- Lighthouse redirect diagnostics remain unconfirmed because earlier URL-level captures conflicted; no redirect change is proposed from these diagnostics alone.
+- No source, analytics, cache, CDN, hosting or Production change was made. No local patch was prepared without element-level browser traces and separate change authorization.
+- Added `evidence/ACTIVITY7-CORE-WEB-VITALS-FIELD-AND-LAB-REVIEW-2026-12-12.md` and updated Workstream 7 in `planing/leftover-12-12.md`.
+- Activity 7 is COMPLETE for the evidence-based field-data availability assessment and lab-opportunity prioritization. Field metrics remain NOT RETRIEVED; optimization remains NOT PERFORMED.
+- Activity 6 full report comment was posted to Issue #15 after explicit owner request: https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/15#issuecomment-7653809858. Task #15 remains open; no board/state change.
