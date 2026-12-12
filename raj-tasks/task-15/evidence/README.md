@@ -344,6 +344,14 @@ The report reconciles 68 prior-evidence targets and 70 live-checked targets. It 
 - **Status:** COMPLETE. Analysis and evidence archival completed. No Production remediation performed. The Item 12 summary was subsequently posted to the Task #15 issue thread.
 
 
+## 2026-12-12 — Item 14 backup integrity and isolated restore rehearsal
+
+- [Item 14 report](../item14/ITEM14-BACKUP-INTEGRITY-AND-RESTORE-REHEARSAL-2026-12-12.md): scope, provenance, bounded isolated file-level rehearsal, acceptance matrix, blockers and exact remaining inputs.
+- [Isolated restore manifest](../item14/ISOLATED-RESTORE-MANIFEST.csv): four pre-change HTML files; independently recomputed SHA-256 and exact matches against the Task 12 manifest (4/4).
+- Isolated copies: `../item14/isolated-restore/restore-set/`.
+- Task 12 source manifest: `../../task-12/evidence/rajtm-sha256-manifest.csv` (317 rows, all `OK`).
+- **Status:** PARTIAL / BLOCKED. Actual full-account backup archive unavailable; archive-level integrity, membership and full restore rehearsal remain unverified. No Production restore or Team Board comment.
+
 ## 2026-12-12 — Item 13 indexation verification
 
 - [Item 13 indexation verification access blocker](ITEM13-INDEXATION-VERIFICATION-BLOCKER-2026-12-12.md): verified OpenSEO project context and found Search Console disconnected; no authorized URL Inspection results were available.
