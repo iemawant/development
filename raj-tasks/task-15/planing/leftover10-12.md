@@ -325,3 +325,22 @@ Detailed evidence: [Step 3 indexability and demo-disclosure closure](../evidence
 ## Item 11 closure and next active item — 2026-12-12
 
 Item 11 is complete for the approved local-only implementation and validation scope. The owner confirmed 8/8 source pages, 18/18 contextual link destinations, desktop/mobile rendering and keyboard destination activation. Static checks were 18/18 relationships and 8/8 title/H1 preservation; fresh live destination preflight was 12/12. Local browser/responsive/keyboard results are owner-reported manual acceptance; screenshots were unavailable and separate focus-indicator styling was not independently evidenced. No Production deployment occurred. See [final Item 11 report](../evidence/ITEM11-FINAL-IMPLEMENTATION-AND-ACCEPTANCE-2026-12-12.md). **Next active item: 12.** Parent Issue #15 remains open/in progress.
+
+
+## Item 14 — 2026-12-12 evidence update: 3-Dec archive audit
+
+The owner supplied a complete WSL2 audit of `backup-Dec-03-2026-1.tar.gz`. The local SHA-256 is `e8893e9ef9c6435a48fb4d67af852a9ede4d199923f85a72bea67bc9818162b6`. TAR inventory: 4,844 members (4,319 regular files, 524 directories, one symlink, no hardlinks or special entries). The audit read and hashed all 4,319 regular-file streams (211,169,256 uncompressed bytes) and reported no duplicate paths, unsafe paths, read errors or size mismatches. The four approved pre-change HTML files were read directly from the archive and matched their expected byte lengths and SHA-256 values **4/4 PASS**.
+
+This establishes the 3-Dec archive as the preferred candidate for the four-file 7-Dec rollback set. It does **not** yet establish successful filesystem extraction or full hosting-account restorability. The separate 9-Dec archive remains internally valid and fully extracted, but its four corresponding files matched the approved pre-change references **0/4** and it is not accepted for this rollback set.
+
+Detailed sanitized evidence: [Item 14 — 3-Dec archive audit](../item14/ITEM14-DEC03-ARCHIVE-AUDIT-2026-12-12.md).
+
+**Remaining Item 14 gates:**
+- [ ] Extract the full 3-Dec archive into a new isolated WSL2 directory; do not overwrite the existing 9-Dec restore.
+- [ ] Recompute SHA-256 and sizes for all extracted regular files against the archive stream; verify the single symlink target and resolution.
+- [ ] Recheck the four required extracted HTML files against the approved pre-change manifest (4/4 expected).
+- [ ] Obtain provider-generated creation timestamp, backup job ID and authoritative account scope; local filesystem timestamps are not provider provenance.
+- [ ] Determine whether database/mail/DNS/cron/config service-level restore rehearsal is required; if undertaken, use disposable isolated services only.
+- [ ] No Production restore, overwrite or hosting configuration change.
+
+**Current disposition: Item 14 OPEN / PARTIAL.** Archive stream integrity and four-file archive membership/content are now PASS for 3-Dec; isolated filesystem extraction, symlink resolution and provider provenance remain pending. Do not mark Item 14 complete or post an Issue #15 comment yet.
