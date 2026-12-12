@@ -143,24 +143,23 @@
 - No HTML/JS/schema source change, Production deployment or indexing request was made. Remediation remains subject to explicit approval through Issue #13.
 - **Acceptance:** prioritized design review and source-level JSON validation are complete; the three demo-entity findings remain open for owner-approved remediation. This does not claim that all schema is fixed or Google rich-result eligibility is established.
 
-### [ ] 11. Implement and validate the contextual internal-link recommendation map
+### [x] 11. Implement and validate the contextual internal-link recommendation map
 
-**Status (2026-12-12): IN PROGRESS — candidate patch reconstructed and committed under the Item 11 evidence folder; owner-side isolated-local HTTP, desktop/mobile visual and keyboard acceptance remain pending.** Arshia's written approval covers experimental implementation of all 18 relationships in the local environment only. Production publication is expressly excluded and requires separate final authorization.
+**Status (2026-12-12): COMPLETE for the approved local implementation and acceptance scope.** Arshia's written approval covers experimental implementation of all 18 relationships in the local environment only. Production publication remains excluded and requires separate final authorization.
 
-- Scope: 18 directed relationships across 8 source pages and 12 unique destinations, exactly as defined in [the recommendation map](../evidence/CONTEXTUAL-INTERNAL-LINK-MAP-2026-12-09.md).
-- Source evidence: the owner-provided enriched capture is preserved under [Task15-Item11-Enriched](../task15-item11/Task15-Item11-Enriched/), including all 8 source HTML snapshots, relationship context, destination headers and full audit data. The separate [Task15-Item11-Live-Audit](../task15-item11/Task15-Item11-Live-Audit/) folder contains the original 18-relationship and 14-destination audit outputs.
-- Historical 2026-12-10 enriched capture: 12/12 HTTP 200, zero redirects, final URL matches requested URL, and 12/12 canonicals match final URL. 11/12 explicitly had `index, follow`; `/packages.html` had no robots meta tag. No X-Robots-Tag was returned. Absence of a robots meta is not a noindex directive.
-- **Fresh owner-run live destination recheck (2026-12-12 11:01:34 +03:30): 12/12 PASS** — HTTP 200, zero redirects, requested/final URL equality, canonical/final URL equality, zero script errors. Raw CSV/TXT are preserved under [Task15-Item11-Live-HTTP-Check](../task15-item11/Task15-Item11-Live-HTTP-Check/); interpretation and limitations are in [fresh recheck report](../evidence/ITEM11-LIVE-HTTP-RECHECK-2026-12-12.md). This run did not test robots directives, indexation, candidate source-link resolution, rendered layout or keyboard behavior.
-- HTML inspection clarified the earlier link audit: R10 and R16's matches were navigation-only; R11 had multiple body links. The candidate retains one descriptive R11 body link and de-links the adjacent generic duplicate. Navigation links are not counted as contextual relationships.
-- Candidate patch: 8 HTML candidate files committed under [candidate-patch](../task15-item11/candidate-patch/). The candidate includes one contextual paragraph anchor for each of the 18 relationships; no site-tree source file was modified.
-- Static acceptance (2026-12-12): **18/18 relationship paragraph-anchor checks PASS; 8/8 title-tag counts preserved; 8/8 H1 counts preserved.** Detailed results: [Item 11 candidate static verification](../task15-item11/candidate-patch/STATIC-VERIFICATION-2026-12-12.md).
-- **Still required from owner:** apply the candidate only to an isolated local copy; run local HTTP/destination checks and return 18/18 relationship + 12/12 destination results; perform desktop/mobile visual and keyboard checks; save screenshots. The previous local backup is unavailable, so live-capture originals are not assumed to be the owner's known-good rollback source.
-- No Production files, hosting settings, sitemap, robots or indexability controls changed. Production deployment remains unauthorized.
-- Evidence: [Item 11 implementation report](../evidence/ITEM11-CONTEXTUAL-INTERNAL-LINK-REVIEW-2026-12-10.md).
+- Scope: **18 directed relationships**, **8 source pages**, and **12 unique destinations**, as defined in [the recommendation map](../evidence/CONTEXTUAL-INTERNAL-LINK-MAP-2026-12-09.md).
+- Source evidence: the owner-provided enriched capture is preserved under [Task15-Item11-Enriched](../task15-item11/Task15-Item11-Enriched/), including all 8 source HTML snapshots, relationship context, destination headers and audit data. The original [Task15-Item11-Live-Audit](../task15-item11/Task15-Item11-Live-Audit/) outputs are retained.
+- Candidate implementation: 8 HTML files under [candidate-patch](../task15-item11/candidate-patch/); 17 contextual links added and R11's existing descriptive body link retained while an adjacent generic duplicate was de-linked. R10 and R16 are contextual paragraph links; navigation-only links are excluded.
+- Static acceptance: **18/18 contextual relationship paragraph-anchor checks PASS; 8/8 title-tag counts preserved; 8/8 H1 counts preserved.** See [static verification](../task15-item11/candidate-patch/STATIC-VERIFICATION-2026-12-12.md).
+- Fresh owner-run live destination preflight (2026-12-12 11:01:34 +03:30): **12/12 PASS** — HTTP 200, zero redirects, requested/final URL equality, canonical/final URL equality, zero script errors. Raw CSV/TXT are in [Task15-Item11-Live-HTTP-Check](../task15-item11/Task15-Item11-Live-HTTP-Check/); interpretation is in [live HTTP recheck report](../evidence/ITEM11-LIVE-HTTP-RECHECK-2026-12-12.md).
+- **Owner-confirmed local acceptance:** all 8 pages and all 18 contextual link destinations were manually tested and passed. Owner also confirms all 8 pages render correctly in desktop and mobile layouts and keyboard testing activates the correct destinations.
+- Evidence classification and limitations: local browser, responsive and keyboard results are owner-confirmed manual tests. Screenshots/recordings were unavailable. Separate visual focus-indicator assessment was not supplied. No automated local HTTP report was supplied in the final acceptance message; none is claimed.
+- No Production files, hosting settings, sitemap, robots, canonical, redirect or indexability controls changed. No indexing request was submitted. Production deployment remains unauthorized.
+- Full final report: [Item 11 final implementation and acceptance report](../evidence/ITEM11-FINAL-IMPLEMENTATION-AND-ACCEPTANCE-2026-12-12.md).
+- Historical review and implementation details: [Item 11 contextual internal-link review](../evidence/ITEM11-CONTEXTUAL-INTERNAL-LINK-REVIEW-2026-12-10.md).
 
-**Acceptance gate:** do not mark Item 11 complete or post a manager-facing completion comment until the owner-side local HTTP, responsive visual and keyboard evidence is reviewed and passes.
+**Acceptance:** Item 11 is COMPLETE for the approved local implementation and validation scope. The missing screenshots and focus-style evidence are disclosed, not misrepresented. **Next active item: 12 — comparable full RAJ Intelligence re-audit.** Task #15 remains OPEN / IN PROGRESS; do not close the parent Issue.
 
----
 ### [ ] 12. Perform a comparable full RAJ Intelligence re-audit
 
 - The initial RAJ Intelligence 7.0 baseline contains 189 URLs (2026-11-29). The 32-URL sitemap capture and 27-URL follow-up capture do not replace a comparable full re-crawl.
@@ -205,7 +204,7 @@ The following work has existing evidence and should be treated as completed for 
 - 2026-12-07 sitemap XML integrity and 32-URL snapshot validation; **current** sitemap state and three article candidates still need refresh.
 - Six Case Studies: HTTP 200, zero redirects, self-canonical, index/follow, one H1, sitemap membership and bounded graph depth in the 2026-12-07 capture; Search Console indexation is not thereby proven.
 - Bounded internal-link graph: 764 same-host anchor rows, 29 source pages; all 32 pages in the captured sitemap set reachable from Home, no orphan within that bounded set, depth distribution 1/9/22 at levels 0/1/2. This is not a whole-site rendered-DOM crawl.
-- Contextual internal-link recommendation map: prepared, not implemented.
+- Contextual internal-link recommendation map: implemented and locally accepted for the approved scope; Production deployment remains unauthorized.
 - Schema coverage triage: prepared, not a complete schema implementation or Rich Results validation.
 - Q-001/Q-002/Q-003 validation and Q-003 image asset checks: existing evidence should be reused.
 - Owner-reported canonical post-deployment check for RI7-144–RI7-147: 4/4 PASS; authorization and rollback evidence remain open.
@@ -299,3 +298,8 @@ The owner also confirmed manually verifying all four live pages after the change
 Detailed evidence: [Step 3 indexability and demo-disclosure closure](../evidence/STEP3-TALA-INDEXABILITY-AND-DEMO-DISCLOSURE-2026-12-10.md).
 
 **Next active item: 7 — close the RI7-144–RI7-147 authorization and rollback evidence gap.** Item 6's row-by-row review is complete; 100 findings remain explicitly unverified pending target/owner evidence. Item 5's controlled test passed, while the original real-Bingbot incident remains unresolved pending host/WAF/CDN logs. Task #15 remains IN PROGRESS and must not be marked Done until the responsible approver explicitly accepts the full task.
+
+
+## Item 11 closure and next active item — 2026-12-12
+
+Item 11 is complete for the approved local-only implementation and validation scope. The owner confirmed 8/8 source pages, 18/18 contextual link destinations, desktop/mobile rendering and keyboard destination activation. Static checks were 18/18 relationships and 8/8 title/H1 preservation; fresh live destination preflight was 12/12. Local browser/responsive/keyboard results are owner-reported manual acceptance; screenshots were unavailable and separate focus-indicator styling was not independently evidenced. No Production deployment occurred. See [final Item 11 report](../evidence/ITEM11-FINAL-IMPLEMENTATION-AND-ACCEPTANCE-2026-12-12.md). **Next active item: 12.** Parent Issue #15 remains open/in progress.
