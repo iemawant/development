@@ -195,18 +195,21 @@
 - **Acceptance:** all 154 URLs surfaced by the selected GSC performance window have authoritative inspection records; results and limitations are archived. This is not a full sitemap-wide inspection of every possible domain URL. Follow-up remediation of canonical, noindex, 404 and Rich Results findings is separate work.
 
 
-### [ ] 14. Backup integrity and isolated restore rehearsal
+### [x] 14. Backup integrity and isolated restore rehearsal
 
-**Status (2026-12-12): PARTIAL / OPEN — 2026-12-09 archive integrity and isolated extraction PASS; four required 2026-12-07 pre-change rollback files do not match (0/4). The separate 2026-12-03 archive and provider metadata remain unverified.**
+**Status (2026-12-12): COMPLETE for the agreed Item 14 scope.** The 3-Dec archive passed complete integrity audit and isolated extraction; all 4,319 regular files were verified, the in-root symlink resolved, and the four approved 7-Dec pre-change rollback files matched 4/4. The technical owner has accepted provider-assisted service recovery as the operational control for database/mail/DNS/cron/configuration components; those services were not independently restored or runtime-tested in this rehearsal.
 
-- Four preserved pre-change files under `item7/` independently match the Task 12 manifest (4/4). Their isolated repository copies under `item14/isolated-restore/restore-set/` also match 4/4.
-- Owner-run WSL2 verification of `backup-Dec-09-2026-1.tar.gz`: 186,845,723 bytes; SHA-256 `85586c6f4b5837c21dbce63ed7bf8de9da0e555c134004c0bb3f94ac3a077386`; TAR inventory 4,861 members (4,336 regular files, 524 directories, one symlink); 213,940,660 uncompressed regular-file bytes.
-- Isolated restore to `/home/rayaneh_pardaz/task15-item14-restore-20261212` completed PASS. All 4,336 regular files matched the archive stream by size and SHA-256; the one `private_html` symlink resolved to `public_html`.
-- **Critical result:** the four extracted archive files are not byte-identical to the approved 7-Dec pre-change files (0/4). The 9-Dec archive is internally readable and extraction-faithful, but is **not an accepted rollback source for the four-file 7-Dec batch**. See `item14/ARCHIVE-2026-12-09-EXTRACTED-FOUR-FILE-CHECK.csv` and the detailed report.
-- The separate 2026-12-03 archive, provider-generated creation timestamp, backup job ID and authoritative scope remain unverified. Local file timestamp is not provider metadata.
-- Database/mail/DNS/cron/configuration service-level restore behavior was not tested; archive member presence is not proof of restorability. No Production restore or hosting change was performed.
-- Detailed evidence: [Item 14 backup integrity and isolated restore rehearsal](../item14/ITEM14-BACKUP-INTEGRITY-AND-RESTORE-REHEARSAL-2026-12-12.md); [pre-change reference manifest](../item14/ISOLATED-RESTORE-MANIFEST.csv); [9-Dec extracted-file comparison](../item14/ARCHIVE-2026-12-09-EXTRACTED-FOUR-FILE-CHECK.csv).
-- **Acceptance:** Item 14 remains OPEN. Do not use the 9-Dec archive as the rollback source for the 7-Dec four-file changes. Obtain and verify the 3-Dec artifact/provider metadata and perform any required isolated service-level restore tests before closure.
+- Four preserved pre-change files under item7/ independently match the Task 12 manifest (4/4); isolated repository copies under item14/isolated-restore/restore-set/ also match 4/4.
+- **Preferred rollback artifact:** backup-Dec-03-2026-1.tar.gz; local size 184,823,316 bytes; SHA-256 e8893e9ef9c6435a48fb4d67af852a9ede4d199923f85a72bea67bc9818162b6.
+- Complete archive audit: 4,844 members; 4,319 regular files, 524 directories, one symlink, zero hardlinks/special entries; 211,169,256 uncompressed regular-file bytes. No duplicate paths, unsafe paths, read errors or size mismatches.
+- Owner-run isolated restore: 4,319/4,319 regular files extracted and re-hashed; domains/rajtm.ir/private_html -> ./public_html resolved inside the isolated restore tree; four approved pre-change HTML references matched exact size and SHA-256 (4/4). Detailed report: item14/ITEM14-DEC03-ARCHIVE-AUDIT-2026-12-12.md.
+- The 9-Dec archive is internally valid and its 4,336 regular files were extracted and verified, but its four corresponding rollback files matched the approved references **0/4**. It is not accepted as the rollback source for the 7-Dec four-file batch; see item14/ARCHIVE-2026-12-09-EXTRACTED-FOUR-FILE-CHECK.csv.
+- **Owner-confirmed provider controls:** DirectAdmin's manual-backup workflow states that a requested backup is available within at most one hour; the responsible technical owner confirms the displayed backup date corresponds to the generation date and that management is aware. These are owner-confirmed operational statements, not independently captured provider job metadata.
+- **Service-level boundary:** database/mail/DNS/cron/hosting-configuration restoration was not independently rehearsed. The responsible technical owner accepts the hosting provider's supported rollback/support process for these components. Do not describe these services as independently restore-tested.
+- **Production impact:** none. No Production restore, overwrite, deploy, hosting setting, database, mailbox, DNS or cron operation was performed. The archive, extracted tree, raw manifest and secrets were not uploaded.
+- Full technical report: item14/ITEM14-BACKUP-INTEGRITY-AND-RESTORE-REHEARSAL-2026-12-12.md; Dec-03 audit: item14/ITEM14-DEC03-ARCHIVE-AUDIT-2026-12-12.md; isolated restore script: item14/scripts/task15-item14-dec03-isolated-restore.py.
+
+**Acceptance:** Item 14 is COMPLETE for the agreed scope based on the verified Dec-03 isolated restore and the technical owner's explicit acceptance of provider-assisted service recovery. Provider job ID/export and independent database/mail/DNS/cron runtime tests are retained as limitations/owner-accepted boundaries, not claimed as PASS. No Issue #15 comment or board update has been made.
 
 ### [ ] 15. Final acceptance review and Issue #15 handoff
 
