@@ -348,3 +348,9 @@ The report reconciles 68 prior-evidence targets and 70 live-checked targets. It 
 
 - [Item 13 indexation verification access blocker](ITEM13-INDEXATION-VERIFICATION-BLOCKER-2026-12-12.md): verified OpenSEO project context and found Search Console disconnected; no authorized URL Inspection results were available.
 - **Status:** BLOCKED / NOT COMPLETE. No indexed/not-indexed claims, indexing requests, IndexNow submissions, Production changes or Team Board comments.
+
+
+## 2026-12-12 — Item 13 Search indexation verification
+
+- [Item 13 Search indexation verification](ITEM13-SEARCH-INDEXATION-VERIFICATION-2026-12-12.md): connected `sc-domain:rajtm.ir` Search Console property; inspected all 154 unique URLs returned by the three-month Web page-performance report. Records coverage, last crawl, declared/Google canonical, noindex, redirects, duplicates, 404s, Rich Results and scope limitations.
+- **Status:** COMPLETE for the defined evidence-gathering scope. No Production remediation or Team Board comment was performed.
