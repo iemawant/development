@@ -972,3 +972,21 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - Recorded as a separate homepage-only test. Provider/tool, Lighthouse version, device/viewport, throttling profile and run count were not supplied; no independent reproduction is claimed. This is lab/test output, not CrUX/Search Console field data, and it does not replace prior measurements for other page templates.
 - Interpretation: homepage mobile LCP is at the 2.5 s good-threshold boundary; TBT and CLS are low on both form factors. The prior blog listing, Tala Javaher, About, Contact and Work template findings remain unchanged.
 - No source, analytics, cache, hosting or Production change. No Issue #15 comment or Team Board update was made.
+
+## 2026-12-12 — Activity 7 report comment published; Activity 8 crosswalk COMPLETE
+
+### Activity 7 — Issue #15 comment
+- Published the full Activity 7 report after adding the owner-supplied homepage speed-test output to the evidence report and plan.
+- Issue #15 comment ID: 7653977652; permalink: https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/15#issuecomment-7653977652.
+- Comment distinguishes field-data access limitation (CrUX p75 LCP/INP/CLS NOT RETRIEVED), existing representative Lighthouse lab results, and the separate owner-supplied homepage test.
+- Homepage mobile: FCP/LCP 2.5 s, TBT 40 ms, CLS 0.004, Speed Index 2.5 s. Desktop: FCP/LCP 0.3 s, TBT 0 ms, CLS 0.003, Speed Index 0.6 s.
+- Activity 7 comment does not imply field CWV values exist or that any performance optimization was implemented. No Team Board or Issue state change.
+
+### Activity 8 — Original Issue #15 scope evidence crosswalk
+- Created evidence/ACTIVITY8-ORIGINAL-SCOPE-EVIDENCE-CROSSWALK-2026-12-12.md and linked it from planing/leftover-12-12.md.
+- Mapped 22 original controls from Issue #15: 3 COMPLETE, 15 PARTIAL, 3 NOT TESTED and 1 BLOCKED.
+- Explicit gaps include complete cache behavior, content extraction/readability, non-destructive security review, complete rendered-DOM comparison, comprehensive TLS/security headers, complete site-wide title/meta/canonical checks, and direct access to the private SEO backlog.
+- Reused existing captures and reports; no repeated full crawl or duplicate successful test. No production, cache, TLS, security, robots, sitemap, indexation or code changes were made.
+- Bingbot 403 remains deferred/out of Task #15 acceptance by owner decision; intentional noindex policy remains preserved.
+- **Activity 8 COMPLETE for the evidence-mapping acceptance criterion only.** The PARTIAL/NOT TESTED/BLOCKED controls are handed forward for Activity 9 disposition; they are not represented as fixed or passed.
+- No Activity 8 comment was posted. No Team Board update or Issue closure.
