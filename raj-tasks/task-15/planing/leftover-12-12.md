@@ -300,3 +300,10 @@ These are not to be repeated or treated as open defects without new evidence:
 8. Do not mark Task #15 Done until the responsible approver explicitly accepts the final evidence package.
 
 **Overall status at this cutoff: IN PROGRESS.** Items 1–14 in the evolving execution register have substantial completed evidence, and Items 12–14 have now been reported complete for their defined scopes. The remaining work is the explicit queue above; none of it authorizes Production changes or final Issue closure by itself.
+
+
+### Evidence update — 2026-12-12 (owner-downloaded production sitemap)
+
+The owner supplied `ALL-left-evidence/sitemap.xml`, downloaded directly from the hosting account. Parsing the committed XML confirms **53 `<loc>` entries, 53 unique normalized URLs, and zero duplicates**. Compared with the archived 2026-12-10 pre-addition list, all 50 baseline URLs remain and exactly the three approved Blog Hub URLs were added. The owner's Search Console view also reports Success / Last read Dec 10, 2026 / 53 discovered pages.
+
+This confirms the intended 53-URL sitemap inventory. The RAJ Intelligence audit's 52 figure remains an unexplained parser/reporting delta because the exact 52 URL identities or raw parser response are not archived. The activity remains open only for that final technical reconciliation and page-level live HTTP/canonical/robots verification in the prepared read-only script. See [detailed report, section 8](../evidence/ACTIVITY2-SITEMAP-RECONCILIATION-2026-12-12.md).
