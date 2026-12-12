@@ -1,0 +1,26 @@
+﻿RAJ Task 15 - Item 11 - Live HTTP destination preflight
+Run time: 2026-12-12 11:01:34 +03:30
+Mode: Read-only GET requests; no Production changes performed.
+Total destinations: 12
+PASS: 12
+FAIL: 0
+
+
+Id  HttpStatus RedirectCount CanonicalMatch Result RequestedUrl                                                        
+--  ---------- ------------- -------------- ------ ------------                                                        
+D01        200             0           True PASS   https://rajtm.ir/case-studies/raika.html                            
+D02        200             0           True PASS   https://rajtm.ir/case-studies/hamisa.html                           
+D03        200             0           True PASS   https://rajtm.ir/case-studies/rafting-parsi.html                    
+D04        200             0           True PASS   https://rajtm.ir/blog/business-development-transformation-signs.html
+D05        200             0           True PASS   https://rajtm.ir/blog/business-growth-barriers.html                 
+D06        200             0           True PASS   https://rajtm.ir/blog/why-smaller-competitors-get-more-customers....
+D07        200             0           True PASS   https://rajtm.ir/services.html                                      
+D08        200             0           True PASS   https://rajtm.ir/packages.html                                      
+D09        200             0           True PASS   https://rajtm.ir/blog/business-website-type-guide.html              
+D10        200             0           True PASS   https://rajtm.ir/cafe-restaurant.html                               
+D11        200             0           True PASS   https://rajtm.ir/blog/hazine-tarahi-site.html                       
+D12        200             0           True PASS   https://rajtm.ir/blog/website-customer-acquisition-conversion-gui...
+
+
+
+CSV: C:\Users\Rayaneh Pardaz\Desktop\Task15-Item11-Live-HTTP-Results-20261212-110134.csv
