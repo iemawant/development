@@ -1,7 +1,7 @@
 # Task 15 — Item 14: Backup integrity and isolated restore rehearsal
 
 **Execution date:** 2026-12-12  
-**Disposition:** **PARTIAL / IN PROGRESS** — four pre-change reference files independently match the Task 12 manifest (4/4); a 2026-12-09 archive is now available locally, its SHA-256 and archive listing are recorded, and all four required paths appear in the listing. Full member-by-member verification and isolated extraction are pending owner execution of the prepared script. The separately referenced 2026-12-03 archive and provider metadata remain unverified.  
+**Disposition:** **COMPLETE for the agreed Item 14 scope (2026-12-12)** — the 2026-12-03 archive passed complete member-stream audit and isolated extraction; 4,319/4,319 regular files were verified, the symlink resolved within the isolated restore root, and the four approved 7-Dec pre-change rollback files matched 4/4. The responsible technical owner accepted provider-assisted recovery as the operational control for service-level components; independent database/mail/DNS/cron/configuration runtime restoration was not performed and is explicitly not claimed.  
 **Production impact:** None. No Production files, hosting settings, databases, mailboxes, DNS, or account state were changed.
 
 ## 1. Scope and acceptance boundary
@@ -228,3 +228,38 @@ The report and manifest remain on the owner's machine and were not uploaded; thi
 The 3-Dec archive has now passed the bounded technical checks required to establish that it is readable, extractable into an isolated directory, internally hash-consistent after extraction, has a resolving in-root symlink, and contains the exact four approved pre-change files. It is therefore a verified candidate for restoring those four HTML files if an authorized rollback is later required.
 
 Still unresolved: provider-generated backup creation time, backup job identifier and authoritative account scope; whether database/mail/DNS/cron/configuration service-level restore testing is required and feasible; and explicit acceptance of these boundaries by the responsible approver. No live restore, Production change, or Issue #15 comment was made.
+
+
+## 14. Owner acceptance and operational recovery decision — 2026-12-12
+
+**Disposition: COMPLETE for the agreed Item 14 acceptance scope, with explicitly recorded owner-accepted operational boundaries.**
+
+After reviewing the completed 3-Dec archive audit and isolated restore rehearsal, the responsible technical owner confirmed the following operational facts and acceptance decisions:
+
+1. DirectAdmin states that a manually requested backup becomes available in the hosting panel within at most one hour. The technical owner confirms that the date shown for a manually requested backup is the date on which that backup was generated, and that management is aware of this provider workflow. This is recorded as an **owner-confirmed provider-interface/operational statement**, not as an independently captured provider job export or backup-ID record.
+2. The technical owner confirms that rollback is available through the hosting provider's supported recovery process.
+3. The hosting provider restricts certain recovery-level permissions from customer accounts; the technical owner confirms that provider support is available to assist with recovery when needed.
+4. Based on these controls, the technical owner accepts provider-assisted recovery for service-level components (database, mail, DNS, cron and hosting configuration) rather than performing additional local service emulation for this item. Their live service-level restoration was **not tested in this rehearsal**; successful archive extraction must not be represented as proof that each service was independently restored and runtime-tested.
+
+### Final acceptance matrix
+
+| Requirement | Result | Evidence / boundary |
+|---|---|---|
+| 3-Dec archive identity | PASS | Owner-run local SHA-256 and exact byte size recorded |
+| Complete archive member-stream integrity | PASS | 4,319/4,319 regular files read and hashed; no duplicate/unsafe paths, read errors or size mismatches |
+| Full isolated filesystem extraction | PASS | 4,319/4,319 regular files extracted and post-extraction hashed |
+| Symlink safety and resolution | PASS | private_html -> ./public_html resolved inside isolated restore root |
+| Four approved 7-Dec pre-change rollback files | PASS 4/4 | Exact size and SHA-256 matches against approved reference manifest |
+| 9-Dec archive suitability for this four-file rollback set | NOT ACCEPTED | Its four extracted files match 0/4; do not use it as the rollback source for this batch |
+| Manual backup date semantics / availability window | OWNER-CONFIRMED | DirectAdmin panel statement and responsible technical-owner confirmation; provider job export not separately archived |
+| Rollback availability | OWNER-CONFIRMED | Provider-assisted rollback process confirmed by technical owner |
+| Database/mail/DNS/cron/config service-level rehearsal | NOT PERFORMED; OWNER-ACCEPTED BOUNDARY | Provider support is the recovery path; no claim of independent service restore/runtime validation |
+| Production restore or overwrite | NOT PERFORMED | No Production impact |
+
+### Closure rationale and limits
+
+The core purpose of Item 14 for the 7-Dec four-file change batch is satisfied: the correct 3-Dec archive was completely audited, restored to an isolated location, all extracted files were hash-verified, the symlink resolved safely, and the four exact pre-change rollback files matched 4/4. The later 9-Dec archive was explicitly excluded as a rollback source for this batch.
+
+The remaining provider provenance export and service-level rehearsal are recorded as owner-accepted operational boundaries, not silently marked as technical PASS. Recovery depends on the hosting provider's supported rollback and support process as confirmed by the responsible technical owner. If that provider workflow changes, or if a self-service database/mail/configuration restore guarantee is later required, those checks should be opened as a separate scoped task.
+
+No Production restore, overwrite, deploy, hosting configuration change, database import, mailbox operation, DNS change or cron change was performed. No archive, extracted account data, raw manifest or secrets were uploaded to GitHub. No Issue #15 comment, issue-state change or Team Board update was made.
