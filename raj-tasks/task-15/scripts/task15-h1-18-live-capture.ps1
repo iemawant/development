@@ -129,10 +129,10 @@ foreach ($target in $targets) {
 
     $profile = Join-Path $env:TEMP ("task15-h1-" + [guid]::NewGuid().ToString("N"))
     try {
-        $args = @("--headless","--disable-gpu","--disable-dev-shm-usage","--no-first-run",
+         $browserArgs = @("--headless","--disable-gpu","--disable-dev-shm-usage","--no-first-run",
             "--no-default-browser-check","--disable-extensions","--no-sandbox",
             "--virtual-time-budget=15000","--dump-dom","--user-data-dir=$profile",$url)
-        $raw = @(& $browser @args 2>&1)
+        $raw = @(& $browser @browserArgs 2> (Join-Path $outDir "chrome-stderr.log"))
         $browserExit = $LASTEXITCODE
         $dom = ($raw | Out-String)
         if ($dom -notmatch '(?is)<html\b') { $domError = "Browser did not return parseable HTML DOM." }
@@ -178,6 +178,7 @@ foreach ($target in $targets) {
         PageTitle=$title
         BaselineSourceH1Count=$baselineH1.Count
         LiveSourceH1Count=$sourceH1.Count
+        LiveSourceH1Text=($sourceH1 -join " || ")
         RenderedDOMH1Count=$renderedH1.Count
         RenderedH1Text=($renderedH1 -join " || ")
         H1Result=$h1Result
@@ -199,8 +200,9 @@ $results | ConvertTo-Json -Depth 5 | Set-Content -Encoding UTF8 -Path $json
 
 Write-Host ""
 Write-Host "========== SUMMARY =========="
-$results | Select-Object URL,HTTPStatus,FinalURL,LiveSourceH1Count,RenderedDOMH1Count,H1Result,NonH1SourceComparableHashMatch | Format-Table -AutoSize -Wrap
+$results | Select-Object URL,HTTPStatus,FinalURL,LiveSourceH1Count,LiveSourceH1Text,RenderedDOMH1Count,H1Result,NonH1SourceComparableHashMatch | Format-Table -AutoSize -Wrap
 Write-Host "CSV=$csv"
 Write-Host "JSON=$json"
 Write-Host "NOTE: Hash comparison removes all H1 elements and normalizes whitespace; a mismatch requires a focused diff and is not automatically proof of an unintended change."
+Write-Host "NOTE: LiveSourceH1Text is parsed from the HTTP response source. RenderedDOMH1Count is separately captured by Chrome."
 Write-Host "NOTE: This script performs read-only GET requests and local browser inspection only. It does not edit or deploy anything."
