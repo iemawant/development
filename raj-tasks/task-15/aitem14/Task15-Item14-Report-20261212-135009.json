@@ -1,0 +1,19 @@
+{
+  "status": "FAILED",
+  "archive": "C:\\Users\\Rayaneh Pardaz\\Downloads\\backup-Dec-09-2026-1.tar.gz",
+  "archive_sha256": "85586C6F4B5837C21DBCE63ED7BF8DE9DA0E555C134004C0BB3F94AC3A077386",
+  "restore_root": "C:\\Users\\Rayaneh Pardaz\\Desktop\\Task15-Item14-Restore-20261212-135009",
+  "started_at": "2026-12-12T13:50:09+0330",
+  "member_count": 4861,
+  "regular_file_count": 4336,
+  "directory_count": 524,
+  "symlink_count": 1,
+  "extracted_file_count": 0,
+  "extracted_bytes": 0,
+  "expected_files": [],
+  "warnings": [],
+  "errors": [
+    "Archive size mismatch: domains/rajtm.ir/public_html/services.html"
+  ],
+  "finished_at": "2026-12-12T13:50:10+0330"
+}

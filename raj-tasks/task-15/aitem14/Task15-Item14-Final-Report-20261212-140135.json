@@ -1,0 +1,27 @@
+{
+  "task": "RAJ Task 15 Item 14",
+  "status": "FAILED",
+  "archive": "C:\\Users\\Rayaneh Pardaz\\Downloads\\backup-Dec-09-2026-1.tar.gz",
+  "archive_size": 186845723,
+  "archive_sha256": "85586C6F4B5837C21DBCE63ED7BF8DE9DA0E555C134004C0BB3F94AC3A077386",
+  "expected_archive_size": 186845723,
+  "expected_archive_sha256": "85586C6F4B5837C21DBCE63ED7BF8DE9DA0E555C134004C0BB3F94AC3A077386",
+  "archive_identity_match": true,
+  "restore_root": "C:\\Users\\Rayaneh Pardaz\\Desktop\\Task15-Item14-Final-Restore-20261212-140135",
+  "started_at": "2026-12-12T14:01:35+0330",
+  "member_count": 4861,
+  "regular_file_count": 0,
+  "directory_count": 0,
+  "symlink_count": 0,
+  "total_regular_file_bytes": 0,
+  "preflight": "NOT_STARTED",
+  "extraction": "NOT_STARTED",
+  "file_hash_verification": "NOT_STARTED",
+  "symlink_verification": "NOT_STARTED",
+  "manifest": "C:\\Users\\Rayaneh Pardaz\\Desktop\\Task15-Item14-Final-Manifest-20261212-140135.csv",
+  "errors": [
+    "Colon in path component: imap/rajtm.ir/info/Maildir/cur/1793870145.M665522P1779742.server4c.irwebspace.com,S=1316,W=1355:2,a"
+  ],
+  "warnings": [],
+  "finished_at": "2026-12-12T14:01:35+0330"
+}
