@@ -863,3 +863,13 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - Direct live sitemap/robots fetch from the assistant's available web access was inaccessible; no current live status or 53 count is claimed.
 - Required next inputs: owner-run output folder from the committed PowerShell script and the exact 52-URL set/raw audit export from the 2026-12-12 RAJ Intelligence run.
 - No sitemap, robots, page, hosting or Search Console settings were changed. No GitHub Issue/Team Board comment was posted. Activity 2 is not marked complete.
+
+
+### Follow-up evidence — direct downloaded sitemap (2026-12-12)
+
+- Reviewed owner-supplied `ALL-left-evidence/sitemap.xml` (Git blob SHA `118f6e358a12fd7c13b2302b358147a1d5dbbd51`).
+- XML parser confirms 53 `loc` entries, 53 unique URLs, zero duplicates, all on the expected HTTPS host.
+- Compared with the archived pre-addition sitemap URL list: all 50 prior URLs remain; exactly three approved Blog Hub article URLs are added; no baseline URL is missing.
+- Owner-provided Search Console table independently reports Success, Last read Dec 10, 2026 and 53 discovered pages.
+- The intended 53-URL sitemap inventory is corroborated. The exact RAJ Intelligence 52-URL parser delta remains unresolved because the audit report does not include its exact URL list/raw sitemap response. Activity 2 remains open pending that exact set and page-level live HTTP/canonical/robots capture.
+- Detailed report and planning document updated. No Production or Search Console changes; no Issue/Team Board comment posted.
