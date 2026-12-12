@@ -349,3 +349,21 @@ Detailed sanitized evidence: [Item 14 — 3-Dec archive audit](../item14/ITEM14-
 ### Item 14 tooling update — 2026-12-12
 
 A dedicated isolated extractor/verifier is now committed at [`item14/scripts/task15-item14-dec03-isolated-restore.py`](../item14/scripts/task15-item14-dec03-isolated-restore.py). It pins the 3-Dec archive digest, rejects unsafe paths/duplicates/special entries, validates relative symlinks, hashes all extracted files and checks the four rollback references. It is designed to run in the owner's WSL2 environment; it has not yet been executed there. **Do not close Item 14** until its owner-run result, symlink check and required provenance/service-level decisions are recorded.
+
+
+### Item 14 isolated restore execution update — 2026-12-12
+
+The owner has now run the committed Dec-03 WSL2 restore script. The supplied terminal output confirms the expected archive SHA-256, successful extraction and post-extraction hashing of **4,319/4,319** regular files, successful resolution of the one `private_html -> ./public_html` symlink inside the isolated restore tree, and exact match of the four approved pre-change HTML references (**4/4**). Terminal result: `STATUS = PASS`.
+
+The isolated restore directory is `~/task15-item14-dec03-isolated-restore-20261212`; JSON report and CSV manifest remain local. They have not been uploaded because the full manifest may expose sensitive hosting/account paths.
+
+**Updated gates:**
+- [x] Extract the full 3-Dec archive into a new isolated WSL2 directory.
+- [x] Recompute and verify all extracted regular-file hashes against archive contents (4,319/4,319).
+- [x] Verify the single symlink target and resolution.
+- [x] Recheck the four required extracted HTML files against the approved pre-change manifest (4/4).
+- [ ] Obtain provider-generated creation timestamp, backup job ID and authoritative account scope.
+- [ ] Obtain responsible-approver decision on whether isolated database/mail/DNS/cron/configuration service-level restore tests are required; do not infer service restorability from archive membership.
+- [x] No Production restore, overwrite or hosting configuration change was performed.
+
+**Current disposition: Item 14 OPEN / PARTIAL.** The bounded archive and four-file restore rehearsal has passed. Provider provenance and service-level restore scope remain unresolved. No Issue #15 comment or board update until those gates are resolved or explicitly accepted.
