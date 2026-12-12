@@ -805,3 +805,11 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - Evidence is owner-run terminal output. The JSON report at `/home/rayaneh_pardaz/task15-item14-dec03-full-audit.json` has not been uploaded or independently inspected.
 - **Remaining:** complete isolated extraction of the 3-Dec archive, verify extracted four-file hashes and symlink resolution, obtain provider backup metadata/scope, and decide whether isolated database/mail/DNS/cron/config restore tests are required and feasible.
 - No Production restore or hosting change. No Issue #15 comment or Team Board update. Item 14 remains **OPEN / PARTIAL**.
+
+
+## 2026-12-12 — Item 14: isolated Dec-03 restore tooling prepared
+
+- Added `item14/scripts/task15-item14-dec03-isolated-restore.py`, a WSL2/Python standard-library extraction and verification script pinned to the recorded Dec-03 archive SHA-256.
+- The script refuses overwrite, rejects unsafe/duplicate paths and unsupported hardlink/special members, validates symlink targets remain inside the isolated restore root, hashes every extracted regular file and compares the four approved pre-change references.
+- Script execution remains owner-side because the archive exists on the owner's Windows/WSL filesystem, not in this GitHub connector environment. No claim of extraction PASS is made.
+- Item 14 remains OPEN / PARTIAL. No Issue #15 comment or board update.
