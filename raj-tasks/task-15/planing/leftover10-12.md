@@ -179,13 +179,18 @@
 - The Item 12 completion summary was posted to the Task #15 Team Board / Issue thread after documentation was finalized.
 
 
-### [ ] 13. Verify search indexation evidence where access permits
+### [!] 13. Verify search indexation evidence where access permits
 
-- HTTP 200, self-canonical, index/follow and sitemap membership do not prove that Google or Bing has indexed a URL.
-- Use authorized Search Console/Bing Webmaster Tools URL Inspection or equivalent evidence for the priority pages where connected access is available.
-- Record inspection date, indexed/not-indexed state, declared and selected canonical where provided, crawl status and any reported reason.
-- If account access is unavailable, mark indexation verification as blocked; do not infer indexation from a successful HTTP response or crawler report.
-- Submit indexing requests only when explicitly authorized and technically appropriate.
+**Status (2026-12-12): BLOCKED — authorized Google Search Console / Bing Webmaster URL Inspection access is unavailable. Not complete.**
+
+- Identified the OpenSEO project `RAJ Website Performance — Task 15` for `rajtm.ir` (project ID `6b0c1a3c-ae03-4255-92d1-c07c5b71ceeb`).
+- Read project context; Google Search Console is explicitly `connected=false`. No Bing Webmaster Tools property/URL Inspection connection is exposed in the available connected project integrations.
+- Authoritative URL Inspection count: **0**. No URL has been labelled indexed/not indexed; last crawl, Google-selected canonical and coverage reason remain unverified.
+- HTTP 200, self-canonical, index/follow and sitemap inclusion are not used as proof of indexation. Public `site:` search was not substituted for provider inspection.
+- No indexing request or IndexNow submission was made; no Production change was performed.
+- Evidence and unblock steps: [Item 13 indexation verification access blocker](../evidence/ITEM13-INDEXATION-VERIFICATION-BLOCKER-2026-12-12.md).
+- **Owner action required:** connect the authorized Google account with access to the verified `rajtm.ir` Search Console property; provide a Bing Webmaster connection/export if Bing verification is required. Resume URL inspection after access is available.
+
 
 ### [ ] 14. Backup integrity and isolated restore rehearsal
 
