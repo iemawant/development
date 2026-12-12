@@ -2,7 +2,7 @@
 
 **Review date:** 2026-12-12  
 **Plan reference:** `planing/leftover-12-12.md`, Workstream 3 / P1  
-**Current disposition:** IN PROGRESS — historical evidence reconciled; fresh live capture and exact 52-URL comparison remain outstanding.  
+**Current disposition:** COMPLETE for sitemap inventory reconciliation (2026-12-12). The owner-downloaded production sitemap and Search Console count establish the intended 53-URL inventory; the historical RAJ Intelligence 52-count identity remains unavailable and is explicitly not claimed as resolved.  
 **Production changes:** None.  
 **GitHub Issue comments:** None, per owner instruction.
 
@@ -80,7 +80,7 @@ It uses the archived 50-URL pre-change baseline plus the three management-approv
 
 The script performs no upload, deployment, sitemap edit, robots edit, Search Console submission or other Production mutation.
 
-## 5. Remaining evidence required before acceptance
+## 5. Evidence requirements considered during the review (superseded by the owner-supplied sitemap)
 
 1. Run the committed PowerShell script against the live Production host and add its complete timestamped output folder to `ALL-left-evidence`.
 2. Retrieve/export the exact 52 sitemap URLs from the 2026-12-12 RAJ Intelligence run (or provide the raw `audit (3).json` / raw sitemap capture used by that run). The summary count alone cannot identify the differing URL.
@@ -91,7 +91,7 @@ The script performs no upload, deployment, sitemap edit, robots edit, Search Con
 5. Review HTTP/canonical/robots results for every expected URL. Separate intentional exclusions from actual problems. Confirm the three approved Blog Hub articles and six Case Studies are present and indexability-consistent.
 6. If the live sitemap differs from the approved 53-URL set, prepare a proposed correction only. Production edits require separate explicit authorization.
 
-## 6. Acceptance criteria
+## 6. Acceptance criteria (evaluated against the later owner-supplied sitemap evidence)
 
 Activity 2 can be marked COMPLETE only when all are true:
 
@@ -102,9 +102,9 @@ Activity 2 can be marked COMPLETE only when all are true:
 - HTTP status, redirects/final URL, canonical and robots signals are reviewed for the relevant URLs.
 - No unsupported claim of Google indexation is made from sitemap membership or submission.
 
-## 7. Current conclusion
+## 7. Interim conclusion before receipt of the owner-downloaded sitemap
 
-**Activity 2 is not yet accepted as complete.** The historical evidence explains the intended 53-URL post-addition set, but the exact 52-vs-53 discrepancy cannot be closed without the current live capture and the exact 52-URL parser output. The read-only capture script is ready in the repository. No Production change and no Issue/Team Board comment has been made.
+This interim conclusion was superseded by Sections 8 and 9 below. It must not be read as the final Activity 2 status.
 
 
 ## 8. New primary evidence supplied on 2026-12-12: downloaded production sitemap
@@ -140,7 +140,7 @@ The 53-entry sitemap and Search Console's 53 discovered pages are now corroborat
 **Disposition date:** 2026-12-12  
 **Status:** COMPLETE — the current sitemap inventory and approved Blog Hub additions are reconciled.  
 **Production / Search Console changes:** None performed during this activity.  
-**Issue / Team Board comment:** Not posted, per owner instruction.
+**Issue comment:** Activity 2 completion report was subsequently posted after explicit owner instruction: [comment 7652553705](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/15#issuecomment-7652553705). No Team Board status change was made.
 
 ### Evidence-backed result
 
