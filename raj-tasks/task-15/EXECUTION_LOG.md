@@ -938,3 +938,15 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - Created `evidence/ACTIVITY6-SEARCH-CONSOLE-FOLLOWUP-2026-12-12.md` and updated Activity 6 in `planing/leftover-12-12.md`.
 - **Status PARTIAL:** owner decisions for two 404s, cross-demo aliases, Tala Javaher/Lumea/Classic indexability and merchant-rich-result intent remain; live HTTP/redirect checks and newer Google crawls remain outstanding.
 - No Production edits, canonical/noindex/schema changes, Request Indexing, or Issue #15 comment for Activity 6.
+
+
+## 2026-12-12 — Activity 6 COMPLETE: Search Console follow-up, owner decisions and reported remediation
+
+- Reconciled the 154 stored URL Inspection records and all exception classes; preserved the fact that the 10 targeted re-reads did not return newer `lastCrawlTime` values and are not fresh crawls.
+- Owner identified the legacy destinations `/demos/raj-marmar/` → `/demos/marmar/` and `/demos/mobile-store/` → `/demos/arka-phone/`, added the corresponding `.htaccess` redirects and reported successful testing. Recorded as owner-reported/owner-tested; no independent post-change response trace was available to the assistant.
+- Owner reports correcting the suspicious canonical declarations from the reviewed list. Google-stored canonical selections remain historical until a subsequent crawl.
+- Owner confirmed the 19 recorded noindex exclusions are intentional under the current strategy; they remain in place. No broad noindex removal or indexing request was made.
+- Owner reports applying the page-level `WebSite` + `WebPage` schema to Roastkhaneh, Aniline and Volta. These concept demos are not to assert unsupported merchant, Product, Offer, Review or AggregateRating claims.
+- The assistant could not retrieve the three live pages in this run because DNS resolution failed. The exact deployed JSON-LD and post-change canonical/redirect set were not independently inspected. Rich Results Test / Schema.org Validator output was not supplied; no external validator PASS is claimed.
+- Updated `evidence/ACTIVITY6-SEARCH-CONSOLE-FOLLOWUP-2026-12-12.md` and Workstream 8 in `planing/leftover-12-12.md` to COMPLETE for owner decisions, reported remediation and evidence-based disposition, with recrawl and independent verification limits explicit.
+- No new Production changes by the assistant, no indexing requests, no Issue #15 comment, no Team Board update and no issue-state change. Task #15 remains In Progress.
