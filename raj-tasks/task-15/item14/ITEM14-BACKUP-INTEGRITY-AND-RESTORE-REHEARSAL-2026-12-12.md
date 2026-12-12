@@ -155,7 +155,7 @@ The four files extracted from the 9-Dec archive were compared with the Task 12 /
 | `domains/rajtm.ir/public_html/services.html` | 15,594 | `9DD55CF69C803237BED4A7493130AC2BE18983A4F6A2D9590F1C6BC5D8A15B20` | FAIL |
 | `domains/rajtm.ir/public_html/cafe-restaurant.html` | 16,465 | `628BDB0C4D16AE66FDE3D8FC0E1E0EC08EFAF3836E015EAB259AA5B0830903FE` | FAIL |
 | `domains/rajtm.ir/public_html/packages.html` | 23,791 | `E43775EC0219B1F784F11B08E655EDC4E86861B6F3D1BFE2EDF50C9D3F1E85D1` | FAIL |
-| `domains/rajtm.ir/public_html/contact.html` | 14,466 | `B23897C049EA35F93C26BA3176A97C4AF2413D56A66F8A0C4E62982BD513D` | FAIL |
+| `domains/rajtm.ir/public_html/contact.html` | 14,466 | `B23897C049EA35F93C26BA3176A97C4AF2413D56A66F8A98A0C4E62982BD513D` | FAIL |
 
 The pre-change reference sizes are 15,657 / 16,535 / 23,855 / 14,529 bytes respectively, with hashes recorded in Section 3 and `ISOLATED-RESTORE-MANIFEST.csv`. The 9-Dec archive copies are therefore **not byte-identical to the approved 7-Dec pre-change rollback set**. This does not indicate archive corruption: the archive extraction verifier confirms that the extracted files match the bytes stored in the archive. It means this archive cannot presently be accepted as the exact rollback source for those four 7-Dec changes.
 
