@@ -379,3 +379,4 @@ The report reconciles 68 prior-evidence targets and 70 live-checked targets. It 
 
 - [Activity 7 — Core Web Vitals field and lab review](ACTIVITY7-CORE-WEB-VITALS-FIELD-AND-LAB-REVIEW-2026-12-12.md)
 - [Activity 8 — Original Task #15 scope evidence crosswalk](ACTIVITY8-ORIGINAL-SCOPE-EVIDENCE-CROSSWALK-2026-12-12.md)
+- [Activity 9 — Final evidence reconciliation and management decision package](ACTIVITY9-FINAL-EVIDENCE-RECONCILIATION-2026-12-12.md)
