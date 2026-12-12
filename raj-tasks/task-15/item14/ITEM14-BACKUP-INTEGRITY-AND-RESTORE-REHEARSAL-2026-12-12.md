@@ -195,3 +195,8 @@ The owner subsequently downloaded `backup-Dec-03-2026-1.tar.gz` to the local Dow
 This materially changes the rollback-source assessment: **the 3-Dec archive contains the exact four approved pre-change files (4/4)**, whereas the 9-Dec archive's corresponding files matched 0/4. The 3-Dec archive is therefore the preferred rollback candidate for this four-file batch, but it is not yet fully accepted as a restore artifact.
 
 **Still pending:** isolated filesystem extraction of the complete 3-Dec archive; verification of the extracted four files and symlink resolution; provider-generated backup timestamp, job ID and scope; and any required isolated service-level restore tests for database/mail/DNS/cron/configuration. No Production restore occurred. The complete audit transcript is summarized in `ITEM14-DEC03-ARCHIVE-AUDIT-2026-12-12.md`.
+
+
+## 12. Dec-03 isolated restore script prepared
+
+A dedicated WSL2/Python standard-library extractor and verifier is committed at `item14/scripts/task15-item14-dec03-isolated-restore.py`. It pins the expected archive SHA-256, rejects unsafe/duplicate paths and unsupported hardlink/special entries, extracts regular files into a new isolated WSL home directory, validates relative symlink targets before creating links, hashes every extracted file and checks the four pre-change references. It has not yet been executed against the owner-local archive; Item 14 remains open pending owner execution and provider/service-level evidence. See `ITEM14-DEC03-ARCHIVE-AUDIT-2026-12-12.md`.
