@@ -325,3 +325,12 @@ The report reconciles 68 prior-evidence targets and 70 live-checked targets. It 
 - Candidate patch: `../task15-item11/candidate-patch/`; static validation 18/18 relationship checks and 8/8 title/H1 preservation.
 - Owner-confirmed local results: 8/8 pages, 18/18 destinations, desktop/mobile review and keyboard destination activation PASS. Screenshots unavailable; separate focus-indicator assessment not supplied. Manual results are not described as automated independent verification.
 - No Production deployment or host configuration change. Item 11 complete for local-only scope; next active item 12. Parent Task #15 remains open/in progress.
+
+
+## 2026-12-12 — Item 12 interim comparative RAJ Intelligence review
+
+- [Item 12 interim comparative re-audit](ITEM12-COMPARABLE-RAJ-INTELLIGENCE-REAUDIT-INTERIM-2026-12-12.md): comparison of the two historical 189-URL RAJ Intelligence JSON exports, run settings and status/finding deltas; review of the 2026-12-10 53-target priority capture; 18 new raw-HTML duplicate-H1 candidates; provenance and limitations.
+- Original baseline JSON: `raj-tasks/RAJ-Intelligence/RAJ-Intelligence7.0-report.json`, blob SHA `10bd7f07387a00f58ca396a760272608390b9c1d`.
+- Second historical JSON: `raj-tasks/RAJ-Intelligence/reports/audit (2).json`, blob SHA `4ff7e68072c4df5380f89c48db1da196092876c1`.
+- Latest available priority capture: `../Task15-Priority-Audit-20261210-115124/` (53 targets, not a full RAJ Intelligence crawl).
+- **Status:** IN PROGRESS. A fresh complete raw JSON export from the Windows-local RAJ Intelligence 7.0 app is required to meet Item 12 acceptance. No Issue comment or Team Board update was made.
