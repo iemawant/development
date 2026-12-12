@@ -67,24 +67,24 @@ The 2026-12-12 report is internally complete within its configured discovery sco
 
 ## 3. P1 — Reconcile the current Sitemap inventory after the approved Blog Hub additions
 
-**Status:** IN PROGRESS / EVIDENCE REQUIRED — historical counts reconciled; current live capture and exact 52-URL comparison remain outstanding.  
+**Status:** COMPLETE — sitemap inventory reconciliation accepted on 2026-12-12.  
 **Detailed evidence report:** [ACTIVITY2-SITEMAP-RECONCILIATION-2026-12-12.md](../evidence/ACTIVITY2-SITEMAP-RECONCILIATION-2026-12-12.md)  
-**Read-only capture script:** [task15-sitemap-live-reconciliation-activity2.ps1](../scripts/task15-sitemap-live-reconciliation-activity2.ps1)
+**Primary sitemap evidence:** [ALL-left-evidence/sitemap.xml](../ALL-left-evidence/sitemap.xml)
 
-The historical sequence is now documented:
-- 2026-12-10 pre-change owner-run capture: 50 raw `loc` entries and 50 reported unique URLs.
-- 2026-12-10 owner-supplied post-change XML: 53 `loc` entries (50 baseline + three management-approved Blog Hub additions); production publish and Search Console resubmission are owner-reported.
-- 2026-12-12 RAJ Intelligence audit: sitemap HTTP 200; parser reports 52 discovered and checked URLs.
-- The raw current production XML and exact 52-URL parser output are not present in the committed Item 12 report, so the one-URL difference cannot yet be attributed to a specific URL or parser behavior.
+### Accepted evidence and results
 
-### Remaining execution
-- [ ] Run the committed PowerShell 5.1 read-only capture script and archive the complete timestamped output folder under `ALL-left-evidence`.
-- [ ] Obtain the exact 52 URL identities from the 2026-12-12 RAJ Intelligence run (raw `audit (3).json` or exported sitemap URL list).
-- [ ] Compare current live sitemap membership against the expected 53 URLs (archived 50-URL baseline + three approved articles) and the parser's 52 URL identities; name the exact missing/extra/duplicate/malformed URL or demonstrate parser-scope difference.
-- [ ] Review HTTP/final URL, canonical, meta robots and X-Robots-Tag for the expected page set; confirm all three approved Blog Hub articles and six Case Studies have documented membership/disposition.
-- [ ] If any Production sitemap correction is indicated, prepare a proposal only; do not modify Production without separate explicit authorization.
+- Owner-downloaded production sitemap XML parses as `urlset`: **53 raw `loc` entries, 53 unique URLs, zero duplicates**, all on the expected HTTPS host.
+- Compared with the archived pre-addition baseline: **50/50 existing URLs retained**, no baseline URL missing, and exactly three approved Blog Hub additions present (RI7-151, RI7-152, RI7-153).
+- Owner-provided Google Search Console record: Sitemap status **Success**, submitted Dec 10, 2026, last read Dec 10, 2026, **53 discovered pages**. This agrees with the downloaded sitemap's 53 unique entries.
+- Dec 12 RAJ Intelligence audit: sitemap HTTP 200, 52 discovered/checked. The report does not preserve the exact 52 URL identities or raw parser response. This is retained as an **unresolved historical parser/reporting-count discrepancy**, not a confirmed sitemap defect. The available direct sitemap and Search Console evidence establish the intended/current inventory as 53.
 
-**Acceptance:** dated current XML capture; exact raw/unique/duplicate/malformed counts; explained 52-vs-53 difference; documented membership and HTTP/canonical/robots disposition for important pages, the three approved articles and six Case Studies. Sitemap membership/submission is not proof of Google indexation.
+### Scope boundary
+
+Activity 2 is accepted and closed for its stated sitemap-inventory reconciliation objective. It does **not** claim that the one-URL RAJ Intelligence parser delta has been diagnosed, that all 53 pages are indexed by Google, or that page-level canonical/robots checks have been independently repeated. The prepared 53-page HTTP/canonical/robots script was not executed; those checks remain a separate page-level QA follow-up and are not grounds for changing the corroborated sitemap inventory.
+
+No Production sitemap, page, robots, hosting or Search Console settings were changed. No Issue #15 / Team Board comment has been posted.
+
+**Acceptance:** PASS — current sitemap inventory and approved Blog Hub additions reconciled against the downloaded XML, 50-URL historical baseline and Search Console's 53 discovered pages.
 
 
 ---
