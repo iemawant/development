@@ -144,34 +144,33 @@ No WAF, ModSecurity, firewall, CDN, server or Production setting was changed; no
 
 ## 6. P1 — Resolve Schema semantic findings RI7-155, RI7-156 and RI7-157
 
-**Status:** BLOCKED — technical review and recommendation complete; explicit owner/manager decisions required before local patching.  
-**Evidence:** [SCHEMA-PRIORITIZED-QA-2026-12-10.md](../evidence/SCHEMA-PRIORITIZED-QA-2026-12-10.md), including the 2026-12-12 execution follow-up.
+**Status:** COMPLETE — owner-approved local schema remediation prepared and JSON syntax/semantic guard checks passed. Production deployment is not authorized.  
+**Evidence:** [SCHEMA-PRIORITIZED-QA-2026-12-10.md](../evidence/SCHEMA-PRIORITIZED-QA-2026-12-10.md), Activity 5 section 7; patched HTML copies under [activity5/patches](../activity5/patches/).
 
-### Recheck completed
+### Owner decisions received (2026-12-12)
 
-Re-read the three captured demo HTML files and their matching Case Study HTML files in `Task15-Priority-Audit-20261210-115124/html/`. The demo JSON-LD is parseable (the prior 9/9 syntax check remains the recorded result); the matching Case Study pages have no JSON-LD. The archived captures identify these as concept showcases, not verified operating customer businesses. These are owner-provided 2026-12-10 captures, not a new live crawl.
+The owner confirmed all three pages are concept-only demonstrations and must not be represented as real operating customer businesses. The confirmation authorizes repository-local patch preparation only.
 
-### Recommended disposition / decisions required
+### Applied local-only dispositions
 
-| Finding | Recommended local-only change | Owner confirmation required |
+| Finding | Patch | Disposition |
 |---|---|---|
-| RI7-155 Nova Pet | Replace `LocalBusiness` and remove telephone, priceRange, address and openingHours. Use concept `WebPage`/`CreativeWork` with RAJ as creator and only verified page facts. | Confirm this is a concept demo, not a real operating business. |
-| RI7-156 Pari Gold | Replace `JewelryStore` and remove unverified phone, priceRange, address, openingHours and Instagram `sameAs`. Use concept `WebPage`/`CreativeWork`. | Confirm concept-only identity and that listed business/contact/social details are not real verified entity facts. |
-| RI7-157 Takapo | Remove merchant `Organization`/`OnlineStore` identity, placeholder `.example` email and generic demos-directory `sameAs`; use concept `WebPage`/`CreativeWork`. Retain `WebSite`/`SearchAction` only if its search route is verified functional. | Confirm concept-only identity and whether the hash search route works as represented. |
+| RI7-155 Nova Pet | `activity5/patches/nova-pet.html` | Replaced `LocalBusiness` with `WebPage`; removed telephone, priceRange, address and openingHours. |
+| RI7-156 Pari Gold | `activity5/patches/pari-gold.html` | Replaced `JewelryStore` with `WebPage`; removed telephone, priceRange, address, openingHours and Instagram `sameAs`. |
+| RI7-157 Takapo | `activity5/patches/takapo.html` | Replaced Organization/WebSite/OnlineStore graph with `WebPage`; removed placeholder email, generic `sameAs` and unverified `SearchAction`. The archived evidence did not include the JavaScript source/runtime proof needed to establish that the hash search route works. |
 
-### Next gated steps
+Each patched page retains only page-level name, description, canonical URL, language and image in JSON-LD. Original audit captures remain unchanged. Other HTML, canonical, robots, title, styles and scripts are retained in the proposed copies.
 
-- [ ] Receive explicit owner confirmation for Nova Pet.
-- [ ] Receive explicit owner confirmation for Pari Gold.
-- [ ] Receive explicit owner confirmation for Takapo and search-route behavior.
-- [ ] Prepare exact local-only schema diffs after approval.
-- [ ] Validate JSON syntax, Schema.org type/property semantics, canonical/mainEntityOfPage and visible-content consistency.
-- [ ] Run applicable validators and record actual results; do not claim Rich Results eligibility or display without evidence.
-- [ ] Present diffs and regression evidence for separate Production authorization.
+### Validation and limitations
 
-No local patch or Production change was made because the plan explicitly requires owner decisions first. No address, phone, hours, prices, reviews, offers, availability or real merchant identity was invented.
+- One JSON-LD script per page: 3/3 replaced.
+- JSON syntax via `JSON.parse`: 3/3 PASS.
+- Page type, canonical URL and required page fields: 3/3 PASS.
+- Prohibited merchant identity/contact/social/search claims absent from the patched JSON-LD: 3/3 PASS.
+- Google Rich Results Test and Schema.org Validator were not run; no external validator or rich-result eligibility PASS is claimed.
+- Source basis is the owner-provided 2026-12-10 capture, not a fresh live crawl. Takapo search behavior remains unverified. Visible storefront copy in Pari Gold/Takapo remains outside this schema-only patch.
 
-**Acceptance:** BLOCKED pending all three explicit identity decisions. Activity 5 is not complete; no Production deployment is authorized.
+**Acceptance:** COMPLETE for approved local schema remediation and the stated static checks. **Production deployment: NOT AUTHORIZED**; requires separate explicit approval, live capture/regression and external validation.
 
 ---
 
