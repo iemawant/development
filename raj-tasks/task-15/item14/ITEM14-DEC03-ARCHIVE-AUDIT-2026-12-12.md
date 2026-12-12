@@ -91,3 +91,35 @@ python3 ~/task15-item14-dec03-isolated-restore.py
 ```
 
 First copy the committed script from the Windows working tree into WSL home, or download/copy the repository file there. Expected local outputs are `~/task15-item14-dec03-restore-report.json` and `~/task15-item14-dec03-restore-manifest.csv`; extraction destination is `~/task15-item14-dec03-isolated-restore-20261212`. The script is prepared but has **not** been run by the assistant on the owner's machine. Owner execution and review remain required.
+
+
+## Owner-run isolated extraction and post-extraction verification — 2026-12-12
+
+**Result: PASS.** The owner ran the committed WSL2/Python script against the local archive and supplied the terminal output in the working conversation.
+
+- Archive bytes: **184,823,316**.
+- Archive SHA-256: `e8893e9ef9c6435a48fb4d67af852a9ede4d199923f85a72bea67bc9818162b6` — matches the pinned expected digest.
+- Extracted and re-hashed regular files: **4,319/4,319**.
+- Symlink: `domains/rajtm.ir/private_html -> ./public_html`; reported resolved target is `/home/rayaneh_pardaz/task15-item14-dec03-isolated-restore-20261212/domains/rajtm.ir/public_html`.
+- Required pre-change references: **4/4 exact size and SHA-256 matches**.
+- Script terminal result: `STATUS = PASS`.
+- Isolated restore directory: `/home/rayaneh_pardaz/task15-item14-dec03-isolated-restore-20261212`.
+- Local JSON report: `/home/rayaneh_pardaz/task15-item14-dec03-restore-report.json`.
+- Local CSV manifest: `/home/rayaneh_pardaz/task15-item14-dec03-restore-manifest.csv`.
+
+The extraction was performed in the WSL home directory, not on Production. The archive itself was not modified. The supplied terminal output is owner-run evidence; the JSON and CSV remain local and have not been independently inspected in this GitHub environment. Do not upload the extracted account tree or raw manifest because they may contain sensitive hosting and mailbox paths.
+
+### Updated acceptance matrix
+
+| Check | Result |
+|---|---|
+| Archive SHA-256 and identity | PASS |
+| Full archive member-stream audit | PASS — 4,319/4,319 |
+| Isolated filesystem extraction and post-extraction hashing | PASS — 4,319/4,319 |
+| Symlink target and resolution | PASS — one link, resolves within isolated restore root |
+| Four approved pre-change HTML references | PASS — 4/4 |
+| Provider provenance, job ID and authoritative account scope | PENDING |
+| Database/mail/DNS/cron/config service-level restore rehearsal | NOT TESTED / scope decision required |
+| Production restore | NOT PERFORMED |
+
+**Conclusion:** the 3-Dec archive has passed archive integrity, complete isolated extraction, symlink resolution and the exact four-file rollback-reference checks. It is technically verified as a candidate for the four-file rollback set. This does not establish provider provenance or full service-level restorability. Item 14 remains **OPEN / PARTIAL** until the remaining acceptance gates are resolved or explicitly waived by the responsible approver.
