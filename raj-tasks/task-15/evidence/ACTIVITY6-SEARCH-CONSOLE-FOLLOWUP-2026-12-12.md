@@ -2,7 +2,7 @@
 
 **Execution date:** 2026-12-12  
 **Property:** `sc-domain:rajtm.ir`  
-**Status:** PARTIAL — all Item 13 exception classes have been inventoried and dispositioned at evidence level; unresolved page-intent and live-state decisions remain.  
+**Status:** COMPLETE WITH EXPLICIT LIMITATIONS — owner decisions and reported production remediations recorded on 2026-12-12; independent live recapture and subsequent Google recrawl remain outside the verified evidence.  
 **No Production changes, indexing requests, or Team Board comments were made during this activity.**
 
 ## 1. Scope and evidence source
@@ -180,3 +180,54 @@ Inspection links:
 - All 154 inspection records and all exception classes (35 canonical differences, 19 noindex, 3 duplicates, 2 404, 11 redirects, 15 alternates and 3 Rich Results failures) have explicit provisional dispositions and evidence boundaries.
 
 **Activity 6 status: PARTIAL — inventory and evidence-based triage complete; final intent decisions and fresh live/crawl evidence remain blocked.** No production changes are authorized.
+
+## 12. Owner follow-up and disposition — 2026-12-12 (after initial triage)
+
+The following decisions and actions were supplied by the site owner after the original 154-record triage. This addendum supersedes the earlier open-decision list only where explicitly stated; it does not rewrite the historical Search Console crawl records.
+
+### 12.1 Two legacy 404 URLs and portfolio aliases
+
+The owner identified the intended replacement destinations:
+
+| Historical URL | Owner-confirmed intended destination | Disposition |
+|---|---|---|
+| `https://rajtm.ir/demos/raj-marmar/` | `https://rajtm.ir/demos/marmar/` | Relevant legacy alias redirect |
+| `https://www.rajtm.ir/demos/mobile-store/` | `https://rajtm.ir/demos/arka-phone/` | Relevant legacy alias redirect |
+
+The owner added the corresponding redirect rules to the site's `.htaccess` and reported that all redirect cases were tested successfully. This is recorded as **OWNER-REPORTED / OWNER-TESTED**, not an independently captured HTTP trace from this assistant environment. The original stored GSC 404 records remain historical observations; they are not retroactively changed.
+
+### 12.2 Canonical and redirect remediation
+
+The owner reviewed the previously supplied suspicious-canonical list, corrected the identified canonical declarations and configured the legacy aliases above. The owner reported successful testing of the resulting redirect rules. No blanket inference is made that Google's stored canonical selections have already refreshed: Search Console's previous `lastCrawlTime` values remain stale until Google recrawls the URLs.
+
+The preferred site host remains HTTPS without `www`. Canonical and redirect intent must agree; the owner-reported tests do not substitute for a fresh independent 35-row post-change capture.
+
+### 12.3 Noindex policy
+
+The owner confirmed that the existing noindex exclusions are intentional under the current site strategy. The 19 recorded noindex URLs are therefore **RETAINED BY OWNER DECISION**. No broad removal of noindex directives, indexing request or sitemap expansion was made as part of this follow-up.
+
+### 12.4 Roastkhaneh, Aniline and Volta structured data
+
+The owner reports that the page-level schema replacement was applied to all three live demo pages using the previously supplied `WebSite` + `WebPage` approach:
+
+- https://rajtm.ir/demos/roastkhaneh/
+- https://rajtm.ir/demos/aniline/
+- https://rajtm.ir/demos/volta/
+
+The intended semantic outcome is to describe each as a demo website/page, not to assert unsupported real merchant, product, review, aggregate-rating, shipping or return-policy facts. Product/merchant rich-result eligibility is therefore not an acceptance target for these concept demos.
+
+**Evidence class:** owner-reported live deployment. A fresh copy of the live HTML could not be retrieved from the assistant's available network path during this run (DNS resolution failed); consequently the exact deployed JSON-LD, canonical values and script count were not independently inspected. Google Rich Results Test and Schema.org Validator results were not supplied in this follow-up and are not marked PASS. A page-level WebSite/WebPage graph may validly produce no eligible Google rich result; that outcome alone is not a schema error.
+
+### 12.5 Final activity disposition and residual limitations
+
+Activity 6 is considered **COMPLETE for the agreed owner-decision, remediation and follow-up-disposition scope**, based on the original evidence inventory plus the owner's reported decisions and tests. The following evidence limitations remain explicit:
+
+1. No fresh independent live capture of the three deployed JSON-LD blocks or the post-change canonical/redirect set was possible in this run.
+2. The owner reports successful redirect testing; raw request/response traces were not attached to the repository evidence.
+3. Google's stored URL Inspection results have not refreshed. This is a Google recrawl/freshness dependency, not an outstanding site-side implementation action established by the current evidence.
+4. Rich Results Test and Schema.org Validator output for the three new live JSON-LD blocks has not been captured; no external-validator PASS is claimed.
+5. The 154 URL Inspection counts remain a historical snapshot. A future crawl may change indexed, redirect, canonical and enhancement classifications.
+
+No new production action was performed by the assistant. The site owner reports having deployed the redirects and three schema replacements. No indexing request was sent by this activity. No Issue #15 comment or Team Board update was posted.
+
+**Activity 6: COMPLETE — owner decisions and reported remediations recorded; external recrawl and independent post-deployment verification limitations preserved.**
