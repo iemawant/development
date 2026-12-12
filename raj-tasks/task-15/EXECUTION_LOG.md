@@ -813,3 +813,17 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - The script refuses overwrite, rejects unsafe/duplicate paths and unsupported hardlink/special members, validates symlink targets remain inside the isolated restore root, hashes every extracted regular file and compares the four approved pre-change references.
 - Script execution remains owner-side because the archive exists on the owner's Windows/WSL filesystem, not in this GitHub connector environment. No claim of extraction PASS is made.
 - Item 14 remains OPEN / PARTIAL. No Issue #15 comment or board update.
+
+
+## 2026-12-12 — Item 14: owner-run Dec-03 isolated restore PASS
+
+- Owner executed the committed `item14/scripts/task15-item14-dec03-isolated-restore.py` in WSL2 / Ubuntu 24.04.
+- Archive size: 184,823,316 bytes; SHA-256 matched the pinned Dec-03 digest `e8893e9ef9c6435a48fb4d67af852a9ede4d199923f85a72bea67bc9818162b6`.
+- Full isolated extraction and post-extraction hashing: **4,319/4,319 regular files**.
+- Symlink `domains/rajtm.ir/private_html -> ./public_html` was created and resolved to the isolated `public_html` directory.
+- Approved pre-change HTML references: **4/4 exact size and SHA-256 matches**.
+- Owner-supplied terminal result: `STATUS = PASS`.
+- Local report and manifest are at `~/task15-item14-dec03-restore-report.json` and `~/task15-item14-dec03-restore-manifest.csv`; neither was uploaded. Extracted account data and raw manifest remain private.
+- Detailed evidence updated in `item14/ITEM14-DEC03-ARCHIVE-AUDIT-2026-12-12.md` and `item14/ITEM14-BACKUP-INTEGRITY-AND-RESTORE-REHEARSAL-2026-12-12.md`.
+- Remaining acceptance gates: provider-generated creation timestamp/job ID/account scope; responsible-approver decision on database/mail/DNS/cron/configuration service-level testing. No Production restore or hosting change.
+- No Issue #15 comment or Team Board update. Item 14 remains **OPEN / PARTIAL** pending those decisions/evidence.
