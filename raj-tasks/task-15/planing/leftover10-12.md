@@ -179,17 +179,20 @@
 - The Item 12 completion summary was posted to the Task #15 Team Board / Issue thread after documentation was finalized.
 
 
-### [!] 13. Verify search indexation evidence where access permits
+### [x] 13. Verify search indexation evidence where access permits
 
-**Status (2026-12-12): BLOCKED — authorized Google Search Console / Bing Webmaster URL Inspection access is unavailable. Not complete.**
+**Status (2026-12-12): COMPLETE — Search Console connected; all 154 URLs returned by the 3-month GSC page-performance report inspected and documented.** This is completion of the evidence-gathering scope, not remediation of every discovered issue.
 
-- Identified the OpenSEO project `RAJ Website Performance — Task 15` for `rajtm.ir` (project ID `6b0c1a3c-ae03-4255-92d1-c07c5b71ceeb`).
-- Read project context; Google Search Console is explicitly `connected=false`. No Bing Webmaster Tools property/URL Inspection connection is exposed in the available connected project integrations.
-- Authoritative URL Inspection count: **0**. No URL has been labelled indexed/not indexed; last crawl, Google-selected canonical and coverage reason remain unverified.
-- HTTP 200, self-canonical, index/follow and sitemap inclusion are not used as proof of indexation. Public `site:` search was not substituted for provider inspection.
-- No indexing request or IndexNow submission was made; no Production change was performed.
-- Evidence and unblock steps: [Item 13 indexation verification access blocker](../evidence/ITEM13-INDEXATION-VERIFICATION-BLOCKER-2026-12-12.md).
-- **Owner action required:** connect the authorized Google account with access to the verified `rajtm.ir` Search Console property; provide a Bing Webmaster connection/export if Bing verification is required. Resume URL inspection after access is available.
+- Verified OpenSEO project `RAJ Website Performance — Task 15`, project ID `6b0c1a3c-ae03-4255-92d1-c07c5b71ceeb`; Search Console connected to `sc-domain:rajtm.ir`.
+- Retrieved final Web page-performance rows for 2026-09-09 through 2026-12-09; 154 unique URLs returned. Inspected **154/154** using URL Inspection in batches of no more than 10.
+- Coverage states: **104 Submitted and indexed; 11 Page with redirect; 15 Alternate page with proper canonical tag; 19 Excluded by noindex; 3 Duplicate without user-selected canonical; 2 Not found (404)**.
+- Recorded **35 user-declared vs Google-selected canonical differences**. These are review signals, not automatically 35 defects; validate intent and content identity before changing them.
+- Three URLs returned Rich Results FAIL: Roastkhaneh, Aniline and Volta. Rich-result eligibility is separate from indexability.
+- Owner-provided Shirt Print Live Test (2026-12-12 12:52 local) confirmed fetch/indexing eligibility and the owner submitted Request Indexing. A subsequent stored URL Inspection now reports **Submitted and indexed**, last crawl 2026-12-12T09:24:37Z, with user and Google canonical both `https://rajtm.ir/demos/shirt-print/`.
+- Darokhaneh's stored inspection remains dated 2026-12-09 and still reflects the former user canonical to `/mehrgan-pharmacy/`; after the owner's live correction it needs a fresh Live Test / recrawl before the new declaration is reflected in stored index data. Nabz stored inspection is dated 2026-11-03; user reports both slash variants resolve to the same page. These are follow-up recrawl checks, not blockers to completion of evidence capture.
+- Detailed URL-level results, canonical mismatches, noindex/duplicate/404 exceptions, Rich Results failures, limitations and change-control statement: [Item 13 Search indexation verification](../evidence/ITEM13-SEARCH-INDEXATION-VERIFICATION-2026-12-12.md).
+- No Production changes, indexing requests by this audit, Bing IndexNow submission or Team Board comment were made. Shirt Print's indexing request was submitted by the owner through Search Console.
+- **Acceptance:** all 154 URLs surfaced by the selected GSC performance window have authoritative inspection records; results and limitations are archived. This is not a full sitemap-wide inspection of every possible domain URL. Follow-up remediation of canonical, noindex, 404 and Rich Results findings is separate work.
 
 
 ### [ ] 14. Backup integrity and isolated restore rehearsal
