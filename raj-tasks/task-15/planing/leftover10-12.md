@@ -344,3 +344,8 @@ Detailed sanitized evidence: [Item 14 — 3-Dec archive audit](../item14/ITEM14-
 - [ ] No Production restore, overwrite or hosting configuration change.
 
 **Current disposition: Item 14 OPEN / PARTIAL.** Archive stream integrity and four-file archive membership/content are now PASS for 3-Dec; isolated filesystem extraction, symlink resolution and provider provenance remain pending. Do not mark Item 14 complete or post an Issue #15 comment yet.
+
+
+### Item 14 tooling update — 2026-12-12
+
+A dedicated isolated extractor/verifier is now committed at [`item14/scripts/task15-item14-dec03-isolated-restore.py`](../item14/scripts/task15-item14-dec03-isolated-restore.py). It pins the 3-Dec archive digest, rejects unsafe paths/duplicates/special entries, validates relative symlinks, hashes all extracted files and checks the four rollback references. It is designed to run in the owner's WSL2 environment; it has not yet been executed there. **Do not close Item 14** until its owner-run result, symlink check and required provenance/service-level decisions are recorded.
