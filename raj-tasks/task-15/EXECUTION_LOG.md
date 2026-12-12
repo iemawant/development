@@ -926,3 +926,15 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - Original source captures and non-JSON-LD page markup were preserved. Detailed evidence and limitations are recorded in `evidence/SCHEMA-PRIORITIZED-QA-2026-12-10.md`, Activity 5 section 7.
 - Google Rich Results Test and Schema.org Validator were not run. No fresh live crawl, Search Console enhancement check, runtime search test or Production deployment is claimed.
 - **Activity 5 COMPLETE for local schema remediation and static validation. Production deployment remains NOT AUTHORIZED and requires separate explicit approval.** No Issue #15 comment or Team Board update was posted.
+
+
+## 2026-12-12 — Activity 6 Search Console follow-up (PARTIAL)
+
+- Reconciled all 154 Item 13 URL Inspection records and inventoried 35 user-vs-Google canonical differences, 19 noindex, 3 duplicate, 2 404, 11 redirect, 15 alternate-canonical and 3 Rich Results failure records.
+- Re-requested GSC URL Inspection for 10 priority URLs (two 404s, three duplicates, three Rich Results pages, Darokhaneh and Nabz). All responses returned; none had a newer lastCrawlTime, so these are stored-state re-reads, not fresh crawls/live tests.
+- Confirmed both 404 URLs are absent from the archived sitemap but have recorded referring portfolio pages in work.html. Their intended lifecycle and link removal/restoration decision require owner confirmation.
+- Classified canonical conflicts by host/slash normalization, demo identity aliases and query-parameter variants; kept all unverified cases open rather than applying blanket canonical changes.
+- Kept 19 noindex records provisionally excluded pending page-intent confirmation. Recorded exact Rich Results findings for Roastkhaneh, Aniline and Volta; all three remain indexed, and no fabricated review/rating/shipping data was proposed.
+- Created `evidence/ACTIVITY6-SEARCH-CONSOLE-FOLLOWUP-2026-12-12.md` and updated Activity 6 in `planing/leftover-12-12.md`.
+- **Status PARTIAL:** owner decisions for two 404s, cross-demo aliases, Tala Javaher/Lumea/Classic indexability and merchant-rich-result intent remain; live HTTP/redirect checks and newer Google crawls remain outstanding.
+- No Production edits, canonical/noindex/schema changes, Request Indexing, or Issue #15 comment for Activity 6.
