@@ -208,3 +208,12 @@ The updated script has been checked in GitHub, but it has not yet been executed 
 - از ۷۴ مقصد داخلی خارج از sitemap، ۱۸ مورد با Capture قبلی ۲۷ URL (۳ دسامبر، HTTP 200/zero redirect) هم‌پوشانی دارند؛ ۵۶ مورد در آن bundle نیستند و باید با سایر شواهد قبلی تطبیق داده شوند، نه اینکه یک‌باره ۵۶ تست تازه اجرا شود.
 
 - رجیستر جاری ۱۵۳ ردیف × ۱۶ ستون معتبر دارد. ۱۰۲ مورد UNVERIFIED باقی است که همگی review priority هستند (۹۳ canonicalised، ۶ redirected، ۳ canonical_missing)؛ هیچ مورد high/medium در وضعیت UNVERIFIED نیست. ممیزی مقایسه‌ای کامل با baseline ۱۸۹ URL هنوز انجام نشده است.
+
+
+## Task 15 Item 14 — Backup integrity and isolated restore rehearsal (2026-12-12)
+
+- Four pre-change HTML files from Item 7 were staged in a separate repository restore-set and independently SHA-256 verified against the 317-row Task 12 manifest: **4/4 exact matches**.
+- Detailed report: [Item 14 backup integrity and isolated restore rehearsal](item14/ITEM14-BACKUP-INTEGRITY-AND-RESTORE-REHEARSAL-2026-12-12.md).
+- File manifest: [ISOLATED-RESTORE-MANIFEST.csv](item14/ISOLATED-RESTORE-MANIFEST.csv); staged files: [isolated restore-set](item14/isolated-restore/restore-set/).
+- The actual 2026-12-03 full-account backup archive and authoritative provider metadata were not available for inspection. Archive integrity/membership, full extraction, database/mail restoration and runtime behavior remain unverified.
+- **Item 14 status: PARTIAL / BLOCKED — not complete.** No Production restore or change was performed, and no Issue #15 / Team Board comment was posted. The item remains open until the actual archive is supplied and isolated archive-level verification is completed.
