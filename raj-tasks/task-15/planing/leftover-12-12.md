@@ -144,26 +144,34 @@ No WAF, ModSecurity, firewall, CDN, server or Production setting was changed; no
 
 ## 6. P1 — Resolve Schema semantic findings RI7-155, RI7-156 and RI7-157
 
-**Status:** DECISION REQUIRED / OPEN.  
-**Evidence:** `evidence/SCHEMA-PRIORITIZED-QA-2026-12-10.md`.
+**Status:** BLOCKED — technical review and recommendation complete; explicit owner/manager decisions required before local patching.  
+**Evidence:** [SCHEMA-PRIORITIZED-QA-2026-12-10.md](../evidence/SCHEMA-PRIORITIZED-QA-2026-12-10.md), including the 2026-12-12 execution follow-up.
 
-These are semantic entity/content mismatches or identity decisions, not JSON syntax errors.
+### Recheck completed
 
-| Finding | Page | Issue | Required decision |
-|---|---|---|---|
-| RI7-155 | Nova Pet demo | JSON-LD declares `LocalBusiness` with operational phone/address/price/hours although the page is a concept demo. | Confirm concept-showcase identity; remove misleading real-business claims from any proposed schema. |
-| RI7-156 | Pari Gold demo | JSON-LD declares `JewelryStore` and operational contact/location/hours/social identity although the case study calls it a conceptual showcase. | Confirm concept-showcase identity and decide how the demo should be represented. |
-| RI7-157 | Takapo demo | `Organization`/`OnlineStore` identity for a fictional demo needs an owner decision; current schema includes simulation disclosure. | Decide whether to retain a clearly disclosed concept representation or replace it with a non-operational `CreativeWork`/`WebPage` model. |
+Re-read the three captured demo HTML files and their matching Case Study HTML files in `Task15-Priority-Audit-20261210-115124/html/`. The demo JSON-LD is parseable (the prior 9/9 syntax check remains the recorded result); the matching Case Study pages have no JSON-LD. The archived captures identify these as concept showcases, not verified operating customer businesses. These are owner-provided 2026-12-10 captures, not a new live crawl.
 
-### Execution steps
+### Recommended disposition / decisions required
 
-- [ ] Obtain an explicit owner/manager decision for each finding; preserve the distinction between executed customer projects and conceptual demos.
-- [ ] Prepare a local-only schema patch for the approved decisions; do not invent business address, phone, opening hours, reviews, offers, availability or operational identity.
-- [ ] Validate JSON syntax, Schema.org type/property semantics, canonical/mainEntityOfPage and consistency with visible page content.
-- [ ] Run Google Rich Results Test only where the chosen type is eligible; do not promise rich-result display. Record validator availability/result accurately.
-- [ ] Provide exact diffs and regression checks before requesting any Production authorization.
+| Finding | Recommended local-only change | Owner confirmation required |
+|---|---|---|
+| RI7-155 Nova Pet | Replace `LocalBusiness` and remove telephone, priceRange, address and openingHours. Use concept `WebPage`/`CreativeWork` with RAJ as creator and only verified page facts. | Confirm this is a concept demo, not a real operating business. |
+| RI7-156 Pari Gold | Replace `JewelryStore` and remove unverified phone, priceRange, address, openingHours and Instagram `sameAs`. Use concept `WebPage`/`CreativeWork`. | Confirm concept-only identity and that listed business/contact/social details are not real verified entity facts. |
+| RI7-157 Takapo | Remove merchant `Organization`/`OnlineStore` identity, placeholder `.example` email and generic demos-directory `sameAs`; use concept `WebPage`/`CreativeWork`. Retain `WebSite`/`SearchAction` only if its search route is verified functional. | Confirm concept-only identity and whether the hash search route works as represented. |
 
-**Acceptance:** all three findings have explicit decisions and either validated local corrections or a documented intentional disposition. No Production deployment without approval.
+### Next gated steps
+
+- [ ] Receive explicit owner confirmation for Nova Pet.
+- [ ] Receive explicit owner confirmation for Pari Gold.
+- [ ] Receive explicit owner confirmation for Takapo and search-route behavior.
+- [ ] Prepare exact local-only schema diffs after approval.
+- [ ] Validate JSON syntax, Schema.org type/property semantics, canonical/mainEntityOfPage and visible-content consistency.
+- [ ] Run applicable validators and record actual results; do not claim Rich Results eligibility or display without evidence.
+- [ ] Present diffs and regression evidence for separate Production authorization.
+
+No local patch or Production change was made because the plan explicitly requires owner decisions first. No address, phone, hours, prices, reviews, offers, availability or real merchant identity was invented.
+
+**Acceptance:** BLOCKED pending all three explicit identity decisions. Activity 5 is not complete; no Production deployment is authorized.
 
 ---
 
