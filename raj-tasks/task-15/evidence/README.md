@@ -362,3 +362,10 @@ The report reconciles 68 prior-evidence targets and 70 live-checked targets. It 
 
 - [Item 13 Search indexation verification](ITEM13-SEARCH-INDEXATION-VERIFICATION-2026-12-12.md): connected `sc-domain:rajtm.ir` Search Console property; inspected all 154 unique URLs returned by the three-month Web page-performance report. Records coverage, last crawl, declared/Google canonical, noindex, redirects, duplicates, 404s, Rich Results and scope limitations.
 - **Status:** COMPLETE for the defined evidence-gathering scope. No Production remediation or Team Board comment was performed.
+
+
+## Evidence index — Activity 1 H1 verification, 2026-12-12
+
+- [گزارش تکمیل فعالیت ۱ — اعتبارسنجی H1 در ۱۸ مقاله](ACTIVITY1-BLOG-H1-VERIFICATION-2026-12-12.md): شمارش تگ H1 و متن H1 باقی‌مانده برای ۱۸ فایل هدف؛ نتیجه 18/18 PASS و محدودیت DOM capture.
+- [فایل‌های HTML دریافت‌شده از هاست](../ALL-left-evidence/Task15-H1-18-LiveCapture/all-blogs/): مجموعهٔ ۲۹ فایل؛ ۱۸ مقالهٔ هدف در گزارش بالا بررسی شده‌اند.
+- نتیجه محدود به فایل‌های HTML آرشیوشده است؛ DOM رندرشده Chrome با خروجی صفر بایت ثبت شد و ادعای تست DOM موفق مطرح نشده است.
