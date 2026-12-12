@@ -850,3 +850,16 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - تلاش Chrome `--dump-dom` خروجی صفر بایت تولید کرد؛ به همین دلیل DOM رندرشده به‌عنوان آزمون موفق ادعا نشده است. این محدودیت در گزارش حفظ شد و مبنای پذیرش H1، HTMLهای دریافت‌شده از هاست و آرشیوشده در ریپو است.
 - بخش فعالیت ۱ در `planing/leftover-12-12.md` به COMPLETE برای دامنهٔ اصلاح و اعتبارسنجی H1 در ۱۸ مقاله به‌روزرسانی شد.
 - وضعیت Change Control مجوز Production به‌عنوان تأیید مدیریتی مفروض گرفته نشده؛ در جریان مستندسازی هیچ تغییری در Production انجام نشد.
+
+
+## 2026-12-12 — Activity 2: Sitemap 52-vs-53 reconciliation (in progress; no Issue comment)
+
+- Re-read the execution plan and prior sitemap evidence before taking action.
+- Reconciled the documented historical sequence: 2026-12-10 pre-change capture = 50 loc / 50 reported unique URLs; owner-supplied post-change XML = 53 loc (50 baseline + three management-approved Blog Hub additions); 2026-12-12 RAJ Intelligence audit = sitemap HTTP 200, 52 URLs discovered and checked.
+- The Item 12 report does not include the raw current sitemap response or the exact 52 URL identities emitted by the parser. The discrepancy therefore cannot yet be attributed to an exact missing/extra/duplicate URL or parser behavior.
+- Prepared and committed the read-only Windows PowerShell 5.1 capture/reconciliation script: `scripts/task15-sitemap-live-reconciliation-activity2.ps1`. It captures current sitemap.xml and robots.txt, parses counts and duplicates, compares the 53 expected URL identities, and checks HTTP/final URL/canonical/meta robots/X-Robots-Tag for the expected page set. No Production or Search Console mutation is performed.
+- Created detailed evidence report: `evidence/ACTIVITY2-SITEMAP-RECONCILIATION-2026-12-12.md`.
+- Updated Workstream 3 in `planing/leftover-12-12.md` to IN PROGRESS / EVIDENCE REQUIRED with exact remaining acceptance steps.
+- Direct live sitemap/robots fetch from the assistant's available web access was inaccessible; no current live status or 53 count is claimed.
+- Required next inputs: owner-run output folder from the committed PowerShell script and the exact 52-URL set/raw audit export from the 2026-12-12 RAJ Intelligence run.
+- No sitemap, robots, page, hosting or Search Console settings were changed. No GitHub Issue/Team Board comment was posted. Activity 2 is not marked complete.
