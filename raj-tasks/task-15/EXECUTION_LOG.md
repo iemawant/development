@@ -884,3 +884,14 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - Explicitly documented that Google indexation of all 53 pages is not established, and the prepared page-level HTTP/canonical/robots script was not executed. Those are outside the accepted inventory-reconciliation scope and remain separate QA follow-up; no page-level PASS is claimed.
 - Updated the detailed Activity 2 report and execution plan to COMPLETE for sitemap inventory reconciliation.
 - No Production or Search Console settings were changed. No Issue #15 / Team Board comment was posted.
+
+
+## 2026-12-12 — Activity 3 COMPLETE: 100 Findings Register row-level dispositions
+
+- Retrieved and parsed current `FINDINGS_REGISTER.csv`: 158 data rows × 16 columns; exactly 100 rows remain `REVIEWED_UNVERIFIED`. The 154-row count in the Item 6 report is retained as its historical review-time snapshot.
+- Created `evidence/ACTIVITY3-100-FINDINGS-DISPOSITION-2026-12-12.csv` containing all 100 exact IDs, source URLs, targets, current status/classification, activity-level disposition, evidence blocker and next action.
+- Created `evidence/ACTIVITY3-100-FINDINGS-DISPOSITION-2026-12-12.md` documenting the 73 cross-domain canonical owner decisions, 19 same-host canonical equivalence/intent decisions, one cross-subdomain decision, four redirect evidence/purpose checks and three canonical-missing raw HTML/header checks.
+- Reused Item 6 review and Item 4 destination reconciliation evidence; did not repeat already-completed live checks or conflate the 14 query-filter canonical consolidations / two already-confirmed intentional redirects with the remaining 100 rows.
+- Kept all 100 master-register statuses as `REVIEWED_UNVERIFIED`; the activity CSV adds a traceable disposition layer and does not claim the underlying findings are fixed or intentional.
+- Updated Activity 3 in `planing/leftover-12-12.md` to COMPLETE for row-level disposition and blocker assignment only.
+- No canonical/redirect/robots/Production change and no indexing request. No Issue #15 / Team Board comment posted. Task #15 remains In Progress.
