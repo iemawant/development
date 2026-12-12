@@ -963,3 +963,12 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - Added `evidence/ACTIVITY7-CORE-WEB-VITALS-FIELD-AND-LAB-REVIEW-2026-12-12.md` and updated Workstream 7 in `planing/leftover-12-12.md`.
 - Activity 7 is COMPLETE for the evidence-based field-data availability assessment and lab-opportunity prioritization. Field metrics remain NOT RETRIEVED; optimization remains NOT PERFORMED.
 - Activity 6 full report comment was posted to Issue #15 after explicit owner request: https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/15#issuecomment-7653809858. Task #15 remains open; no board/state change.
+
+## 2026-12-12 — Activity 7 supplementary owner speed-test evidence (homepage)
+
+- Added the owner-supplied speed-test output for `https://rajtm.ir/` to the Activity 7 evidence report and plan.
+- Mobile: FCP 2.5 s; LCP 2.5 s; TBT 40 ms; CLS 0.004; Speed Index 2.5 s.
+- Desktop: FCP 0.3 s; LCP 0.3 s; TBT 0 ms; CLS 0.003; Speed Index 0.6 s.
+- Recorded as a separate homepage-only test. Provider/tool, Lighthouse version, device/viewport, throttling profile and run count were not supplied; no independent reproduction is claimed. This is lab/test output, not CrUX/Search Console field data, and it does not replace prior measurements for other page templates.
+- Interpretation: homepage mobile LCP is at the 2.5 s good-threshold boundary; TBT and CLS are low on both form factors. The prior blog listing, Tala Javaher, About, Contact and Work template findings remain unchanged.
+- No source, analytics, cache, hosting or Production change. No Issue #15 comment or Team Board update was made.
