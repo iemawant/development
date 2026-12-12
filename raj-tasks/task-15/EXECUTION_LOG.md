@@ -990,3 +990,21 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - Bingbot 403 remains deferred/out of Task #15 acceptance by owner decision; intentional noindex policy remains preserved.
 - **Activity 8 COMPLETE for the evidence-mapping acceptance criterion only.** The PARTIAL/NOT TESTED/BLOCKED controls are handed forward for Activity 9 disposition; they are not represented as fixed or passed.
 - No Activity 8 comment was posted. No Team Board update or Issue closure.
+
+## 2026-12-12 — Activity 8 report published; Activity 9 reconciliation COMPLETE
+
+### Activity 8 — Issue #15 comment
+- Published the full original-scope crosswalk report after re-reading the 22-row evidence matrix.
+- Issue #15 comment ID: 7654107945; permalink: https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/15#issuecomment-7654107945.
+- Disposition: 3 COMPLETE, 15 PARTIAL, 3 NOT TESTED, 1 BLOCKED. This is evidence-coverage status, not a claim that all technical controls passed.
+- No Production change or Team Board update.
+
+### Activity 9 — Final evidence reconciliation and management decision package
+- Created `evidence/ACTIVITY9-FINAL-EVIDENCE-RECONCILIATION-2026-12-12.md`.
+- Reconciled Activities 1–8 and prior Items 11–14 against the original Issue #15, all issue comments, the current plan, the 158-row Findings Register and Execution Log.
+- Confirmed 100 Findings Register rows remain `REVIEWED_UNVERIFIED`; Activity 3 assigned evidence gaps/next actions but did not technically resolve those rows.
+- Corrected the stale interim wording in Activity 2's sitemap report. Its final disposition remains COMPLETE for the 53-URL inventory; the historical RAJ Intelligence 52-vs-53 parser identity remains unexplained.
+- Explicitly preserved: Activity 4 Bingbot 403 deferred/out of scope; 19 intentional noindex exclusions; Activity 5 local-only Schema patches; Activity 6 owner-reported Production actions and stale Search Console snapshot limits; Activity 7 CrUX field metrics NOT RETRIEVED; Activity 8 crosswalk gaps; Item 11 local-only deployment; Item 14's agreed provider-assisted recovery boundary.
+- Listed all open owner decisions and untested/partial controls. No unverified row was marked fixed; no indexation, Production, cache, security, WAF or hosting change was made.
+- Updated `planing/leftover-12-12.md` to mark Activity 9 COMPLETE for reconciliation and decision-package preparation only.
+- **Overall Task #15 acceptance remains PENDING** responsible approver decision. Final Issue handoff comment, Team Board update and Issue closure were not performed.
