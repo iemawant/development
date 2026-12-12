@@ -127,36 +127,18 @@ No Issue #15 / Team Board comment has been posted. Overall Task #15 remains In P
 
 ---
 
-## 5. P1 — Resolve the original genuine Bingbot 403 incident
+## 5. Deferred — Bing/Bingbot 403 investigation (OUT OF SCOPE for Task #15)
 
-**Status:** BLOCKED — formal evidence-unavailable disposition recorded 2026-12-12; original root cause remains undetermined.  
-**Evidence:** [BINGBOT-403-INVESTIGATION-2026-12-10.md](../evidence/BINGBOT-403-INVESTIGATION-2026-12-10.md).
+**Status:** DEFERRED / OUT OF SCOPE — removed from the acceptance work remaining for Task #15 by owner decision recorded in Issue #15 comment 7652697381.  
+**Disposition evidence:** [BINGBOT-403-INVESTIGATION-2026-12-10.md](../evidence/BINGBOT-403-INVESTIGATION-2026-12-10.md).
 
-### Work completed
+The historical Bingbot 403 could not be root-caused within the current Task #15 execution window because incident-level evidence is unavailable. The 9/9 controlled User-Agent requests returned HTTP 200, but the simulated Bingbot User-Agent does not prove access by a verified Microsoft crawler IP. The original affected URL, incident timestamp/source IP, matching origin access/error log and WAF/CDN event are not available.
 
-- Reused the owner-run 2026-12-10 controlled matrix: 9/9 requests returned HTTP 200 for Browser, simulated Bingbot and Googlebot User-Agents across homepage, `robots.txt` and `sitemap.xml`.
-- Rechecked the captured Dec 7/Dec 10 robots policy: no Bingbot-specific disallow for ordinary public pages.
-- Rechecked the evidence inventory and prior incident discussion. No exact affected URL, incident timestamp/timezone, source IP, matching DirectAdmin access/error log, WAF/ModSecurity event or CDN/edge event is present.
-- Formally recorded the permitted acceptance alternative: evidence-unavailable blocker. Root cause is **UNDETERMINED — INSUFFICIENT INCIDENT-LEVEL EVIDENCE**.
+**Scope decision:** Do not count this investigation as a remaining Task #15 activity, do not make Task #15 completion dependent on it, and do not reopen it in this task. If investigation is still required, create a separate future issue/task with hosting-provider cooperation and the original incident identifiers/logs.
 
-### Required owner/host inputs to resume
+No WAF, ModSecurity, firewall, CDN, server or Production setting was changed; no allowlist was added. The historical 403 is **unresolved/undetermined**, not fixed.
 
-- [ ] Exact affected URL and incident timestamp/timezone or narrow time window.
-- [ ] Original request source IP and User-Agent, if available.
-- [ ] Matching DirectAdmin access/error log lines (URL, time, source IP, UA, status, response size).
-- [ ] Matching provider WAF/ModSecurity event (rule ID/message/action and edge-vs-origin location).
-- [ ] Matching CDN/proxy edge event/request ID, if applicable.
-- [ ] Verify candidate IP as genuine Bingbot through Microsoft's verification method or reverse DNS ending in `search.msn.com` plus forward confirmation.
-
-Do not send credentials, cookies, authorization headers or unrelated visitor records. If historical logs are outside retention, obtain the provider's explicit written confirmation.
-
-### Safety and interpretation
-
-The simulated User-Agent test does not originate from a verified Microsoft Bingbot IP and does not prove genuine Bingbot access. The robots policy does not explain the 403, but it does not rule out WAF, firewall, CDN, rate-limit, origin or application-layer controls. No cause is attributed without correlated evidence.
-
-No security control, Production setting or allowlist was changed. Any future change requires a narrow rule-specific proposal, rollback plan and explicit authorization.
-
-**Acceptance:** BLOCKED — the formal evidence-unavailable disposition is complete; technical root-cause analysis remains blocked until incident identifiers and matching host/security logs are supplied. Do not mark the historical 403 fixed.
+**Task #15 disposition:** EXCLUDED FROM CURRENT ACCEPTANCE SCOPE — FUTURE STANDALONE TASK ONLY.
 
 ---
 
