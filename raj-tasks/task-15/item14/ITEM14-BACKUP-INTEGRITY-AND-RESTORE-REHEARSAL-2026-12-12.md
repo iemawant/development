@@ -1,90 +1,131 @@
 # Task 15 — Item 14: Backup integrity and isolated restore rehearsal
 
 **Execution date:** 2026-12-12  
-**Disposition:** **PARTIAL / BLOCKED** — four-file pre-change restore-set independently hash-verified (4/4); full-account archive verification and full restore rehearsal remain blocked because the actual backup archive is not available in the accessible evidence/repository context.  
+**Disposition:** **PARTIAL / IN PROGRESS** — four pre-change reference files independently match the Task 12 manifest (4/4); a 2026-12-09 archive is now available locally, its SHA-256 and archive listing are recorded, and all four required paths appear in the listing. Full member-by-member verification and isolated extraction are pending owner execution of the prepared script. The separately referenced 2026-12-03 archive and provider metadata remain unverified.  
 **Production impact:** None. No Production files, hosting settings, databases, mailboxes, DNS, or account state were changed.
 
 ## 1. Scope and acceptance boundary
 
-Item 14 requires: identify the actual backup artifact and its scope/time/location; verify its integrity; prove that it contains the exact required pre-change files; rehearse restore on an isolated copy; and verify restored content and relevant behavior. A file-level copy from an already-preserved pre-change snapshot can validate a bounded recovery set, but it does **not** prove that a hosting-account archive contains those files or that a full account restore works.
+Item 14 requires identifying the actual backup artifact and its scope/time/location; verifying archive integrity; proving that it contains the exact required pre-change files; rehearsing restore on an isolated copy; and verifying restored content and relevant behavior. A file-level copy from a preserved pre-change snapshot does not prove that a hosting-account archive contains those files. A successful archive listing also does not prove that extracted file bytes match the required pre-change state or that a full account restore works.
 
 ## 2. Evidence reviewed
 
-- Task 15 execution plan: `planing/leftover10-12.md`, Item 14 requirements.
-- Task 7 pre-change HTML snapshots: `item7/services.html`, `item7/cafe-restaurant.html`, `item7/packages.html`, `item7/contact.html`.
-- Task 7 file mapping: `item7/locations.md` identifies the four target files under `domains/rajtm.ir/public_html/`.
-- Task 7 authorization / rollback review: `evidence/RI7-144-147-authorization-rollback-review-2026-12-09.md`. It records owner confirmation that these are pre-change copies for the 2026-12-07 batch and states that no isolated restore rehearsal had previously been run.
-- Task 12 manifest: `../task-12/evidence/rajtm-sha256-manifest.csv`, Git blob `4948dd3add65a4357786f806d5bad81f2b824abd`. It contains 317 data rows, all marked `OK`. The manifest itself is a prior evidence record, not proof of the archive's current availability or extraction.
-- Task 15 issue/board discussion was reviewed for context. No comment or board update was made during this item.
+- Task 15 execution plan: planing/leftover10-12.md, Item 14 requirements.
+- Task 7 pre-change HTML snapshots: item7/services.html, item7/cafe-restaurant.html, item7/packages.html, item7/contact.html.
+- Task 7 file mapping: item7/locations.md identifies the four target files under domains/rajtm.ir/public_html/.
+- Task 7 authorization / rollback review: evidence/RI7-144-147-authorization-rollback-review-2026-12-09.md. It records owner confirmation that these are pre-change copies for the 2026-12-07 batch.
+- Task 12 manifest: ../task-12/evidence/rajtm-sha256-manifest.csv, Git blob 4948dd3add65a4357786f806d5bad81f2b824abd. It contains 317 data rows, all marked OK.
+- Owner-provided PowerShell transcript: Task15-Item14-Backup-Test(1).txt, 4,915 lines. It records the local archive metadata, SHA-256 and ARCHIVE_LIST_TEST=PASS.
+- Task 15 Issue discussion was reviewed for context. No comment or board update was made for this item.
 
-## 3. Bounded isolated restore rehearsal
+## 3. Bounded isolated restore rehearsal — pre-change reference set
 
 Created an isolated restore-set inside this repository:
 
-`item14/isolated-restore/restore-set/`
+item14/isolated-restore/restore-set/
 
-The four HTML files were copied from the preserved Task 7 pre-change snapshots into that separate directory. They were then fetched back from GitHub and SHA-256 was independently recomputed over the UTF-8 bytes. The implementation was sanity-checked against the standard SHA-256 test vector `abc` → `BA7816BF8F01CFEA414140DE5DAE2223B00361A396177A9CB410FF61F20015AD`.
+The four HTML files were copied from the preserved Task 7 pre-change snapshots into that separate directory. They were fetched back from GitHub and SHA-256 was independently recomputed over their UTF-8 bytes. The implementation was sanity-checked against the standard SHA-256 test vector abc → BA7816BF8F01CFEA414140DE5DAE2223B00361A396177A9CB410FF61F20015AD.
 
 | File | Bytes | SHA-256 | Match to Task 12 manifest |
 |---|---:|---|---|
-| `services.html` | 15,657 | `A35A2D357BD7F3FA80E402F1174DCA94F843746AD821314EB15D27AADA97A77A` | PASS |
-| `cafe-restaurant.html` | 16,535 | `0024E8D2B29A946056EFDE1FC778FAF8720FEC6165CB858104CA9E22D1C16432` | PASS |
-| `packages.html` | 23,855 | `5AC37416C428B5A076AC0AF50B3CBCBCCD6B237CF20C28F581B35308DB48A7E3` | PASS |
-| `contact.html` | 14,529 | `98537734F0548BFFDCAEDB49C3BF3A9EAF709805B1EC3C9530871C285E10B905` | PASS |
+| services.html | 15,657 | A35A2D357BD7F3FA80E402F1174DCA94F843746AD821314EB15D27AADA97A77A | PASS |
+| cafe-restaurant.html | 16,535 | 0024E8D2B29A946056EFDE1FC778FAF8720FEC6165CB858104CA9E22D1C16432 | PASS |
+| packages.html | 23,855 | 5AC37416C428B5A076AC0AF50B3CBCBCCD6B237CF20C28F581B35308DB48A7E3 | PASS |
+| contact.html | 14,529 | 98537734F0548BFFDCAEDB49C3BF3A9EAF709805B1EC3C9530871C285E10B905 | PASS |
 
-**Result: 4/4 exact SHA-256 matches.** The copies in the isolated restore-set are byte-identical to the corresponding Task 12 manifest entries. This establishes that these four preserved pre-change files are internally consistent with the earlier manifest. It does not establish that the 2026-12-03 hosting backup archive contains them.
+**Result: 4/4 exact SHA-256 matches.** This establishes internal consistency between the preserved pre-change snapshots and the historical Task 12 manifest. It does not establish archive membership or archive-level recovery.
 
-The file-level rehearsal is limited to staging preserved source snapshots into a separate repository path and re-reading/hash-checking them. It is not a tar/zip extraction, hosting-account restore, database restore, mail restore, or runtime/browser test. No production or staging host was touched.
+## 4. 2026-12-09 archive — initial evidence
 
-## 4. Backup artifact verification — blocked
+The owner-provided transcript records:
 
-The previously referenced hosting backup (described in prior task context as a 2026-12-03 full-account backup) could not be located as an actual archive file in the accessible Task 15 repository/evidence or available file context during this execution. Consequently, the following are **not verified**:
+| Attribute | Observed value | Evidence boundary |
+|---|---|---|
+| Local file | C:\Users\Rayaneh Pardaz\Downloads\backup-Dec-09-2026-1.tar.gz | Owner machine |
+| Compressed size | 186,845,723 bytes | Local file metadata |
+| SHA-256 | 85586C6F4B5837C21DBCE63ED7BF8DE9DA0E555C134004C0BB3F94AC3A077386 | Owner-run Get-FileHash |
+| Local LastWriteTime | 2026-12-12 13:12:53 | File timestamp on the owner machine; **not** provider creation time |
+| Archive listing | ARCHIVE_LIST_TEST=PASS | Windows tar -tzf completed and emitted the archive member listing |
 
-- exact archive filename, byte size and cryptographic digest;
-- authoritative creation timestamp and hosting-account scope;
-- storage location and whether the artifact is still retrievable;
-- archive integrity/listing and whether the four target paths exist inside it;
-- whether the archive contains the exact pre-change bytes for all four target files;
-- database, mailbox, DNS, cron, configuration and permission restoration;
-- end-to-end isolated extraction and runtime behavior after restore.
+The listing explicitly contains all four expected archive paths:
 
-The Task 12 CSV is a 317-file manifest with all rows marked `OK`; it is not itself the backup archive and cannot substitute for archive inspection. Matching four repository snapshots to that manifest does not prove a relationship between the manifest and the 2026-12-03 archive unless the archive's contents are independently enumerated and hashed.
+- domains/rajtm.ir/public_html/services.html
+- domains/rajtm.ir/public_html/cafe-restaurant.html
+- domains/rajtm.ir/public_html/packages.html
+- domains/rajtm.ir/public_html/contact.html
 
-## 5. Acceptance matrix
+This is a meaningful improvement: **archive path membership is confirmed for all four required files (4/4)**. It is not yet a byte-level comparison. The listing transcript does not contain extracted file hashes or a full isolated restore result.
+
+The listing also shows that the archive appears to include account-level components beyond website HTML, including account/domain configuration, SQL database dumps, mail data and Maildir content, cron configuration, PHP configuration and DNS/domain-related files. This is based on member names only; successful restoration or usability of these components has not been tested.
+
+**Important distinction:** the 2026-12-09 file is not proven to be the previously referenced 2026-12-03 backup. Its provider-generated creation timestamp, account scope, backup job identity and relationship to the 2026-12-07 pre-change state have not been supplied. Do not treat the 9-Dec archive as a rollback source for the 7-Dec changes until the four extracted files are hash-compared with the pre-change references and provider metadata is established.
+
+## 5. Next-stage isolated verification
+
+A guarded PowerShell 5.1 script is prepared at:
+
+item14/scripts/task15-item14-archive-restore.ps1
+
+It is designed to:
+1. Recompute the archive SHA-256 locally.
+2. Use Python 3 standard-library tarfile to read/decompress every regular member and calculate per-member SHA-256 before extraction.
+3. Reject absolute/traversal paths, duplicate paths, symlinks, hardlinks, device entries and other non-regular archive members rather than following them.
+4. Check available disk space with 25% headroom plus 512 MiB.
+5. Extract only to a newly named Desktop directory; it refuses to overwrite an existing destination.
+6. Re-hash extracted files and compare the four required HTML files against the exact pre-change byte lengths and SHA-256 values.
+7. Write a JSON report and a per-file CSV manifest outside the extracted tree.
+
+The script has been syntax-checked for its embedded Python helper and exercised against a synthetic test archive containing four matching files. That synthetic test passed. **The script has not yet been run against the owner's real 186 MB archive**, and Windows PowerShell parser/runtime validation on the owner machine is still pending. If the real archive contains links or special entries, the script will stop safely and report the unsupported entry; it will not silently follow or materialize it.
+
+The extracted archive may contain private keys, mailbox data, password hashes, configuration secrets and personal correspondence. Keep the extraction local and access-controlled. Never upload the archive, extracted tree, credentials or private keys to GitHub. Only the sanitized JSON report and hash manifest should be considered for repository evidence after review.
+
+## 6. Acceptance matrix
 
 | Requirement | Result | Evidence / limitation |
 |---|---|---|
-| Identify actual archive, timestamp, scope and location | BLOCKED | Archive bytes and authoritative metadata unavailable |
-| Verify manifest structure | PASS (historical manifest) | 317 rows; 317 `OK` |
-| Verify four required pre-change file hashes | PASS 4/4 | Independently recomputed SHA-256; see CSV |
-| Stage isolated file-level restore set | PASS 4/4 | Four separate files under `isolated-restore/restore-set/` |
-| Prove archive contains exact files | NOT TESTED | Requires actual archive |
-| Full isolated archive extraction / account restore | BLOCKED | Requires actual archive and isolated restore environment |
-| Database/mail/runtime behavior validation | NOT TESTED | Outside the bounded file-level rehearsal |
+| Preserve four pre-change source files | PASS 4/4 | Separate repository restore-set |
+| Match four source files to Task 12 manifest | PASS 4/4 | Independently recomputed SHA-256 |
+| Identify a locally available backup artifact | PARTIAL | 9-Dec filename, size and digest recorded; provider metadata missing |
+| Validate archive listing | PASS (listing only) | Owner transcript ends with ARCHIVE_LIST_TEST=PASS |
+| Confirm required paths appear in archive | PASS 4/4 (path membership only) | Exact four paths appear in listing |
+| Verify every archive member's decompressed bytes | PENDING | Prepared script not yet run on real archive |
+| Safely extract archive to isolated directory | PENDING | Prepared script not yet run on real archive |
+| Compare four extracted pre-change files byte-for-byte | PENDING | Requires extracted hashes |
+| Verify provider timestamp, backup scope and 3-Dec archive identity | BLOCKED | Provider metadata and 3-Dec artifact unavailable |
+| Database/mail/DNS/cron/config restoration and runtime behavior | NOT TESTED | Requires controlled isolated service-level validation |
 | Production restore | NOT PERFORMED | Explicitly out of scope |
 
-## 6. Required input to finish Item 14
+## 7. Required owner-side execution
 
-Provide the actual 2026-12-03 backup archive (or a verifiable read-only download/access path) and its provider metadata. If the archive is too large to upload, provide an archive file listing plus a secure way to retrieve the bytes for local isolated verification. Do not send passwords, API keys, private keys, mailbox credentials or other secrets in GitHub or this repository.
+Run the prepared script from Windows PowerShell 5.1. It prompts before extraction and creates a new isolated Desktop directory. It does not modify the source archive or Production.
 
-After the archive is available, the remaining work is:
-1. Record provider-generated creation time, account scope, archive size and storage location.
-2. Run archive integrity/listing checks without extracting into Production.
-3. Extract into a disposable isolated directory/environment.
-4. Hash the four target paths and compare against the pre-change manifest; enumerate all other required components.
-5. Validate relevant file/config/database behavior in isolation, record logs and cleanup the isolated copy.
-6. Only then decide whether the archive is a valid rollback source for the 2026-12-07 change batch.
+    Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass -Force
+    & "$env:USERPROFILE\Desktop\task15-item14-archive-restore.ps1"
 
-## 7. Change control
+After it completes, provide only:
+- the generated *-REPORT.json;
+- the generated *-MANIFEST.csv;
+- any error text if the script stops.
+
+Do **not** upload the extracted directory or the original archive. Also provide a screenshot/export of the hosting provider's backup details showing the provider-generated creation time, account scope and backup identifier, with sensitive identifiers redacted. If the 2026-12-03 archive is a separate artifact, its own metadata and file are still required to prove rollback coverage for the earlier change batch.
+
+After receiving the real archive report:
+1. Reconcile all four archive-extracted hashes against the pre-change manifest.
+2. Inspect archive member counts, uncompressed size, unsupported entries and any discrepancies.
+3. If extraction passes, validate selected website files in a local isolated web root without exposing secrets.
+4. For database/mail components, use a disposable local service environment only if the archive includes the required artifacts and the owner can provide a safe test setup. Do not import them into Production.
+5. Record what can and cannot be restored; do not infer database or mailbox restorability from file presence alone.
+
+## 8. Change control
 
 - No Production action was performed.
 - No live restore, overwrite, deploy, DNS/hosting configuration change or indexing action was performed.
 - No GitHub Issue #15 comment or Team Board comment was posted.
-- The item is intentionally **not marked complete**. Marking it complete without archive-level evidence would overstate the test result.
+- Item 14 is **not marked complete**. Archive listing and path membership alone do not satisfy the isolated restore and content-verification acceptance criteria.
 
-## 8. Artifacts
+## 9. Artifacts
 
-- `item14/isolated-restore/restore-set/` — four isolated pre-change HTML copies.
-- `item14/ISOLATED-RESTORE-MANIFEST.csv` — independently recomputed file sizes and SHA-256 results.
-- `item14/ITEM14-BACKUP-INTEGRITY-AND-RESTORE-REHEARSAL-2026-12-12.md` — this report.
-
+- item14/isolated-restore/restore-set/ — four preserved pre-change HTML files.
+- item14/ISOLATED-RESTORE-MANIFEST.csv — independently recomputed file sizes and SHA-256 results.
+- item14/scripts/task15-item14-archive-restore.ps1 — guarded archive preflight and isolated extraction script.
+- item14/ITEM14-BACKUP-INTEGRITY-AND-RESTORE-REHEARSAL-2026-12-12.md — this report.
