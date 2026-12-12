@@ -197,11 +197,14 @@
 
 ### [ ] 14. Backup integrity and isolated restore rehearsal
 
-- Identify the actual backup artifact(s), creation time, scope and storage location.
-- Generate/verify file hashes for the relevant backup and changed-file set; retain a manifest without credentials or secrets.
-- Confirm the backup contains the exact required pre-change files before treating it as a rollback source.
-- Rehearse restore on an isolated copy and verify the restored files/hashes and relevant site behavior.
-- Do not run restore tests against Production. Do not represent the 2026-12-03 backup as a verified rollback for the 2026-12-07 changes unless exact contents and hashes prove that relationship.
+**Status (2026-12-12): PARTIAL / BLOCKED — four-file isolated pre-change restore-set verified 4/4; actual full-account archive not available for archive-level verification or full restore rehearsal.**
+
+- Recomputed SHA-256 for the four pre-change files preserved under `item7/` and compared them to the Task 12 manifest: **4/4 exact matches**. Independently staged byte-identical copies under `item14/isolated-restore/restore-set/` and re-read/hash-verified them.
+- Task 12 manifest `../task-12/evidence/rajtm-sha256-manifest.csv` contains 317 data rows, all marked `OK`. This is a historical file manifest, not the actual hosting backup archive.
+- Actual 2026-12-03 full-account backup archive bytes/provider metadata were not available in the accessible evidence context. Archive filename, size, digest, scope, archive integrity, internal file membership and exact 2026-12-07 rollback relationship therefore remain unverified.
+- No full archive extraction, database/mail restore or runtime behavior test was possible. No Production restore or hosting change was performed.
+- Detailed evidence: [Item 14 backup integrity and isolated restore rehearsal](../item14/ITEM14-BACKUP-INTEGRITY-AND-RESTORE-REHEARSAL-2026-12-12.md); [isolated restore SHA-256 manifest](../item14/ISOLATED-RESTORE-MANIFEST.csv).
+- **Acceptance:** Item 14 remains OPEN until the actual archive is supplied and archive-level integrity, required file membership, isolated extraction and relevant restore behavior are verified. Do not treat the 2026-12-03 backup as a verified rollback source for the 2026-12-07 changes before then.
 
 ### [ ] 15. Final acceptance review and Issue #15 handoff
 
