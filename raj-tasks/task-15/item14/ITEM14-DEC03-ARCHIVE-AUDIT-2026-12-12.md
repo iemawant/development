@@ -78,3 +78,16 @@ The 3-Dec archive is internally readable, all regular member streams were consum
 **Conclusion:** the 2026-12-03 archive is the currently evidenced candidate for the four-file rollback set, subject to isolated extraction and provenance checks. Item 14 remains **OPEN / PARTIAL** until the remaining required checks are completed or explicitly accepted by the responsible approver.
 
 No archive, extracted account data, credentials, private keys, mailbox contents or other secrets are included in this repository evidence.
+
+
+## Isolated restore procedure prepared
+
+A guarded WSL2/Python standard-library script is committed at [`scripts/task15-item14-dec03-isolated-restore.py`](scripts/task15-item14-dec03-isolated-restore.py). It pins the expected archive SHA-256, refuses to overwrite an existing destination, rejects duplicate/unsafe paths and hardlink/special entries, extracts regular files into a new private WSL home directory, creates symlinks only after validating their relative targets remain within the restore root, hashes every extracted regular file, and checks all four pre-change reference files. It writes a local JSON report and CSV manifest under the WSL home directory. Those outputs may contain sensitive member paths; review and sanitize before sharing. Never upload the extracted account tree or raw full manifest.
+
+Run from the existing Ubuntu WSL shell:
+
+```bash
+python3 ~/task15-item14-dec03-isolated-restore.py
+```
+
+First copy the committed script from the Windows working tree into WSL home, or download/copy the repository file there. Expected local outputs are `~/task15-item14-dec03-restore-report.json` and `~/task15-item14-dec03-restore-manifest.csv`; extraction destination is `~/task15-item14-dec03-isolated-restore-20261212`. The script is prepared but has **not** been run by the assistant on the owner's machine. Owner execution and review remain required.
