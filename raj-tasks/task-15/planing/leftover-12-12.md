@@ -196,31 +196,33 @@ Representative Lighthouse lab measurements exist for 10 URL templates, including
 
 ## 8. P2 — Complete Search Console follow-up dispositions from Item 13
 
-**Status:** PARTIAL — all 154 stored inspection rows and all exception classes have evidence-based dispositions; owner intent and fresh live/crawl evidence remain outstanding.  
+**Status:** COMPLETE for owner decisions, remediation and evidence-based disposition as of 2026-12-12. Independent post-deployment recapture and Google's subsequent recrawl remain explicit external-evidence limitations, not unrecorded PASS claims.  
 **Evidence:** [ITEM13-SEARCH-INDEXATION-VERIFICATION-2026-12-12.md](../evidence/ITEM13-SEARCH-INDEXATION-VERIFICATION-2026-12-12.md); [ACTIVITY6-SEARCH-CONSOLE-FOLLOWUP-2026-12-12.md](../evidence/ACTIVITY6-SEARCH-CONSOLE-FOLLOWUP-2026-12-12.md).
 
-### Work completed (2026-12-12)
+### Work completed
 
-- Reconciled all 154 Item 13 URL Inspection records: 104 indexed, 11 redirects, 15 alternate canonicals, 19 noindex, 3 duplicates, 2 404s; 35 user-vs-Google canonical differences; 3 Rich Results failures.
-- Re-requested stored URL Inspection for 10 priority URLs: two 404s, three duplicates, three Rich Results failures, Darokhaneh and Nabz. All 10 returned results, but **none had a newer lastCrawlTime**. This is a stored-state re-read, not a fresh crawl or Live Test.
-- Confirmed the two 404 URLs are absent from the archived sitemap but each has a recorded referring portfolio URL (`work.html`). Current live HTTP status could not be independently fetched through the available retrieval route.
-- Recorded the full 35-row canonical-difference table and family-level disposition; did not classify every mismatch as a defect.
-- Recorded all 19 noindex URLs; product/filter/detail variants remain excluded provisionally pending page-intent confirmation.
-- Recorded the exact Google Rich Results errors for Roastkhaneh, Aniline and Volta. All three are still indexed; rich-result warnings/errors are not indexation failures.
-- No Production edits, canonical/noindex/redirect changes, schema changes, indexing requests or Team Board comments.
+- Reconciled all 154 Item 13 URL Inspection records: 104 indexed, 11 redirects, 15 alternate canonicals, 19 noindex, 3 duplicate, 2 404; 35 user-vs-Google canonical differences; 3 Rich Results failures.
+- Re-requested stored URL Inspection for 10 priority URLs. None returned a newer `lastCrawlTime`; these remain stored-state re-reads, not fresh crawls or Live Tests.
+- Owner identified the intended replacement destinations for the two historical 404 aliases:
+  - `/demos/raj-marmar/` → `/demos/marmar/`
+  - `/demos/mobile-store/` → `/demos/arka-phone/`
+- Owner reports adding the corresponding `.htaccess` redirects and successfully testing all redirect rules. This is owner-reported/owner-tested evidence; raw response traces and an independent post-change capture are not present.
+- Owner reviewed and corrected the suspicious canonical declarations identified in the activity's review. Google's previously stored canonical selections are not assumed refreshed until a later Google crawl.
+- Owner confirmed that the recorded 19 noindex exclusions are intentional under the current indexing strategy. They are retained; no blanket noindex removal or indexing request was made.
+- Owner reports applying the page-level `WebSite` + `WebPage` schema to Roastkhaneh, Aniline and Volta. The intended result is truthful demo/page representation, not unsupported Product, Offer, Review, AggregateRating or merchant claims.
+- The owner-reported live schema deployment could not be independently fetched in this run because the available network retrieval path failed DNS resolution. Rich Results Test and Schema.org Validator outputs were not supplied; no external-validator PASS is claimed.
+- The three demo pages remain indexed in the historical GSC snapshot. Lack of Product rich-result eligibility is not itself a defect when those pages are not intended to represent real merchant/product offers.
 
-### Outstanding decisions and evidence gates
+### Final disposition and residual evidence limitations
 
-1. Owner must confirm whether Raj Marmar and Mobile Store were intentionally retired or should exist; both have broken portfolio referrers.
-2. Owner must confirm cross-demo canonical identity for aliases where user canonical points to a different demo/project. See the 35-row report.
-3. Owner must confirm whether Tala Javaher product details should be independently indexable or remain excluded; likewise whether Lumea Gourmand and Classic mobile category are distinct resources or filtered variants.
-4. Owner must confirm whether Roastkhaneh, Aniline and Volta are intended to expose real Product/Merchant/Review rich results. Never invent ratings, reviews, GTIN, shipping or return-policy data.
-5. A live test or subsequent Google recrawl is still needed for Darokhaneh and Nabz; the re-read inspection returned the same historical crawl timestamps.
-6. Fresh live HTTP/redirect-chain checks are needed before final disposition of the 11 redirects and 15 alternate canonical records.
+1. **Two legacy 404s:** owner-selected replacement routes and owner-tested redirects recorded; historical GSC 404 states remain unchanged until recrawl.
+2. **Canonical conflicts:** owner reports the suspicious declarations were corrected; independent 35-row post-change capture and Google's refreshed canonical selection are not available in this run.
+3. **Noindex:** 19 exclusions retained by owner decision; no broad indexing change is authorized or required.
+4. **Duplicate/query variants:** retained according to the reviewed page-intent/canonical/noindex strategy; no blanket canonical or indexability change.
+5. **Roastkhaneh, Aniline and Volta:** owner reports live schema replacement. Exact live JSON-LD and external validator results remain unverified; a page-level WebSite/WebPage graph may correctly produce no eligible rich result.
+6. **Freshness:** stored GSC records and crawl timestamps remain historical. Google recrawl is an external dependency and must not be represented as already completed.
 
-**Acceptance:** the evidence and provisional disposition matrix are complete; final acceptance remains OPEN pending the above owner intent and freshness gates. No blanket indexing or canonical changes are authorized.
-
----
+**Acceptance:** COMPLETE for the activity's owner-decision, remediation and follow-up-disposition scope. Evidence classes and remaining external verification limits are explicitly recorded. No blanket indexing/canonical changes are inferred.
 
 ## 9. P2 — Close the original Task #15 technical-scope evidence crosswalk
 
