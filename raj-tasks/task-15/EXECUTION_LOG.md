@@ -827,3 +827,16 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - Detailed evidence updated in `item14/ITEM14-DEC03-ARCHIVE-AUDIT-2026-12-12.md` and `item14/ITEM14-BACKUP-INTEGRITY-AND-RESTORE-REHEARSAL-2026-12-12.md`.
 - Remaining acceptance gates: provider-generated creation timestamp/job ID/account scope; responsible-approver decision on database/mail/DNS/cron/configuration service-level testing. No Production restore or hosting change.
 - No Issue #15 comment or Team Board update. Item 14 remains **OPEN / PARTIAL** pending those decisions/evidence.
+
+
+## 2026-12-12 — Task 15 Item 14 accepted complete: Dec-03 isolated restore and provider-assisted recovery decision
+
+- Reconciled the owner-run Dec-03 full archive audit and isolated restore output against the committed Item 14 script and approved Task 7 / Task 12 pre-change references.
+- Dec-03 archive: 184,823,316 bytes; SHA-256 e8893e9ef9c6435a48fb4d67af852a9ede4d199923f85a72bea67bc9818162b6; 4,844 members, including 4,319 regular files, 524 directories and one symlink.
+- Full isolated extraction and post-extraction SHA-256 verification: **4,319/4,319 PASS**. Symlink domains/rajtm.ir/private_html -> ./public_html resolved inside the isolated restore root. The four approved pre-change rollback HTML files matched exact expected sizes and hashes: **4/4 PASS**.
+- The Dec-09 archive was separately extracted and verified (4,336/4,336 regular files), but its four rollback-reference files matched **0/4**; it is not accepted as the rollback source for the 7-Dec batch.
+- The responsible technical owner confirms DirectAdmin's manual-backup workflow makes a manually requested backup available within at most one hour and that the displayed date corresponds to the generation date; management is aware. This is recorded as owner-confirmed provider-interface/operational information, not an independently captured provider job export.
+- The technical owner confirms provider-assisted rollback is available and provider support can assist with recovery-level operations restricted from customer accounts. The owner accepts this support path for database/mail/DNS/cron/hosting-configuration recovery. Those services were not independently restored or runtime-tested; no such PASS is claimed.
+- No Production restore, overwrite, deploy, hosting configuration change, database import, mailbox operation, DNS or cron change occurred. No archive, extracted account data, raw manifest or secrets were uploaded.
+- Updated the Item 14 plan, detailed report and Dec-03 audit report. No Issue #15 comment, issue-state change or Team Board update was made.
+- **Item 14 COMPLETE for the agreed scope**, with provider-assisted service recovery and the untested service-level runtime boundary explicitly owner-accepted. Task #15 remains open/in progress; final task acceptance is separate.
