@@ -54,7 +54,7 @@ This crosswalk reuses archived evidence. It does not rerun successful tests simp
 |---|---:|
 | COMPLETE | 3 |
 | PARTIAL | 15 |
-| NOT TESTED | 2 |
+| NOT TESTED | 3 |
 | BLOCKED | 1 |
 | NOT APPLICABLE | 0 |
 | **Total** | **22** |
