@@ -758,3 +758,16 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - No indexing request, IndexNow submission or Production change was made.
 - Detailed blocker and owner unblock steps: `evidence/ITEM13-INDEXATION-VERIFICATION-BLOCKER-2026-12-12.md`.
 - Item 13 remains **BLOCKED / NOT COMPLETE** pending authorized Search Console or Bing Webmaster access. No Team Board / Issue comment posted.
+
+
+## 2026-12-12 — Task 15 Item 13: Search Console indexation evidence completed
+
+- Verified Search Console connected to `sc-domain:rajtm.ir` in OpenSEO project `6b0c1a3c-ae03-4255-92d1-c07c5b71ceeb`.
+- Queried final Web page-performance data for 2026-09-09 to 2026-12-09; 154 unique URLs returned. Ran URL Inspection for all 154 URLs (batches of 10); 154/154 results received.
+- Coverage: 104 indexed; 11 redirects; 15 alternate canonical pages; 19 noindex exclusions; 3 duplicates without user-selected canonical; 2 404s.
+- 35 user-declared vs Google-selected canonical differences recorded for review; they are not automatically defects. Three Rich Results failures recorded (Roastkhaneh, Aniline, Volta).
+- Owner-provided Shirt Print Live Test confirmed crawl/indexing eligibility; owner submitted Request Indexing. Subsequent URL Inspection reports Submitted and indexed, last crawl 2026-12-12T09:24:37Z, user and Google canonical match.
+- Darokhaneh's stored URL Inspection still reflects its older 2026-12-09 crawl and old canonical declaration; a fresh Live Test / recrawl check is recommended. Nabz stored crawl remains 2026-11-03; owner reports both slash variants resolve to the same content.
+- Full URL-level evidence and caveats: `evidence/ITEM13-SEARCH-INDEXATION-VERIFICATION-2026-12-12.md`.
+- No Production changes, audit-submitted indexing requests, Bing IndexNow submissions or Team Board comments. The Shirt Print indexing request was owner-submitted.
+- Item 13 marked **COMPLETE for the indexation evidence-gathering scope**; remediation is separate follow-up work.
