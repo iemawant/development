@@ -129,3 +129,53 @@ After receiving the real archive report:
 - item14/ISOLATED-RESTORE-MANIFEST.csv — independently recomputed file sizes and SHA-256 results.
 - item14/scripts/task15-item14-archive-restore.ps1 — guarded archive preflight and isolated extraction script.
 - item14/ITEM14-BACKUP-INTEGRITY-AND-RESTORE-REHEARSAL-2026-12-12.md — this report.
+
+
+## 10. Owner-run 2026-12-09 archive verification and isolated extraction — 2026-12-12
+
+**Result: archive integrity and extraction PASS; pre-change rollback-file match FAIL (0/4). Item 14 remains OPEN / PARTIAL.**
+
+The owner ran the guarded archive verification from Ubuntu 24.04 under WSL2 against the local file:
+
+- Archive: `backup-Dec-09-2026-1.tar.gz`
+- Compressed size: **186,845,723 bytes**
+- SHA-256: `85586c6f4b5837c21dbce63ed7bf8de9da0e555c134004c0bb3f94ac3a077386` (matches the independently repeated local SHA-256 check).
+- TAR members: **4,861** — 4,336 regular files, 524 directories, one symlink, zero hardlinks and zero special members in the inventory.
+- Total uncompressed regular-file bytes: **213,940,660**.
+- Isolated extraction destination: `/home/rayaneh_pardaz/task15-item14-restore-20261212`.
+- Owner-run restore verifier reported **RESTORE RESULT = PASS**, archive identity PASS, all 4,336 extracted regular files matched the archive stream by size and SHA-256, and one symlink was restored and resolved.
+- Symlink: `domains/rajtm.ir/private_html`; archive target was `./public_html`; restored link resolves to `public_html`. No Production files or services were touched.
+
+### Required pre-change rollback comparison
+
+The four files extracted from the 9-Dec archive were compared with the Task 12 / Task 7 pre-change reference hashes. **All four comparisons failed (0/4)**:
+
+| Archive path | Extracted bytes | Extracted SHA-256 | Pre-change match |
+|---|---:|---|---|
+| `domains/rajtm.ir/public_html/services.html` | 15,594 | `9DD55CF69C803237BED4A7493130AC2BE18983A4F6A2D9590F1C6BC5D8A15B20` | FAIL |
+| `domains/rajtm.ir/public_html/cafe-restaurant.html` | 16,465 | `628BDB0C4D16AE66FDE3D8FC0E1E0EC08EFAF3836E015EAB259AA5B0830903FE` | FAIL |
+| `domains/rajtm.ir/public_html/packages.html` | 23,791 | `E43775EC0219B1F784F11B08E655EDC4E86861B6F3D1BFE2EDF50C9D3F1E85D1` | FAIL |
+| `domains/rajtm.ir/public_html/contact.html` | 14,466 | `B23897C049EA35F93C26BA3176A97C4AF2413D56A66F8A0C4E62982BD513D` | FAIL |
+
+The pre-change reference sizes are 15,657 / 16,535 / 23,855 / 14,529 bytes respectively, with hashes recorded in Section 3 and `ISOLATED-RESTORE-MANIFEST.csv`. The 9-Dec archive copies are therefore **not byte-identical to the approved 7-Dec pre-change rollback set**. This does not indicate archive corruption: the archive extraction verifier confirms that the extracted files match the bytes stored in the archive. It means this archive cannot presently be accepted as the exact rollback source for those four 7-Dec changes.
+
+The owner-run comparison also confirmed that `domains/rajtm.ir/private_html` exists as a symlink and resolves successfully. This confirms link functionality in the isolated restore, not full hosting-account runtime equivalence.
+
+### Revised acceptance matrix
+
+| Requirement | Result | Boundary |
+|---|---|---|
+| Local archive identity (size + SHA-256) | PASS | Local artifact only; no provider-side provenance |
+| TAR inventory and path safety | PASS | 4,861 members; no duplicate/unsafe paths or special entries reported |
+| Read/decompress every regular member | PASS | Owner-run inventory and restore verifier |
+| Isolated extraction | PASS | WSL2 local directory; no Production changes |
+| Extracted file size + SHA-256 vs archive stream | PASS 4,336/4,336 | Proves extraction fidelity |
+| Symlink restoration and resolution | PASS 1/1 | private_html resolves to public_html |
+| Required four files present in archive | PASS 4/4 | Membership only |
+| Required four files match approved 7-Dec pre-change references | **FAIL 0/4** | Not a valid exact rollback copy for this four-file batch |
+| 2026-12-03 archive identity and integrity | BLOCKED | Separate archive and provider metadata not yet supplied |
+| Provider-generated creation time, backup job ID and scope | BLOCKED | Local LastWriteTime is not provider metadata |
+| Database/mail/DNS/cron/config restore behavior | NOT TESTED | Member presence does not establish service-level restorability |
+| Production restore | NOT PERFORMED | Out of scope |
+
+**Disposition:** the 9-Dec archive is verified as a readable, internally consistent archive with a successful isolated file extraction. It is **not approved as the rollback source for the 7-Dec four-file batch**, because the four extracted files do not match the pre-change references. Item 14 remains open pending investigation of the 3-Dec archive and provider metadata, and any required isolated database/mail/configuration restore tests. No Issue #15 comment or Team Board update was made.
