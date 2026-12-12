@@ -895,3 +895,13 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - Kept all 100 master-register statuses as `REVIEWED_UNVERIFIED`; the activity CSV adds a traceable disposition layer and does not claim the underlying findings are fixed or intentional.
 - Updated Activity 3 in `planing/leftover-12-12.md` to COMPLETE for row-level disposition and blocker assignment only.
 - No canonical/redirect/robots/Production change and no indexing request. No Issue #15 / Team Board comment posted. Task #15 remains In Progress.
+
+
+## 2026-12-12 — Activity 4: genuine Bingbot 403 formally blocked by missing incident evidence
+
+- Rechecked the controlled 2026-12-10 9/9 User-Agent test, robots captures and existing investigation report.
+- Confirmed the available evidence does not contain the original affected URL, incident timestamp/timezone, source IP, matching DirectAdmin access/error logs, WAF/ModSecurity event or CDN/edge event.
+- Recorded the permitted formal evidence-unavailable disposition. Root cause remains **UNDETERMINED — INSUFFICIENT INCIDENT-LEVEL EVIDENCE**; simulated User-Agent 200 responses do not prove genuine Bingbot IP access or resolve the historical 403.
+- Updated `evidence/BINGBOT-403-INVESTIGATION-2026-12-10.md` with the evidence inventory, exact unblock inputs and change-control boundary.
+- Updated Activity 4 in `planing/leftover-12-12.md` to BLOCKED, not COMPLETE. Required next inputs are incident URL/time, source IP/UA, DirectAdmin logs and provider WAF/CDN event records.
+- No WAF, firewall, CDN, Nginx, Apache, application or Production changes; no allowlist. No Issue #15 comment for Activity 4.
