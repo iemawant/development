@@ -196,32 +196,29 @@ Representative Lighthouse lab measurements exist for 10 URL templates, including
 
 ## 8. P2 — Complete Search Console follow-up dispositions from Item 13
 
-**Status:** PARTIAL — 154 URL inspections are complete; several results require page-intent review or refreshed inspection.  
-**Evidence:** `evidence/ITEM13-SEARCH-INDEXATION-VERIFICATION-2026-12-12.md`.
+**Status:** PARTIAL — all 154 stored inspection rows and all exception classes have evidence-based dispositions; owner intent and fresh live/crawl evidence remain outstanding.  
+**Evidence:** [ITEM13-SEARCH-INDEXATION-VERIFICATION-2026-12-12.md](../evidence/ITEM13-SEARCH-INDEXATION-VERIFICATION-2026-12-12.md); [ACTIVITY6-SEARCH-CONSOLE-FOLLOWUP-2026-12-12.md](../evidence/ACTIVITY6-SEARCH-CONSOLE-FOLLOWUP-2026-12-12.md).
 
-Item 13 returned 154/154 URL Inspection responses:
-- 104 Submitted and indexed
-- 11 Page with redirect
-- 15 Alternate page with proper canonical
-- 19 Excluded by noindex
-- 3 Duplicate without user-selected canonical
-- 2 Not found (404)
-- 35 user-declared vs. Google-selected canonical differences
-- 3 Rich Results failures (Roastkhaneh, Aniline and Volta)
+### Work completed (2026-12-12)
 
-These states are not automatically defects. The 19 noindex and 15 alternate-canonical cases require intent-aware classification; do not attempt blanket indexing.
+- Reconciled all 154 Item 13 URL Inspection records: 104 indexed, 11 redirects, 15 alternate canonicals, 19 noindex, 3 duplicates, 2 404s; 35 user-vs-Google canonical differences; 3 Rich Results failures.
+- Re-requested stored URL Inspection for 10 priority URLs: two 404s, three duplicates, three Rich Results failures, Darokhaneh and Nabz. All 10 returned results, but **none had a newer lastCrawlTime**. This is a stored-state re-read, not a fresh crawl or Live Test.
+- Confirmed the two 404 URLs are absent from the archived sitemap but each has a recorded referring portfolio URL (`work.html`). Current live HTTP status could not be independently fetched through the available retrieval route.
+- Recorded the full 35-row canonical-difference table and family-level disposition; did not classify every mismatch as a defect.
+- Recorded all 19 noindex URLs; product/filter/detail variants remain excluded provisionally pending page-intent confirmation.
+- Recorded the exact Google Rich Results errors for Roastkhaneh, Aniline and Volta. All three are still indexed; rich-result warnings/errors are not indexation failures.
+- No Production edits, canonical/noindex/redirect changes, schema changes, indexing requests or Team Board comments.
 
-### Execution steps
+### Outstanding decisions and evidence gates
 
-- [ ] Review the two 404 URLs against current live status, inbound links, sitemap membership and intended page lifecycle; decide restore, redirect, or intentional removal.
-- [ ] Review the three duplicate-without-user-selected-canonical URLs and choose the intended canonical based on content equivalence and page purpose.
-- [ ] Triage all 35 canonical differences by URL family. Reuse the known demo-alias and query-parameter context; separate intentional Google canonical selection from actual site canonical mistakes.
-- [ ] Review the three Rich Results failures and retrieve the exact issue details. Decide whether the page/type is eligible and whether the failure is a real structured-data defect.
-- [ ] Refresh Darokhaneh after its reported host canonical correction and refresh Nabz after its slash-variant behavior is crawled again. The stored inspections are stale; do not treat them as current results.
-- [ ] Reconcile the 19 noindex URLs against owner intent; retain intentional noindex on variants/private/demo routes where appropriate.
-- [ ] Record any required Search Console Live Test/URL Inspection. Do not send Request Indexing or change Production unless separately authorized.
+1. Owner must confirm whether Raj Marmar and Mobile Store were intentionally retired or should exist; both have broken portfolio referrers.
+2. Owner must confirm cross-demo canonical identity for aliases where user canonical points to a different demo/project. See the 35-row report.
+3. Owner must confirm whether Tala Javaher product details should be independently indexable or remain excluded; likewise whether Lumea Gourmand and Classic mobile category are distinct resources or filtered variants.
+4. Owner must confirm whether Roastkhaneh, Aniline and Volta are intended to expose real Product/Merchant/Review rich results. Never invent ratings, reviews, GTIN, shipping or return-policy data.
+5. A live test or subsequent Google recrawl is still needed for Darokhaneh and Nabz; the re-read inspection returned the same historical crawl timestamps.
+6. Fresh live HTTP/redirect-chain checks are needed before final disposition of the 11 redirects and 15 alternate canonical records.
 
-**Acceptance:** each listed exception class and each material URL has a documented intended disposition, with refreshed evidence where prior inspection is stale. No blanket canonical or indexability changes.
+**Acceptance:** the evidence and provisional disposition matrix are complete; final acceptance remains OPEN pending the above owner intent and freshness gates. No blanket indexing or canonical changes are authorized.
 
 ---
 
