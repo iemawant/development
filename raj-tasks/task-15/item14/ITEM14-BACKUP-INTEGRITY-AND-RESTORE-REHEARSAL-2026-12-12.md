@@ -179,3 +179,19 @@ The owner-run comparison also confirmed that `domains/rajtm.ir/private_html` exi
 | Production restore | NOT PERFORMED | Out of scope |
 
 **Disposition:** the 9-Dec archive is verified as a readable, internally consistent archive with a successful isolated file extraction. It is **not approved as the rollback source for the 7-Dec four-file batch**, because the four extracted files do not match the pre-change references. Item 14 remains open pending investigation of the 3-Dec archive and provider metadata, and any required isolated database/mail/configuration restore tests. No Issue #15 comment or Team Board update was made.
+
+
+## 11. Owner-run 2026-12-03 archive integrity audit — 2026-12-12
+
+The owner subsequently downloaded `backup-Dec-03-2026-1.tar.gz` to the local Downloads folder and ran a full WSL2 / Ubuntu 24.04 audit.
+
+- Local archive SHA-256: `e8893e9ef9c6435a48fb4d67af852a9ede4d199923f85a72bea67bc9818162b6`.
+- TAR opened successfully; 4,844 members: 4,319 regular files, 524 directories, one symlink, zero hardlinks and zero special entries.
+- Four required pre-change HTML files were read directly from the archive. All four actual sizes and SHA-256 values exactly matched the Task 12 / Task 7 approved references (4/4 PASS).
+- Full audit consumed and hashed all 4,319 regular-file streams, totaling 211,169,256 uncompressed bytes.
+- No duplicate paths, unsafe paths, read errors or declared/actual size mismatches were reported.
+- Final owner-run audit status: PASS. JSON report path: `/home/rayaneh_pardaz/task15-item14-dec03-full-audit.json`.
+
+This materially changes the rollback-source assessment: **the 3-Dec archive contains the exact four approved pre-change files (4/4)**, whereas the 9-Dec archive's corresponding files matched 0/4. The 3-Dec archive is therefore the preferred rollback candidate for this four-file batch, but it is not yet fully accepted as a restore artifact.
+
+**Still pending:** isolated filesystem extraction of the complete 3-Dec archive; verification of the extracted four files and symlink resolution; provider-generated backup timestamp, job ID and scope; and any required isolated service-level restore tests for database/mail/DNS/cron/configuration. No Production restore occurred. The complete audit transcript is summarized in `ITEM14-DEC03-ARCHIVE-AUDIT-2026-12-12.md`.
