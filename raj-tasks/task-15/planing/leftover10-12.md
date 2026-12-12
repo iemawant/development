@@ -160,22 +160,23 @@
 
 **Acceptance:** Item 11 is COMPLETE for the approved local implementation and validation scope. The missing screenshots and focus-style evidence are disclosed, not misrepresented. **Next active item: 12 — comparable full RAJ Intelligence re-audit.** Task #15 remains OPEN / IN PROGRESS; do not close the parent Issue.
 
-### [ ] 12. Perform a comparable full RAJ Intelligence re-audit
+### [x] 12. Perform a comparable full RAJ Intelligence re-audit
 
-**Status (2026-12-12): IN PROGRESS — historical comparison and latest priority-capture reconciliation completed; fresh full RAJ Intelligence run pending.**
+**Status (2026-12-12): COMPLETE — fresh full run validated, compared and archived.**
 
-- Parsed both existing full RAJ Intelligence exports:
-  - Baseline 2026-11-29: 189 URLs, 202 requests, 134 findings (3 high, 4 medium, 127 review).
-  - Second historical run 2026-12-02: same 189 URLs, 209 requests, 140 findings (8 high, 4 medium, 128 review).
-- Stable URL-set comparison: 189/189 shared; 11 status values changed. Eight URLs changed from HTTP 200 to no status and three changed from no status to HTTP 200. This is not sufficient to conclude site regression; request pacing and parallel-deep settings differed.
-- Configuration discrepancy is preserved: product/UI label RAJ Intelligence 7.0 vs JSON `tool_version=raj-local/0.9`. Baseline and second run both use URL `https://rajtm.ir/`, scope `technical-findings`, mode `resume`, pageLimit 500; request interval changed 500→1,000 ms and `parallelDeep` true→false.
-- Latest available owner-run read-only capture is 2026-12-10, 53 targets (16 priority core + 37 sitemap-discovered), not a full RAJ Intelligence crawl. It reports 53/53 HTTP 200, zero redirects and one canonical per page.
-- The 2026-12-10 raw HTML capture shows one H1 each on the three previously tracked Blog Hub article findings RI7-008–RI7-010. It also exposes 18 additional Blog Hub URLs, absent from the original 189-URL baseline, with two identical H1 elements in raw HTML. These are review candidates, not automatic SEO defects; rendered-DOM/template review is still required.
-- The 21 empty-alt detections in the 53-page capture overlap the 21 candidates already reviewed under Item 8; do not double-count without new evidence.
-- Full interim comparison, run metrics, URL/finding deltas, exact configuration, 18 H1 candidates, source SHAs and limitations: [Item 12 interim comparative re-audit](../evidence/ITEM12-COMPARABLE-RAJ-INTELLIGENCE-REAUDIT-INTERIM-2026-12-12.md).
-- **Remaining acceptance gate:** obtain a new complete raw JSON export from the user's local RAJ Intelligence 7.0 application, start URL `https://rajtm.ir/`, scope `technical-findings`, page limit 500, with actual run settings and exact UI version/build preserved. The assistant cannot launch that Windows-local application in this session. Do not substitute another crawler and label it RAJ Intelligence.
-- Run read-only and conservative. No fixes, deploys, indexing submissions or Production changes are authorized by Item 12.
-- **Item 12 remains OPEN / IN PROGRESS** until the fresh full export is analyzed and all material changes are reconciled. No Team Board or Issue comment has been posted.
+- Validated uploaded `audit (3).json`: 944,641 bytes; SHA-256 `72c0e5c344f0f9dc76a6a60a5c4965035a21026e00b643208804ae2533abc493`.
+- Execution metadata is internally consistent: runAt 2026-12-12 08:14:26.661 UTC (11:44:26.661 Iran time), start URL `https://rajtm.ir/`, scope `technical-findings`, mode `deep`, completed marker, 207 discovered URLs and 207 unique page records, pageLimit 500, interval 1,000 ms, both parallel modes false.
+- Sitemap `/sitemap.xml` returned HTTP 200; one sitemap parsed; 52 URLs discovered and checked; no pending, blocked or interrupted crawl state.
+- Current results: 207 pages, 215 requests, 201 HTTP 200, 6 HTTP 301, zero failed statuses; 126 findings: 97 canonicalised, 19 h1_multiple, 6 redirected, 4 h1_missing. No health score was provided.
+- URL-set comparison against both historical full runs: all 189/189 historical URLs remain present, plus 18 additional URLs; zero historical URLs missing. All 8 status=0 URLs in the 2026-12-02 run and all 3 in the 2026-11-29 run now return HTTP 200.
+- H1 review: 18 Blog Hub articles show duplicate identical H1 text; Ivan demo has two distinct H1 headings and must be treated separately. Four demo pages have no H1 detected in received HTML (Cherie, Classic, Khaneh-gard, Mahrokh).
+- Redirect review: six redirects all terminate HTTP 200; five are index.html-to-directory normalization and one maps `/demos` to `/work.html`.
+- Canonical review: 97 canonicalised signals are not 97 confirmed defects; 73 point to rajindustrial.ir, 23 to rajtm.ir and one to demos.rajtm.ir. Intentional demo-to-live mappings must not be bulk changed.
+- Historical total findings (134 / 140) are not directly comparable to 126 because the current crawl covers 18 more URLs, has no fetch failures, and the engine's emitted finding categories differ. No health score or indexation state is inferred.
+- Full final analysis: [Item 12 final comparative re-audit](../evidence/ITEM12-COMPARABLE-RAJ-INTELLIGENCE-REAUDIT-FINAL-2026-12-12.md).
+- Raw export archived: `../RAJ-Intelligence/reports/RAJ-Intelligence7.0-report-2026-12-12.json`.
+- No Production changes, indexation requests, sitemap/robots edits or remediation patches were made. Follow-up fixes are separate work and require local validation/approval.
+- No Team Board or Issue comment has been posted.
 
 
 ### [ ] 13. Verify search indexation evidence where access permits
