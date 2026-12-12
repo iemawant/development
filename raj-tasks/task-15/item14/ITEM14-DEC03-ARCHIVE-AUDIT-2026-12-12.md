@@ -2,7 +2,7 @@
 
 **Execution date:** 2026-12-12  
 **Evidence class:** owner-run WSL2 / Ubuntu 24.04 terminal output supplied in the Task 15 working conversation.  
-**Disposition:** archive identity and complete member-stream verification PASS; isolated extraction and post-extraction comparison remain pending.
+**Disposition:** COMPLETE for the agreed Item 14 scope — archive identity, complete member-stream verification, isolated extraction, post-extraction hashing, symlink resolution and four-file rollback-reference comparison all PASS. Provider-assisted service recovery is accepted by the responsible technical owner as an operational boundary; service-level runtime restoration was not independently tested.
 
 ## Artifact identity
 
@@ -123,3 +123,12 @@ The extraction was performed in the WSL home directory, not on Production. The a
 | Production restore | NOT PERFORMED |
 
 **Conclusion:** the 3-Dec archive has passed archive integrity, complete isolated extraction, symlink resolution and the exact four-file rollback-reference checks. It is technically verified as a candidate for the four-file rollback set. This does not establish provider provenance or full service-level restorability. Item 14 remains **OPEN / PARTIAL** until the remaining acceptance gates are resolved or explicitly waived by the responsible approver.
+
+
+## Owner acceptance — 2026-12-12
+
+The responsible technical owner confirms that DirectAdmin's manual-backup workflow makes a requested backup available within at most one hour and that the date shown in the panel is the generation date for that manual backup. Management is aware of this workflow. The owner also confirms that rollback is available through the hosting provider and that provider support can assist with recovery-level operations whose permissions are not exposed to customer accounts.
+
+The owner accepts this provider-assisted recovery path for database, mail, DNS, cron and hosting-configuration components. These services were not independently restored or runtime-tested in the local rehearsal. This is an explicit operational acceptance/limitation, not a technical PASS for each service. The provider-generated job ID/export and account-scope metadata were not separately archived in this evidence package.
+
+**Final disposition: Item 14 COMPLETE for the agreed scope.** The Dec-03 archive is verified as the rollback candidate for the four-file 7-Dec batch (4/4 exact matches). The Dec-09 archive remains unsuitable for that batch (0/4). No Production restore or hosting change occurred; no Issue #15 comment or board update was made.
