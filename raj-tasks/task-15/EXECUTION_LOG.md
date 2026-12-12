@@ -782,3 +782,14 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - Full URL-level evidence and caveats: `evidence/ITEM13-SEARCH-INDEXATION-VERIFICATION-2026-12-12.md`.
 - No Production changes, audit-submitted indexing requests, Bing IndexNow submissions or Team Board comments. The Shirt Print indexing request was owner-submitted.
 - Item 13 marked **COMPLETE for the indexation evidence-gathering scope**; remediation is separate follow-up work.
+
+
+## 2026-12-12 — Task 15 Item 14: 2026-12-09 archive isolated restore completed; rollback comparison failed
+
+- Owner-run Ubuntu 24.04 / WSL2 verification of `backup-Dec-09-2026-1.tar.gz`: 186,845,723 bytes; SHA-256 `85586c6f4b5837c21dbce63ed7bf8de9da0e555c134004c0bb3f94ac3a077386`.
+- TAR inventory: 4,861 members; 4,336 regular files; 524 directories; one symlink; zero hardlinks/special entries; 213,940,660 uncompressed regular-file bytes.
+- Isolated restore completed to `/home/rayaneh_pardaz/task15-item14-restore-20261212`. Owner-run verifier reports all 4,336 regular files match archive-stream sizes and SHA-256; symlink `private_html` resolves to `public_html`.
+- Compared the four extracted HTML files with the approved 2026-12-07 pre-change Task 7 / Task 12 references: **0/4 match**. Archive integrity and extraction fidelity PASS; exact rollback-source suitability for the four-file batch FAIL.
+- Detailed report: `item14/ITEM14-BACKUP-INTEGRITY-AND-RESTORE-REHEARSAL-2026-12-12.md`. Four-file archive comparison: `item14/ARCHIVE-2026-12-09-EXTRACTED-FOUR-FILE-CHECK.csv`.
+- Separate 2026-12-03 archive and provider-generated metadata remain unverified. Database/mail/DNS/cron/configuration restore behavior remains untested. No Production restore or hosting change occurred.
+- Item 14 remains **OPEN / PARTIAL**; 9-Dec archive is not accepted as exact rollback source for 7-Dec changes. No Issue #15 comment or Team Board update posted.
