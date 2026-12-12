@@ -1,0 +1,107 @@
+# Task 15 — Activity 2: Sitemap inventory reconciliation (52 vs 53)
+
+**Review date:** 2026-12-12  
+**Plan reference:** `planing/leftover-12-12.md`, Workstream 3 / P1  
+**Current disposition:** IN PROGRESS — historical evidence reconciled; fresh live capture and exact 52-URL comparison remain outstanding.  
+**Production changes:** None.  
+**GitHub Issue comments:** None, per owner instruction.
+
+## 1. Question being resolved
+
+The task is not to re-add the three Blog Hub articles. Management approval and owner-reported production inclusion/Search Console resubmission were already recorded on 2026-12-10. The remaining activity is to independently reconcile the *current* sitemap inventory and explain why the later RAJ Intelligence run reported 52 sitemap URLs while the owner-supplied updated XML contained 53 `<loc>` entries.
+
+## 2. Evidence reviewed
+
+### A. 2026-12-10 owner-run live capture — pre-inclusion state
+
+Source: [Task15-Priority-Audit-20261210-115124](../Task15-Priority-Audit-20261210-115124/)
+
+- Capture timestamp: 2026-12-10 11:53:37.7856038 +03:30.
+- Sitemap: HTTP 200; XML root `urlset`.
+- Raw `<loc>` count: 50; the capture README reports 50 unique URLs and zero duplicates.
+- The raw XML and extracted URL list are archived in `sitemap.xml` and `sitemap-urls.txt`.
+- The three approved Blog Hub URLs were absent from this pre-change snapshot.
+- robots.txt also returned HTTP 200.
+
+This is a pre-change snapshot and must not be presented as the current production inventory.
+
+### B. 2026-12-10 owner-supplied post-change sitemap
+
+Source: [STEP2-SITEMAP-BLOGHUB-INCLUSION-AND-GSC-RESUBMISSION-2026-12-10.md](STEP2-SITEMAP-BLOGHUB-INCLUSION-AND-GSC-RESUBMISSION-2026-12-10.md)
+
+- Management approved inclusion of the three Blog Hub articles.
+- Owner reports that the three entries were published to the production sitemap and sitemap.xml was resubmitted in Google Search Console.
+- The full XML text supplied by the owner was counted as 53 `<loc>` entries.
+- Composition: 50 prior entries + 3 newly approved Blog Hub articles.
+- Owner reports the Search Console count discrepancy was resolved at that time.
+- The post-deployment XML was owner-supplied, not independently fetched from Production by the assistant.
+
+The three approved additions are:
+1. `https://rajtm.ir/blog/hazine-tarahi-site.html` (RI7-151)
+2. `https://rajtm.ir/blog/menu-online-ya-site-cafe.html` (RI7-152)
+3. `https://rajtm.ir/blog/sabt-kasbokar-google-map-neshan-balad.html` (RI7-153)
+
+### C. 2026-12-12 RAJ Intelligence run
+
+Source: [ITEM12-COMPARABLE-RAJ-INTELLIGENCE-REAUDIT-FINAL-2026-12-12.md](ITEM12-COMPARABLE-RAJ-INTELLIGENCE-REAUDIT-FINAL-2026-12-12.md)
+
+- Audit ID: `98794879-95e5-4d94-8639-58bded0f02bc`.
+- Run time: 2026-12-12 11:44:26.661 Iran time.
+- Sitemap request was reported HTTP 200.
+- The run reports one sitemap parsed, with 52 URLs discovered and 52 checked.
+
+This is a later parser/audit result, but the committed report does not include the raw sitemap response or the exact 52-URL set emitted by the sitemap parser. Therefore the exact URL that differs, or the parser rule responsible for the one-URL delta, cannot be identified from the report summary alone.
+
+## 3. Reconciliation so far
+
+| Evidence snapshot | Date / provenance | loc or URL count | Interpretation |
+|---|---|---:|---|
+| Archived raw production capture | Dec 10, owner-run, before addition | 50 | Verified pre-change baseline |
+| Owner-supplied updated XML | Dec 10, owner-provided | 53 `loc` | 50 baseline + 3 approved articles; production publish and GSC resubmission owner-reported |
+| RAJ Intelligence sitemap parser | Dec 12, completed audit | 52 discovered/checked | Later parser count; exact URL set/raw parser input not present in the committed report |
+| Current production response | Not captured in this review | Unknown | Must be fetched and parsed read-only |
+
+**Current interpretation:** 50 → 53 is explained by the three approved additions at the owner-supplied XML stage. The later 52 count is not yet explained. It may reflect a changed live sitemap, duplicate normalization, parser filtering, an invalid/empty `loc`, sitemap retrieval differences, or a different capture moment; none of these causes is confirmed. Do not select one as the root cause without the current XML and the 52 parser's exact URL set.
+
+## 4. Read-only capture script prepared
+
+A Windows PowerShell 5.1 script was added:
+
+[`scripts/task15-sitemap-live-reconciliation-activity2.ps1`](../scripts/task15-sitemap-live-reconciliation-activity2.ps1)
+
+It uses the archived 50-URL pre-change baseline plus the three management-approved Blog Hub additions (53 expected unique URLs). On execution it:
+
+- Fetches current `sitemap.xml` and `robots.txt` and saves raw response bodies.
+- Parses `urlset` or a one-level `sitemapindex`; records raw loc count, normalized unique count, duplicate count, invalid-host entries and XML errors.
+- Produces exact expected-but-missing and live-but-unexpected URL lists.
+- Performs read-only HTTP checks for all 53 expected pages and records final HTTP status/URL, canonical count/value, meta robots and X-Robots-Tag.
+- Summarizes the three approved article inclusions and six Case Study sitemap memberships.
+- Writes timestamped CSV, TXT and JSON outputs to a Desktop evidence folder.
+
+The script performs no upload, deployment, sitemap edit, robots edit, Search Console submission or other Production mutation.
+
+## 5. Remaining evidence required before acceptance
+
+1. Run the committed PowerShell script against the live Production host and add its complete timestamped output folder to `ALL-left-evidence`.
+2. Retrieve/export the exact 52 sitemap URLs from the 2026-12-12 RAJ Intelligence run (or provide the raw `audit (3).json` / raw sitemap capture used by that run). The summary count alone cannot identify the differing URL.
+3. Compare the live current URL set with both:
+   - the 53 expected URLs (50 archived baseline + 3 approved additions); and
+   - the exact 52 URLs emitted by the RAJ Intelligence parser.
+4. Identify the exact missing/extra/duplicate/malformed URL or demonstrate that the parser's 52 is a parser-scope count rather than the live sitemap's true unique URL count.
+5. Review HTTP/canonical/robots results for every expected URL. Separate intentional exclusions from actual problems. Confirm the three approved Blog Hub articles and six Case Studies are present and indexability-consistent.
+6. If the live sitemap differs from the approved 53-URL set, prepare a proposed correction only. Production edits require separate explicit authorization.
+
+## 6. Acceptance criteria
+
+Activity 2 can be marked COMPLETE only when all are true:
+
+- A dated, independently parsed current live sitemap capture is archived.
+- Raw `loc`, unique URL, duplicate and malformed counts are explicit.
+- The exact 52-vs-53 difference is explained by URL identity or a demonstrated parser/capture-scope distinction.
+- Every expected important page, the three approved Blog Hub articles and six Case Studies has a documented sitemap inclusion/exclusion disposition.
+- HTTP status, redirects/final URL, canonical and robots signals are reviewed for the relevant URLs.
+- No unsupported claim of Google indexation is made from sitemap membership or submission.
+
+## 7. Current conclusion
+
+**Activity 2 is not yet accepted as complete.** The historical evidence explains the intended 53-URL post-addition set, but the exact 52-vs-53 discrepancy cannot be closed without the current live capture and the exact 52-URL parser output. The read-only capture script is ready in the repository. No Production change and no Issue/Team Board comment has been made.
