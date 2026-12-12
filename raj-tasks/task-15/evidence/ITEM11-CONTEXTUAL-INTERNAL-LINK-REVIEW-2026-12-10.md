@@ -1,7 +1,7 @@
 # Task 15 — Item 11: Contextual Internal-Link Implementation
 
 **Updated:** 2026-12-12  
-**Status:** IN PROGRESS — candidate patch and static checks prepared; fresh live destination preflight passed 12/12, while owner-side isolated-local source/relationship HTTP, responsive visual and keyboard acceptance remain outstanding.  
+**Status:** COMPLETE for the approved local implementation and validation scope. Owner-confirmed local functional, responsive and keyboard acceptance has been received; screenshot and separate focus-indicator evidence limitations are disclosed. See the [final implementation and acceptance report](ITEM11-FINAL-IMPLEMENTATION-AND-ACCEPTANCE-2026-12-12.md).  
 **Authorization:** Arshia's written approval permits experimental local implementation of all 18 relationships only. Production deployment is expressly excluded and requires separate final authorization.
 
 ## 1. Scope and source of truth
@@ -61,29 +61,40 @@ The owner-run enriched live capture was received as `Task15-Item11-Enriched-2026
 - Per-file SHA-256 and unified diffs are included in the local staging package.
 - The eight candidate HTML files are committed under [candidate-patch](../task15-item11/candidate-patch/) with static verification and an apply map. They remain isolated candidate artifacts and have not been copied into the site's Production tree.
 
-## 5. Local acceptance still required
+## 5. Owner-confirmed local acceptance — 2026-12-12
 
-The candidate was reconstructed from the live HTML capture because the previous local backup is unavailable. It is not safe to claim acceptance in the owner's local browser environment yet.
+The owner reports that the 8 candidate files were applied in the local test environment and manually checked:
 
-Owner-side acceptance:
-1. Keep a separate backup of the current isolated local site.
-2. Copy the contents of `patched-site-root/` into the corresponding paths in the isolated local site only.
-3. Run `verify-item11-local.ps1` against the local base URL; require 18/18 relationships and 12/12 destinations to pass.
-4. Open all eight pages at desktop and mobile widths; verify link placement, wrapping, no clipping/overflow and no disruption to page content.
-5. Keyboard-test tab order, visible focus and Enter activation for the added links.
-6. Save screenshots and local CSV test reports under Task 15 evidence and return them for final review.
+- All 8 source pages and all 18 contextual links work and lead to the correct destinations.
+- Desktop and mobile rendering was reviewed across all 8 pages; all were reported to display correctly.
+- Keyboard testing was performed and the correct destinations were activated.
+- Screenshots and recordings were unavailable.
+- A separate visual focus-indicator assessment was not supplied.
+- The final acceptance message did not include an automated local HTTP report; the local results are therefore classified as owner-confirmed manual tests, not independent automated verification.
 
-The current execution environment has no installed Playwright browser binary and no Windows PowerShell runtime. Therefore rendered desktop/mobile checks, keyboard interaction, and Windows PowerShell parser/runtime validation are not claimed as PASS.
+The local acceptance is accepted for the defined scope with these evidence limitations disclosed.
 
 ## 6. Rollback and change control
 
-- The local package contains original live-capture snapshots, candidate copies, per-file diffs and SHA-256 hashes.
-- Rollback in the isolated local environment: restore the owner's own pre-patch local files. Use the package's `original-site-root/` only if the owner confirms the live capture is the intended baseline for that local environment.
-- No Production file, hosting setting, sitemap, robots, redirect or indexability directive was modified.
-- Production deployment remains explicitly unauthorized.
+- Candidate files, source snapshots, diffs, hashes and apply mapping remain under `task15-item11/`.
+- The former local backup was unavailable. The live-capture originals are not represented as a verified copy of the owner's former local baseline or a guaranteed rollback source.
+- Arshia's written approval covers local experimental implementation only.
+- No Production files, hosting settings, sitemap, robots, canonical, redirect or indexability controls were changed. No indexing request was submitted.
+- Production deployment remains excluded and requires separate explicit authorization.
 
-## 7. Deliverable and disposition
+## 7. Deliverable and final disposition
 
-The owner received `Task15-Item11-Local-Staging-Patch.zip`, containing original and patched HTML, diffs, destination preflight, relationship tests, file hashes, a PowerShell local verification script and rollback instructions.
+**Item 11 is COMPLETE** for the approved local implementation and validation scope.
 
-**Item 11 remains IN PROGRESS.** The candidate implementation and static evidence are prepared, but local HTTP/rendered desktop-mobile/keyboard acceptance must be returned and reviewed before the item is complete. No Issue #15 completion comment is posted before that gate passes.
+Acceptance evidence:
+- Static candidate verification: 18/18 relationships; 8/8 title and H1 preservation.
+- Fresh live destination preflight: 12/12 PASS.
+- Owner-confirmed local functional testing: 8/8 pages and 18/18 contextual destinations PASS.
+- Owner-confirmed desktop/mobile review: all 8 pages PASS.
+- Owner-confirmed keyboard operation and destination activation: PASS.
+
+The screenshot and separate focus-indicator limitations are disclosed. No independent screenshot review or automated local HTTP result is claimed.
+
+Full consolidated report: [ITEM11-FINAL-IMPLEMENTATION-AND-ACCEPTANCE-2026-12-12.md](ITEM11-FINAL-IMPLEMENTATION-AND-ACCEPTANCE-2026-12-12.md).
+
+**Next active item:** Item 12 — comparable full RAJ Intelligence re-audit. Task #15 remains OPEN / IN PROGRESS; this disposition closes Item 11 only.
