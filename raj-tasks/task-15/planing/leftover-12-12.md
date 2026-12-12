@@ -187,6 +187,7 @@ Each patched page retains only page-level name, description, canonical URL, lang
 - Re-read the available URL-scoped Lighthouse mobile results for Home, About, Blog listing, Tala Javaher, Work and the Blog article from the existing completed audit jobs.
 - Preserved the representative 10-template mobile/desktop lab baseline and repeat runs. Repeated Blog listing mobile LCP remains 5.725–5.817 s; repeated Tala mobile CLS remains 0.289–0.349. Lab INP remains null/not measured.
 - Prioritized concrete, testable local proposals for Blog listing image delivery/GTM, Tala layout shifts, Home/About/Contact/Work mobile LCP, shared CSS/chatbot/font payload and Blog article hero dimensions.
+- Added the owner-supplied homepage speed-test output (mobile: FCP/LCP 2.5 s, TBT 40 ms, CLS 0.004, Speed Index 2.5 s; desktop: FCP/LCP 0.3 s, TBT 0 ms, CLS 0.003, Speed Index 0.6 s). Recorded as a separate homepage-only test with configuration/reproducibility details unspecified; it is not CrUX field data and does not replace the other template measurements.
 - Recorded the exact trace-first requirement: identify actual LCP and layout-shift elements before any code changes. Unconfirmed Lighthouse redirect diagnostics are not treated as proof of redirect defects.
 
 ### Change-control boundary
