@@ -242,7 +242,7 @@ The most defensible improvement is the disappearance of all historical fetch fai
 
 - Original uploaded file: `audit (3).json`
 - File size: 944,641 bytes
-- SHA-256: to be verified against archived repository blob after upload.
+- SHA-256 (uploaded source file): `72c0e5c344f0f9dc76a6a60a5c4965035a21026e00b643208804ae2533abc493`.
 - Historical baseline: `raj-tasks/RAJ-Intelligence/RAJ-Intelligence7.0-report.json`
 - Historical second run: `raj-tasks/RAJ-Intelligence/reports/audit (2).json`
 - Interim analysis: `evidence/ITEM12-COMPARABLE-RAJ-INTELLIGENCE-REAUDIT-INTERIM-2026-12-12.md`
