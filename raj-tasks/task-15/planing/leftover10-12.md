@@ -162,13 +162,21 @@
 
 ### [ ] 12. Perform a comparable full RAJ Intelligence re-audit
 
-- The initial RAJ Intelligence 7.0 baseline contains 189 URLs (2026-11-29). The 32-URL sitemap capture and 27-URL follow-up capture do not replace a comparable full re-crawl.
-- Confirm the crawler/tool version and configuration. Resolve the reported version-label discrepancy (`7.0` versus internal JSON value `raj-local/0.9`) before comparing outputs.
-- Reuse comparable crawl settings, scope, User-Agent, rendering mode, exclusions and request limits wherever possible; document unavoidable differences.
-- Run read-only and low-load. Retain the raw export, timestamp, configuration and summary.
-- Reconcile findings into valid, resolved, new, recurring, intentional and unverified categories. Compare by stable URL/finding identity rather than raw totals alone.
-- Revisit all High/Medium findings only where regression or missing acceptance evidence warrants it; prioritize the remaining Review findings without assuming they are defects.
-- **Acceptance:** a reproducible baseline-to-current comparison exists, with limitations and every material change explained.
+**Status (2026-12-12): IN PROGRESS — historical comparison and latest priority-capture reconciliation completed; fresh full RAJ Intelligence run pending.**
+
+- Parsed both existing full RAJ Intelligence exports:
+  - Baseline 2026-11-29: 189 URLs, 202 requests, 134 findings (3 high, 4 medium, 127 review).
+  - Second historical run 2026-12-02: same 189 URLs, 209 requests, 140 findings (8 high, 4 medium, 128 review).
+- Stable URL-set comparison: 189/189 shared; 11 status values changed. Eight URLs changed from HTTP 200 to no status and three changed from no status to HTTP 200. This is not sufficient to conclude site regression; request pacing and parallel-deep settings differed.
+- Configuration discrepancy is preserved: product/UI label RAJ Intelligence 7.0 vs JSON `tool_version=raj-local/0.9`. Baseline and second run both use URL `https://rajtm.ir/`, scope `technical-findings`, mode `resume`, pageLimit 500; request interval changed 500→1,000 ms and `parallelDeep` true→false.
+- Latest available owner-run read-only capture is 2026-12-10, 53 targets (16 priority core + 37 sitemap-discovered), not a full RAJ Intelligence crawl. It reports 53/53 HTTP 200, zero redirects and one canonical per page.
+- The 2026-12-10 raw HTML capture shows one H1 each on the three previously tracked Blog Hub article findings RI7-008–RI7-010. It also exposes 18 additional Blog Hub URLs, absent from the original 189-URL baseline, with two identical H1 elements in raw HTML. These are review candidates, not automatic SEO defects; rendered-DOM/template review is still required.
+- The 21 empty-alt detections in the 53-page capture overlap the 21 candidates already reviewed under Item 8; do not double-count without new evidence.
+- Full interim comparison, run metrics, URL/finding deltas, exact configuration, 18 H1 candidates, source SHAs and limitations: [Item 12 interim comparative re-audit](../evidence/ITEM12-COMPARABLE-RAJ-INTELLIGENCE-REAUDIT-INTERIM-2026-12-12.md).
+- **Remaining acceptance gate:** obtain a new complete raw JSON export from the user's local RAJ Intelligence 7.0 application, start URL `https://rajtm.ir/`, scope `technical-findings`, page limit 500, with actual run settings and exact UI version/build preserved. The assistant cannot launch that Windows-local application in this session. Do not substitute another crawler and label it RAJ Intelligence.
+- Run read-only and conservative. No fixes, deploys, indexing submissions or Production changes are authorized by Item 12.
+- **Item 12 remains OPEN / IN PROGRESS** until the fresh full export is analyzed and all material changes are reconciled. No Team Board or Issue comment has been posted.
+
 
 ### [ ] 13. Verify search indexation evidence where access permits
 
