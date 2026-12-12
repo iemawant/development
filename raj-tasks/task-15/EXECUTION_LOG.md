@@ -793,3 +793,15 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - Detailed report: `item14/ITEM14-BACKUP-INTEGRITY-AND-RESTORE-REHEARSAL-2026-12-12.md`. Four-file archive comparison: `item14/ARCHIVE-2026-12-09-EXTRACTED-FOUR-FILE-CHECK.csv`.
 - Separate 2026-12-03 archive and provider-generated metadata remain unverified. Database/mail/DNS/cron/configuration restore behavior remains untested. No Production restore or hosting change occurred.
 - Item 14 remains **OPEN / PARTIAL**; 9-Dec archive is not accepted as exact rollback source for 7-Dec changes. No Issue #15 comment or Team Board update posted.
+
+
+## 2026-12-12 — Task 15 Item 14: 2026-12-03 archive integrity audit
+
+- Owner supplied WSL2 / Ubuntu 24.04 output for `backup-Dec-03-2026-1.tar.gz`; local SHA-256: `e8893e9ef9c6435a48fb4d67af852a9ede4d199923f85a72bea67bc9818162b6`.
+- TAR inventory: 4,844 members; 4,319 regular files; 524 directories; one symlink; zero hardlinks and special entries.
+- Required pre-change references were read directly from the archive and matched exact expected sizes and SHA-256 values: **4/4 PASS**.
+- Full member-stream audit completed: 4,319/4,319 regular files read and hashed; 211,169,256 uncompressed bytes; no duplicate paths, unsafe paths, read errors or size mismatches; owner-run final status PASS.
+- Sanitized evidence summary added at `item14/ITEM14-DEC03-ARCHIVE-AUDIT-2026-12-12.md`; detailed Item 14 report and remaining-work plan updated.
+- Evidence is owner-run terminal output. The JSON report at `/home/rayaneh_pardaz/task15-item14-dec03-full-audit.json` has not been uploaded or independently inspected.
+- **Remaining:** complete isolated extraction of the 3-Dec archive, verify extracted four-file hashes and symlink resolution, obtain provider backup metadata/scope, and decide whether isolated database/mail/DNS/cron/config restore tests are required and feasible.
+- No Production restore or hosting change. No Issue #15 comment or Team Board update. Item 14 remains **OPEN / PARTIAL**.
