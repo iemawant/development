@@ -129,21 +129,34 @@ No Issue #15 / Team Board comment has been posted. Overall Task #15 remains In P
 
 ## 5. P1 — Resolve the original genuine Bingbot 403 incident
 
-**Status:** BLOCKED — controlled User-Agent test passed; original incident root cause unresolved.  
-**Evidence:** `evidence/BINGBOT-403-INVESTIGATION-2026-12-10.md`.
+**Status:** BLOCKED — formal evidence-unavailable disposition recorded 2026-12-12; original root cause remains undetermined.  
+**Evidence:** [BINGBOT-403-INVESTIGATION-2026-12-10.md](../evidence/BINGBOT-403-INVESTIGATION-2026-12-10.md).
 
-The 9/9 owner-run test returned HTTP 200 for Browser, simulated Bingbot and Googlebot User-Agents on the homepage, robots.txt and sitemap.xml. This only tests the owner's client IP and those three endpoints. It does not reproduce a request from a verified Microsoft Bingbot IP and does not explain the historical 403.
+### Work completed
 
-### Required inputs and execution
+- Reused the owner-run 2026-12-10 controlled matrix: 9/9 requests returned HTTP 200 for Browser, simulated Bingbot and Googlebot User-Agents across homepage, `robots.txt` and `sitemap.xml`.
+- Rechecked the captured Dec 7/Dec 10 robots policy: no Bingbot-specific disallow for ordinary public pages.
+- Rechecked the evidence inventory and prior incident discussion. No exact affected URL, incident timestamp/timezone, source IP, matching DirectAdmin access/error log, WAF/ModSecurity event or CDN/edge event is present.
+- Formally recorded the permitted acceptance alternative: evidence-unavailable blocker. Root cause is **UNDETERMINED — INSUFFICIENT INCIDENT-LEVEL EVIDENCE**.
 
-- [ ] Obtain the exact affected URL, event timestamp/timezone and reported status from the original incident.
-- [ ] Obtain matching DirectAdmin access/error log entries with source IP, User-Agent, status and response size.
-- [ ] Request the matching host WAF/ModSecurity event (rule ID, message and action); if a CDN/proxy is involved, obtain the corresponding edge event.
-- [ ] Verify the source IP as genuine Bingbot using Microsoft's verification method or reverse/forward DNS checks; do not trust User-Agent text alone.
-- [ ] Correlate the event across edge/WAF and origin logs; identify which layer returned 403 or mark root cause undetermined if logs are unavailable.
-- [ ] If a security-rule change is proposed, prepare a narrow rule-specific local/preview proposal and rollback plan, then obtain explicit authorization before any Production change.
+### Required owner/host inputs to resume
 
-**Acceptance:** a timestamp- and IP-correlated root-cause disposition, or a formally recorded evidence-unavailable blocker. Do not claim the historical 403 is fixed based on the simulated User-Agent test.
+- [ ] Exact affected URL and incident timestamp/timezone or narrow time window.
+- [ ] Original request source IP and User-Agent, if available.
+- [ ] Matching DirectAdmin access/error log lines (URL, time, source IP, UA, status, response size).
+- [ ] Matching provider WAF/ModSecurity event (rule ID/message/action and edge-vs-origin location).
+- [ ] Matching CDN/proxy edge event/request ID, if applicable.
+- [ ] Verify candidate IP as genuine Bingbot through Microsoft's verification method or reverse DNS ending in `search.msn.com` plus forward confirmation.
+
+Do not send credentials, cookies, authorization headers or unrelated visitor records. If historical logs are outside retention, obtain the provider's explicit written confirmation.
+
+### Safety and interpretation
+
+The simulated User-Agent test does not originate from a verified Microsoft Bingbot IP and does not prove genuine Bingbot access. The robots policy does not explain the 403, but it does not rule out WAF, firewall, CDN, rate-limit, origin or application-layer controls. No cause is attributed without correlated evidence.
+
+No security control, Production setting or allowlist was changed. Any future change requires a narrow rule-specific proposal, rollback plan and explicit authorization.
+
+**Acceptance:** BLOCKED — the formal evidence-unavailable disposition is complete; technical root-cause analysis remains blocked until incident identifiers and matching host/security logs are supplied. Do not mark the historical 403 fixed.
 
 ---
 
