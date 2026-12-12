@@ -197,14 +197,16 @@
 
 ### [ ] 14. Backup integrity and isolated restore rehearsal
 
-**Status (2026-12-12): PARTIAL / BLOCKED — four-file isolated pre-change restore-set verified 4/4; actual full-account archive not available for archive-level verification or full restore rehearsal.**
+**Status (2026-12-12): PARTIAL / OPEN — 2026-12-09 archive integrity and isolated extraction PASS; four required 2026-12-07 pre-change rollback files do not match (0/4). The separate 2026-12-03 archive and provider metadata remain unverified.**
 
-- Recomputed SHA-256 for the four pre-change files preserved under `item7/` and compared them to the Task 12 manifest: **4/4 exact matches**. Independently staged byte-identical copies under `item14/isolated-restore/restore-set/` and re-read/hash-verified them.
-- Task 12 manifest `../task-12/evidence/rajtm-sha256-manifest.csv` contains 317 data rows, all marked `OK`. This is a historical file manifest, not the actual hosting backup archive.
-- Actual 2026-12-03 full-account backup archive bytes/provider metadata were not available in the accessible evidence context. Archive filename, size, digest, scope, archive integrity, internal file membership and exact 2026-12-07 rollback relationship therefore remain unverified.
-- No full archive extraction, database/mail restore or runtime behavior test was possible. No Production restore or hosting change was performed.
-- Detailed evidence: [Item 14 backup integrity and isolated restore rehearsal](../item14/ITEM14-BACKUP-INTEGRITY-AND-RESTORE-REHEARSAL-2026-12-12.md); [isolated restore SHA-256 manifest](../item14/ISOLATED-RESTORE-MANIFEST.csv).
-- **Acceptance:** Item 14 remains OPEN until the actual archive is supplied and archive-level integrity, required file membership, isolated extraction and relevant restore behavior are verified. Do not treat the 2026-12-03 backup as a verified rollback source for the 2026-12-07 changes before then.
+- Four preserved pre-change files under `item7/` independently match the Task 12 manifest (4/4). Their isolated repository copies under `item14/isolated-restore/restore-set/` also match 4/4.
+- Owner-run WSL2 verification of `backup-Dec-09-2026-1.tar.gz`: 186,845,723 bytes; SHA-256 `85586c6f4b5837c21dbce63ed7bf8de9da0e555c134004c0bb3f94ac3a077386`; TAR inventory 4,861 members (4,336 regular files, 524 directories, one symlink); 213,940,660 uncompressed regular-file bytes.
+- Isolated restore to `/home/rayaneh_pardaz/task15-item14-restore-20261212` completed PASS. All 4,336 regular files matched the archive stream by size and SHA-256; the one `private_html` symlink resolved to `public_html`.
+- **Critical result:** the four extracted archive files are not byte-identical to the approved 7-Dec pre-change files (0/4). The 9-Dec archive is internally readable and extraction-faithful, but is **not an accepted rollback source for the four-file 7-Dec batch**. See `item14/ARCHIVE-2026-12-09-EXTRACTED-FOUR-FILE-CHECK.csv` and the detailed report.
+- The separate 2026-12-03 archive, provider-generated creation timestamp, backup job ID and authoritative scope remain unverified. Local file timestamp is not provider metadata.
+- Database/mail/DNS/cron/configuration service-level restore behavior was not tested; archive member presence is not proof of restorability. No Production restore or hosting change was performed.
+- Detailed evidence: [Item 14 backup integrity and isolated restore rehearsal](../item14/ITEM14-BACKUP-INTEGRITY-AND-RESTORE-REHEARSAL-2026-12-12.md); [pre-change reference manifest](../item14/ISOLATED-RESTORE-MANIFEST.csv); [9-Dec extracted-file comparison](../item14/ARCHIVE-2026-12-09-EXTRACTED-FOUR-FILE-CHECK.csv).
+- **Acceptance:** Item 14 remains OPEN. Do not use the 9-Dec archive as the rollback source for the 7-Dec four-file changes. Obtain and verify the 3-Dec artifact/provider metadata and perform any required isolated service-level restore tests before closure.
 
 ### [ ] 15. Final acceptance review and Issue #15 handoff
 
