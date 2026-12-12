@@ -914,3 +914,15 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - Added a per-finding recommendation and exact owner-decision checklist to `evidence/SCHEMA-PRIORITIZED-QA-2026-12-10.md`; updated Activity 5 in `planing/leftover-12-12.md` to BLOCKED pending explicit owner/manager decisions.
 - No source schema was changed and no local patch was prepared because the execution plan requires identity decisions before patching. No Rich Results/Schema.org validator PASS is claimed.
 - No Production deployment, Search Console mutation, or Issue #15 comment. Required owner decisions: confirm concept-only identity for Nova Pet and Pari Gold; confirm concept-only Takapo identity and whether its hash search route is functional.
+
+
+## 2026-12-12 — Activity 5 COMPLETE: owner-approved concept-demo schema remediation (local patches only)
+
+- Received explicit owner confirmation that Nova Pet, Pari Gold and Takapo are concept-only demonstrations, not verified operating customer businesses. Approval covered repository-local patch preparation only; it did not authorize Production deployment.
+- Preserved the original 2026-12-10 owner-provided audit captures unchanged and created proposed patched copies under `activity5/patches/`: `nova-pet.html`, `pari-gold.html`, and `takapo.html`.
+- Replaced Nova Pet `LocalBusiness` and Pari Gold `JewelryStore` with page-level `WebPage` JSON-LD; removed their unsupported telephone, price, address, hours and social identity properties.
+- Replaced Takapo's `Organization`/`WebSite`/`OnlineStore` graph with `WebPage`; removed the placeholder `.example` email, generic demos-directory `sameAs` and `SearchAction`. The archived HTML did not include the external JavaScript source or runtime proof, so the hash search route was not assumed functional.
+- Static checks: one JSON-LD script replaced per page (3/3); `JSON.parse` passed (3/3); expected WebPage/canonical/page fields passed (3/3); unsupported merchant/contact/social/search fields absent from patched JSON-LD (3/3).
+- Original source captures and non-JSON-LD page markup were preserved. Detailed evidence and limitations are recorded in `evidence/SCHEMA-PRIORITIZED-QA-2026-12-10.md`, Activity 5 section 7.
+- Google Rich Results Test and Schema.org Validator were not run. No fresh live crawl, Search Console enhancement check, runtime search test or Production deployment is claimed.
+- **Activity 5 COMPLETE for local schema remediation and static validation. Production deployment remains NOT AUTHORIZED and requires separate explicit approval.** No Issue #15 comment or Team Board update was posted.
