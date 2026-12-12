@@ -1,0 +1,80 @@
+# Item 14 — 2026-12-03 backup archive integrity audit
+
+**Execution date:** 2026-12-12  
+**Evidence class:** owner-run WSL2 / Ubuntu 24.04 terminal output supplied in the Task 15 working conversation.  
+**Disposition:** archive identity and complete member-stream verification PASS; isolated extraction and post-extraction comparison remain pending.
+
+## Artifact identity
+
+- Local path: `/mnt/c/Users/Rayaneh Pardaz/Downloads/backup-Dec-03-2026-1.tar.gz`
+- Compressed size: 177 MiB as displayed by `ls -lh`; exact bytes were not included in the supplied transcript.
+- SHA-256: `e8893e9ef9c6435a48fb4d67af852a9ede4d199923f85a72bea67bc9818162b6`
+- TAR open: PASS
+- Members: 4,844
+- Regular files: 4,319
+- Directories: 524
+- Symlinks: 1
+- Hardlinks: 0
+- Special members: 0
+
+## Required rollback reference check
+
+The four required paths were read directly from the archive and compared to the approved pre-change reference values:
+
+| Path | Bytes | SHA-256 | Result |
+|---|---:|---|---|
+| `domains/rajtm.ir/public_html/services.html` | 15,657 | `A35A2D357BD7F3FA80E402F1174DCA94F843746AD821314EB15D27AADA97A77A` | PASS |
+| `domains/rajtm.ir/public_html/cafe-restaurant.html` | 16,535 | `0024E8D2B29A946056EFDE1FC778FAF8720FEC6165CB858104CA9E22D1C16432` | PASS |
+| `domains/rajtm.ir/public_html/packages.html` | 23,855 | `5AC37416C428B5A076AC0AF50B3CBCBCCD6B237CF20C28F581B35308DB48A7E3` | PASS |
+| `domains/rajtm.ir/public_html/contact.html` | 14,529 | `98537734F0548BFFDCAEDB49C3BF3A9EAF709805B1EC3C9530871C285E10B905` | PASS |
+
+Reference comparison: **4/4 PASS**.
+
+## Complete archive member-stream audit
+
+The owner-run script `task15-item14-full-dec03-audit.py` completed all member reads and reported:
+
+- Archive SHA-256 matches the expected locally recorded digest.
+- 4,319/4,319 regular files fully read and hashed.
+- Verified uncompressed regular-file bytes: 211,169,256.
+- Duplicate paths: none.
+- Unsafe paths: none.
+- File read errors: none.
+- Declared-vs-actual size mismatches: none.
+- Special members: none.
+- One symlink was inventoried; its target and post-extraction behavior were not yet verified by this Dec-03 audit.
+- Final audit status: **PASS**.
+
+The supplied terminal output reports the JSON report at `/home/rayaneh_pardaz/task15-item14-dec03-full-audit.json`. The report file itself has not been uploaded or independently re-read in this environment; the values above are classified as owner-run terminal evidence.
+
+## What this establishes
+
+The 3-Dec archive is internally readable, all regular member streams were consumed, no duplicate/unsafe paths or size discrepancies were reported, and the four required pre-change files match the approved reference hashes exactly. This is stronger evidence for the four-file rollback set than the 9-Dec archive, whose corresponding extracted files matched 0/4.
+
+## Remaining acceptance gaps
+
+1. **Isolated extraction of the 3-Dec archive has not yet been performed.** A complete stream audit is not the same as a successful filesystem extraction.
+2. The 3-Dec symlink target and its resolution after extraction have not been verified.
+3. Provider-generated creation timestamp, backup job identifier, authoritative account scope and retention metadata have not been captured. Local file timestamp must not be presented as provider creation time.
+4. Database, mail, DNS, cron and hosting-configuration restore behavior has not been tested. Member presence alone does not establish service-level restorability.
+5. No Production restore or hosting change was performed.
+
+## Acceptance matrix
+
+| Check | Result |
+|---|---|
+| Archive opens as gzip TAR | PASS |
+| Archive SHA-256 | PASS |
+| Complete regular-file stream read/hash | PASS 4,319/4,319 |
+| Duplicate / unsafe paths | PASS — none reported |
+| Read errors / size mismatches | PASS — none reported |
+| Four approved pre-change HTML references | PASS 4/4 |
+| Isolated filesystem extraction | PENDING |
+| Symlink extraction and resolution | PENDING |
+| Provider provenance and backup scope | PENDING |
+| Database/mail/DNS/cron/config restore rehearsal | NOT TESTED |
+| Production restore | NOT PERFORMED |
+
+**Conclusion:** the 2026-12-03 archive is the currently evidenced candidate for the four-file rollback set, subject to isolated extraction and provenance checks. Item 14 remains **OPEN / PARTIAL** until the remaining required checks are completed or explicitly accepted by the responsible approver.
+
+No archive, extracted account data, credentials, private keys, mailbox contents or other secrets are included in this repository evidence.
