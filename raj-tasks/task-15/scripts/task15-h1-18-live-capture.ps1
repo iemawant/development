@@ -1,6 +1,6 @@
-# Task 15 — Independent live H1 verification for 18 Blog Hub articles
-# Read-only: fetches live HTML and rendered DOM; does not modify website files/settings.
-# Run in Windows PowerShell 5.1+ with Chrome or Edge installed.
+# Task 15 — Read-only live H1 + rendered DOM verification for 18 Blog Hub articles
+# Windows PowerShell 5.1+. Uses Chrome/Edge headless --dump-dom through .NET Process.
+# No website, hosting, indexation, or production files/settings are modified.
 
 $ErrorActionPreference = "Stop"
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
@@ -42,6 +42,62 @@ function Find-Browser {
         if ($cmd) { return $cmd.Source }
     }
     return $null
+}
+
+function Quote-ProcessArgument([string]$Value) {
+    # Windows command-line quoting for ProcessStartInfo.Arguments (.NET Framework / PS 5.1).
+    $escaped = $Value -replace '(\\*)"', '$1$1\"'
+    $escaped = $escaped -replace '(\\+)$', '$1$1'
+    return '"' + $escaped + '"'
+}
+
+function Invoke-HeadlessDom([string]$BrowserPath, [string]$Url, [string]$Profile, [string]$StdoutPath, [string]$StderrPath) {
+    $arguments = @(
+        "--headless=new",
+        "--disable-gpu",
+        "--disable-dev-shm-usage",
+        "--no-first-run",
+        "--no-default-browser-check",
+        "--disable-extensions",
+        "--no-sandbox",
+        "--disable-background-networking",
+        "--virtual-time-budget=15000",
+        "--dump-dom",
+        "--user-data-dir=$Profile",
+        $Url
+    )
+    $quoted = @()
+    foreach ($arg in $arguments) { $quoted += (Quote-ProcessArgument ([string]$arg)) }
+
+    $startInfo = New-Object System.Diagnostics.ProcessStartInfo
+    $startInfo.FileName = $BrowserPath
+    $startInfo.Arguments = ($quoted -join " ")
+    $startInfo.UseShellExecute = $false
+    $startInfo.CreateNoWindow = $true
+    $startInfo.RedirectStandardOutput = $true
+    $startInfo.RedirectStandardError = $true
+
+    $process = New-Object System.Diagnostics.Process
+    $process.StartInfo = $startInfo
+    $stdout = ""
+    $stderr = ""
+    $exitCode = $null
+    try {
+        if (-not $process.Start()) { throw "Browser process could not start." }
+        $stdoutTask = $process.StandardOutput.ReadToEndAsync()
+        $stderrTask = $process.StandardError.ReadToEndAsync()
+        if (-not $process.WaitForExit(60000)) {
+            try { $process.Kill() } catch {}
+            throw "Browser timeout after 60 seconds."
+        }
+        $process.WaitForExit()
+        $stdout = $stdoutTask.Result
+        $stderr = $stderrTask.Result
+        $exitCode = $process.ExitCode
+        [System.IO.File]::WriteAllText($StdoutPath, $stdout, (New-Object System.Text.UTF8Encoding($false)))
+        [System.IO.File]::WriteAllText($StderrPath, $stderr, (New-Object System.Text.UTF8Encoding($false)))
+        return [pscustomobject]@{ Html=$stdout; Error=$stderr; ExitCode=$exitCode }
+    } finally { $process.Dispose() }
 }
 
 function Get-HttpCapture([string]$Url) {
@@ -91,7 +147,6 @@ function Get-One([string]$Html, [string]$Pattern) {
 }
 
 function Get-ComparableHash([string]$Html) {
-    # Ignore all H1 elements and insignificant whitespace; compare the remaining source.
     $v = [regex]::Replace($Html, '(?is)<h1\b[^>]*>.*?</h1\s*>', '')
     $v = [regex]::Replace($v, '\s+', ' ').Trim()
     $bytes = [Text.Encoding]::UTF8.GetBytes($v)
@@ -105,7 +160,9 @@ if (-not $browser) { throw "Chrome/Edge not found. Install one or edit Find-Brow
 
 $stamp = Get-Date
 $outDir = Join-Path ([Environment]::GetFolderPath("Desktop")) "Task15-H1-18-LiveCapture"
-New-Item -ItemType Directory -Force -Path $outDir | Out-Null
+$domDir = Join-Path $outDir "rendered-dom"
+$logDir = Join-Path $outDir "browser-logs"
+New-Item -ItemType Directory -Force -Path $domDir,$logDir | Out-Null
 $results = @()
 
 Write-Host "TASK15_H1_AUDIT=READ_ONLY"
@@ -113,29 +170,37 @@ Write-Host "CAPTURE_LOCAL_TIME=$($stamp.ToString('o'))"
 Write-Host "TIME_ZONE=$([TimeZoneInfo]::Local.Id)"
 Write-Host "BROWSER=$browser"
 Write-Host "OUTPUT=$outDir"
+Write-Host "DOM_OUTPUT=$domDir"
+Write-Host "LOG_OUTPUT=$logDir"
 Write-Host ""
 
 foreach ($target in $targets) {
     $url = "https://rajtm.ir/blog/$($target.File)"
+    $safeName = [IO.Path]::GetFileNameWithoutExtension($target.File)
     Write-Host "CHECKING $url"
+
     $live = $null
     $sourceError = ""
     $domError = ""
     $dom = ""
     $browserExit = $null
+    $browserStderr = ""
 
     try { $live = Get-HttpCapture $url }
     catch { $sourceError = $_.Exception.Message }
 
     $profile = Join-Path $env:TEMP ("task15-h1-" + [guid]::NewGuid().ToString("N"))
+    $domPath = Join-Path $domDir ($safeName + ".html")
+    $stdoutPath = Join-Path $logDir ($safeName + "-stdout.txt")
+    $stderrPath = Join-Path $logDir ($safeName + "-stderr.txt")
     try {
-         $browserArgs = @("--headless","--disable-gpu","--disable-dev-shm-usage","--no-first-run",
-            "--no-default-browser-check","--disable-extensions","--no-sandbox",
-            "--virtual-time-budget=15000","--dump-dom","--user-data-dir=$profile",$url)
-        $raw = @(& $browser @browserArgs 2> (Join-Path $outDir "chrome-stderr.log"))
-        $browserExit = $LASTEXITCODE
-        $dom = ($raw | Out-String)
-        if ($dom -notmatch '(?is)<html\b') { $domError = "Browser did not return parseable HTML DOM." }
+        $browserResult = Invoke-HeadlessDom -BrowserPath $browser -Url $url -Profile $profile -StdoutPath $stdoutPath -StderrPath $stderrPath
+        $dom = [string]$browserResult.Html
+        $browserStderr = [string]$browserResult.Error
+        $browserExit = $browserResult.ExitCode
+        if ($dom -notmatch '(?is)<html\b') { $domError = "Browser completed but stdout did not contain an HTML document. See per-page stdout/stderr logs." }
+        else { [System.IO.File]::WriteAllText($domPath, $dom, (New-Object System.Text.UTF8Encoding($false))) }
+        if ($browserExit -ne 0 -and -not $domError) { $domError = "Browser exit code $browserExit; inspect per-page stderr log." }
     } catch { $domError = $_.Exception.Message }
     finally { if (Test-Path $profile) { Remove-Item $profile -Recurse -Force -ErrorAction SilentlyContinue } }
 
@@ -163,7 +228,8 @@ foreach ($target in $targets) {
 
     $h1Result = if ($renderedH1.Count -eq 1 -and $renderedH1[0]) { "PASS_ONE_RENDERED_H1" }
                 elseif ($renderedH1.Count -gt 1) { "MULTIPLE_RENDERED_H1" }
-                elseif ($renderedH1.Count -eq 0) { "MISSING_OR_CAPTURE_FAILED" }
+                elseif ($renderedH1.Count -eq 0 -and $domError) { "DOM_CAPTURE_FAILED" }
+                elseif ($renderedH1.Count -eq 0) { "NO_RENDERED_H1_FOUND" }
                 else { "EMPTY_RENDERED_H1" }
 
     $results += [pscustomobject]@{
@@ -187,10 +253,12 @@ foreach ($target in $targets) {
         LiveComparableSHA256=$liveComparableHash
         SourceError=$sourceError
         DOMError=$domError
-        BaselineError=$baselineError
         BrowserExitCode=$browserExit
+        DOMFile=if (Test-Path $domPath) { $domPath } else { "" }
+        BrowserStdoutLog=$stdoutPath
+        BrowserStderrLog=$stderrPath
     }
-    Write-Host "  HTTP=$($results[-1].HTTPStatus) DOM_H1=$($results[-1].RenderedDOMH1Count) RESULT=$h1Result NON_H1_SOURCE_MATCH=$nonH1SourceMatch"
+    Write-Host "  HTTP=$($results[-1].HTTPStatus) SOURCE_H1=$($results[-1].LiveSourceH1Count) DOM_H1=$($results[-1].RenderedDOMH1Count) RESULT=$h1Result BROWSER_EXIT=$browserExit"
 }
 
 $csv = Join-Path $outDir "task15-h1-18-live-results.csv"
@@ -200,9 +268,11 @@ $results | ConvertTo-Json -Depth 5 | Set-Content -Encoding UTF8 -Path $json
 
 Write-Host ""
 Write-Host "========== SUMMARY =========="
-$results | Select-Object URL,HTTPStatus,FinalURL,LiveSourceH1Count,LiveSourceH1Text,RenderedDOMH1Count,H1Result,NonH1SourceComparableHashMatch | Format-Table -AutoSize -Wrap
+$results | Select-Object URL,HTTPStatus,LiveSourceH1Count,RenderedDOMH1Count,RenderedH1Text,H1Result,BrowserExitCode | Format-Table -AutoSize -Wrap
 Write-Host "CSV=$csv"
 Write-Host "JSON=$json"
-Write-Host "NOTE: Hash comparison removes all H1 elements and normalizes whitespace; a mismatch requires a focused diff and is not automatically proof of an unintended change."
-Write-Host "NOTE: LiveSourceH1Text is parsed from the HTTP response source. RenderedDOMH1Count is separately captured by Chrome."
-Write-Host "NOTE: This script performs read-only GET requests and local browser inspection only. It does not edit or deploy anything."
+Write-Host "DOM_DIR=$domDir"
+Write-Host "LOG_DIR=$logDir"
+Write-Host "NOTE: Rendered DOM is Chrome/Edge --dump-dom output; it is evaluated separately from the raw HTTP source."
+Write-Host "NOTE: Non-H1 hash removes H1 elements and normalizes whitespace; mismatch requires focused diff."
+Write-Host "NOTE: Read-only GET requests and local browser inspection only. No website or hosting changes."
