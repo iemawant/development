@@ -5,7 +5,7 @@
 **Audit ID:** `98794879-95e5-4d94-8639-58bded0f02bc`  
 **Status:** ANALYSIS COMPLETE — findings classified and evidence archived; remediation decisions remain separate from this audit.  
 **Production changes:** None.  
-**Team Board / Issue comments:** None posted.
+**Team Board / Issue comment:** A concise Item 12 completion summary was posted after this report was finalized; see the Task #15 issue thread.
 
 ## 1. Executive conclusion
 
