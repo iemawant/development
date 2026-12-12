@@ -376,3 +376,6 @@ The report reconciles 68 prior-evidence targets and 70 live-checked targets. It 
 - [Activity 7 — Core Web Vitals field-data availability and lab remediation review](ACTIVITY7-CORE-WEB-VITALS-FIELD-AND-LAB-REVIEW-2026-12-12.md): records the CrUX/GSC/PSI access limitation, field metrics as NOT RETRIEVED, the repeated Lighthouse lab signals, prioritized trace-first local proposals, and change-control boundary.
 - Existing baseline: [CORE-WEB-VITALS-2026-12-10.md](CORE-WEB-VITALS-2026-12-10.md).
 - **Status:** COMPLETE for field-data availability assessment and lab-opportunity prioritization; no field CWV values invented and no Production/source change made.
+
+- [Activity 7 — Core Web Vitals field and lab review](ACTIVITY7-CORE-WEB-VITALS-FIELD-AND-LAB-REVIEW-2026-12-12.md)
+- [Activity 8 — Original Task #15 scope evidence crosswalk](ACTIVITY8-ORIGINAL-SCOPE-EVIDENCE-CROSSWALK-2026-12-12.md)
