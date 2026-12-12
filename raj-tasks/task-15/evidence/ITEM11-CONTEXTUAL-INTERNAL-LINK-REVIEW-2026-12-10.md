@@ -1,7 +1,7 @@
 # Task 15 — Item 11: Contextual Internal-Link Implementation
 
-**Updated:** 2026-12-10  
-**Status:** IN PROGRESS — local candidate patch and static checks prepared; owner-side local HTTP, responsive visual and keyboard acceptance remain outstanding.  
+**Updated:** 2026-12-12  
+**Status:** IN PROGRESS — candidate patch and static checks prepared; fresh live destination preflight passed 12/12, while owner-side isolated-local source/relationship HTTP, responsive visual and keyboard acceptance remain outstanding.  
 **Authorization:** Arshia's written approval permits experimental local implementation of all 18 relationships only. Production deployment is expressly excluded and requires separate final authorization.
 
 ## 1. Scope and source of truth
@@ -17,7 +17,14 @@ The owner-run enriched live capture was received as `Task15-Item11-Enriched-2026
 - 12/12 canonical URLs matched the final URL.
 - All 12 were served as `text/html` with UTF-8 detected.
 - 11/12 explicitly contained `meta name=robots` = `index, follow`; `/packages.html` had no robots meta value. No `X-Robots-Tag` value was returned for any destination. An absent robots meta is not a noindex directive.
-- This is a timestamped fetchability/canonical check, not a Google/Bing indexation result.
+- This 2026-12-10 capture is retained as historical evidence, not the latest live recheck.
+
+### Fresh owner-run live recheck — 2026-12-12
+
+- Reviewed the owner-uploaded CSV and TXT outputs from `Task15-Item11-Live-HTTP-Check`, run at 2026-12-12 11:01:34 +03:30.
+- **12/12 PASS:** every destination returned HTTP 200, zero redirects, final URL equal to requested URL, and canonical equal to final URL; zero script errors.
+- Raw evidence: [fresh live HTTP recheck report](ITEM11-LIVE-HTTP-RECHECK-2026-12-12.md), [CSV](../task15-item11/Task15-Item11-Live-HTTP-Check/Task15-Item11-Live-HTTP-Results-20261212-110134.csv), [TXT](../task15-item11/Task15-Item11-Live-HTTP-Check/Task15-Item11-Live-HTTP-Summary-20261212-110134.txt).
+- This run validates destination availability/canonical behavior only. The script did not report robots directives and does not prove indexation, local source-page link resolution, rendered layout or keyboard behavior.
 
 ## 3. Final relationship map
 
@@ -52,7 +59,7 @@ The owner-run enriched live capture was received as `Task15-Item11-Enriched-2026
 - Static relationship test: **18/18 PASS** (one contextual paragraph anchor per relationship).
 - Source structure: **8/8 PASS** for title and H1-count preservation.
 - Per-file SHA-256 and unified diffs are included in the local staging package.
-- The candidate HTML files are included in the ZIP package delivered to the owner in this conversation; they have not been copied into the site's Production tree or separately mirrored as repository source files.
+- The eight candidate HTML files are committed under [candidate-patch](../task15-item11/candidate-patch/) with static verification and an apply map. They remain isolated candidate artifacts and have not been copied into the site's Production tree.
 
 ## 5. Local acceptance still required
 
