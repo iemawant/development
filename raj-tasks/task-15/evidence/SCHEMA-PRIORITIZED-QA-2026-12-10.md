@@ -123,3 +123,42 @@ The following pages have no JSON-LD in the captured HTML. Absence is not a defec
 - Google Search Central — [General structured data guidelines](https://developers.google.com/search/docs/appearance/structured-data/sd-policies): markup must represent visible content accurately; misleading or irrelevant data can make a page ineligible for rich results.
 - Schema.org — [Markup Validator](https://validator.schema.org/): validator supports JSON-LD/RDFa/Microdata extraction, but no interactive test result was obtained in this run.
 - Prior baseline: [SCHEMA-COVERAGE-TRIAGE-2026-12-09.md](SCHEMA-COVERAGE-TRIAGE-2026-12-09.md).
+
+
+---
+
+## 6. Activity 5 execution follow-up — owner decision gate (2026-12-12)
+
+**Status: BLOCKED — technical review and remediation proposal completed; explicit owner/manager identity decisions are still required before an approved local patch can be finalized.**
+
+### Source evidence rechecked
+
+Re-read the three owner-provided demo HTML captures and their corresponding Case Study captures from `Task15-Priority-Audit-20261210-115124/html/`:
+
+- `025-demos_nova-pet.html` and `014-case-studies_nova-pet_html.html`
+- `027-demos_pari-gold.html` and `016-case-studies_pari-gold_html.html`
+- `030-demos_takapo.html` and `015-case-studies_takapo_html.html`
+
+The three demo captures each contain one parseable JSON-LD script. The three associated Case Study captures contain no JSON-LD. Their titles/descriptions and the prioritized QA review consistently identify the projects as concept showcases, not verified operating customer businesses. These are owner-provided Production captures dated 2026-12-10, not a fresh live crawl on 2026-12-12.
+
+### Per-finding technical recommendation
+
+| Finding | Current markup | Recommended semantic disposition | Approval still needed |
+|---|---|---|---|
+| RI7-155 Nova Pet | `LocalBusiness` with telephone, priceRange, Tehran address and openingHours | Remove the operating-business entity and unverified operational attributes. Represent the page as a concept `WebPage`/ `CreativeWork` created by RAJ; retain only verified page title, URL, description and image. | Confirm Nova Pet is a fictional concept demo and not a real operating business represented by this page. |
+| RI7-156 Pari Gold | `JewelryStore` with telephone, priceRange, street address, openingHours and Instagram `sameAs` | Remove the real-store entity and unverified contact/location/social identity. Represent the page as a concept `WebPage`/ `CreativeWork` created by RAJ; retain only verified page-level facts. | Confirm Pari Gold is a fictional concept showcase and that the listed phone/address/Instagram must not identify an actual business. |
+| RI7-157 Takapo | `Organization`, `WebSite`, `SearchAction`, `OnlineStore`; placeholder `.example` email and generic demos-directory `sameAs` | Remove the merchant/operating-organization identity and placeholder contact/social identity. Use a concept `WebPage`/ `CreativeWork` created by RAJ. Retain `WebSite` + `SearchAction` only if the hash search route and query behavior are confirmed to work as represented. | Confirm concept-only identity and whether the demo search route is functional and should be described in structured data. |
+
+### Validation boundary
+
+The JSON-LD payloads were extracted from the archived HTML and are syntactically valid JSON in the prior 9/9 parse check. This follow-up did not modify any source file, create a local patch, run Rich Results Test or Schema.org Validator, or deploy anything. No unsupported address, phone, opening hours, price, reviews, offer, inventory, availability or real-world merchant identity was invented.
+
+### Owner decision required to proceed
+
+Please confirm the following three decisions before a local-only patch is prepared:
+
+1. Nova Pet: confirm concept-only representation; remove `LocalBusiness` and its operational attributes.
+2. Pari Gold: confirm concept-only representation; remove `JewelryStore` and its unverified operational/social identity attributes.
+3. Takapo: confirm concept-only representation; remove `Organization`/`OnlineStore` merchant identity and placeholder `.example` email/generic `sameAs`; state whether the demo search route is actually functional so the `SearchAction` can be retained or removed accurately.
+
+**Acceptance remains OPEN/BLOCKED pending these decisions.** After approval, prepare local-only diffs, validate JSON syntax and Schema.org semantics against visible content, capture validator results where available, and request separate Production authorization. No Production change is authorized by this activity.
