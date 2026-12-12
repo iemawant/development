@@ -67,21 +67,25 @@ The 2026-12-12 report is internally complete within its configured discovery sco
 
 ## 3. P1 — Reconcile the current Sitemap inventory after the approved Blog Hub additions
 
-**Status:** OPEN — final post-change inventory/count reconciliation.  
-**Existing evidence:** Item 2 completion report; Item 12 completed audit; owner-provided sitemap text.
+**Status:** IN PROGRESS / EVIDENCE REQUIRED — historical counts reconciled; current live capture and exact 52-URL comparison remain outstanding.  
+**Detailed evidence report:** [ACTIVITY2-SITEMAP-RECONCILIATION-2026-12-12.md](../evidence/ACTIVITY2-SITEMAP-RECONCILIATION-2026-12-12.md)  
+**Read-only capture script:** [task15-sitemap-live-reconciliation-activity2.ps1](../scripts/task15-sitemap-live-reconciliation-activity2.ps1)
 
-The owner reports that the three approved articles were added and the sitemap resubmitted. The supplied post-change XML text contained 53 `loc` tags, while the 2026-12-12 RAJ Intelligence export reports 52 sitemap URLs discovered and checked. These figures may reflect different capture times or counting/parser scope; the available evidence does not yet explain the one-URL difference.
+The historical sequence is now documented:
+- 2026-12-10 pre-change owner-run capture: 50 raw `loc` entries and 50 reported unique URLs.
+- 2026-12-10 owner-supplied post-change XML: 53 `loc` entries (50 baseline + three management-approved Blog Hub additions); production publish and Search Console resubmission are owner-reported.
+- 2026-12-12 RAJ Intelligence audit: sitemap HTTP 200; parser reports 52 discovered and checked URLs.
+- The raw current production XML and exact 52-URL parser output are not present in the committed Item 12 report, so the one-URL difference cannot yet be attributed to a specific URL or parser behavior.
 
-### Execution steps
+### Remaining execution
+- [ ] Run the committed PowerShell 5.1 read-only capture script and archive the complete timestamped output folder under `ALL-left-evidence`.
+- [ ] Obtain the exact 52 URL identities from the 2026-12-12 RAJ Intelligence run (raw `audit (3).json` or exported sitemap URL list).
+- [ ] Compare current live sitemap membership against the expected 53 URLs (archived 50-URL baseline + three approved articles) and the parser's 52 URL identities; name the exact missing/extra/duplicate/malformed URL or demonstrate parser-scope difference.
+- [ ] Review HTTP/final URL, canonical, meta robots and X-Robots-Tag for the expected page set; confirm all three approved Blog Hub articles and six Case Studies have documented membership/disposition.
+- [ ] If any Production sitemap correction is indicated, prepare a proposal only; do not modify Production without separate explicit authorization.
 
-- [ ] Capture the current live `https://rajtm.ir/sitemap.xml` and `https://rajtm.ir/robots.txt` read-only, with timestamp, HTTP status and final URL.
-- [ ] Parse the XML independently; report raw `loc` count, unique URL count, duplicate count, malformed entries and any sitemap index/child sitemap structure.
-- [ ] Compare the exact current URL set with the 52 URLs in the 2026-12-12 RAJ Intelligence report and the owner-supplied 53-`loc` post-change text. Identify the exact missing/extra URL rather than assuming either count is correct.
-- [ ] Verify the three articles `hazine-tarahi-site.html`, `menu-online-ya-site-cafe.html` and `sabt-kasbokar-google-map-neshan-balad.html` remain present and have their intended canonical/indexability state.
-- [ ] Cross-check all important indexable pages and the six Case Studies against sitemap membership; record intentional exclusions separately (including Tala Javaher subpages, which were explicitly excluded from the main sitemap scope).
-- [ ] Reconcile sitemap membership with current HTTP, redirects, canonical and robots evidence. Sitemap inclusion is not proof of Google indexation.
+**Acceptance:** dated current XML capture; exact raw/unique/duplicate/malformed counts; explained 52-vs-53 difference; documented membership and HTTP/canonical/robots disposition for important pages, the three approved articles and six Case Studies. Sitemap membership/submission is not proof of Google indexation.
 
-**Acceptance:** a dated, parsed current URL inventory with exact counts; the 52-vs-53 difference explained; every important page given a documented included/excluded disposition. Do not change the live sitemap without explicit authorization.
 
 ---
 
