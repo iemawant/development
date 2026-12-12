@@ -733,3 +733,17 @@ This resolves the earlier automated scan's false negative for direct alt assignm
 - Full interim report: `evidence/ITEM12-COMPARABLE-RAJ-INTELLIGENCE-REAUDIT-INTERIM-2026-12-12.md`.
 - **Blocker:** a fresh full JSON export from the user's Windows-local RAJ Intelligence 7.0 app is still required. This assistant session cannot launch that local app. No alternate crawler was substituted or represented as RAJ Intelligence.
 - Item 12 remains IN PROGRESS; no Production changes, indexation requests, Team Board updates or Issue comments were made.
+
+
+## 2026-12-12 — Task 15 Item 12 completed: fresh full RAJ Intelligence re-audit
+
+- Received `audit (3).json` (944,641 bytes), verified SHA-256 `72c0e5c344f0f9dc76a6a60a5c4965035a21026e00b643208804ae2533abc493`.
+- Run timestamp: 2026-12-12 08:14:26.661 UTC / 11:44:26.661 Iran time. Start URL `https://rajtm.ir/`; scope `technical-findings`; mode `deep`; audit/rootAudit ID `98794879-95e5-4d94-8639-58bded0f02bc`.
+- Validated completion marker, 207 discovered = 207 unique page records, no duplicate URL records, no blocked/pending/interrupted crawl state, 500 page cap, 1,000 ms interval, parallelQuick=false, parallelDeep=false.
+- Sitemap: HTTP 200, parsed 1 sitemap, 52 discovered and checked.
+- Results: 207 pages; 215 requests; 201 HTTP 200; 6 HTTP 301; zero failed statuses; 126 findings (97 canonicalised, 19 h1_multiple, 6 redirected, 4 h1_missing).
+- Compared against both previous full runs: all 189 historical URL identities retained, 18 new URLs, none of the historical URLs missing. All 8 prior status=0 URLs in 2026-12-02 and all 3 in 2026-11-29 now HTTP 200.
+- Identified 18 Blog Hub duplicate-identical-H1 candidates, one distinct two-H1 Ivan page, four pages with missing H1 in received HTML, six redirects ending HTTP 200, and 97 canonicalized signals requiring intent-aware review (not assumed defects).
+- Full report: `evidence/ITEM12-COMPARABLE-RAJ-INTELLIGENCE-REAUDIT-FINAL-2026-12-12.md`.
+- Raw JSON archive: `raj-tasks/RAJ-Intelligence/reports/RAJ-Intelligence7.0-report-2026-12-12.json`.
+- No Production changes or remediation were performed. Item 12 marked complete in the execution plan. No Issue comment or Team Board update made.
