@@ -229,20 +229,28 @@ No source files, images, analytics tags, cache headers, CDN, hosting or Producti
 
 ## 9. P2 — Close the original Task #15 technical-scope evidence crosswalk
 
-**Status:** OPEN — evidence coverage needs a final explicit mapping to the original Issue body.  
-**Source:** original Issue #15 acceptance text and all 32 comments.
+**Status:** COMPLETE — 22/22 original controls mapped and dispositioned on 2026-12-12. This is completion of the evidence-crosswalk activity, not a claim that every underlying technical control passed.  
+**Detailed report:** [ACTIVITY8-ORIGINAL-SCOPE-EVIDENCE-CROSSWALK-2026-12-12.md](../evidence/ACTIVITY8-ORIGINAL-SCOPE-EVIDENCE-CROSSWALK-2026-12-12.md)
 
-The original scope names HTTP/404/redirect, canonical, sitemap, robots/indexability, inlinks/orphan, title/meta, headings, Schema, images, initial HTML vs rendered DOM, mobile performance, cache, headers/HTTPS, crawler access and content extraction, plus non-destructive security review. Many controls have evidence, but the current evidence package does not yet present one complete control-by-control coverage matrix proving which were tested, partially tested or not tested.
+### Executed
 
-### Execution steps
+- Built a 22-row control-by-control matrix from the original Issue #15 body and existing repository evidence.
+- Every row records method/scope, evidence path and class, result/limitation, and one explicit disposition: COMPLETE, PARTIAL, NOT TESTED or BLOCKED.
+- Reused the 207-URL comparable audit, 35-page priority capture, 154 stored Search Console inspections, sitemap/robots captures, H1 and image-alt reports, Schema QA, contextual-link and CWV reports, plus the original change-control/security directives. No duplicate crawl or successful test was run.
+- Identified remaining evidence gaps without upgrading them to PASS: cache behavior; content extraction/readability; non-destructive security review; complete rendered-DOM comparison; complete security-header/TLS profile; complete title/meta and canonical verification; full-site inlink graph; current post-change independent captures; CrUX field metrics.
+- Preserved the owner decision that Bingbot 403 is deferred to a future standalone task and is not an acceptance blocker for Task #15.
+- Preserved intentional noindex policy; noindex was not removed and no indexing request was made.
+- Confirmed the private raj-ops-hub backlog itself was not accessible; the matrix relies on the management direction visible in Issue #15 and local Task 15 evidence, so direct private-backlog reconciliation remains BLOCKED.
 
-- [ ] Build a crosswalk with one row per original control: exact Issue requirement, test method, date/scope, evidence path, evidence class, result, limitation and disposition.
-- [ ] Specifically verify whether current evidence adequately covers cache behavior, HTTPS/security headers, initial HTML versus rendered DOM, content extraction/readability and non-destructive security checks.
-- [ ] Where evidence already exists, cite it and do not rerun the test. Where evidence is absent, mark Not Tested or Blocked; do not fabricate a PASS.
-- [ ] Keep security testing strictly non-destructive and within the authorized rajtm.ir scope. Any active probing or rule/configuration change requires explicit approval.
-- [ ] Reconcile the coverage crosswalk with the 207-URL RAJ Intelligence audit, 35-page priority capture, Search Console inspections and prior targeted tests; state the limits of each dataset.
+### Crosswalk disposition totals
 
-**Acceptance:** every original technical control is explicitly marked Complete, Partial, Not Tested, Blocked or Not Applicable, with evidence and rationale. No silent omissions.
+- COMPLETE: 3 controls
+- PARTIAL: 15 controls
+- NOT TESTED: 3 controls
+- BLOCKED: 1 control
+- Total: 22 controls
+
+**Acceptance:** PASS — all original controls have an explicit evidence-based disposition and rationale. The crosswalk does not claim all controls are technically complete; residual gaps are handed forward to Activity 9 for management acceptance, separate follow-up or explicit exclusion. No Production or security configuration changes were made.
 
 ---
 
