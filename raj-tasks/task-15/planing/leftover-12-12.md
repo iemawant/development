@@ -91,32 +91,39 @@ No Production sitemap, page, robots, hosting or Search Console settings were cha
 
 ## 4. P1 — Finish row-level disposition of the 100 remaining Findings Register review items
 
-**Status:** OPEN — review evidence incomplete; not 100 confirmed defects.  
-**Source:** Item 6 review and current `FINDINGS_REGISTER.csv`.
+**Status:** COMPLETE for row-level disposition and blocker assignment (2026-12-12). The underlying 100 findings are not represented as technically resolved.  
+**Detailed report:** [ACTIVITY3-100-FINDINGS-DISPOSITION-2026-12-12.md](../evidence/ACTIVITY3-100-FINDINGS-DISPOSITION-2026-12-12.md)  
+**Row-level CSV:** [ACTIVITY3-100-FINDINGS-DISPOSITION-2026-12-12.csv](../evidence/ACTIVITY3-100-FINDINGS-DISPOSITION-2026-12-12.csv)
 
-The latest reconciled register has 154 data rows × 16 columns. Item 6 reviewed all 102 rows that were previously unverified, but 100 remain `REVIEWED_UNVERIFIED`; only two redirect rows were dispositioned as intentional.
+### Executed and verified
 
-### Remaining row families
+- Parsed the current main-branch `FINDINGS_REGISTER.csv`: **158 data rows × 16 columns**; exactly **100** rows have `REVIEWED_UNVERIFIED`.
+- Exported all 100 exact finding IDs and their source URLs, targets, existing classification, activity disposition, evidence gap and required next action to the companion CSV.
+- Assigned all 100 to specific evidence/decision paths:
 
-| Family | Count | Current interpretation / missing evidence |
+| Family | Count | Disposition |
 |---|---:|---|
-| Redirects | 4 | Exact current response chain, source-link context and/or owner purpose is incomplete. Two other redirects were already accepted as intentional aliases and are not in this remaining set. |
-| Canonicalised | 93 | 73 cross-domain `rajindustrial.ir` path-parity mappings; 19 same-host demo mappings without proven content equivalence/owner intent; 1 cross-subdomain mapping. |
-| Canonical missing | 3 | Cherie, Classic and Mahrokh; exact current raw-HTML/header canonical evidence is missing. |
-| **Total** | **100** | Review queue, not a defect count. |
+| Cross-domain `rajindustrial.ir` path-parity canonicals | 73 | Owner/management intent and target/content equivalence required |
+| Same-host demo-to-demo canonicals | 19 | Source/target equivalence and owner intent required |
+| Cross-subdomain canonical RI7-132 | 1 | Target validation and preferred-host decision required |
+| Redirect observations | 4 | Fresh exact response chain, source href and alias-purpose confirmation required |
+| Canonical-missing observations | 3 | Fresh raw HTML/headers and canonical-policy decision required |
+| **Total** | **100** | **100/100 dispositioned** |
 
-### Execution steps
+### Evidence boundaries and safety
 
-- [ ] Export the exact 100 remaining row IDs and preserve the CSV's existing values/history.
-- [ ] For each of the four redirects, record requested URL, raw `Location` chain, final status/URL, source hrefs and intended alias purpose; classify intentional vs. unintended vs. unresolved.
-- [ ] For the 73 `rajindustrial.ir` mappings, group by source/target path parity, verify actual target availability and content equivalence, and obtain owner confirmation of cross-domain intent. Do not replace canonical tags in bulk.
-- [ ] For the 19 same-host demo mappings, compare page content, demo purpose, source links and intended indexable landing page. Require owner intent where equivalence is not demonstrable.
-- [ ] For the one cross-subdomain mapping, verify the live target, page relationship and intended canonical ownership.
-- [ ] For Cherie, Classic and Mahrokh, obtain current raw HTML and response headers; verify whether a canonical is present, unique and appropriate. Do not infer the correct target from the missing tag alone.
-- [ ] Update each row with a traceable classification: confirmed defect, intentional, false positive, resolved, owner decision required, or still unverified; include exact evidence and next action.
-- [ ] Only propose local patches for confirmed defects with an approved intended target. Production changes remain separately gated.
+- The 73 cross-domain path-parity mappings are not automatically accepted as intentional or classified as defects; path parity does not prove equivalence or management intent.
+- The 19 same-host mappings still require page/entity equivalence and owner intent.
+- The four remaining redirects are RI7-013, RI7-022, RI7-042 and RI7-129. The two other redirects already confirmed as intentional by Item 4 (RI7-011 and RI7-040) are outside this 100-row queue.
+- The three canonical-missing findings are RI7-018 (Cherie), RI7-019 (Classic) and RI7-037 (Mahrokh); current exact raw HTML/header proof is still required.
+- The 14 query-filter canonical consolidations already dispositioned in Item 4 are outside these 100 rows.
+- The master Findings Register was not rewritten: all 100 remain `REVIEWED_UNVERIFIED`, accurately reflecting unresolved technical/owner gates. The companion CSV is a separate, traceable disposition layer and does not falsely mark findings FIXED or INTENTIONAL.
+- No canonical/redirect/robots changes, Production patches or indexing requests were made.
 
-**Acceptance:** all 100 rows have a defensible, evidence-backed disposition or a clearly identified owner decision/blocker. No bulk patch and no claim that all 100 are defects.
+**Acceptance:** PASS — every one of the 100 rows has a defensible disposition path and an explicit evidence/owner blocker or next action. This closes the row-level disposition phase only; it does not claim the 100 underlying findings are resolved.
+
+No Issue #15 / Team Board comment has been posted. Overall Task #15 remains In Progress.
+
 
 ---
 
