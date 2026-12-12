@@ -122,6 +122,23 @@ The activity's acceptance criteria allow either retrieval and interpretation of 
 
 **Activity 7: COMPLETE for the evidence-based field-data availability assessment and lab-opportunity prioritization.** Field CWV values remain **NOT RETRIEVED**; no claim of good/poor real-user CWV is made. Local element-level trace verification and any code/Production optimization are follow-up execution steps requiring their own evidence and approval.
 
+
+## 7. Owner-supplied additional speed test — homepage (2026-12-12)
+
+The site owner supplied a separate speed-test result for the homepage URL `https://rajtm.ir/`. The testing tool/provider, Lighthouse version, device model, viewport, network/CPU profile, run count and test timestamp beyond the report date were not specified; the values are therefore recorded as **owner-supplied lab/test output**, not independently reproduced measurements and not CrUX field data.
+
+| Metric | Mobile | Desktop |
+|---|---:|---:|
+| First Contentful Paint (FCP) | 2.5 s | 0.3 s |
+| Largest Contentful Paint (LCP) | 2.5 s | 0.3 s |
+| Total Blocking Time (TBT) | 40 ms | 0 ms |
+| Cumulative Layout Shift (CLS) | 0.004 | 0.003 |
+| Speed Index | 2.5 s | 0.6 s |
+
+**Interpretation:** the supplied homepage run reports LCP at the 2.5 s good-threshold boundary on mobile and very fast rendering on desktop. TBT and CLS are low on both form factors. Mobile FCP/Speed Index remain slower than desktop and may be revisited if a repeatable test identifies a material user-facing delay. This single homepage result does not invalidate the earlier 2026-12-10 Lighthouse sample for other templates; in particular, the previously recorded mobile LCP concerns for Blog listing, Tala Javaher, About, Contact and Work remain separate page-level observations.
+
+**Evidence boundary:** no score, INP, test configuration or URL-specific trace was supplied. The result applies only to the homepage and must not be generalized to the whole site. It does not provide field p75 LCP/INP/CLS. No code, configuration or Production change was made.
+
 ## Method references
 
 - [Google Search Console Core Web Vitals report](https://support.google.com/webmasters/answer/9205520): field data, URL grouping and p75 reporting.
