@@ -1,21 +1,21 @@
 # Task 15 — A1 Evidence Package
 
-این پوشه خروجی مرحله A1 از سند `planing/eslahi.md` را نگهداری می‌کند.
+مرجع اجرایی: `planing/eslahi.md`، بخش A1 / Activity 3.
 
-## فایل‌ها
-- [A1-VALIDATION-REPORT-2026-12-13.md](./A1-VALIDATION-REPORT-2026-12-13.md): گزارش روش، شواهد آرشیوی، Capture مورخ ۱۳ دسامبر، تصمیم‌ها و معیار پذیرش.
-- [A1-FINDINGS-MATRIX.csv](./A1-FINDINGS-MATRIX.csv): ماتریس هفت یافته اصلی، RI7-027 و چهار URL دقیق H1 missing.
-- [Task15-A1-Capture-20261213-110001](./Task15-A1-Capture-20261213-110001/): خروجی read-only شامل CSV، raw HTML و response headers.
+## اسناد
+- [A1 Validation Report](./A1-VALIDATION-REPORT-2026-12-13.md): روش، نتایج، طبقه‌بندی شواهد، محدودیت‌ها و تصمیم‌های باقی‌مانده.
+- [A1 Findings Matrix](./A1-FINDINGS-MATRIX.csv): هفت Finding اصلی، RI7-027 Ivan و چهار H1 finding با IDهای واقعی RI7-004 تا RI7-007.
+- [Capture اولیه 11:00](./Task15-A1-Capture-20261213-110001/): 7 URL، 53 صفحه Sitemap برای source href.
+- [Capture تکمیلی 11:13](./A1-FINAL-CAPTURE-MANIFEST-2026-12-13.md): SHA-256، 16 URL، تحلیل DOM failure و محدودیت‌ها.
 
-## وضعیت فعلی
-- چهار Redirect: یک 301 به مقصد 200 برای هرکدام ثبت شده؛ chain از نظر HTTP سالم است. برای aliasها، intent و منبع لینک باید با محدوده شواهد موجود سنجیده شود.
-- RI7-018 (Cherie): canonical صحیح و منطبق ثبت شده؛ Missing Canonical در این مورد False Positive است.
-- RI7-019 (Classic) و RI7-037 (Mahrokh): canonical بدون slash انتهایی است؛ تست URL بدون slash هنوز لازم است.
-- Ambra: canonical صحیح است، اما چند URL قدیمی در OG/JSON-LD دیده شده است.
-- Dig-e-Aval: canonical صحیح است، اما دامنه placeholder در JSON-LD دیده شده است.
-- RI7-027 Ivan: `ACCEPTED_WITH_LIMITATION`؛ DOM مستقل برای تکمیل مقایسه raw/route لازم است.
-- چهار H1 missing اکنون دقیقاً شناسایی شده‌اند: Cherie، Classic، Khaneh-Gard و Mahrokh؛ Capture تازه raw/DOM هنوز لازم است.
-- هیچ Patch محلی، Production change یا Issue comment انجام نشده است.
+## وضعیت
+- چهار Redirect: یک 301 به مقصد 200 و canonical مقصد self؛ از نظر HTTP معتبر.
+- RI7-018 Cherie: canonical صحیح؛ False Positive.
+- RI7-019 Classic و RI7-037 Mahrokh: مالک اصلاح slash انتهایی را گزارش کرده؛ Capture پس از اصلاح هنوز لازم است.
+- RI7-004 تا RI7-007: در HTML خام SPA shell فاقد H1 هستند، اما مالک DOM رندرشده را با یک H1 برای هر صفحه تأیید کرده؛ False Positive و بدون Patch.
+- RI7-027 Ivan: دو H1 در دو route container؛ Home و Shop هرکدام یک H1 قابل مشاهده طبق تست گزارش‌شده مالک؛ بدون Patch heading.
+- Ambra: OG/JSON-LD هنوز به مسیر قدیمی اشاره می‌کند؛ مسیر دقیق OG image و Shop باید از مالک تأیید شود.
+- Dig-e-Aval: JSON-LD حاوی دامنه placeholder است؛ URL واقعی یا اجازه حذف propertyها لازم است.
 
-## نکته مهم
-Capture مورخ ۱۳ دسامبر فقط وضعیت همان زمان را اثبات می‌کند. نبود source href در اسکن ۵۳ URL Sitemap، نبود لینک در کل سایت را ثابت نمی‌کند. خطای دسترسی شبکه از محیط دستیار نیز اثبات Down بودن سایت نیست. A1 تا انجام تست no-slash و Capture raw/DOM چهار H1 و Ivan، نهایی و قابل بستن نیست.
+## Change control
+هیچ Production patch، Deploy، Rollback، درخواست Indexing یا Issue comment توسط دستیار انجام نشده است. A1 تا دریافت Capture پس از اصلاح Classic/Mahrokh و تعیین تکلیف URLهای Ambra و Dig-e-Aval، COMPLETE نهایی نیست.
