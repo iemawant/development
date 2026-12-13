@@ -1,0 +1,7 @@
+URL,DOMH1Count,DOMH1Text,CaptureStatus,Note
+"https://rajtm.ir/demos/cherie/",0,"",FAILED_EMPTY_OUTPUT,"DOM file zero bytes; parser received null; zero is not a valid rendered-H1 count"
+"https://rajtm.ir/demos/classic/",0,"",FAILED_EMPTY_OUTPUT,"DOM file zero bytes; parser received null; zero is not a valid rendered-H1 count"
+"https://rajtm.ir/demos/khaneh-gard/",0,"",FAILED_EMPTY_OUTPUT,"DOM file zero bytes; parser received null; zero is not a valid rendered-H1 count"
+"https://rajtm.ir/demos/mahrokh/",0,"",FAILED_EMPTY_OUTPUT,"DOM file zero bytes; parser received null; zero is not a valid rendered-H1 count"
+"https://rajtm.ir/demos/ivan/",0,"",FAILED_EMPTY_OUTPUT,"DOM file zero bytes; parser received null; zero is not a valid rendered-H1 count"
+"https://rajtm.ir/demos/ivan/#/shop",0,"",FAILED_EMPTY_OUTPUT,"DOM file zero bytes; parser received null; zero is not a valid rendered-H1 count"
