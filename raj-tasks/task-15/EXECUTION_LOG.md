@@ -67,3 +67,16 @@ undefined
 - ماتریس ۹۳ ردیفی با وضعیت واقعی Capture و تمایز `CAPTURE_BLOCKED_TRANSPORT_ERROR` به‌روزرسانی شد. گزارش تفصیلی `ALL-eslahi/A2-CAPTURE-RECONCILIATION-REPORT-2026-12-13.md` اضافه شد.
 - اقدام بعدی محدود به retry کردن ۷۴ مقصد transport-failed، بررسی استثناهای same-host، بررسی محتوای renderشده و اخذ تصمیم مالک است. هیچ Production change، Deploy، canonical/redirect/robots edit، Indexing Request، Issue comment یا Board change انجام نشد.
 - وضعیت A2: `IN PROGRESS — CAPTURE PARTIALLY COMPLETE / TARGET RECAPTURE AND OWNER DECISIONS REQUIRED`.
+
+
+## 2026-12-13 14:33 — A2 corrected owner capture reconciled
+
+- Owner supplied `Task15-A2-Corrected-Capture-20261213-143103.zip` (923,833 bytes; SHA-256 `49f58f5788561ead293fbde6a69dce1466a03412593be495202e229c5e5f9350`). The archive contains 93 pair rows, 112 URL capture rows, 112 raw HTML files, and CSV/JSON summaries.
+- The corrected PowerShell 5.1 syntax check passed before execution. Capture validated the 93-row mapping and requested exactly 112 unique URLs: 93 sources plus 19 in-scope targets. Requests were limited to HTTPS `rajtm.ir/demos/`; 74 out-of-scope targets (73 `rajindustrial.ir`, one `demos.rajtm.ir`) were not requested.
+- Aggregate capture: 106 HTTP 200, two HTTP 301, four HTTP 404, zero HTTP 5xx, zero transport errors. Two redirects to `https://rajtm.ir/work.html` were blocked because the destination is outside `/demos/`.
+- Sources: 92 HTTP 200 and one HTTP 404 (RI7-025). In-scope targets: 14 final HTTP 200, three HTTP 404 (RI7-017, RI7-119, RI7-121), and two blocked HTTP 301 (RI7-038, RI7-039).
+- Of 73 cross-domain mappings, 72 current source canonicals match their recorded `rajindustrial.ir` target; RI7-044 is an exception (current source canonical is `https://rajtm.ir/demos/raj-industrial`). External target responses remain NOT TESTED by explicit scope.
+- For the 19 same-host mappings, 11 source/target captured responses have identical SHA-256 values (byte identity only). Eight require review: RI7-014, RI7-016, RI7-017, RI7-025, RI7-038, RI7-039, RI7-119, RI7-121. RI7-132 source now declares a self-canonical; its cross-subdomain target was not requested.
+- Updated `ALL-eslahi/A2-CANONICAL-DECISION-MATRIX.csv` with current source/target capture states, canonical alignment, evidence reference, explicit scope exclusions, and next actions. Added `ALL-eslahi/A2-CAPTURE-RECONCILIATION-REPORT-2026-12-13-143103.md`; earlier 12:12 report remains historical.
+- A2 remains `IN_PROGRESS`: approved-scope capture and 93-row technical reconciliation are complete, but owner intent is unresolved and 74 external targets remain untested under the current scope.
+- No Production changes, Deploy, canonical/redirect/robots edits, Search Console requests, Issue comments, or Project Board changes were made.
