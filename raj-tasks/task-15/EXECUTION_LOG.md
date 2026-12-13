@@ -46,3 +46,13 @@ undefined
 - مالک اعلام کرد تگ `<meta property="og:url" content="https://rajtm.ir/demos/dig-e-aval/">` را در صفحه قرار داده است.
 - طبقه‌بندی شاهد: `OWNER_REPORTED`؛ هنوز Capture زنده پس از اعمال برای تأیید تعداد تگ و تطابق مقدار با canonical دریافت/بررسی نشده است.
 - این مورد خارج از معیار پذیرش A1 / Activity 3 است و به‌عنوان پیگیری متادیتای غیرمسدودکننده ثبت می‌شود.
+
+
+## 2026-12-13 — Activity A2 opened: 93 canonical mappings decision matrix
+- سند اجرایی `planing/eslahi.md` بخش A2 مجدداً خوانده شد. دامنه دقیق: ۷۳ cross-domain path-parity، ۱۹ same-host demo-to-demo و یک cross-subdomain mapping با شناسه RI7-132.
+- فایل `evidence/ACTIVITY3-100-FINDINGS-DISPOSITION-2026-12-12.csv` به‌عنوان منبع اصلی ۹۳ ردیف خوانده و به‌صورت ماشینی فیلتر شد؛ شمارش خروجی ۹۳ ردیف و گروه‌ها دقیقاً ۷۳/۱۹/۱ است. URLهای source و canonical target بدون بازنویسی مقدارشان منتقل شدند.
+- بررسی تاریخی `evidence/FINDINGS-REGISTER-ITEM6-REVIEW-2026-12-10.md` و `Task15-Internal-Links-Audit/ITEM4-FINAL-RECONCILIATION-2026-12-10.md` انجام شد. شواهد Item 4 (۶۸ crosswalk و ۷۰ live-check با ۷۰/۷۰ HTTP 200) فقط در حدود واقعی خود استفاده شد؛ این شواهد هم‌ارزی محتوا یا قصد مالک را ثابت نمی‌کند.
+- ماتریس اولیه `ALL-eslahi/A2-CANONICAL-DECISION-MATRIX.csv` با ۹۳ ردیف و ستون‌های source/target، گروه، path parity، شواهد قبلی، وضعیت فنی فعلی (NOT_RECAPTURED)، هم‌ارزی (NOT_ESTABLISHED)، تصمیم مالک و اقدام بعدی ساخته شد.
+- گزارش `ALL-eslahi/A2-DECISION-MATRIX-REPORT-2026-12-13.md` و اسکریپت read-only پاورشل ۵.۱ `ALL-eslahi/scripts/Task15-A2-Canonical-Mapping-Capture.ps1` اضافه شدند. اسکریپت از هر URL یکتا capture می‌گیرد و برای ۹۳ زوج، status/final URL/canonical/robots/title/raw-H1/hash و HTML خام را ثبت می‌کند؛ هیچ تغییری در Production یا Search Console انجام نمی‌دهد.
+- مسیرهای بررسی زنده منتخب از ابزار مرور وب قابل دسترسی نبودند؛ بنابراین هیچ HTTP status یا canonical/indexability فعلی برای این ۹۳ زوج جعل یا از شواهد تاریخی تعمیم داده نشد. Capture مالک لازم است.
+- وضعیت A2: `IN_PROGRESS / OWNER_CAPTURE_AND_DECISION_REQUIRED`. هیچ canonical یا redirect تغییر نکرد؛ هیچ Issue comment یا Board change انجام نشد.
