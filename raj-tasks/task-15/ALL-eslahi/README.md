@@ -29,3 +29,11 @@
 - [اسکریپت Capture فقط‌خواندنی PowerShell 5.1](./scripts/Task15-A2-Canonical-Mapping-Capture.ps1): دریافت URLهای یکتا و تهیه مقایسه ۹۳ زوج؛ برای اجرا، فایل CSV را کنار اسکریپت روی Desktop قرار دهید.
 
 **A2 status:** IN PROGRESS. تکمیل نهایی به Capture فعلی Source/Target و تصمیم صریح مالک/مدیریت درباره policy و exceptionها وابسته است. هیچ Production change یا Issue comment انجام نشده است.
+
+
+## Activity A2 — Owner capture received and reconciled
+- [گزارش تطبیق Capture مورخ 2026-12-13](./A2-CAPTURE-RECONCILIATION-REPORT-2026-12-13.md): شمارش ۹۳ زوج، تفکیک ۷۸ خطا، نتایج ۱۹ رابطه same-host، محدودیت ۷۳ مقصد cross-domain و RI7-132.
+- [بسته Capture خام مالک](./Task15-A2-Capture-20261213-120512/): فایل‌های SUMMARY/CSV/JSON و HTMLهای دریافت‌شده.
+- [ماتریس به‌روزشده ۹۳ رابطه](./A2-CANONICAL-DECISION-MATRIX.csv): status/final URL/canonical/robots واقعی Capture؛ transport failure به‌عنوان خطای دریافت ثبت شده، نه HTTP failure.
+
+**A2 status:** IN PROGRESS — ۷۴ مقصد نیازمند retry محدود؛ موارد 404 و canonicalهای غیرمنتظره نیازمند بررسی؛ هم‌ارزی و intent مالک هنوز تعیین نشده‌اند. هیچ تغییر Production یا کامنت Issue انجام نشده است.
