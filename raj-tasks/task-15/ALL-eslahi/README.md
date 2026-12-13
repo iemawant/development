@@ -7,6 +7,8 @@
 - [A1 Findings Matrix](./A1-FINDINGS-MATRIX.csv): هفت Finding اصلی، RI7-027 Ivan و چهار H1 finding با IDهای واقعی RI7-004 تا RI7-007.
 - [Capture اولیه 11:00](./Task15-A1-Capture-20261213-110001/): 7 URL، 53 صفحه Sitemap برای source href.
 - [Capture تکمیلی 11:13](./A1-FINAL-CAPTURE-MANIFEST-2026-12-13.md): SHA-256، 16 URL، تحلیل DOM failure و محدودیت‌ها.
+- [HTTP results](./A1-FINAL-HTTP-RESULTS-2026-12-13.csv): داده‌های استخراج‌شده از CSV بسته 11:13.
+- [DOM results](./A1-FINAL-DOM-RESULTS-2026-12-13.csv): شش DOM capture ناموفق؛ صفرها نتیجه معتبر H1 نیستند.
 
 ## وضعیت
 - چهار Redirect: یک 301 به مقصد 200 و canonical مقصد self؛ از نظر HTTP معتبر.
