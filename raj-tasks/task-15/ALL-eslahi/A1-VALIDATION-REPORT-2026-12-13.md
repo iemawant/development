@@ -192,3 +192,18 @@ JSON-LD شامل `https://digeaval.example/`، تصویر زیر آن و `/menu.
 - در نتیجه معیارهای A1 / Activity 3 در سند اجرایی تکمیل شده‌اند. نبود og:url در Dig-e-Aval به‌عنوان observation غیرمسدودکننده ثبت شده و در صورت تمایل مالک می‌تواند جداگانه اصلاح شود؛ خارج از معیار پذیرش A1 است.
 
 هیچ Production patch، Deploy، Rollback، درخواست Indexing، Issue comment یا Board change انجام نشده است.
+
+
+## 2.7 Dig-e-Aval — افزودن og:url (درخواست مالک، 2026-12-13)
+
+مالک درخواست کرد تگ Open Graph زیر برای صفحه Dig-e-Aval آماده و در مستندات ثبت شود تا خودش آن را در هاست قرار دهد:
+
+```html
+<meta property="og:url" content="https://rajtm.ir/demos/dig-e-aval/">
+```
+
+- مقدار content عمداً با canonical تأییدشده صفحه یکسان است: `https://rajtm.ir/demos/dig-e-aval/`.
+- وضعیت اقدام: `READY_FOR_OWNER_IMPLEMENTATION`؛ تگ فقط پیشنهاد/آماده شده و هنوز از سوی مالک در HTML زنده اعمال نشده است.
+- پس از اعمال، Capture مجدد لازم است تا وجود دقیقاً یک `og:url` و تطابق مقدار آن با canonical تأیید شود.
+- تا دریافت Capture پس از اعمال، وضعیت Finding فرعی RI7-022-OGURL «در انتظار اعمال مالک و تأیید مجدد» باقی می‌ماند؛ این مورد خارج از معیار پذیرش A1 است.
+- هیچ تغییری در Production توسط دستیار انجام نشده است.
