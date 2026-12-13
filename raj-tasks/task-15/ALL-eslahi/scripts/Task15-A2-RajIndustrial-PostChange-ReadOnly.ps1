@@ -249,7 +249,12 @@ $summaryPath = Join-Path $OutputDir "SUMMARY.txt"
 $summary | Set-Content -LiteralPath $summaryPath -Encoding UTF8
 $summary | ForEach-Object { Write-Host $_ }
 
+$zipPath = "$OutputDir.zip"
+if (Test-Path -LiteralPath $zipPath) { Remove-Item -LiteralPath $zipPath -Force }
+Compress-Archive -Path $OutputDir -DestinationPath $zipPath -Force
+
 Write-Host ""
 Write-Host "OUTPUT_DIR=$OutputDir"
 Write-Host "RESULTS_CSV=$csvPath"
 Write-Host "SUMMARY=$summaryPath"
+Write-Host "ZIP=$zipPath"
