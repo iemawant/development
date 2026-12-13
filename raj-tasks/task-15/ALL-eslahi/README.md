@@ -50,7 +50,7 @@
 
 ## Activity A2 — later Raj Industrial post-change report (2026-12-13)
 
-- [Raj Industrial post-change owner report](./A2-RAJ-INDUSTRIAL-POSTCHANGE-OWNER-REPORT-2026-12-13.md): records the user's report that all 73 pages were updated to use the official demo homepage and the required read-only post-change checks.
+- [Raj Industrial post-change owner report](./A2-RAJ-INDUSTRIAL-POSTCHANGE-OWNER-REPORT-2026-12-13.md): records per-page self-canonical policy, reported updates, and the latest homepage canonical syntax blocker.
 - The 73 matrix rows follow management comment 7671296899: each page's canonical must equal its own exact Final URL, preserving language and nested paths.
 - The user reports that the remaining 31 pages in industries (8), insights (9), services (1), and solutions (13) have now been updated on hosting. This is OWNER_REPORTED pending a fresh 73-page live capture.
 - The prior capture is pre-latest-change evidence: 41 exact self-canonicals, one homepage trailing-slash mismatch, and 31 old-host pages. Do not use it as current verification.
@@ -61,3 +61,6 @@
 **A2 status:** mapping and owner-direction documentation updated; Raj Industrial change is OWNER_REPORTED; post-change verification and the ten same-host local source/patch checks remain open.
 
 - [Read-only 73-page post-change verifier](./scripts/Task15-A2-RajIndustrial-PostChange-ReadOnly.ps1): PowerShell 5.1, exact approved URLs embedded, no redirects followed, no production writes. Run it on Desktop and provide the output ZIP/summary for independent reconciliation.
+
+
+**Latest A2 blocker (2026-12-13):** The owner-reported homepage tag uses `href="/https://rajtm.ir/demos/raj-industrial"`, which is malformed and does not equal its approved Final URL. Required value: `href="https://rajtm.ir/demos/raj-industrial/"`. A fresh live recapture of all 73 pages is required after correction. Do not post an A2 completion comment until the corrected homepage and all 73 pages pass.
