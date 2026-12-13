@@ -52,3 +52,20 @@ The earlier 14:31 capture remains the pre-change technical baseline and must not
 The 19 same-host mapping decisions and RI7-132 are not changed by this report. Their existing dispositions remain as recorded in the 93-row matrix. The ten same-host canonical-only candidates still require current editable source inspection and local-only patch preparation; no production action is authorized by this report.
 
 No Task 15 issue comment, board change, deployment, redirect edit, robots/sitemap edit, or indexing request was made.
+
+## 6. Read-only verification script
+
+A PowerShell 5.1 script containing the exact 73 approved source URLs is available at:
+
+`scripts/Task15-A2-RajIndustrial-PostChange-ReadOnly.ps1`
+
+It requests only `https://rajtm.ir/demos/raj-industrial/...` URLs, disables automatic redirects, and records status, final URL, redirect Location, canonical count/value, old-host occurrences, response SHA-256, raw HTML, CSV results, and a summary. It performs no writes to the hosting account.
+
+Run on the owner's Windows machine:
+
+```powershell
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass -Force
+& "$env:USERPROFILE\Desktop\Task15-A2-RajIndustrial-PostChange-ReadOnly.ps1"
+```
+
+The script must be placed on Desktop before running. A PASS requires all 73 responses to return 200 without redirects, exactly one canonical equal to the demo homepage, and zero occurrences of `rajindustrial.ir` in every response. Until its output is reviewed, the change remains OWNER_REPORTED / LIVE_RECAPTURE_PENDING.
