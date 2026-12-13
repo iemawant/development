@@ -1,0 +1,71 @@
+﻿<!doctype html>
+<html lang="fa" dir="rtl">
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="theme-color" content="#0b1220">
+	<meta name="description"
+		content="فروشگاه نمایشی محصولات آرایشی، مراقبت پوست و مو و عطر؛ تجربه‌ای برای کشف زیبایی به سبک خودتان.">
+	<title>ماه‌رخ | زیبایی، به سبک شما</title>
+	<link rel="canonical" href="https://rajtm.ir/demos/mahrokh">
+	<link rel="stylesheet" href="styles.css">
+	<script src="/assets/rajh-demo.js"></script>
+	<link rel="stylesheet" href="/assets/rajh-demo.css">
+	<script type="application/ld+json">
+		{"@context":"https://schema.org","@type":"WebSite","name":"ماه‌رخ","description":"فروشگاه نمایشی آرایشی، مراقبت پوست و مو و عطر"}
+	</script>
+</head>
+
+<body>
+	<div class="announcement">به دنیای ماه‌رخ خوش آمدید <span>✦</span> این فروشگاه یک نسخه نمایشی است</div>
+	<header><a href="#home" class="brand"
+			aria-label="ماه رخ صفحه اصلی"><span>MAHROKH</span><small>BEAUTY AT MIDNIGHT</small></a>
+		<nav aria-label="منوی اصلی"><a href="#home">خانه</a><a href="#catalog">فروشگاه</a><a href="#brands">برندها</a><a
+				href="#catalog?kind=پک و هدیه">پک و هدیه</a><a href="#catalog?discount=1">تخفیف‌ها</a><a
+				href="#about">درباره ما</a></nav>
+		<div class="header-actions">
+			<button id="theme" aria-label="تغییر حالت روشن و تاریک">☼</button><button id="searchOpen" aria-label="جستجو">⌕</button><a
+				href="#account" aria-label="حساب کاربری">♙</a><a href="#cart" aria-label="سبد خرید">♧
+				<sup id="count">۰</sup></a><button id="menu" aria-label="باز کردن منو" aria-expanded="false" aria-controls="mobileMenu">☰</button>
+		</div>
+	</header>
+	<div id="mobileMenu" class="mobile-menu" hidden><a href="#home">خانه</a><a href="#catalog">فروشگاه</a><a
+			href="#brands">برندها</a><a href="#catalog?kind=پک و هدیه">پک و هدیه</a><a
+			href="#catalog?discount=1">تخفیف‌ها</a><a href="#about">درباره و تماس</a><a href="#account">حساب کاربری</a>
+	</div>
+	<div id="searchbar" hidden>
+		<form id="quickSearch"><label for="quick">چه چیزی را جستجو می‌کنید؟</label>
+			<div><input id="quick" placeholder="محصول، دسته یا برند..." required><button>جستجو ←</button></div>
+		</form>
+	</div>
+	<main id="app"></main>
+	<div class="ambient" aria-hidden="true">
+		<span class="float-icon lipstick"><svg viewBox="0 0 40 65" width="25" height="40" aria-hidden="true"><path fill="#c690a4" d="M13 24V12c0-5 3-9 14-11v23z"/><path fill="#d6c4cb" d="M10 23h20v7H10z"/><path fill="#aab4c1" d="M11 30h18v29c0 2-2 4-4 4H15c-2 0-4-2-4-4z"/><path fill="#333e51" d="M13 36h14v20H13z"/></svg></span><span class="float-icon sparkle">✦</span><span class="float-icon bottle">✧</span>
+	</div>
+	<footer>
+		<div class="footer-top">
+			<div>
+				<div class="brand footer-brand"><span>MAHROKH</span><small>BEAUTY AT MIDNIGHT</small></div>
+				<p>زیبایی یک انتخاب است؛ انتخابی که با خودت شروع می‌شود.</p>
+			</div>
+			<div><b>کاوش کنید</b><a href="#catalog">همه محصولات</a><a href="#brands">برندها</a><a
+					href="#catalog?kind=پک و هدیه">هدیه‌ها</a></div>
+			<div><b>ماه‌رخ</b><a href="#about">درباره و تماس</a><a href="#account">حساب کاربری</a><a href="#cart">سبد
+					خرید</a></div>
+			<div><b>همراه ما باشید</b>
+				<p>اصفهان، آدرس نمونه فروشگاه</p>
+				<p dir="ltr">Instagram · WhatsApp · Telegram</p>
+			</div>
+		</div>
+		<div class="footer-bottom">
+			<span>© 2026 MAHROKH BEAUTY — DEMO</span><span class="source-note">عکس محصولات: <a href="https://world.openbeautyfacts.org/data" target="_blank" rel="noopener noreferrer">Open Beauty Facts</a> · <a href="https://es-en.openbeautyfacts.org/terms-of-use" target="_blank" rel="noopener noreferrer">شرایط استفاده و مجوز</a></span><span>ساخته شده با دقت، برای زیبایی شما ✦</span>
+		</div>
+	</footer>
+	<div id="toast" role="status"></div>
+	<script src="real-products.js"></script>
+	<script src="data.js"></script>
+	<script src="app.js"></script>
+</body>
+
+</html>
