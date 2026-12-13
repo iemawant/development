@@ -51,8 +51,10 @@
 ## Activity A2 — later Raj Industrial post-change report (2026-12-13)
 
 - [Raj Industrial post-change owner report](./A2-RAJ-INDUSTRIAL-POSTCHANGE-OWNER-REPORT-2026-12-13.md): records the user's report that all 73 pages were updated to use the official demo homepage and the required read-only post-change checks.
-- The 73 matrix rows now carry the user's latest shared-homepage canonical expectation and the reported hosting change.
-- **Policy conflict remains explicit:** management comment 7671296899 was previously read as requiring path-preserving self-canonicals. The later user clarification requires all pages to canonicalize to the demo homepage. Management confirmation is still required; no issue comment has been posted.
+- The 73 matrix rows follow management comment 7671296899: each page's canonical must equal its own exact Final URL, preserving language and nested paths.
+- The user reports that the remaining 31 pages in industries (8), insights (9), services (1), and solutions (13) have now been updated on hosting. This is OWNER_REPORTED pending a fresh 73-page live capture.
+- The prior capture is pre-latest-change evidence: 41 exact self-canonicals, one homepage trailing-slash mismatch, and 31 old-host pages. Do not use it as current verification.
+- The read-only verifier now compares each response canonical against that exact source URL, not a shared homepage.
 - The previous 14:31 capture is pre-change evidence, not post-change validation. All 73 live responses still need a read-only recapture.
 - The ten same-host canonical-only candidates still need current editable source inspection and local-only patch validation. No production changes were made by the assistant.
 
