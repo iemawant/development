@@ -68,4 +68,4 @@ Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass -Force
 & "$env:USERPROFILE\Desktop\Task15-A2-RajIndustrial-PostChange-ReadOnly.ps1"
 ```
 
-The script must be placed on Desktop before running. A PASS requires all 73 responses to return 200 without redirects, exactly one canonical equal to the demo homepage, and zero occurrences of `rajindustrial.ir` in every response. Until its output is reviewed, the change remains OWNER_REPORTED / LIVE_RECAPTURE_PENDING.
+The script must be placed on Desktop before running. It creates a timestamped results folder and a ZIP beside that folder. Upload the ZIP for reconciliation. A PASS requires all 73 responses to return 200 without redirects, exactly one canonical equal to the demo homepage, and zero occurrences of `rajindustrial.ir` in every response. Until its output is reviewed, the change remains OWNER_REPORTED / LIVE_RECAPTURE_PENDING.
