@@ -385,3 +385,15 @@ Task #15 زمانی برای Review نهایی آماده است که:
 | C5 | بسته نهایی و Commit | NOT_STARTED | — | — | — |
 
 **اصل نهایی:** فقط کار خواسته‌شده در Review مورخ ۱۲ دسامبر اجرا شود؛ موارد پذیرفته‌شده را دوباره باز نکن، شواهد را به نتیجه تبدیل کن، و تصمیم‌های مالک را از یافته‌های فنی جدا نگه دار.
+
+### A2 update — Raj Industrial user-reported post-change (13 December 2026)
+
+The user clarified that Raj Industrial is a showcase demo and that all pages must canonicalize to the demo homepage `https://rajtm.ir/demos/raj-industrial/`. The user reports replacing every `rajindustrial.ir` occurrence on every page in hosting, with no page omitted.
+
+This later direction differs from the earlier path-preserving self-canonical interpretation of management comment 7671296899. The discrepancy is explicitly recorded; management confirmation is required before treating the revised policy as jointly approved. No Issue comment is posted.
+
+The 73 matrix rows now record the shared-homepage expectation and the host change as OWNER_REPORTED. The 14:31 capture predates the reported change. A new read-only capture of all 73 source URLs must verify status/redirects, exactly one canonical per page, the exact shared canonical, and zero remaining old-host references across raw HTML. Do not edit production during verification.
+
+The 19 same-host decisions and RI7-132 are unchanged. Ten same-host canonical-only candidates still require current source inspection and local-only patch validation. See `ALL-eslahi/A2-RAJ-INDUSTRIAL-POSTCHANGE-OWNER-REPORT-2026-12-13.md`.
+
+**Current A2 status:** decision/matrix documentation updated; reported Raj Industrial host change pending independent verification; ten same-host local source/patch checks remain open.
