@@ -57,3 +57,5 @@
 - The ten same-host canonical-only candidates still need current editable source inspection and local-only patch validation. No production changes were made by the assistant.
 
 **A2 status:** mapping and owner-direction documentation updated; Raj Industrial change is OWNER_REPORTED; post-change verification and the ten same-host local source/patch checks remain open.
+
+- [Read-only 73-page post-change verifier](./scripts/Task15-A2-RajIndustrial-PostChange-ReadOnly.ps1): PowerShell 5.1, exact approved URLs embedded, no redirects followed, no production writes. Run it on Desktop and provide the output ZIP/summary for independent reconciliation.
