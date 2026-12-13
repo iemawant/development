@@ -1,0 +1,47 @@
+﻿FINDING_ID: RI7-013
+FINDING_TYPE: Redirect
+START_URL: https://rajtm.ir/demos/ambra/index.html
+FINAL_URL: https://rajtm.ir/demos/ambra/
+FINAL_STATUS: 200
+CAPTURE_TIME: 2026-12-13T11:00:02.4217983+03:30
+ERROR: 
+
+REDIRECT_CHAIN:
+[
+    {
+        "RequestUrl":  "https://rajtm.ir/demos/ambra/index.html",
+        "StatusCode":  301,
+        "Location":  "https://rajtm.ir/demos/ambra/",
+        "ResponseUrl":  "https://rajtm.ir/demos/ambra/index.html",
+        "ContentType":  "text/html; charset=iso-8859-1"
+    },
+    {
+        "RequestUrl":  "https://rajtm.ir/demos/ambra/",
+        "StatusCode":  200,
+        "Location":  null,
+        "ResponseUrl":  "https://rajtm.ir/demos/ambra/",
+        "ContentType":  "text/html"
+    }
+]
+
+FINAL_RESPONSE_HEADERS:
+REQUESTED_URL: https://rajtm.ir/demos/ambra/
+STATUS_CODE: 200
+STATUS_DESCRIPTION: OK
+RESPONSE_URI: https://rajtm.ir/demos/ambra/
+CONTENT_TYPE: text/html
+CONTENT_LENGTH: 30231
+LAST_MODIFIED: Sat, 12 Dec 2026 14:13:09 GMT
+LOCATION: 
+
+ALL_RESPONSE_HEADERS:
+Connection: keep-alive
+Vary: Accept-Encoding
+Accept-Ranges: bytes
+Content-Length: 30231
+Content-Type: text/html
+Date: Sun, 13 Dec 2026 07:30:02 GMT
+ETag: "6b1d5675-7617"
+Last-Modified: Sat, 12 Dec 2026 14:13:09 GMT
+Server: nginx
+

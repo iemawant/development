@@ -1,0 +1,38 @@
+﻿FINDING_ID: RI7-037
+FINDING_TYPE: MissingCanonical
+START_URL: https://rajtm.ir/demos/mahrokh/
+FINAL_URL: https://rajtm.ir/demos/mahrokh/
+FINAL_STATUS: 200
+CAPTURE_TIME: 2026-12-13T11:00:07.8546074+03:30
+ERROR: 
+
+REDIRECT_CHAIN:
+{
+    "RequestUrl":  "https://rajtm.ir/demos/mahrokh/",
+    "StatusCode":  200,
+    "Location":  null,
+    "ResponseUrl":  "https://rajtm.ir/demos/mahrokh/",
+    "ContentType":  "text/html"
+}
+
+FINAL_RESPONSE_HEADERS:
+REQUESTED_URL: https://rajtm.ir/demos/mahrokh/
+STATUS_CODE: 200
+STATUS_DESCRIPTION: OK
+RESPONSE_URI: https://rajtm.ir/demos/mahrokh/
+CONTENT_TYPE: text/html
+CONTENT_LENGTH: 4527
+LAST_MODIFIED: Thu, 03 Dec 2026 09:15:22 GMT
+LOCATION: 
+
+ALL_RESPONSE_HEADERS:
+Connection: keep-alive
+Vary: Accept-Encoding
+Accept-Ranges: bytes
+Content-Length: 4527
+Content-Type: text/html
+Date: Sun, 13 Dec 2026 07:30:08 GMT
+ETag: "6b11332a-11af"
+Last-Modified: Thu, 03 Dec 2026 09:15:22 GMT
+Server: nginx
+

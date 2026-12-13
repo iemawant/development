@@ -1,0 +1,49 @@
+﻿FINDING_ID: RI7-022
+FINDING_TYPE: Redirect
+START_URL: https://rajtm.ir/demos/dig-e-aval/index.html
+FINAL_URL: https://rajtm.ir/demos/dig-e-aval/
+FINAL_STATUS: 200
+CAPTURE_TIME: 2026-12-13T11:00:03.5929424+03:30
+ERROR: 
+
+REDIRECT_CHAIN:
+[
+    {
+        "RequestUrl":  "https://rajtm.ir/demos/dig-e-aval/index.html",
+        "StatusCode":  301,
+        "Location":  "https://rajtm.ir/demos/dig-e-aval/",
+        "ResponseUrl":  "https://rajtm.ir/demos/dig-e-aval/index.html",
+        "ContentType":  "text/html; charset=iso-8859-1"
+    },
+    {
+        "RequestUrl":  "https://rajtm.ir/demos/dig-e-aval/",
+        "StatusCode":  200,
+        "Location":  null,
+        "ResponseUrl":  "https://rajtm.ir/demos/dig-e-aval/",
+        "ContentType":  "text/html"
+    }
+]
+
+FINAL_RESPONSE_HEADERS:
+REQUESTED_URL: https://rajtm.ir/demos/dig-e-aval/
+STATUS_CODE: 200
+STATUS_DESCRIPTION: OK
+RESPONSE_URI: https://rajtm.ir/demos/dig-e-aval/
+CONTENT_TYPE: text/html
+CONTENT_LENGTH: 26606
+LAST_MODIFIED: Thu, 03 Dec 2026 08:17:04 GMT
+LOCATION: 
+
+ALL_RESPONSE_HEADERS:
+Connection: keep-alive
+Vary: Accept-Encoding
+Accept-Ranges: bytes
+Content-Length: 26606
+Cache-Control: max-age=3600
+Content-Type: text/html
+Date: Sun, 13 Dec 2026 07:30:03 GMT
+Expires: Sun, 13 Dec 2026 08:30:03 GMT
+ETag: "6b112580-67ee"
+Last-Modified: Thu, 03 Dec 2026 08:17:04 GMT
+Server: nginx
+

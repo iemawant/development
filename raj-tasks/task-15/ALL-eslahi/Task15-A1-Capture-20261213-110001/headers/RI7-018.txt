@@ -1,0 +1,38 @@
+﻿FINDING_ID: RI7-018
+FINDING_TYPE: MissingCanonical
+START_URL: https://rajtm.ir/demos/cherie/
+FINAL_URL: https://rajtm.ir/demos/cherie/
+FINAL_STATUS: 200
+CAPTURE_TIME: 2026-12-13T11:00:06.3686614+03:30
+ERROR: 
+
+REDIRECT_CHAIN:
+{
+    "RequestUrl":  "https://rajtm.ir/demos/cherie/",
+    "StatusCode":  200,
+    "Location":  null,
+    "ResponseUrl":  "https://rajtm.ir/demos/cherie/",
+    "ContentType":  "text/html"
+}
+
+FINAL_RESPONSE_HEADERS:
+REQUESTED_URL: https://rajtm.ir/demos/cherie/
+STATUS_CODE: 200
+STATUS_DESCRIPTION: OK
+RESPONSE_URI: https://rajtm.ir/demos/cherie/
+CONTENT_TYPE: text/html
+CONTENT_LENGTH: 1388
+LAST_MODIFIED: Thu, 03 Dec 2026 09:27:48 GMT
+LOCATION: 
+
+ALL_RESPONSE_HEADERS:
+Connection: keep-alive
+Vary: Accept-Encoding
+Accept-Ranges: bytes
+Content-Length: 1388
+Content-Type: text/html
+Date: Sun, 13 Dec 2026 07:30:06 GMT
+ETag: "6b113614-56c"
+Last-Modified: Thu, 03 Dec 2026 09:27:48 GMT
+Server: nginx
+
