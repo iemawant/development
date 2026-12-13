@@ -1,0 +1,20 @@
+﻿Task 15 / Activity A2 - Supplementary read-only capture
+Timestamp: 2026-12-13 13:00:35 +03:30
+
+Input URL rows: 186
+Unique URLs recaptured: 186
+Original transport errors: 74
+Mapping pairs: 93
+
+HTTP responses in 2xx/3xx range: 108
+HTML bodies saved: 112
+Empty HTML bodies: 74
+Capture failures / missing status: 74
+Decision Matrix rows: 93
+Rows with incomplete capture evidence: 74
+
+HTML folder: html\
+H1 values are extracted from RAW HTML only. They are NOT browser-rendered DOM evidence.
+Hash equality proves byte identity only; hash inequality does NOT prove content non-equivalence.
+No content-equivalence or owner-intent decision is made automatically.
+No production changes, deployments, canonical edits, redirects, robots changes, or indexing requests were made.
