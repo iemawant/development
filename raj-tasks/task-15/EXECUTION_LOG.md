@@ -80,3 +80,15 @@ undefined
 - Updated `ALL-eslahi/A2-CANONICAL-DECISION-MATRIX.csv` with current source/target capture states, canonical alignment, evidence reference, explicit scope exclusions, and next actions. Added `ALL-eslahi/A2-CAPTURE-RECONCILIATION-REPORT-2026-12-13-143103.md`; earlier 12:12 report remains historical.
 - A2 remains `IN_PROGRESS`: approved-scope capture and 93-row technical reconciliation are complete, but owner intent is unresolved and 74 external targets remain untested under the current scope.
 - No Production changes, Deploy, canonical/redirect/robots edits, Search Console requests, Issue comments, or Project Board changes were made.
+
+
+## 2026-12-13 — A2 owner decisions reconciled (comments 7671201404 and 7671296899)
+
+- Read both consecutive management replies on raj-web-ops #15. The second reply supersedes the prior industrial-cluster pending clause.
+- All 73 RI7-044–RI7-116 cross-domain/path-parity rows now have an explicit owner policy: only `https://rajtm.ir/demos/raj-industrial/` is the official demo; `rajindustrial.ir` is not owned/managed by this project. Each of the 73 live source pages remains independent and must self-canonicalize to its own exact final URL, preserving language and nested path. No redirect and no request to the external host.
+- All 19 same-host rows received explicit disposition. Ten canonical-only local candidates: RI7-014, RI7-015, RI7-017, RI7-024, RI7-031, RI7-043, RI7-119, RI7-120, RI7-121, RI7-133. Nine keep/no-patch rows: RI7-012, RI7-016, RI7-020, RI7-025, RI7-038, RI7-039, RI7-041, RI7-117, RI7-118.
+- RI7-016: Ashpazkhaneh and Khanehno are distinct projects. RI7-025: Fooladin is independent from Raj Industrial; no redirect/merge for the 404 `/demos/industrial-demo/`. Archived Work HTML from 2026-12-10 contains links to both `/demos/industrial-demo/` and `/demos/raj-industrial/`; current Work source is not present, so a link correction is only a recommendation pending current-source inspection.
+- RI7-132: keep Volta self-canonical at `https://rajtm.ir/demos/volta/`; do not request or migrate to `demos.rajtm.ir`.
+- Updated A2 matrix with owner decisions, canonical actions, implementation statuses and comment references; added owner-decision/local-patch report; updated A2 evidence README.
+- Source inspection remains blocked: the checked repository tree contains no current editable source tree for the industrial demo or the 10 same-host patch targets. The archived Work HTML is not treated as an editable current source. Current local source copy is required before preparing exact diffs and tests.
+- A2 status: owner decisions resolved for 93/93; approved-scope capture/reconciliation complete; 83 canonical-only candidates identified (73 industrial + 10 same-host); local patch validation pending source copy. Production changes = 0; no deployment, redirects, robots/sitemap edits, indexing requests, issue comments, or board changes performed in this step.
