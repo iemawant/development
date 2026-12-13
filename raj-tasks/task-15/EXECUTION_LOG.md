@@ -56,3 +56,14 @@ undefined
 - گزارش `ALL-eslahi/A2-DECISION-MATRIX-REPORT-2026-12-13.md` و اسکریپت read-only پاورشل ۵.۱ `ALL-eslahi/scripts/Task15-A2-Canonical-Mapping-Capture.ps1` اضافه شدند. اسکریپت از هر URL یکتا capture می‌گیرد و برای ۹۳ زوج، status/final URL/canonical/robots/title/raw-H1/hash و HTML خام را ثبت می‌کند؛ هیچ تغییری در Production یا Search Console انجام نمی‌دهد.
 - مسیرهای بررسی زنده منتخب از ابزار مرور وب قابل دسترسی نبودند؛ بنابراین هیچ HTTP status یا canonical/indexability فعلی برای این ۹۳ زوج جعل یا از شواهد تاریخی تعمیم داده نشد. Capture مالک لازم است.
 - وضعیت A2: `IN_PROGRESS / OWNER_CAPTURE_AND_DECISION_REQUIRED`. هیچ canonical یا redirect تغییر نکرد؛ هیچ Issue comment یا Board change انجام نشد.
+
+
+## 2026-12-13 12:12 — A2 owner capture reconciled
+- مالک Capture را در `ALL-eslahi/Task15-A2-Capture-20261213-120512/` قرار داد؛ timestamp گزارش‌شده 12:12:39 +03:30، شامل ۹۳ زوج، ۱۸۶ URL یکتا و ۱۸۶ ردیف Capture است.
+- `SUMMARY.txt` تعداد ۷۸ خطا را گزارش می‌کند. تطبیق CSVها: ۹۲ Source با HTTP 200، یک Source با HTTP 404؛ ۱۶ Target با HTTP 200، سه Target با HTTP 404 و ۷۴ Target با خطای transport/connection closed. ۷۴ مورد transport شامل هر ۷۳ Target در گروه CROSS_DOMAIN_RAJINDUSTRIAL و Target مربوط به RI7-132 است؛ این‌ها HTTP error یا اثبات Down بودن سایت نیستند.
+- در پوشه HTML تعداد ۱۰۸ فایل HTML واقعی وجود دارد (۹۲ Source موفق + ۱۶ Target موفق) به‌علاوه .gitkeep. هر ۷۳ Source صنعتی HTTP 200 دارند و canonical ثبت‌شده آن‌ها به مسیر متناظر rajindustrial.ir اشاره می‌کند؛ اما status/canonical/indexability مقصدها به‌علت شکست transport هنوز تأیید نشده‌اند.
+- ۱۹ رابطه SAME_HOST به‌صورت جداگانه reconcile شدند. سه Target با HTTP 404 (RI7-017، RI7-?، RI7-?؛ فهرست دقیق در گزارش) و یک Source با HTTP 404 (RI7-025) نیازمند بررسی‌اند. موارد مهم canonical/final URL به صفحه سوم شامل RI7-014، RI7-038 و RI7-039 هستند؛ RI7-016 مقصد را به khanehno canonical می‌کند و RI7-043 هر دو variant را به مسیر slashدار final-resolve می‌کند ولی canonical capture شده بدون slash است.
+- ۱۱ زوج hash یکسان دارند؛ این فقط byte identity پاسخ‌های captureشده است و به‌تنهایی equivalence محتوایی/موجودیتی یا intent مالک را ثابت نمی‌کند.
+- ماتریس ۹۳ ردیفی با وضعیت واقعی Capture و تمایز `CAPTURE_BLOCKED_TRANSPORT_ERROR` به‌روزرسانی شد. گزارش تفصیلی `ALL-eslahi/A2-CAPTURE-RECONCILIATION-REPORT-2026-12-13.md` اضافه شد.
+- اقدام بعدی محدود به retry کردن ۷۴ مقصد transport-failed، بررسی استثناهای same-host، بررسی محتوای renderشده و اخذ تصمیم مالک است. هیچ Production change، Deploy، canonical/redirect/robots edit، Indexing Request، Issue comment یا Board change انجام نشد.
+- وضعیت A2: `IN PROGRESS — CAPTURE PARTIALLY COMPLETE / TARGET RECAPTURE AND OWNER DECISIONS REQUIRED`.
