@@ -1,6 +1,6 @@
 # ============================================================
 # TASK 15 / ACTIVITY A2
-# Raj Industrial - post-change read-only verification
+# Raj Industrial - post-change read-only self-canonical verification
 # Windows PowerShell 5.1 compatible
 # Requests only approved rajtm.ir/demos/ URLs from RI7-044..RI7-116
 # No redirects are followed; no production writes are performed.
@@ -13,7 +13,6 @@ param(
 $ErrorActionPreference = "Stop"
 $AllowedHost = "rajtm.ir"
 $AllowedPath = "/demos/raj-industrial/"
-$ExpectedCanonical = "https://rajtm.ir/demos/raj-industrial/"
 
 $SourceUrls = @(
     'https://rajtm.ir/demos/raj-industrial/',
@@ -186,7 +185,7 @@ foreach ($url in $SourceUrls) {
 
         $canonicalCount = $canonicalValues.Count
         $oldHostCount = [regex]::Matches($html, 'rajindustrial\.ir', [Text.RegularExpressions.RegexOptions]::IgnoreCase).Count
-        $expectedCanonicalMatch = ($canonicalCount -eq 1 -and $canonicalValues[0] -ceq $ExpectedCanonical)
+        $expectedCanonicalMatch = ($canonicalCount -eq 1 -and $canonicalValues[0] -ceq $url)
 
         $bytes = [Text.Encoding]::UTF8.GetBytes($html)
         $sha = [Security.Cryptography.SHA256]::Create()
@@ -211,7 +210,7 @@ foreach ($url in $SourceUrls) {
         redirect_location = $location
         canonical_count = $canonicalCount
         canonical_values = ($canonicalValues -join " || ")
-        expected_home_canonical_match = $expectedCanonicalMatch
+        expected_self_canonical_match = $expectedCanonicalMatch
         old_rajindustrial_host_occurrences = $oldHostCount
         decoded_html_utf8_sha256 = $decodedHtmlUtf8Sha256
         error = $errorText
@@ -225,7 +224,7 @@ $http200 = @($results | Where-Object { $_.http_status -eq 200 }).Count
 $redirects = @($results | Where-Object { $_.http_status -is [int] -and $_.http_status -ge 300 -and $_.http_status -lt 400 }).Count
 $httpErrors = @($results | Where-Object { $_.http_status -is [int] -and $_.http_status -ge 400 -and $_.http_status -lt 600 }).Count
 $transportErrors = @($results | Where-Object { $_.http_status -eq "TRANSPORT_ERROR" }).Count
-$canonicalPass = @($results | Where-Object { $_.expected_home_canonical_match -eq $true }).Count
+$canonicalPass = @($results | Where-Object { $_.expected_self_canonical_match -eq $true }).Count
 $oldHostClean = @($results | Where-Object { $_.old_rajindustrial_host_occurrences -eq 0 -and $_.http_status -ne "TRANSPORT_ERROR" }).Count
 
 $allPass = ($results.Count -eq 73 -and $http200 -eq 73 -and $redirects -eq 0 -and $httpErrors -eq 0 -and $transportErrors -eq 0 -and $canonicalPass -eq 73 -and $oldHostClean -eq 73)
@@ -239,7 +238,7 @@ $summary = @(
     "3xx (not followed): $redirects"
     "4xx/5xx: $httpErrors"
     "Transport errors: $transportErrors"
-    "Exactly one expected homepage canonical: $canonicalPass / 73"
+    "Exactly one self-canonical equal to each source/final URL: $canonicalPass / 73"
     "Responses with zero rajindustrial.ir occurrences: $oldHostClean / 73"
     "OVERALL: $(if ($allPass) { 'PASS' } else { 'FAIL / REVIEW REQUIRED' })"
     "Raw HTML directory: $HtmlDir"
