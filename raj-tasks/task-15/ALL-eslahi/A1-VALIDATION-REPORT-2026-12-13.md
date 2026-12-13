@@ -33,7 +33,7 @@ A1 شامل هفت مورد اصلی (چهار Redirect و سه Missing Canonica
 
 ### 2.2 بسته تکمیلی مالک — 2026-12-13 11:13:01
 
-فایل دریافت‌شده: `Task15-A1-Final-Validation-20261213-111301.zip`
+فایل دریافت‌شده: `Task15-A1-Final-Validation-20261213-111301.zip`؛ CSVهای استخراج‌شده در `A1-FINAL-HTTP-RESULTS-2026-12-13.csv` و `A1-FINAL-DOM-RESULTS-2026-12-13.csv` نگهداری می‌شوند.
 
 - اندازه: 88,013 bytes
 - SHA-256: `bf6ab8c4f1166c5be079ad969322f57f4f1643a5661d7a7010111ca8e7291bed`
