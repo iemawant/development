@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>ÙÙÚ©ØªÙØ±Ù Ø¢ØªÙÛÙ | Ø´ÙØ¹Ø Ø¹ÙØ¯Ø Ø¬Ø§Ø¹ÙØ¯Û Ù Ø®ÙØ´Ø¨ÙÚ©ÙÙØ¯Ù ÙØ­ÛØ· Ù ÙØ§Ø´ÛÙ</title>
+	<meta name="description"
+		content="Ø¢ØªÙÛÙ ÙØ¹Ø·Ø± ÙÛÙÙâØ´Ø¨: Ø®ÙØ´Ø¨ÙÚ©ÙÙØ¯ÙâÙØ§Û Ø§ÛÙÙØ Ø¬Ø§Ø¹ÙØ¯ÛâÙØ§Û Ú©ÛÙØª Ù Ø¢Ø¨Ø´Ø§Ø±Û Ø¨Ø§ Ø¯ÙØ¯ Ø²ÙØ¯ÙØ Ø¹ÙØ¯ Ø³Ø§ØªÛØ§ Ù HEMØ Ø¢ÙÛØ² ÙØ§Ø´ÛÙ Ù Ø´ÙØ¹ Ø³ÙÛØ§. Ø¯ÙÙÛ Ù¾Ø±ØªÙÙÙÛÙ RAJ.">
+	<link rel="canonical" href="https://rajtm.ir/demos/ood/">
+	<meta property="og:title" content="ÙÙÚ©ØªÙØ±Ù Ø¢ØªÙÛÙ â Ø¨ÙÛ Ø±Ø§Ø²Ø Ø¯ÙØ¯ Ø®ÛØ§Ù">
+	<meta property="og:description"
+		content="ÙØ±ÙØ´Ú¯Ø§Ù ÙÙÙÙÙÛ Ø´ÙØ¹Ø Ø¹ÙØ¯Ø Ø¬Ø§Ø¹ÙØ¯Û Ú©ÛÙØª Ù Ø®ÙØ´Ø¨ÙÚ©ÙÙØ¯Ù ÙØ­ÛØ· Ù ÙØ§Ø´ÛÙ Ø¨Ø§ ÙØ¶Ø§Û ÙØ±ÙÙØ².">
+	<meta property="og:type" content="website">
+	<meta property="og:locale" content="fa_IR">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap"
+		rel="stylesheet">
+	<link rel="stylesheet" href="styles.css">
+	<script src="/assets/rajh-demo.js"></script>
+	<link rel="stylesheet" href="/assets/rajh-demo.css">
+	<script type="application/ld+json">
+		{"@context":"https://schema.org","@type":"Store","name":"ÙÙÚ©ØªÙØ±Ù Ø¢ØªÙÛÙ","alternateName":"ood Atelier","description":"ÙØ±ÙØ´Ú¯Ø§Ù Ø´ÙØ¹Ø Ø¹ÙØ¯Ø Ø¬Ø§Ø¹ÙØ¯Û Ù Ø®ÙØ´Ø¨ÙÚ©ÙÙØ¯Ù","telephone":"021-91004242"}
+	</script>
+</head>
+
+<body>
+	<a class="skip-link" href="#catalog">Ù¾Ø±Ø´ Ø¨Ù ÙØ­ØµÙÙØ§Øª</a>
+	<canvas id="ambient-bg-canvas" aria-hidden="true"></canvas>
+
+	<div class="top-mystic-bar">
+		<div class="container top-mystic-inner">
+			<div class="top-mystic-marquee">
+				<span>Ø§Ø±Ø³Ø§Ù Ø±Ø§ÛÚ¯Ø§Ù Ø¨Ø§ÙØ§Û Û¸Û°Û° ÙØ²Ø§Ø± ØªÙÙØ§Ù</span>
+				<span>Ø¬Ø¹Ø¨Ù ÙØ¯ÛÙ ÙØ±ÙÙØ² Ø¨Ø±Ø§Û Ø³ÙØ§Ø±Ø´âÙØ§Û ÙÙØªØ®Ø¨</span>
+				<span>Û³Û¶ Ø¢ÛØªÙ ÙØ§ÙØ¹Û Â· Ø¯ÙØ¯ Ø²ÙØ¯Ù Ø±ÙÛ Ø¬Ø§Ø¹ÙØ¯ÛâÙØ§</span>
+			</div>
+			<div class="top-bar-actions">
+				<button class="sound-toggle-btn" id="sound-btn" type="button" aria-pressed="false">ÙØ¶Ø§Û ØµÙØªÛ</button>
+			</div>
+		</div>
+	</div>
+
+	<header class="site-header" id="site-header">
+		<div class="container header-inner">
+			<a class="brand-logo" href="#">
+				<div class="brand-emblem" aria-hidden="true">
+					<svg width="26" height="26" viewBox="0 0 32 32" fill="none">
+						<path d="M16 3c.4 4 2 7 6 9-4 .6-6 3-6 8 0-5-2-7.4-6-8 4-2 5.6-5 6-9z" fill="#e5a94c" />
+						<path d="M8 22c3-1 5 1 8 1s5-2 8-1c-2 4-5 7-8 7s-6-3-8-7z" fill="#9d6bff" opacity=".8" />
+					</svg>
+				</div>
+				<div class="brand-text-wrap">
+					<span class="brand-name-fa">ÙÙÚ©ØªÙØ±Ù Ø¢ØªÙÛÙ</span>
+					<span class="brand-name-en">ood Atelier</span>
+				</div>
+			</a>
+			<nav class="main-nav" aria-label="Ø§ØµÙÛ">
+				<a class="nav-link active" href="#hero">Ø¢ØºØ§Ø²</a>
+				<a class="nav-link" href="#categories">Ø¯Ø³ØªÙâÙØ§</a>
+				<a class="nav-link" href="#studio">ØªØ¦Ø§ØªØ± Ø¯ÙØ¯ <span class="nav-badge-live">Ø²ÙØ¯Ù</span></a>
+				<a class="nav-link" href="#catalog">ÙØ±ÙØ´Ú¯Ø§Ù</a>
+				<a class="nav-link" href="#bundle">Ù¾Ú© ÙØ¯ÛÙ</a>
+				<a class="nav-link" href="#faq">Ù¾Ø±Ø³Ø´âÙØ§</a>
+			</nav>
+			<div class="header-actions">
+				<div class="header-search-box">
+					<span class="header-search-icon">â</span>
+					<input class="header-search-input" id="site-search" type="search" placeholder="Ø¬Ø³ØªØ¬ÙÛ Ø±Ø§ÛØ­ÙØ Ø¬Ø§Ø¹ÙØ¯ÛØ Ø§ÛÙÙâ¦" autocomplete="off" aria-label="Ø¬Ø³ØªØ¬Ù">
+					<div class="search-autocomplete" id="search-ac"></div>
+				</div>
+				<button class="icon-action-btn" type="button" aria-label="Ø¹ÙØ§ÙÙâÙÙØ¯Û">â¥ <span class="badge-count badge-wish">Û°</span></button>
+				<button class="icon-action-btn" type="button" id="open-cart" aria-label="Ø³Ø¨Ø¯">â <span class="badge-count badge-cart">Û°</span></button>
+			</div>
+		</div>
+	</header>
+
+	<main>
+		<section class="hero-section" id="hero">
+			<div class="container hero-grid">
+				<div class="hero-content">
+					<span class="eyebrow"><span class="pulse-dot"></span> Ø¢ØªÙÛÙ ÙØ¹Ø·Ø± ÙÛÙÙâØ´Ø¨</span>
+					<h1 class="display-title">Ø¬Ø§ÛÛ Ú©Ù <span class="highlight-gold">Ø¯ÙØ¯</span> ÙØ«Ù Ø±Ø§Ø² ÙÛâØ±ÙØµØ¯ Ù
+						<span class="highlight-mystic">Ø±Ø§ÛØ­Ù</span> ÙØµÙ ÙÛâÚ¯ÙÛØ¯</h1>
+					<p class="hero-lead">Ø®ÙØ´Ø¨ÙÚ©ÙÙØ¯ÙâÙØ§Û Ø§ÛÙÙ Ø¨Ø§ Ø±ÙÚ¯ Ù Ø¨ÙÛ ÙØ´Ø®ØµØ Ø¬Ø§Ø¹ÙØ¯ÛâÙØ§Û Ú©ÛÙØª Ù Ø¢Ø¨Ø´Ø§Ø±Û Ø¨Ø§ ØªØµÙÛØ± ÙØªØ­Ø±Ú©
+						Ø¯ÙØ¯Ø Ø¹ÙØ¯ Ø³Ø§ØªÛØ§ Ù HEMØ Ø¢ÙÛØ² Ø¢ÛÙÙ Ù Ú©ÙÛÙ¾ Ø¯Ø±ÛÚÙ Ú©ÙÙØ± Ú¯ÙÚ¯ÙÙÛØ Ù Ø´ÙØ¹âÙØ§Û Ø³ÙÛØ§. Ø§ÛÙ ÛÚ© Ø¯ÙÙÛ Ú©Ø§ÙÙ
+						ÙØ±ÙØ´Ú¯Ø§ÙÛ Ø§Ø³Øª.</p>
+					<div class="hero-cta-row">
+						<a class="btn btn-primary" href="#catalog">ÙØ±ÙØ¯ Ø¨Ù Ø­Ø¬Ø±Ù Ø¹Ø·Ø±</a>
+						<a class="btn btn-secondary" href="#studio">ØªÙØ§Ø´Ø§Û ØªØ¦Ø§ØªØ± Ø¯ÙØ¯</a>
+					</div>
+					<div class="hero-ritual-pills">
+						<div class="ritual-stat-card">
+							<span class="ritual-stat-num">Û³Û¶</span><span class="ritual-stat-label">Ø¢ÛØªÙ ÙØ§ÙØ¹Û</span>
+						</div>
+						<div class="ritual-stat-card">
+							<span class="ritual-stat-num">Û±Û°</span><span class="ritual-stat-label">Ø¬Ø§Ø¹ÙØ¯Û Ø¨Ø§ Ø¯ÙØ¯ Ø²ÙØ¯Ù</span>
+						</div>
+						<div class="ritual-stat-card">
+							<span class="ritual-stat-num">Û¸</span><span class="ritual-stat-label">Ø±Ø§ÛØ­Ù Ø§ÛÙÙ</span>
+						</div>
+						<div class="ritual-stat-card">
+							<span class="ritual-stat-num">Û±ÛµÙª</span><span class="ritual-stat-label">ØªØ®ÙÛÙ Ù¾Ú© Ø³ÙâØªØ§ÛÛ</span>
+						</div>
+					</div>
+				</div>
+				<div class="hero-stage-wrapper">
+					<div class="hero-alchemical-stage">
+						<div class="hero-burner-viewport">
+							<img class="hero-burner-img" id="hero-burner-img" src="assets/products/p09_anim.webp" alt="Ø¬Ø§Ø¹ÙØ¯Û ÙØ§Ø±Ú Ø¨Ø§ Ø¯ÙØ¯ Ø¢Ø¨Ø´Ø§Ø±Û Ø²ÙØ¯Ù">
+							<canvas id="hero-smoke-canvas" aria-hidden="true"></canvas>
+						</div>
+						<div class="stage-top-bar">
+							<div class="stage-mode-tabs">
+								<button class="stage-mode-btn active" data-mode="waterfall" type="button">Ø¢Ø¨Ø´Ø§Ø± Ø¯ÙØ¯</button>
+								<button class="stage-mode-btn" data-mode="rise" type="button">Ø¹ÙØ¯ Ø¨Ø§ÙØ§Ø±ÙÙØ¯Ù</button>
+							</div>
+							<span class="stage-scent-aura-badge">ÙÙØ³ Ø¨ÙÙ Ø¨Ø±Ø§Û Ø¬Ø±ÙÙ</span>
+						</div>
+						<div class="stage-bottom-dock">
+							<div class="stage-dock-header">
+								<div>
+									<div class="stage-Product-title" id="stage-title">Ø¬Ø§Ø¹ÙØ¯Û Ø¢Ø¨Ø´Ø§Ø±Û Ø®Ø§ÙÙ ÙØ§Ø±Ú</div>
+									<div class="stage-Product-sub" id="stage-sub">Ø¢Ø¨Ø´Ø§Ø± Ø¯ÙØ¯ Ø²ÙØ¯Ù</div>
+								</div>
+							</div>
+							<div class="stage-thumbs-row">
+								<button class="stage-thumb-btn active" data-id="p09" type="button"><img src="assets/products/p09.webp" alt="">ÙØ§Ø±Ú</button>
+								<button class="stage-thumb-btn" data-id="p17" type="button"><img src="assets/products/p17.webp" alt="">Ú©ÙÙ</button>
+								<button class="stage-thumb-btn" data-id="p12" type="button"><img src="assets/products/p12.webp" alt="">Ø§ÚØ¯ÙØ§</button>
+								<button class="stage-thumb-btn" data-id="p10" type="button"><img src="assets/products/p10.webp" alt="">ÙÙØ±Ø¨Ø§ØºÙ</button>
+								<button class="stage-thumb-btn" data-id="p13" type="button"><img src="assets/products/p13.webp" alt="">Ø¨ÛâÚÙØ±Ù</button>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<div class="mystic-ribbon" aria-hidden="true">
+			<div class="mystic-ribbon-track">
+				<span class="ribbon-item"><strong>Ø§ÙØ¨Ù Ø¢ÙØ±ÛÙØ§ÛÛ</strong> Â· Ø§ÛÙÙ</span>
+				<span class="ribbon-item"><strong>Ø§ÙÛØ§ÙÙØ³</strong> Â· ÙÙÚ© Ø¯Ø±ÛØ§</span>
+				<span class="ribbon-item"><strong>ÙÙÙÙÚ©</strong> Â· Ú¯Ù Ø³ÙÛØ¯</span>
+				<span class="ribbon-item"><strong>Ø³Ø§Ú©ÛØ²</strong> Â· Ø¢Ø¯Ø§ÙØ³</span>
+				<span class="ribbon-item"><strong>ØµÙØ¯Ù Ø³Ø§ØªÛØ§</strong></span>
+				<span class="ribbon-item"><strong>Ø¯Ø±Ø§Ú¯ÙÙ Ø¨ÙØ§Ø¯</strong></span>
+				<span class="ribbon-item"><strong>Ø§Ø³Ø·ÙØ®ÙØ¯ÙØ³ HEM</strong></span>
+				<span class="ribbon-item"><strong>Ø·Ø§ÙØ¨Û ÙØ§Ø´ÛÙ</strong></span>
+				<span class="ribbon-item"><strong>Ø§ÙØ¨Ù Ø¢ÙØ±ÛÙØ§ÛÛ</strong> Â· Ø§ÛÙÙ</span>
+				<span class="ribbon-item"><strong>Ø§ÙÛØ§ÙÙØ³</strong> Â· ÙÙÚ© Ø¯Ø±ÛØ§</span>
+				<span class="ribbon-item"><strong>ÙÙÙÙÚ©</strong> Â· Ú¯Ù Ø³ÙÛØ¯</span>
+				<span class="ribbon-item"><strong>Ø³Ø§Ú©ÛØ²</strong> Â· Ø¢Ø¯Ø§ÙØ³</span>
+			</div>
+		</div>
+
+		<section class="categories-section" id="categories">
+			<div class="container">
+				<div class="section-header-row">
+					<div>
+						<span class="eyebrow">ÙÙØ´Ù Ø­Ø¬Ø±Ù</span>
+						<h2 class="section-title">Ù¾ÙØ¬ Ø¯Ø±ÙØ§Ø²Ù Ø±Ø§ÛØ­Ù</h2>
+						<p class="section-subtitle">Ø§Ø² Ø¯ÛÙÛÙØ²Ø± Ø±ÙÚ¯Û Ø§ÛÙÙ ØªØ§ Ø¬Ø§Ø¹ÙØ¯Û Ú¯ÙÚ¯ÙÙÛ Ù Ø¢ÙÛØ² ÙØ§Ø´ÛÙ.</p>
+					</div>
+				</div>
+				<div class="bento-categories-grid">
+					<article class="bento-cat-card span-5" data-cat="burner">
+						<img class="bento-cat-bg" src="assets/products/p09.webp" alt="">
+						<div class="bento-cat-overlay"></div>
+						<div class="bento-cat-content">
+							<span class="bento-cat-tag">Ø¯ÙØ¯ Ø²ÙØ¯Ù</span>
+							<h3 class="bento-cat-title">Ø¬Ø§Ø¹ÙØ¯Û Ú©ÛÙØª Ù Ø¢Ø¨Ø´Ø§Ø±Û</h3>
+							<p class="bento-cat-desc">ÙÙØ±Ø¨Ø§ØºÙØ Ú¯Ø±Ø¨Ù ÙØ§ÙÛÚ¯ÛØ±Ø ÙØ§Ø±ÚØ Ø§ÚØ¯ÙØ§ Ù Ø±ÙØ­ Ø¨ÛâÚÙØ±Ù â Ø¨Ø§ ÙØ¨âÙ¾Û ÙØªØ­Ø±Ú©
+								Ø¯ÙØ¯.</p>
+						</div>
+					</article>
+					<article class="bento-cat-card span-4" data-cat="diffuser">
+						<img class="bento-cat-bg" src="assets/products/p03.webp" alt="">
+						<div class="bento-cat-overlay"></div>
+						<div class="bento-cat-content">
+							<span class="bento-cat-tag">Ø§ÛÙÙ</span>
+							<h3 class="bento-cat-title">Ø®ÙØ´Ø¨ÙÚ©ÙÙØ¯Ù ÙØ­ÛØ·</h3>
+							<p class="bento-cat-desc">Ø§ÙØ¨ÙØ Ø§ÙÛØ§ÙÙØ³Ø Ø¢ÙØ¬ÙØ Ø¢Ø¯Ø§ÙØ³Ø ÙØ§Ø±Ú¯ÛÙ.</p>
+						</div>
+					</article>
+					<article class="bento-cat-card span-3" data-cat="car-vent">
+						<img class="bento-cat-bg" src="assets/products/p27.webp" alt="">
+						<div class="bento-cat-overlay"></div>
+						<div class="bento-cat-content">
+							<span class="bento-cat-tag">Ø¯Ø±ÛÚÙ</span>
+							<h3 class="bento-cat-title">Ú©ÙÙØ± ÙØ§Ø´ÛÙ</h3>
+							<p class="bento-cat-desc">Ø®Ø±Ø³ Ø®ÙØ¨Ø§Ù Ù Ø¨ÙÙØ¯Ø§Ú¯ Ø¹ÛÙÚ©Û.</p>
+						</div>
+					</article>
+					<article class="bento-cat-card span-6" data-cat="car-mirror">
+						<img class="bento-cat-bg" src="assets/products/p28.webp" alt="">
+						<div class="bento-cat-overlay"></div>
+						<div class="bento-cat-content">
+							<span class="bento-cat-tag">Ø¢ÙÛØ² Ø¢ÛÙÙ</span>
+							<h3 class="bento-cat-title">Ø§Ø±Ø¯Ú© ØªØ§Ø¨âØ¯Ø§Ø± Ù Ø§ÛÙÙ Û±Û° ÙÛÙ</h3>
+							<p class="bento-cat-desc">Ø¢ÙÛØ² Ú¯ÙÚ¯ÙÙÛ Ù Ø¨Ø·Ø±Û ÚÙØ¨Û Ø·Ø§ÙØ¨Û Ù Ø§ÙÛØ§ÙÙØ³.</p>
+						</div>
+					</article>
+					<article class="bento-cat-card span-6" data-cat="incense">
+						<img class="bento-cat-bg" src="assets/products/p20.webp" alt="">
+						<div class="bento-cat-overlay"></div>
+						<div class="bento-cat-content">
+							<span class="bento-cat-tag">Ø³Ø§ØªÛØ§ Â· HEM</span>
+							<h3 class="bento-cat-title">Ø¹ÙØ¯ Ù ÙØ®Ø±ÙØ· Ø¢Ø¨Ø´Ø§Ø±Û</h3>
+							<p class="bento-cat-desc">ØµÙØ¯ÙØ Ø¯Ø±Ø§Ú¯ÙÙ Ø¨ÙØ§Ø¯Ø ÙØ´Ú© Ø³ÙÛØ¯Ø Ø§Ø³Ø·ÙØ®ÙØ¯ÙØ³.</p>
+						</div>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<section class="smoke-studio-section" id="studio">
+			<div class="container">
+				<div class="section-header-row">
+					<div>
+						<span class="eyebrow">Ø§ÙØ¶Ø§Û ØªØ¬Ø±Ø¨Ù</span>
+						<h2 class="section-title">ØªØ¦Ø§ØªØ± Ø¯ÙØ¯ Ø²ÙØ¯Ù</h2>
+						<p class="section-subtitle">Ø¨ÛÙ Ø¹ÙØ¯ Ø¨Ø§ÙØ§Ø±ÙÙØ¯Ù Ù Ø¢Ø¨Ø´Ø§Ø± Ø¨Ú©âÙÙÙ Ø¬Ø§Ø¨ÙâØ¬Ø§ Ø´ÙÛØ¯Ø Ø±ÙÚ¯ ÙØ§ÙÙ Ø±Ø§ Ø¹ÙØ¶ Ú©ÙÛØ¯.
+						</p>
+					</div>
+				</div>
+				<div class="smoke-studio-shell">
+					<div class="smoke-studio-grid">
+						<div class="studio-controls-panel">
+							<div class="studio-control-group">
+								<div class="studio-control-label">Ø§ÙØªØ®Ø§Ø¨ Ø¬Ø§Ø¹ÙØ¯Û</div>
+								<div class="studio-burner-selector">
+									<button class="studio-burner-card-btn active" type="button" data-id="p09"><img src="assets/products/p09.webp" alt=""><span><span class="b-name">Ø®Ø§ÙÙ ÙØ§Ø±Ú</span><span class="b-type">Ø¢Ø¨Ø´Ø§Ø±</span></span></button>
+									<button class="studio-burner-card-btn" type="button" data-id="p17"><img src="assets/products/p17.webp" alt=""><span><span class="b-name">Ú©ÙÙØ³ØªØ§Ù</span><span class="b-type">Ø¢Ø¨Ø´Ø§Ø±</span></span></button>
+									<button class="studio-burner-card-btn" type="button" data-id="p10"><img src="assets/products/p10.webp" alt=""><span><span class="b-name">ÙÙØ±Ø¨Ø§ØºÙ</span><span class="b-type">Ø¹ÙØ¯</span></span></button>
+									<button class="studio-burner-card-btn" type="button" data-id="p12"><img src="assets/products/p12.webp" alt=""><span><span class="b-name">Ø§ÚØ¯ÙØ§</span><span class="b-type">Ø¢Ø¨Ø´Ø§Ø±</span></span></button>
+								</div>
+							</div>
+							<div class="studio-control-group">
+								<div class="studio-control-label">ÙÙØ¹ Ø¯ÙØ¯</div>
+								<div class="smoke-type-toggle-grid">
+									<button class="smoke-type-pill active" type="button" data-mode="waterfall">Ø¢Ø¨Ø´Ø§Ø± Ø¨Ú©âÙÙÙ <small>Ø¯ÙØ¯ Ø³Ø±Ø§Ø²ÛØ± Ø¨Ù Ø­ÙØ¶ÚÙ</small></button>
+									<button class="smoke-type-pill" type="button" data-mode="rise">Ø¹ÙØ¯ Ø¨Ø§ÙØ§Ø±ÙÙØ¯Ù <small>ÙØ§Ø±Ù¾ÛÚ Ø¨Ù Ø³ÙÙ</small></button>
+								</div>
+							</div>
+							<div class="studio-control-group">
+								<div class="studio-control-label">Ø±ÙÚ¯ ÙØ§ÙÙ</div>
+								<div class="aura-swatches">
+									<button class="aura-swatch-btn active" data-rgb="230,220,255" type="button"><span class="swatch-dot" style="background:#c9adff"></span> Ø¨ÙÙØ´ ÙÙ</button>
+									<button class="aura-swatch-btn" data-rgb="245,210,140" type="button"><span class="swatch-dot" style="background:#e5a94c"></span> Ø·ÙØ§ÛÛ</button>
+									<button class="aura-swatch-btn" data-rgb="180,230,220" type="button"><span class="swatch-dot" style="background:#45c496"></span> ÙÙ Ø¯Ø±ÛØ§ÛÛ</button>
+									<button class="aura-swatch-btn" data-rgb="255,180,190" type="button"><span class="swatch-dot" style="background:#e87a90"></span> Ú¯Ù Ø³Ø±Ø®</button>
+								</div>
+							</div>
+						</div>
+						<div class="studio-theatre-viewport">
+							<img class="studio-theatre-bg" id="studio-bg" src="assets/products/p09_anim.webp" alt="ØµØ­ÙÙ Ø¬Ø§Ø¹ÙØ¯Û">
+							<canvas id="studio-live-canvas"></canvas>
+							<div class="studio-overlay-hud"><span class="eyebrow" style="margin:0">Ù¾Ø®Ø´ Ø²ÙØ¯Ù</span></div>
+							<div class="studio-overlay-footer">
+								<p class="section-subtitle" style="margin:0">ØªØµÙÛØ± ÙØªØ­Ø±Ú© ÙØ§ÙØ¹Û + Ø°Ø±Ø§Øª Ø¯ÙØ¯ Ø±ÙÛ Ø¨ÙÙ.</p>
+								<a class="btn btn-primary btn-sm" href="#catalog">Ø®Ø±ÛØ¯ Ø§ÛÙ ØµØ­ÙÙ</a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="catalog-section" id="catalog">
+			<div class="container">
+				<div class="section-header-row">
+					<div>
+						<span class="eyebrow">Ø­Ø¬Ø±Ù Ú©Ø§ÙÙ</span>
+						<h2 class="section-title">Ø³ÛâÙØ´Ø´ Ø¢ÛØªÙ ÙØ¹Ø·Ø±</h2>
+						<p class="section-subtitle">Ø¹Ú©Ø³âÙØ§Û ÙØ§ÙØ¹Û ÙØ­ØµÙÙ. Ø¬Ø§Ø¹ÙØ¯ÛâÙØ§ ÙØ¨âÙ¾Û ÙØªØ­Ø±Ú© Ø¯ÙØ¯ Ø¯Ø§Ø±ÙØ¯.</p>
+					</div>
+					<span id="catalog-count" class="product-brand-pill">Û³Û¶ Ø¢ÛØªÙ</span>
+				</div>
+				<div class="catalog-toolbar">
+					<div class="category-tabs-bar">
+						<button class="cat-tab-btn active" data-cat="all" type="button">ÙÙÙ</button>
+						<button class="cat-tab-btn" data-cat="diffuser" type="button">Ø®ÙØ´Ø¨ÙÚ©ÙÙØ¯Ù ÙØ­ÛØ·</button>
+						<button class="cat-tab-btn" data-cat="burner" type="button">Ø¬Ø§Ø¹ÙØ¯Û</button>
+						<button class="cat-tab-btn" data-cat="incense" type="button">Ø¹ÙØ¯</button>
+						<button class="cat-tab-btn" data-cat="car-vent" type="button">Ø¯Ø±ÛÚÙ Ú©ÙÙØ±</button>
+						<button class="cat-tab-btn" data-cat="car-mirror" type="button">Ø¢ÙÛØ² Ø¢ÛÙÙ</button>
+						<button class="cat-tab-btn" data-cat="candle" type="button">Ø´ÙØ¹</button>
+					</div>
+					<div class="catalog-secondary-filters">
+						<div class="mood-chips-wrap">
+							<button class="mood-chip active" data-mood="all" type="button">ÙØ± Ø­Ø§Ù</button>
+							<button class="mood-chip" data-mood="kawaii" type="button">Ú©ÛÙØª</button>
+							<button class="mood-chip" data-mood="waterfall" type="button">Ø¢Ø¨Ø´Ø§Ø±</button>
+							<button class="mood-chip" data-mood="tropical" type="button">Ú¯Ø±ÙØ³ÛØ±Û</button>
+							<button class="mood-chip" data-mood="mystic" type="button">ÙØ±ÙÙØ²</button>
+							<button class="mood-chip" data-mood="car" type="button">ÙØ§Ø´ÛÙ</button>
+						</div>
+						<div class="catalog-sort-wrap">
+							<label for="sort-select">ÙØ±ØªØ¨âØ³Ø§Ø²Û</label>
+							<select id="sort-select" class="sort-select">
+                <option value="featured">ÙÛÚÙ</option>
+                <option value="price-asc">Ø§Ø±Ø²Ø§ÙâØªØ±</option>
+                <option value="price-desc">Ú¯Ø±Ø§ÙâØªØ±</option>
+                <option value="rating">Ø§ÙØªÛØ§Ø²</option>
+              </select>
+						</div>
+					</div>
+				</div>
+				<div class="products-grid" id="products-grid"></div>
+			</div>
+		</section>
+
+		<section class="eyfel-spectrum-section">
+			<div class="container eyfel-spectrum-box">
+				<span class="eyebrow">Ø·ÛÙ Ø§ÛÙÙ</span>
+				<h2 class="section-title">ÙØ± Ø±ÙÚ¯Ø ÛÚ© Ø¨Ù</h2>
+				<p class="section-subtitle">ÙØ§ÛØ¹ Ø±ÙÚ¯Û Ø¨Ø·Ø±Û ÙÙØ§Ù ÙØª Ø±Ø§ÛØ­Ù Ø§Ø³Øª â Ø§ÙØ¨Ù Ø·ÙØ§ÛÛØ Ø§ÙÛØ§ÙÙØ³ Ø¢Ø¨ÛØ Ø¢ÙØ¬Ù Ø³Ø¨Ø²Ø Ø¢Ø¯Ø§ÙØ³
+					ØµÙØ±ØªÛ.</p>
+				<div class="eyfel-color-pills">
+					<button class="eyfel-scent-card" type="button" data-cat="diffuser"><span class="eyfel-liquid-orb" style="background:#e5a94c"></span><span>Ø§ÙØ¨Ù Ø¢ÙØ±ÛÙØ§ÛÛ</span></button>
+					<button class="eyfel-scent-card" type="button"><span class="eyfel-liquid-orb" style="background:#3aa0d8"></span><span>Ø§ÙÛØ§ÙÙØ³</span></button>
+					<button class="eyfel-scent-card" type="button"><span class="eyfel-liquid-orb" style="background:#6b8f8a"></span><span>ÙÙÙÙÚ© Ø¢ÙØ¬Ù</span></button>
+					<button class="eyfel-scent-card" type="button"><span class="eyfel-liquid-orb" style="background:#e87a90"></span><span>Ø¢Ø¯Ø§ÙØ³ Ø³Ø§Ú©ÛØ²</span></button>
+					<button class="eyfel-scent-card" type="button"><span class="eyfel-liquid-orb" style="background:#d4c4a8"></span><span>ÙØ§Ø±Ú¯ÛÙ</span></button>
+					<button class="eyfel-scent-card" type="button"><span class="eyfel-liquid-orb" style="background:#f0c14a"></span><span>Ø·Ø§ÙØ¨Û ÙØ§Ø´ÛÙ</span></button>
+				</div>
+			</div>
+		</section>
+
+		<section class="car-dual-section">
+			<div class="container">
+				<div class="section-header-row">
+					<div>
+						<span class="eyebrow">Ú©Ø§Ø¨ÛÙ ÙØ¹Ø·Ø±</span>
+						<h2 class="section-title">Ø¢ÙÛØ² Ø¢ÛÙÙ ÛØ§ Ø¯Ø±ÛÚÙ Ú©ÙÙØ±</h2>
+					</div>
+				</div>
+				<div class="car-dual-grid">
+					<div class="car-mode-panel">
+						<div class="car-mode-header">
+							<div>
+								<h3 class="section-title" style="font-size:1.4rem">Ø¢ÙÛØ² Ø¢ÛÙÙ Ø¹ÙØ¨</h3>
+								<p class="section-subtitle">Ø§Ø±Ø¯Ú© ØªØ§Ø¨âØ¯Ø§Ø± Ù Ø¨Ø·Ø±Û ÚÙØ¨Û Ø§ÛÙÙ Û±Û° ÙÛÙ.</p>
+							</div>
+						</div>
+						<div class="car-mini-items">
+							<button class="car-mini-card" data-qv="p28" type="button"><img src="assets/products/p28.webp" alt=""><span>Ø§Ø±Ø¯Ú© Ú©ÙØ±Ø¨Ø§ÛÛ</span></button>
+							<button class="car-mini-card" data-qv="p32" type="button"><img src="assets/products/p32.webp" alt=""><span>Ø§ÛÙÙ Ø§ÙÛØ§ÙÙØ³</span></button>
+							<button class="car-mini-card" data-qv="p07" type="button"><img src="assets/products/p07.webp" alt=""><span>Ø§ÛÙÙ Ø·Ø§ÙØ¨Û</span></button>
+							<button class="car-mini-card" data-qv="p33" type="button"><img src="assets/products/p33.webp" alt=""><span>ÙÙØ¨ ÚÙØ¨Û</span></button>
+						</div>
+					</div>
+					<div class="car-mode-panel">
+						<div class="car-mode-header">
+							<div>
+								<h3 class="section-title" style="font-size:1.4rem">Ú©ÙÛÙ¾ Ø¯Ø±ÛÚÙ Ú©ÙÙØ±</h3>
+								<p class="section-subtitle">Ù¾Ø±ÙØ§ÙÙ Ø¨Ø§ Ø¨Ø§Ø¯ Ú©ÙÙØ± ÙÛâÚØ±Ø®Ø¯ Ù Ø¹Ø·Ø± Ù¾Ø®Ø´ ÙÛâÚ©ÙØ¯.</p>
+							</div>
+						</div>
+						<div class="car-mini-items">
+							<button class="car-mini-card" data-qv="p26" type="button"><img src="assets/products/p26.webp" alt=""><span>Ø®Ø±Ø³ Ø®ÙØ¨Ø§Ù</span></button>
+							<button class="car-mini-card" data-qv="p27" type="button"><img src="assets/products/p27.webp" alt=""><span>Ø¬ÙØ¬Ù Podon</span></button>
+							<button class="car-mini-card" data-qv="p30" type="button"><img src="assets/products/p30.webp" alt=""><span>Ø¨ÙÙØ¯Ø§Ú¯ Ø¹ÛÙÚ©Û</span></button>
+							<button class="car-mini-card" data-qv="p31" type="button"><img src="assets/products/p31.webp" alt=""><span>Ø§Ø±Ø¯Ú© Ú©ÙØ§Ù</span></button>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="bundle-section" id="bundle">
+			<div class="container">
+				<div class="bundle-builder-card">
+					<span class="eyebrow">Ø¢ÛÛÙ Ø³ÙâÚ¯Ø§ÙÙ</span>
+					<h2 class="section-title">Ù¾Ú© ÙØ¯ÛÙ Ø¬Ø§Ø¯ÙÛÛ Ø¨Ø§ Û±ÛµÙª ØªØ®ÙÛÙ</h2>
+					<p class="section-subtitle">ÛÚ© Ø¬Ø§Ø¹ÙØ¯Û + ÛÚ© Ø¹ÙØ¯ + ÛÚ© Ø®ÙØ´Ø¨ÙÚ©ÙÙØ¯Ù ÛØ§ Ø¢ÙÛØ² ÙØ§Ø´ÛÙ.</p>
+					<div class="bundle-steps-grid">
+						<div class="bundle-slot">
+							<div class="bundle-slot-header">Û±. Ø¬Ø§Ø¹ÙØ¯Û</div>
+							<div class="bundle-slot-preview">
+								<img id="slotimg1" src="assets/products/p09.webp" alt=""><span id="slotname1">â</span>
+							</div>
+							<select id="slot1" class="bundle-slot-select"></select>
+						</div>
+						<div class="bundle-slot">
+							<div class="bundle-slot-header">Û². Ø¹ÙØ¯</div>
+							<div class="bundle-slot-preview">
+								<img id="slotimg2" src="assets/products/p20.webp" alt=""><span id="slotname2">â</span>
+							</div>
+							<select id="slot2" class="bundle-slot-select"></select>
+						</div>
+						<div class="bundle-slot">
+							<div class="bundle-slot-header">Û³. Ø±Ø§ÛØ­Ù ÙØ­ÛØ· / ÙØ§Ø´ÛÙ</div>
+							<div class="bundle-slot-preview">
+								<img id="slotimg3" src="assets/products/p01.webp" alt=""><span id="slotname3">â</span>
+							</div>
+							<select id="slot3" class="bundle-slot-select"></select>
+						</div>
+					</div>
+					<div class="bundle-summary-bar">
+						<div>
+							<span class="price-old" id="bundle-old">â</span>
+							<div class="price-current" id="bundle-now">â</div>
+						</div>
+						<button class="btn btn-primary" id="bundle-add" type="button">Ø§ÙØ²ÙØ¯Ù Ù¾Ú© Ø¨Ù Ø³Ø¨Ø¯</button>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="reviews-section">
+			<div class="container">
+				<h2 class="section-title">Ø²ÙØ²ÙÙâÙØ§Û Ø­Ø¬Ø±Ù</h2>
+				<div class="reviews-grid">
+					<article class="review-card">
+						<div class="product-rating">âââââ Û´Ù«Û¹</div>
+						<p>Ø¬Ø§Ø¹ÙØ¯Û ÙØ§Ø±Ú Ø±Ø§ Ø±ÙØ´Ù Ú©Ø±Ø¯ÙØ Ø¯ÙØ¯ ÙØ§ÙØ¹Ø§Ù ÙØ«Ù Ø¢Ø¨Ø´Ø§Ø± ÙÛâØ±ÛØ®Øª. Ø¹Ú©Ø³ Ø³Ø§ÛØª Ø§ØºØ±Ø§Ù ÙØ¨ÙØ¯.</p>
+						<strong>Ø³Ø§Ø±Ø§ Â· ØªÙØ±Ø§Ù</strong>
+					</article>
+					<article class="review-card">
+						<div class="product-rating">âââââ Û´Ù«Û¸</div>
+						<p>Ø§ÛÙÙ Ø§ÙØ¨Ù Ø¯ÙÛÙØ§Ù ÙÙØ§Ù Ø¨ÙÛ Ø¨Ø·Ø±Û Ø·ÙØ§ÛÛ Ø§Ø³Øª. Ø¢ÙÛØ² Ø·Ø§ÙØ¨Û ÙØ§Ø´ÛÙ ÙÙ ÙØ§ÙØ¯Ú¯Ø§Ø± Ø¨ÙØ¯.</p>
+						<strong>ÙÛÙØ§ Â· Ú©Ø±Ø¬</strong>
+					</article>
+					<article class="review-card">
+						<div class="product-rating">âââââ Û´Ù«Û·</div>
+						<p>ÙÙØ±Ø¨Ø§ØºÙ Ú©ÙØ§Ù ÙØ§Ø±ÚÛ Ø±ÙÛ ÙÛØ² Ú©Ø§Ø±Ù Ø§Ø³ØªØ ÙÙÙ ÙÛâÙ¾Ø±Ø³ÙØ¯ Ø§Ø² Ú©Ø¬Ø§ Ø¢ÙØ¯Ù.</p>
+						<strong>Ø§ÙÙØ§Ø² Â· Ø§ØµÙÙØ§Ù</strong>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<section class="faq-section" id="faq">
+			<div class="container">
+				<h2 class="section-title" style="text-align:center">Ù¾Ø±Ø³Ø´âÙØ§Û Ø¢ÛÛÙ</h2>
+				<div class="faq-list">
+					<div class="faq-item open">
+						<button class="faq-question" type="button">Ø¹ÙØ¯ Ø¢Ø¨Ø´Ø§Ø±Û Ø¨Ø§ Ø¹ÙØ¯ ÙØ¹ÙÙÙÛ ÚÙ ÙØ±ÙÛ Ø¯Ø§Ø±Ø¯Ø</button>
+						<div class="faq-answer">ÙØ®Ø±ÙØ· Ø¨Ú©âÙÙÙ Ø³ÙØ±Ø§Ø® ÙÛØ§ÙÛ Ø¯Ø§Ø±Ø¯Ø Ø¯ÙØ¯ Ø³ÙÚ¯ÛÙ Ø§Ø² Ø¬Ø§Ø¹ÙØ¯Û ÙØ®ØµÙØµ Ø³Ø±Ø§Ø²ÛØ± ÙÛâØ´ÙØ¯.
+							Ø¹ÙØ¯ ÚÙØ¨Û Ø¯ÙØ¯ Ø±Ø§ Ø¨Ø§ÙØ§ ÙÛâÙØ±Ø³ØªØ¯.</div>
+					</div>
+					<div class="faq-item">
+						<button class="faq-question" type="button">Ø¯ÛÙÛÙØ²Ø± Ø§ÛÙÙ ÚÙØ¯Ø± Ø¯ÙØ§Ù Ø¯Ø§Ø±Ø¯Ø</button>
+						<div class="faq-answer">Ø­Ø¯ÙØ¯ Û´ ØªØ§ Û¸ ÙÙØªÙ Ø¨Ø³ØªÙ Ø¨Ù Ø¬Ø±ÛØ§Ù ÙÙØ§. ÙÛâÙØ§ Ø±Ø§ ÙØ± ÚÙØ¯ Ø±ÙØ² ÙØ§Ø±ÙÙÙ Ú©ÙÛØ¯.
+						</div>
+					</div>
+					<div class="faq-item">
+						<button class="faq-question" type="button">Ø¢ÙÛØ² ÙØ§Ø´ÛÙ ÙØ§Ø¨Ù Ø´Ø§Ø±Ú Ø§Ø³ØªØ</button>
+						<div class="faq-answer">ÙØ¯ÙâÙØ§Û Ø´ÛØ´ÙâØ§Û ÚÙØ¨Û Ø¨ÙÙ. Ø§Ø±Ø¯Ú©âÙØ§Û Ú¯ÚÛ Ù¾Ø¯ ÙØ¹Ø·Ø± Ø¯Ø§Ø±ÙØ¯.</div>
+					</div>
+					<div class="faq-item">
+						<button class="faq-question" type="button">Ø§ÛÙ Ø³Ø§ÛØª Ù¾Ø±Ø¯Ø§Ø®Øª ÙØ§ÙØ¹Û Ø¯Ø§Ø±Ø¯Ø</button>
+						<div class="faq-answer">Ø®ÛØ±Ø Ø¯ÙÙÛ Ù¾Ø±ØªÙÙÙÛÙ Ø¨Ø±Ø§Û rajtm.ir/demos Ø§Ø³Øª. Ø³Ø¨Ø¯ Ù Ø¹ÙØ§ÙÙâÙÙØ¯Û ÙÙØ· Ø¯Ø±
+							ÙØ±ÙØ±Ú¯Ø± Ø´ÙØ§Ø³Øª.</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="bundle-section" id="contact">
+			<div class="container" style="max-width:720px">
+				<h2 class="section-title">ÙØ§ÙÙ Ø¨Ù Ø¢ØªÙÛÙ</h2>
+				<p class="section-subtitle">Ø¨Ø±Ø§Û Ø³ÙØ§Ø±Ø´ Ø¹ÙØ¯Ù ÛØ§ Ø³ÙØ§Ù Ø±Ø§ÛØ­Ù.</p>
+				<form id="contact-form" style="display:flex;flex-direction:column;gap:0.85rem;margin-top:1.25rem">
+					<input class="header-search-input" name="name" required placeholder="ÙØ§Ù" style="width:100%;border-radius:12px;padding:0.8rem 1rem">
+					<input class="header-search-input" name="phone" required placeholder="ØªÙÙÙ" style="width:100%;border-radius:12px;padding:0.8rem 1rem">
+					<textarea class="header-search-input" name="msg" rows="4" required placeholder="Ù¾ÛØ§Ù" style="width:100%;border-radius:12px;padding:0.8rem 1rem"></textarea>
+					<button class="btn btn-primary" type="submit">Ø§Ø±Ø³Ø§Ù Ù¾ÛØ§Ù</button>
+				</form>
+			</div>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container footer-grid">
+			<div>
+				<div class="brand-name-fa">ÙÙÚ©ØªÙØ±Ù Ø¢ØªÙÛÙ</div>
+				<p class="section-subtitle">Ø¯ÙÙÛ Ø·Ø±Ø§Ø­Û RAJ Â· ÙØ±ÙØ´Ú¯Ø§Ù ÙÙÙÙÙÛ Ø¹ÙØ¯Ø Ø´ÙØ¹ Ù Ø®ÙØ´Ø¨ÙÚ©ÙÙØ¯Ù Ø¨Ø§ ØªÙ ÙØ±ÙÙØ².</p>
+			</div>
+			<div>
+				<strong>Ø­Ø¬Ø±Ù</strong>
+				<p><a href="#catalog">ÙØ­ØµÙÙØ§Øª</a><br><a href="#studio">ØªØ¦Ø§ØªØ± Ø¯ÙØ¯</a><br><a href="#bundle">Ù¾Ú© ÙØ¯ÛÙ</a>
+				</p>
+			</div>
+			<div>
+				<strong>ØªÙØ§Ø³ Ø¯ÙÙ</strong>
+				<p>Û°Û²Û±-Û¹Û±Û°Û°Û´Û²Û´Û²<br>@ood.atelier</p>
+			</div>
+			<div>
+				<strong>Ø®Ø±ÛØ¯</strong>
+				<a class="btn btn-primary" href="#catalog">Ø´Ø±ÙØ¹ Ø®Ø±ÛØ¯</a>
+			</div>
+		</div>
+	</footer>
+
+	<nav class="mobile-bottom-nav" aria-label="ÙÙØ¨Ø§ÛÙ">
+		<a class="mob-nav-btn active" href="#hero">Ø®Ø§ÙÙ</a>
+		<a class="mob-nav-btn" href="#catalog">ÙØ±ÙØ´Ú¯Ø§Ù</a>
+		<a class="mob-nav-btn" href="#studio">Ø¯ÙØ¯</a>
+		<button class="mob-nav-btn" id="mob-cart" type="button">Ø³Ø¨Ø¯</button>
+	</nav>
+
+	<div class="modal-backdrop" id="qv-modal" aria-hidden="true">
+		<div class="quick-view-dialog" role="dialog" aria-labelledby="qv-title">
+			<button type="button" id="qv-close" class="icon-action-btn" style="position:absolute;top:1rem;left:1rem">â</button>
+			<div class="qv-grid">
+				<div class="qv-media-box"><img id="qv-img" alt=""></div>
+				<div>
+					<div class="product-brand-pill" id="qv-brand"></div>
+					<h3 class="section-title" id="qv-title"></h3>
+					<p class="section-subtitle" id="qv-desc"></p>
+					<div class="scent-pyramid-box">
+						<div class="pyramid-row"><span>ÙØ±Ù Ø±Ø§ÛØ­Ù</span><span id="qv-scent"></span></div>
+						<div class="pyramid-row"><span>ÙØªâÙØ§</span><span id="qv-notes"></span></div>
+					</div>
+					<div class="price-current" id="qv-price"></div>
+					<button class="btn btn-primary" id="qv-add" data-add="" type="button" style="margin-top:1rem">Ø§ÙØ²ÙØ¯Ù Ø¨Ù Ø³Ø¨Ø¯</button>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<div class="drawer-backdrop" id="drawer-bg"></div>
+	<aside class="cart-drawer" id="cart-drawer" aria-label="Ø³Ø¨Ø¯ Ø®Ø±ÛØ¯">
+		<div class="drawer-header">
+			<strong>Ø³Ø¨Ø¯ Ø¢ÛÛÙ</strong>
+			<button type="button" id="close-cart" class="icon-action-btn">â</button>
+		</div>
+		<div class="free-gift-bar">
+			<span id="gift-label">ØªØ§ Ø§Ø±Ø³Ø§Ù Ø±Ø§ÛÚ¯Ø§Ù</span>
+			<div class="progress-track">
+				<div class="progress-fill" id="gift-fill" style="width:0%"></div>
+			</div>
+		</div>
+		<div class="drawer-body" id="cart-body"></div>
+		<div class="drawer-footer">
+			<div style="display:flex;justify-content:space-between;margin-bottom:1rem">
+				<span>Ø¬ÙØ¹</span><strong id="cart-total">Û° ØªÙÙØ§Ù</strong>
+			</div>
+			<button class="btn btn-primary" id="checkout-btn" type="button" style="width:100%">Ø§Ø¯Ø§ÙÙ Ø®Ø±ÛØ¯ (Ø¯ÙÙ)</button>
+		</div>
+	</aside>
+
+	<div class="toast-container" id="toasts"></div>
+	<script src="script.js"></script>
+	<script>
+		document.getElementById("mob-cart")?.addEventListener("click", () => document.getElementById("open-cart").click());
+	</script>
+</body>
+
+</html>
