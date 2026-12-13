@@ -94,3 +94,63 @@
 - Issue #15 comments: صفر.
 
 A1 در وضعیت فعلی **قابل بستن نیست**؛ مانع مشخص، نبود capture قابل دسترس از Production و نیاز به export اصلی برای شناسایی چهار H1 missing است.
+
+
+---
+
+## 8. الحاقیه شواهد Capture مورخ 2026-12-13 — به‌روزرسانی وضعیت هفت یافته
+
+این بخش بر مبنای فایل‌های Capture ثبت‌شده در مسیر زیر افزوده شده و بخش‌های قدیمی گزارش که نبود Capture اختصاصی را بیان می‌کردند، برای هفت URL اصلی با این الحاقیه به‌روزخوانی می‌شوند:
+
+`Task15-A1-Capture-20261213-110001/`
+
+### 8.1 نتایج HTTP و Canonical ثبت‌شده
+
+| ID | نتیجه Capture | تصمیم موقت |
+|---|---|---|
+| RI7-013 | یک 301 از `/demos/ambra/index.html` به `/demos/ambra/`؛ مقصد 200؛ یک canonical منطبق با مقصد | Redirect در سطح HTTP سالم؛ ناسازگاری‌های OG/JSON-LD جداگانه پیگیری شود |
+| RI7-022 | یک 301 از `/demos/dig-e-aval/index.html` به `/demos/dig-e-aval/`؛ مقصد 200؛ یک canonical منطبق | Redirect در سطح HTTP سالم؛ placeholderهای JSON-LD نیازمند اصلاح Local/اعتبارسنجی |
+| RI7-042 | یک 301 از `/demos/producer-academy/index.html` به directory URL؛ مقصد 200؛ canonical منطبق | Redirect در سطح HTTP سالم |
+| RI7-129 | یک 301 از `/demos/tala-javaher/index.html` به directory URL؛ مقصد 200؛ canonical منطبق | Redirect در سطح HTTP سالم |
+| RI7-018 | پاسخ 200؛ canonical برابر `https://rajtm.ir/demos/cherie/` | False Positive؛ canonical موجود و منطبق است |
+| RI7-019 | پاسخ 200؛ canonical برابر `https://rajtm.ir/demos/classic`، بدون slash انتهایی | ناسازگاری ظاهری؛ تست URL بدون slash و سیاست نرمال‌سازی لازم است |
+| RI7-037 | پاسخ 200؛ canonical برابر `https://rajtm.ir/demos/mahrokh`، بدون slash انتهایی | ناسازگاری ظاهری؛ تست URL بدون slash و سیاست نرمال‌سازی لازم است |
+
+Capture شامل پاسخ نهایی و raw HTML/headers هر هفت URL است. فایل‌های `A1-target-results.csv` و `A1-source-hrefs.csv` مرجع خلاصه داده‌اند. در سه مورد Canonical، لینک داخلی از `https://rajtm.ir/work.html` با href مستقیم و status 200 ثبت شده است. در اسکن محدود ۵۳ URL استخراج‌شده از Sitemap، برای چهار alias قدیمی source href پیدا نشد؛ این فقط نتیجه همان مجموعه بررسی‌شده است و اثبات نبود لینک در کل سایت نیست.
+
+### 8.2 یافته‌های جانبی در HTML
+
+- **Ambra (RI7-013):** canonical فعلی با مقصد منطبق است؛ اما چند مقدار OG/JSON-LD همچنان به مسیر قدیمی `/demos/ambra-eyewear/` اشاره دارند، از جمله `og:url`، `og:image`، `@id`، `url` و `SearchAction.target.urlTemplate`. این مورد یک ناسازگاری مستقل URL است.
+- **Dig-e-Aval (RI7-022):** canonical فعلی صحیح است؛ اما JSON-LD حاوی دامنه placeholder `digeaval.example` در propertyهایی از جمله `url`، `image` و `hasMenu` است. این مقادیر نباید بدون تأیید مقصد واقعی جایگزین شوند؛ در نبود URL واقعی، حذف property نادرست از Patch محلی قابل بررسی است.
+- **Classic و Mahrokh:** canonical با URL درخواست‌شده دارای slash پایانی یکسان نیست. تا زمان تست نسخه no-slash، این مورد را Defect قطعی اعلام نمی‌کنیم.
+
+این یافته‌های جانبی در Capture فعلی ثبت شده‌اند، اما هنوز Patch محلی، before/after test یا Production change انجام نشده است.
+
+### 8.3 چهار H1 Missing — شناسایی دقیق از Export اصلی
+
+گزارش Item 12 مورخ 2026-12-12 چهار URL دقیق را مشخص می‌کند:
+
+| شناسه کاری | URL | وضعیت A1 |
+|---|---|---|
+| H1-MISSING-1 | `https://rajtm.ir/demos/cherie/` | URL مشخص؛ Capture خام/DOM تازه در بسته 11:00 به‌صورت مستقل ثبت نشده |
+| H1-MISSING-2 | `https://rajtm.ir/demos/classic/` | URL مشخص؛ Capture خام/DOM تازه در بسته 11:00 به‌صورت مستقل ثبت نشده |
+| H1-MISSING-3 | `https://rajtm.ir/demos/khaneh-gard/` | URL مشخص؛ Capture تازه در بسته 11:00 ثبت نشده |
+| H1-MISSING-4 | `https://rajtm.ir/demos/mahrokh/` | URL مشخص؛ Capture خام/DOM تازه در بسته 11:00 به‌صورت مستقل ثبت نشده |
+
+این شناسه‌ها شناسه‌های کاری برای ماتریس A1 هستند، نه ادعای وجود Finding ID مستقل در خروجی ابزار. سه URL اول/دوم/چهارم با سه مورد Canonical هم‌پوشانی دارند. برای تعیین اینکه H1 واقعاً در source یا DOM وجود ندارد، باید raw HTML تازه و DOM رندرشده مقایسه شود؛ تا آن زمان وضعیت `NOT_TESTED` حفظ می‌شود.
+
+### 8.4 RI7-027 — Ivan
+
+طبقه‌بندی قبلی `ACCEPTED_WITH_LIMITATION` حفظ می‌شود. برای تکمیل شواهد مستقل، capture DOM مسیر Home و Shop لازم است. شمارش دو H1 در raw HTML به‌تنهایی اثبات نمی‌کند هر دو در یک زمان قابل مشاهده‌اند. تا دریافت DOM، هیچ تغییر Heading پیشنهاد نمی‌شود.
+
+### 8.5 وضعیت A1 پس از الحاقیه
+
+- چهار Redirect: HTTP chain و مقصد 200 در Capture ثبت شده؛ بررسی intent و منبع لینک برای aliasها هنوز محدود به اسکن ۵۳ صفحه است.
+- Cherie: Missing Canonical رد می‌شود؛ canonical صحیح وجود دارد.
+- Classic و Mahrokh: اختلاف slash نیازمند تست تکمیلی است.
+- Ambra و Dig-e-Aval: دو ناسازگاری جانبی OG/Schema برای Local patch review ثبت شده‌اند.
+- چهار H1 Missing: URLها اکنون دقیقاً شناسایی شده‌اند؛ raw/DOM جدید هنوز لازم است.
+- Ivan: نتیجه قبلی حفظ؛ DOM مستقل لازم است.
+- Production changes: صفر؛ Issue comments: صفر.
+
+**نتیجه:** A1 از حالت «نبود شواهد برای هفت URL» خارج شده، اما هنوز کامل و قابل پذیرش نهایی نیست. موارد باز مشخص و قابل آزمون‌اند. هیچ Production edit یا انتشار مجاز نشده است.
