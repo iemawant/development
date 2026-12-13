@@ -29,3 +29,14 @@
 The post-fix capture verifies the corrected target pages. Combined with the prior post-fix Classic/Mahrokh capture and previously documented redirect/H1 determinations, A1 / Activity 3 acceptance criteria are satisfied. This is not a claim that optional asset endpoints or Google indexing were tested.
 
 No production changes, issue comments, or board changes were made.
+
+
+## Follow-up — og:url tag supplied to owner (2026-12-13)
+
+The owner requested the exact Open Graph URL tag for manual insertion:
+
+```html
+<meta property="og:url" content="https://rajtm.ir/demos/dig-e-aval/">
+```
+
+The content URL matches the verified canonical. Status: `READY_FOR_OWNER_IMPLEMENTATION`; the tag has been provided but has not yet been confirmed live. After the owner adds it, a fresh live capture must verify exactly one og:url element and an exact match to the canonical. No production change was made by the assistant.
