@@ -37,3 +37,13 @@
 - [ماتریس به‌روزشده ۹۳ رابطه](./A2-CANONICAL-DECISION-MATRIX.csv): status/final URL/canonical/robots واقعی Capture؛ transport failure به‌عنوان خطای دریافت ثبت شده، نه HTTP failure.
 
 **A2 status:** IN PROGRESS — ۷۴ مقصد نیازمند retry محدود؛ موارد 404 و canonicalهای غیرمنتظره نیازمند بررسی؛ هم‌ارزی و intent مالک هنوز تعیین نشده‌اند. هیچ تغییر Production یا کامنت Issue انجام نشده است.
+
+
+## Activity A2 — owner decisions received (2026-12-13)
+- [A2 owner decision and local patch plan](./A2-OWNER-DECISION-AND-LOCAL-PATCH-PLAN-2026-12-13.md): both management replies are reconciled; all 93 mapping decisions now have a disposition.
+- [Updated 93-row canonical decision matrix](./A2-CANONICAL-DECISION-MATRIX.csv): added owner decision, exact canonical action, implementation status, and owner-comment references.
+- [Corrected 112-URL capture reconciliation](./A2-CAPTURE-RECONCILIATION-REPORT-2026-12-13-143103.md): remains the technical capture baseline.
+
+**A2 decision status:** OWNER DECISIONS COMPLETE. The 73 industrial pages each require a path-preserving self-canonical on their own final URL; `rajindustrial.ir` is not an approved project host. Ten same-host canonical-only patches are identified; nine same-host relationships are keep/no-patch. Volta remains independent. No redirect, robots, sitemap, or production change is authorized.
+
+**Implementation status:** local source inspection and patch validation are blocked because the current editable source copy for the 73 industrial pages and 10 same-host targets is not present in the checked repository. The archived Work snapshot contains `/demos/industrial-demo/` and `/demos/raj-industrial/` links, but the current Work source must be inspected before any link correction. No patch was fabricated from capture HTML.
