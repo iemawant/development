@@ -92,3 +92,14 @@ undefined
 - Updated A2 matrix with owner decisions, canonical actions, implementation statuses and comment references; added owner-decision/local-patch report; updated A2 evidence README.
 - Source inspection remains blocked: the checked repository tree contains no current editable source tree for the industrial demo or the 10 same-host patch targets. The archived Work HTML is not treated as an editable current source. Current local source copy is required before preparing exact diffs and tests.
 - A2 status: owner decisions resolved for 93/93; approved-scope capture/reconciliation complete; 83 canonical-only candidates identified (73 industrial + 10 same-host); local patch validation pending source copy. Production changes = 0; no deployment, redirects, robots/sitemap edits, indexing requests, issue comments, or board changes performed in this step.
+
+## 2026-12-13 — A2 Raj Industrial post-change report
+
+- User clarified that Raj Industrial is a showcase demo and all 73 pages should canonicalize to the shared homepage `https://rajtm.ir/demos/raj-industrial/`.
+- User reports replacing all `rajindustrial.ir` occurrences across every page in hosting, with no page omitted. Recorded as OWNER_REPORTED only.
+- Updated all 73 matrix rows RI7-044–RI7-116 with the shared-homepage expectation, reported-change status, and required post-change checks.
+- Added `ALL-eslahi/A2-RAJ-INDUSTRIAL-POSTCHANGE-OWNER-REPORT-2026-12-13.md`.
+- **Conflict preserved:** this differs from the earlier path-preserving self-canonical interpretation of management comment 7671296899. Management confirmation is required; no comment was posted.
+- The 14:31 capture is pre-change and cannot verify the user's hosting edits. A read-only recapture of all 73 URLs is still pending.
+- Ten same-host canonical-only candidates still require current editable source inspection and local-only patch validation. RI7-132 and nine same-host KEEP dispositions remain unchanged.
+- No assistant production changes, deployment, redirect/robots/sitemap changes, indexing requests, issue comments, or Project Board changes.
