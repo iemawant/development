@@ -122,13 +122,14 @@ foreach ($url in $SourceUrls) {
     Write-Host ("[{0}/73] {1}" -f $index, $url)
 
     $status = "TRANSPORT_ERROR"
+    $response = $null
     $finalUrl = ""
     $location = ""
     $canonicalValues = @()
     $canonicalCount = 0
     $oldHostCount = 0
     $expectedCanonicalMatch = $false
-    $bodySha256 = ""
+    $decodedHtmlUtf8Sha256 = ""
     $errorText = ""
     $html = ""
 
@@ -191,12 +192,12 @@ foreach ($url in $SourceUrls) {
         $sha = [Security.Cryptography.SHA256]::Create()
         try {
             $hashBytes = $sha.ComputeHash($bytes)
-            $bodySha256 = ([BitConverter]::ToString($hashBytes)).Replace("-", "").ToLowerInvariant()
+            $decodedHtmlUtf8Sha256 = ([BitConverter]::ToString($hashBytes)).Replace("-", "").ToLowerInvariant()
         }
         finally { $sha.Dispose() }
 
         $fileName = "{0:D3}.html" -f $index
-        [IO.File]::WriteAllText((Join-Path $HtmlDir $fileName), $html, (New-Object Text.UTF8Encoding($false)))
+        [IO.File]::WriteAllText((Join-Path $HtmlDir $fileName), $html, (New-Object -TypeName System.Text.UTF8Encoding -ArgumentList $false))
     }
     catch {
         $errorText = $_.Exception.Message
@@ -212,7 +213,7 @@ foreach ($url in $SourceUrls) {
         canonical_values = ($canonicalValues -join " || ")
         expected_home_canonical_match = $expectedCanonicalMatch
         old_rajindustrial_host_occurrences = $oldHostCount
-        body_sha256 = $bodySha256
+        decoded_html_utf8_sha256 = $decodedHtmlUtf8Sha256
         error = $errorText
     })
 }
@@ -221,8 +222,8 @@ $csvPath = Join-Path $OutputDir "A2-RAJ-INDUSTRIAL-POSTCHANGE-RESULTS.csv"
 $results | Export-Csv -LiteralPath $csvPath -NoTypeInformation -Encoding UTF8
 
 $http200 = @($results | Where-Object { $_.http_status -eq 200 }).Count
-$redirects = @($results | Where-Object { $_.http_status -ge 300 -and $_.http_status -lt 400 }).Count
-$httpErrors = @($results | Where-Object { $_.http_status -ge 400 -and $_.http_status -lt 600 }).Count
+$redirects = @($results | Where-Object { $_.http_status -is [int] -and $_.http_status -ge 300 -and $_.http_status -lt 400 }).Count
+$httpErrors = @($results | Where-Object { $_.http_status -is [int] -and $_.http_status -ge 400 -and $_.http_status -lt 600 }).Count
 $transportErrors = @($results | Where-Object { $_.http_status -eq "TRANSPORT_ERROR" }).Count
 $canonicalPass = @($results | Where-Object { $_.expected_home_canonical_match -eq $true }).Count
 $oldHostClean = @($results | Where-Object { $_.old_rajindustrial_host_occurrences -eq 0 -and $_.http_status -ne "TRANSPORT_ERROR" }).Count
