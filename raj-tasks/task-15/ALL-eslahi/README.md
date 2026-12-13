@@ -17,7 +17,7 @@
 - RI7-004 تا RI7-007: در HTML خام SPA shell فاقد H1 هستند، اما مالک DOM رندرشده را با یک H1 برای هر صفحه تأیید کرده؛ False Positive و بدون Patch.
 - RI7-027 Ivan: دو H1 در دو route container؛ Home و Shop هرکدام یک H1 قابل مشاهده طبق تست گزارش‌شده مالک؛ بدون Patch heading.
 - Ambra: Capture پس از اصلاح HTTP 200، یک canonical، یک og:url مطابق canonical، سه JSON-LD و صفر occurrence از ambra-eyewear را تأیید کرد؛ asset fetch مستقل انجام نشده است.
-- Dig-e-Aval: Capture پس از اصلاح HTTP 200، یک canonical، یک JSON-LD و صفر occurrence از digeaval.example را تأیید کرد؛ URLهای JSON-LD به مسیر جدید اشاره می‌کنند. برای og:url تگ دقیق آماده و به مالک تحویل شد؛ اعمال در هاست و Capture تأییدی هنوز در انتظار است (خارج از معیار A1).
+- Dig-e-Aval: Capture پس از اصلاح HTTP 200، یک canonical، یک JSON-LD و صفر occurrence از digeaval.example را تأیید کرد؛ URLهای JSON-LD به مسیر جدید اشاره می‌کنند. مالک اعلام کرده تگ og:url در هاست قرار داده شده است؛ Capture پس از اعمال هنوز بررسی نشده و وضعیت آن OWNER_REPORTED است (خارج از معیار A1).
 
 ## Change control
 هیچ Production patch، Deploy، Rollback، درخواست Indexing یا Issue comment توسط دستیار انجام نشده است. Redirect/Canonical شامل Classic و Mahrokh با Capture پس از اصلاح PASS شده است. A1 / Activity 3 با Captureهای پس از اصلاح Ambra و Dig-e-Aval معیارهای پذیرش را تکمیل کرده است.
