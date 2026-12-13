@@ -29,4 +29,23 @@ Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass -Force
 & "$env:USERPROFILE\Desktop\Task15-A2-RajIndustrial-PostChange-ReadOnly.ps1"
 ```
 
-The script must be placed on Desktop before running. It creates a timestamped results folder and a ZIP beside that folder. Upload the ZIP for reconciliation. A PASS requires all 73 responses to return 200 without redirects, exactly one canonical equal to the demo homepage, and zero occurrences of `rajindustrial.ir` in every response. Until its output is reviewed, the change remains OWNER_REPORTED / LIVE_RECAPTURE_PENDING.
+The script must be placed on Desktop before running. It creates a timestamped results folder and a ZIP beside that folder. Upload the ZIP for reconciliation. A PASS requires all 73 responses to return 200 without redirects, exactly one canonical equal to that page's own exact Final URL, and zero occurrences of `rajindustrial.ir` in every response. Until its output is reviewed, the change remains OWNER_REPORTED / LIVE_RECAPTURE_PENDING.
+
+
+## 7. Latest homepage canonical correction — NOT YET VALID
+
+The owner reports changing the homepage canonical to:
+
+```html
+<link rel="canonical" href="/https://rajtm.ir/demos/raj-industrial">
+```
+
+This value is malformed: the leading slash makes the URL a root-relative path beginning with the literal segment `https:`, rather than an absolute canonical URL. It does not match the approved Final URL.
+
+Required exact markup:
+
+```html
+<link rel="canonical" href="https://rajtm.ir/demos/raj-industrial/">
+```
+
+The corrected tag must then be verified in a fresh live capture. Until that is done, A2 is NOT COMPLETE and no completion comment should be posted. The previously reviewed 73-page capture predates this latest edit and cannot verify it.
