@@ -96,6 +96,20 @@
 
 **معیار پذیرش:** همه ۹۳ رابطه دارای مسیر تصمیم و شاهد/محدودیت مشخص باشند. موارد نیازمند تصمیم مالک پس از ثبت شواهد و تعیین مسئول، blocker مصنوعی خاتمه نیستند؛ اما نقص فنی معتبر نباید نادیده گرفته شود.
 
+### A2 owner-decision update — 13 December 2026
+
+دو پاسخ متوالی مدیریت در Issue #15 (کامنت‌های 7671201404 و 7671296899) خوانده و در ماتریس ۹۳ ردیفی اعمال شدند. پاسخ دوم بند قبلی مربوط به انتظار تصمیم خوشه صنعتی را صریحاً جایگزین می‌کند.
+
+- ۷۳ ردیف RI7-044 تا RI7-116: هر صفحه مستقل و دارای self-canonical دقیقاً برابر Source Final URL در `rajtm.ir/demos/raj-industrial/`؛ مسیر زبان/زیرصفحه حفظ؛ بدون redirect و بدون درخواست به `rajindustrial.ir`.
+- ۱۹ ردیف Same-host: ده canonical-only candidate در RI7-014/015/017/024/031/043/119/120/121/133؛ ۹ ردیف KEEP در RI7-012/016/020/025/038/039/041/117/118.
+- RI7-016: Ashpazkhaneh و Khanehno مستقل‌اند. RI7-025: Fooladin مستقل است؛ برای `/industrial-demo/` هیچ 301/ادغامی مجاز نیست. در Work HTML آرشیوی 2026-12-10 هر دو href قدیمی و رسمی دیده می‌شود؛ بررسی و اصلاح href فقط پس از دسترسی به Work source فعلی.
+- RI7-132: Volta self-canonical در rajtm.ir باقی می‌ماند؛ هیچ انتقال به demos.rajtm.ir انجام نمی‌شود.
+- مالک فقط آماده‌سازی و تست Local را مجاز کرده است؛ Production/Deploy/Redirect/robots/Sitemap/Indexing مجاز نیست.
+- ماتریس و گزارش تصمیم مالک در `ALL-eslahi/A2-CANONICAL-DECISION-MATRIX.csv` و `ALL-eslahi/A2-OWNER-DECISION-AND-LOCAL-PATCH-PLAN-2026-12-13.md` ثبت شدند.
+- **محدودیت اجرا:** در snapshot مخزن، سورس editable فعلی برای ۷۳ صفحه صنعتی و ۱۰ هدف same-host وجود ندارد؛ فقط capture/evidence وجود دارد. بنابراین generator/template inspection و local diff/test هنوز شروع نشده‌اند و تا دریافت کپی فعلی سورس در وضعیت BLOCKED می‌مانند. هیچ patch از HTML capture قدیمی ساخته نشد.
+
+**A2 status: OWNER DECISIONS COMPLETE (93/93); LOCAL PATCH PREPARATION BLOCKED ON CURRENT SOURCE COPY; NOT PRODUCTION-DEPLOYED.**
+
 ## A3. Activity 6 — Capture محدود پس از تغییرات گزارش‌شده
 
 **موارد**
