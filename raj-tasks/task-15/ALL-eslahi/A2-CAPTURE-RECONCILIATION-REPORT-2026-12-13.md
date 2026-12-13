@@ -41,10 +41,11 @@ The error arithmetic is 74 target transport failures + 3 target HTTP 404 + 1 sou
 | RI7-039 | 200; canonical self | 200; final URL/canonical point to `/work.html` | Target does not resolve as an independent demo page in the captured response. |
 | RI7-041 | 200; canonical self | 200; canonical points to `/demos/pottery/` | Source and target hashes match; target canonical points back to source. |
 | RI7-043 | 200; canonical is no-slash URL | 200; canonical is no-slash URL | Both requested variants final-resolve to slash URL, but canonical values omit trailing slash; review URL normalization. |
-| RI7-044–RI7-121 | Source results recorded in pair CSV | Target capture failed for all 73 cross-domain mappings | See group-level limitation above. |
+| RI7-119, RI7-121 | Source 200; target 404 | Target request returned HTTP 404. | Verify intended target path and mapping provenance. |
+| RI7-044–RI7-116 (cross-domain group IDs) | Source results recorded in pair CSV | Target capture failed for all 73 cross-domain mappings | See group-level limitation above. |
 | RI7-132 | Source 200; canonical points to cross-subdomain target | Target capture transport failure | Target and entity equivalence remain unverified. |
 
-Additional same-host mappings with matching source/target hashes include RI7-012, RI7-015, RI7-020, RI7-024, RI7-031, RI7-041, RI7-043, RI7-? (see full CSV); hash equality is byte-level evidence only.
+The 11 mappings with matching source/target SHA-256 values are RI7-012, RI7-015, RI7-020, RI7-024, RI7-031, RI7-041, RI7-043, RI7-117, RI7-118, RI7-120, and RI7-133. Hash equality is byte-level evidence only.
 
 ## 4. Interpretation limits
 1. The capture is an owner-run snapshot at the stated timestamp, not an independent continuous monitor.
