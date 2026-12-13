@@ -1,0 +1,9 @@
+﻿Task 15 / Activity A2 â€” read-only capture
+Timestamp: 2026-12-13T12:12:39.6467661+03:30
+Mappings: 93
+Unique URLs requested: 186
+Capture rows: 186
+Pair rows: 93
+Errors: 78
+No Production changes, deployments, canonical edits, redirects, robots changes, or indexing requests were made.
+Note: matching hashes are byte identity only; differing hashes do not by themselves prove content non-equivalence. Review rendered page purpose/entity and owner intent separately.
