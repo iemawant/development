@@ -21,3 +21,11 @@
 
 ## Change control
 هیچ Production patch، Deploy، Rollback، درخواست Indexing یا Issue comment توسط دستیار انجام نشده است. Redirect/Canonical شامل Classic و Mahrokh با Capture پس از اصلاح PASS شده است. A1 / Activity 3 با Captureهای پس از اصلاح Ambra و Dig-e-Aval معیارهای پذیرش را تکمیل کرده است.
+
+
+## Activity A2 — 93 Canonical Mapping Decision Matrix
+- [گزارش تصمیم‌ماتریس A2](./A2-DECISION-MATRIX-REPORT-2026-12-13.md): تفکیک ۷۳ cross-domain، ۱۹ same-host و RI7-132؛ شواهد تاریخی، خلأها و پرسش‌های مالک.
+- [ماتریس ۹۳ رابطه](./A2-CANONICAL-DECISION-MATRIX.csv): تمام Source/Targetها با وضعیت فعلی صریح `NOT_RECAPTURED` و `DECISION_REQUIRED`؛ هیچ قصد یا هم‌ارزی حدس زده نشده است.
+- [اسکریپت Capture فقط‌خواندنی PowerShell 5.1](./scripts/Task15-A2-Canonical-Mapping-Capture.ps1): دریافت URLهای یکتا و تهیه مقایسه ۹۳ زوج؛ برای اجرا، فایل CSV را کنار اسکریپت روی Desktop قرار دهید.
+
+**A2 status:** IN PROGRESS. تکمیل نهایی به Capture فعلی Source/Target و تصمیم صریح مالک/مدیریت درباره policy و exceptionها وابسته است. هیچ Production change یا Issue comment انجام نشده است.
