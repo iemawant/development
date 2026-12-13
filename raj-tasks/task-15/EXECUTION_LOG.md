@@ -40,3 +40,9 @@ undefined
 - مقدار content با canonical تأییدشده صفحه یکسان است.
 - وضعیت: `READY_FOR_OWNER_IMPLEMENTATION`. اعمال Production هنوز از سوی مالک گزارش/تأیید نشده و Capture پس از اعمال باید تعداد تگ (دقیقاً ۱) و مقدار content را تأیید کند.
 - این مورد خارج از معیار پذیرش A1 است؛ هیچ Production patch، Issue comment یا Board change توسط دستیار انجام نشد.
+
+
+## 2026-12-13 — Dig-e-Aval og:url owner-reported insertion
+- مالک اعلام کرد تگ `<meta property="og:url" content="https://rajtm.ir/demos/dig-e-aval/">` را در صفحه قرار داده است.
+- طبقه‌بندی شاهد: `OWNER_REPORTED`؛ هنوز Capture زنده پس از اعمال برای تأیید تعداد تگ و تطابق مقدار با canonical دریافت/بررسی نشده است.
+- این مورد خارج از معیار پذیرش A1 / Activity 3 است و به‌عنوان پیگیری متادیتای غیرمسدودکننده ثبت می‌شود.
