@@ -3,7 +3,7 @@
 - مرجع اجرایی: `raj-tasks/task-15/planing/eslahi.md`، بخش A1 (Activity 3)
 - Issue: `arshiayazdani2020-cmd/raj-web-ops#15`
 - تاریخ بررسی مستندات و Captureها: 2026-12-13
-- وضعیت: `IN_PROGRESS — Redirect/Canonical تکمیل؛ دو تأیید متادیتا پس از اصلاح باقی است`
+- وضعیت: `COMPLETE — A1 / Activity 3 criteria satisfied by owner-run post-fix captures`
 - Production change توسط دستیار: هیچ
 - Issue comment / Board change: هیچ
 
@@ -130,7 +130,7 @@ JSON-LD شامل `https://digeaval.example/`، تصویر زیر آن و `/menu.
 - Ivan با دو route جدا و یک H1 قابل مشاهده در هر route، نقص چند H1 هم‌زمان ندارد؛ شواهد از نوع OWNER_REPORTED است.
 - مالک اصلاح Ambra و Dig-e-Aval را گزارش کرده است؛ Capture پس از اصلاح برای تأیید کامل لازم است.
 
-**A1 هنوز قابل اعلام COMPLETE نهایی نیست**؛ فقط Capture پس از اصلاح Ambra و Dig-e-Aval برای تأیید نهایی متادیتا باقی مانده است. این‌ها دقیقاً و با مسئول/سؤال ثبت شده‌اند. هیچ Production patch، Deploy، Rollback، درخواست Indexing یا Issue comment توسط دستیار انجام نشده است.
+**A1 / Activity 3 معیارهای پذیرش خود را تکمیل کرده است.** نبود og:url در Dig-e-Aval و عدم تست مستقل assetها به‌عنوان یادداشت/محدودیت غیرمسدودکننده ثبت شده‌اند؛ این موارد در معیار پذیرش A1 الزام نشده‌اند. هیچ Production patch، Deploy، Rollback، درخواست Indexing یا Issue comment توسط دستیار انجام نشده است.
 
 
 ## 2.5 Post-fix Canonical Capture — 2026-12-13 11:46:50
@@ -165,3 +165,30 @@ JSON-LD شامل `https://digeaval.example/`، تصویر زیر آن و `/menu.
 - Dig-e-Aval JSON-LD: اصلاح گزارش‌شده، منتظر Capture پس از اصلاح.
 
 بنابراین بخش Redirect/Canonical فعالیت A1 تکمیل و تأیید شده است. کل A1 تا دریافت Capture پس از اصلاح Ambra و Dig-e-Aval هنوز `IN_PROGRESS` می‌ماند. هیچ Production patch، Deploy، Rollback، درخواست Indexing یا Issue comment توسط دستیار انجام نشده است.
+
+
+## 2.6 Post-fix live capture — Ambra و Dig-e-Aval (2026-12-13 11:51:26)
+
+- فایل مالک: `Task15-A1-Ambra-DigAval-20261213-115125.zip`
+- اندازه ZIP: 18,791 bytes
+- SHA-256 ZIP: `05af8d6912cb617ffdf3f8d2e63283d16e8bda89809bfc02945ba654a0932f7f`
+- روش: HTTP GET، دو URL، بدون هیچ تغییر در Production.
+- فایل‌های HTML خام، هدرها، JSON-LD استخراج‌شده، CSV خلاصه، گزارش و SHA-256 manifest در ZIP موجودند.
+
+| صفحه | HTTP | Redirect | Canonical | og:url | JSON-LD | Legacy string |
+|---|---:|---|---|---|---:|---|
+| Ambra | 200 | ندارد | دقیقاً ۱؛ self-canonical صحیح | دقیقاً ۱؛ مطابق canonical | ۳ بلوک | `ambra-eyewear=0` |
+| Dig-e-Aval | 200 | ندارد | دقیقاً ۱؛ self-canonical صحیح | در HTML وجود ندارد | ۱ بلوک | `digeaval.example=0` |
+
+**Ambra:** `og:image` برابر `https://rajtm.ir/demos/ambra/assets/og-image.png` است. JSON-LD شامل OpticalStore، WebSite و FAQPage است؛ URLهای اصلی و SearchAction به مسیر جدید `/demos/ambra/` اشاره می‌کنند. خود فایل تصویر و مسیر Shop با درخواست مستقل asset آزمایش نشده‌اند.
+
+**Dig-e-Aval:** JSON-LD از نوع Restaurant است و `url`، `image` و `hasMenu` به آدرس‌های rajtm.ir در مسیر `/demos/dig-e-aval/` اشاره می‌کنند. مقدار og:image در HTML نسبی است: `assets/images/opt/og-image.jpg`. `og:url` در HTML وجود ندارد. نبود og:url به‌عنوان مشاهده ثبت می‌شود، اما در معیار پذیرش A1 (اعتبارسنجی Redirect و Canonical) الزام صریحی برای وجود og:url تعریف نشده؛ بنابراین به‌تنهایی مانع PASS شدن A1 نیست. دسترسی مستقل فایل og:image و URLهای image/menu در این Capture تست نشده است.
+
+### تعیین تکلیف A1
+- چهار Redirect اصلی: PASS از نظر HTTP chain و مقصد.
+- سه مورد Canonical: Cherie False Positive؛ Classic و Mahrokh پس از اصلاح PASS.
+- اختلاف‌های H1 در SPA و Ivan: طبق شواهد DOM/route مالک بدون Patch heading تعیین تکلیف شده‌اند.
+- Capture جدید Ambra و Dig-e-Aval: هر دو مقصد HTTP 200، هرکدام دقیقاً یک self-canonical صحیح، و رشته قدیمی مربوطه صفر occurrence.
+- در نتیجه معیارهای A1 / Activity 3 در سند اجرایی تکمیل شده‌اند. نبود og:url در Dig-e-Aval به‌عنوان observation غیرمسدودکننده ثبت شده و در صورت تمایل مالک می‌تواند جداگانه اصلاح شود؛ خارج از معیار پذیرش A1 است.
+
+هیچ Production patch، Deploy، Rollback، درخواست Indexing، Issue comment یا Board change انجام نشده است.
