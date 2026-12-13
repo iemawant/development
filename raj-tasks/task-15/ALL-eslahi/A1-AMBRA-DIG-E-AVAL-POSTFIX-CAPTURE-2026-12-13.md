@@ -40,3 +40,14 @@ The owner requested the exact Open Graph URL tag for manual insertion:
 ```
 
 The content URL matches the verified canonical. Status: `READY_FOR_OWNER_IMPLEMENTATION`; the tag has been provided but has not yet been confirmed live. After the owner adds it, a fresh live capture must verify exactly one og:url element and an exact match to the canonical. No production change was made by the assistant.
+
+
+## Follow-up — owner reports og:url insertion (2026-12-13)
+
+The owner reports that the supplied tag has now been added to the live Dig-e-Aval page:
+
+```html
+<meta property="og:url" content="https://rajtm.ir/demos/dig-e-aval/">
+```
+
+Evidence class: `OWNER_REPORTED`. No post-insertion live capture has yet been reviewed, so the exact tag count and canonical match are not independently verified. This optional metadata check is outside the A1 / Activity 3 acceptance criteria. No production change was made by the assistant.
