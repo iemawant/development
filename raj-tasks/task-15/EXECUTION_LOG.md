@@ -11,3 +11,14 @@ undefined
 - ناسازگاری‌های OG/JSON-LD در Ambra و placeholder domain در Dig-e-Aval ثبت شدند. به‌علت نبود مسیر قطعی asset/Shop و URL رسمی Dig-e-Aval، هیچ مقدار جایگزینی حدس زده یا Patch نشده است؛ سؤال‌های دقیق مالک در گزارش A1 آمده‌اند.
 - گزارش A1، ماتریس، README و manifest شواهد تکمیلی در `ALL-eslahi/` به‌روزرسانی شدند. A1 نهایی هنوز منتظر دو Capture پس از اصلاح Canonical و دو تصمیم متادیتا است.
 - Production changes: صفر. Issue comments / Board changes: صفر.
+
+
+## 2026-12-13 11:46 — A1 post-fix Canonical capture
+
+- مالک ZIP با نام `Task15-A1-PostFix-20261213-114650.zip` را ارسال کرد؛ اندازه 9,455 bytes و SHA-256 برابر `ef53d0a374674f2b57a1f19e13a41563924b43d858ece003b806c3e0d711cbca`.
+- چهار variant Classic/Mahrokh بررسی شد. URLهای slashدار هرکدام HTTP 200 بدون redirect و دقیقاً یک self-canonical با slash انتهایی دارند.
+- URLهای بدون slash هرکدام یک 301 به نسخه slashدار دارند؛ مقصد HTTP 200 است و همان یک canonical صحیح را ارائه می‌دهد.
+- RI7-019 و RI7-037 به `PASS_OWNER_RUN_POSTFIX_CAPTURE` ارتقا یافتند.
+- مالک همچنین گزارش کرد تمام `ambra-eyewear`ها را به `ambra` و تمام `digeaval.example`ها را به `rajtm.ir/demos/dig-e-aval` تغییر داده است. این دو مورد `OWNER_REPORTED_FIXED_PENDING_RECAPTURE` ثبت شدند؛ هنوز Capture زنده پس از اصلاح ارائه نشده است.
+- گزارش، ماتریس، README و manifest پس از اصلاح Canonical به‌روزرسانی شدند.
+- Production changes: صفر. Issue comments / Board changes: صفر.
