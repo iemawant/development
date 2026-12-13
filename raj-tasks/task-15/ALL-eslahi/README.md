@@ -47,3 +47,13 @@
 **A2 decision status:** OWNER DECISIONS COMPLETE. The 73 industrial pages each require a path-preserving self-canonical on their own final URL; `rajindustrial.ir` is not an approved project host. Ten same-host canonical-only patches are identified; nine same-host relationships are keep/no-patch. Volta remains independent. No redirect, robots, sitemap, or production change is authorized.
 
 **Implementation status:** local source inspection and patch validation are blocked because the current editable source copy for the 73 industrial pages and 10 same-host targets is not present in the checked repository. The archived Work snapshot contains `/demos/industrial-demo/` and `/demos/raj-industrial/` links, but the current Work source must be inspected before any link correction. No patch was fabricated from capture HTML.
+
+## Activity A2 — later Raj Industrial post-change report (2026-12-13)
+
+- [Raj Industrial post-change owner report](./A2-RAJ-INDUSTRIAL-POSTCHANGE-OWNER-REPORT-2026-12-13.md): records the user's report that all 73 pages were updated to use the official demo homepage and the required read-only post-change checks.
+- The 73 matrix rows now carry the user's latest shared-homepage canonical expectation and the reported hosting change.
+- **Policy conflict remains explicit:** management comment 7671296899 was previously read as requiring path-preserving self-canonicals. The later user clarification requires all pages to canonicalize to the demo homepage. Management confirmation is still required; no issue comment has been posted.
+- The previous 14:31 capture is pre-change evidence, not post-change validation. All 73 live responses still need a read-only recapture.
+- The ten same-host canonical-only candidates still need current editable source inspection and local-only patch validation. No production changes were made by the assistant.
+
+**A2 status:** mapping and owner-direction documentation updated; Raj Industrial change is OWNER_REPORTED; post-change verification and the ten same-host local source/patch checks remain open.
