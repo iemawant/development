@@ -397,3 +397,5 @@ The 73 matrix rows now record the shared-homepage expectation and the host chang
 The 19 same-host decisions and RI7-132 are unchanged. Ten same-host canonical-only candidates still require current source inspection and local-only patch validation. See `ALL-eslahi/A2-RAJ-INDUSTRIAL-POSTCHANGE-OWNER-REPORT-2026-12-13.md`.
 
 **Current A2 status:** decision/matrix documentation updated; reported Raj Industrial host change pending independent verification; ten same-host local source/patch checks remain open.
+
+A PowerShell 5.1 read-only verifier is now stored at `ALL-eslahi/scripts/Task15-A2-RajIndustrial-PostChange-ReadOnly.ps1`. It contains the 73 approved source URLs, blocks automatic redirects, and checks HTTP status, one exact homepage canonical, and zero old-host references. Run on the owner's Desktop and review the resulting CSV/HTML capture before changing the status from OWNER_REPORTED to verified.
