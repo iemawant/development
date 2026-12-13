@@ -22,3 +22,13 @@ undefined
 - مالک همچنین گزارش کرد تمام `ambra-eyewear`ها را به `ambra` و تمام `digeaval.example`ها را به `rajtm.ir/demos/dig-e-aval` تغییر داده است. این دو مورد `OWNER_REPORTED_FIXED_PENDING_RECAPTURE` ثبت شدند؛ هنوز Capture زنده پس از اصلاح ارائه نشده است.
 - گزارش، ماتریس، README و manifest پس از اصلاح Canonical به‌روزرسانی شدند.
 - Production changes: صفر. Issue comments / Board changes: صفر.
+
+
+## 2026-12-13 11:51 — A1 post-fix Ambra + Dig-e-Aval capture
+- ZIP مالک: `Task15-A1-Ambra-DigAval-20261213-115125.zip`; 18,791 bytes; SHA-256: `05af8d6912cb617ffdf3f8d2e63283d16e8bda89809bfc02945ba654a0932f7f`.
+- هر دو URL مقصد HTTP 200، بدون redirect، با دقیقاً یک self-canonical صحیح.
+- Ambra: og:url دقیقاً یک مورد و مطابق canonical؛ 3 بلوک JSON-LD؛ صفر occurrence از `ambra-eyewear`.
+- Dig-e-Aval: یک بلوک JSON-LD؛ صفر occurrence از `digeaval.example`؛ JSON-LD url/image/hasMenu به مسیر جدید rajtm.ir اشاره می‌کنند.
+- مشاهده: Dig-e-Aval فاقد og:url است و og:image نسبی است. نبود og:url در معیار پذیرش A1/Activity 3 الزام نشده، بنابراین به‌عنوان observation غیرمسدودکننده ثبت شد. فایل‌های تصویر و menu با درخواست مستقل fetch نشدند.
+- نتیجه: با Captureهای پس از اصلاح Classic/Mahrokh و این Capture، معیارهای A1 / Activity 3 تکمیل شده‌اند.
+- گزارش، ماتریس، README و manifest شواهد به‌روزرسانی شدند. هیچ Production change، Issue comment یا Board change انجام نشد.
