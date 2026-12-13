@@ -1,0 +1,826 @@
+﻿<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Ø®Ø§ÙÙ Ù¾ÛØ±Ø§ÛØ´ Ø¨ÙØ±Ø´ | ÙÙØ¨ØªâØ¯ÙÛ Ø¢ÙÙØ§ÛÙ Ø¢Ø±Ø§ÛØ´Ú¯Ø§Ù ÙØ±Ø¯Ø§ÙÙØ ØªØ¹Ø±ÙÙ Ø®Ø¯ÙØ§Øª Ù ÙÙÙÙÙâÚ©Ø§Ø±</title>
+	<meta name="description"
+		content="Ø±Ø²Ø±Ù Ø¢ÙÙØ§ÛÙ ÙÙØ¨Øª Ø¢Ø±Ø§ÛØ´Ú¯Ø§Ù ÙØ±Ø¯Ø§ÙÙ Ø¨ÙØ±Ø´Ø Ø§ÙØªØ®Ø§Ø¨ Ø±ÙØ² Ù Ø³Ø§Ø¹Øª Ø¯ÙÛÙ ÙØ± Ø¢Ø±Ø§ÛØ´Ú¯Ø±Ø ÙØ´Ø§ÙØ¯Ù Ø§Ø³ÙØ§ÛØ¯Û ÙÙÙÙÙâÚ©Ø§Ø±ÙØ§Û ÙÛØ¯ Ù Ø§ØµÙØ§Ø­Ø Ø¬Ø¯ÙÙ Ø´ÙØ§Ù ÙØ²ÛÙÙ Ø®Ø¯ÙØ§Øª ÙØ±Ø¯Ø§ÙÙ Ù Ù¾Ú©ÛØ¬ Ø¯Ø§ÙØ§Ø¯." />
+	<link rel="canonical" href="https://rajtm.ir/demos/men-barber/" />
+	<meta name="theme-color" content="#0D1F3C" />
+
+	<!-- Open Graph -->
+	<meta property="og:type" content="website" />
+	<meta property="og:locale" content="fa_IR" />
+	<meta property="og:title" content="Ø®Ø§ÙÙ Ù¾ÛØ±Ø§ÛØ´ Ø¨ÙØ±Ø´ | Ø³Ø§ÙØ§ÙÙ ÙÙØ¨ØªâØ¯ÙÛ Ø¢ÙÙØ§ÛÙ Ø¢Ø±Ø§ÛØ´Ú¯Ø§Ù ÙØ±Ø¯Ø§ÙÙ" />
+	<meta property="og:description"
+		content="ØªØ¹ÛÛÙ Ø±ÙØ² Ù Ø³Ø§Ø¹Øª Ø¯ÙÛÙ ÙØ± Ø¢Ø±Ø§ÛØ´Ú¯Ø±Ø Ø§Ø³ÙØ§ÛØ¯Ø± ÙÙÙÙÙâÚ©Ø§Ø± Ø§Ø®ØªØµØ§ØµÛ Ø§Ø³ØªØ§Ø¯Ú©Ø§Ø±Ø§Ù Ù ØªØ¹Ø±ÙÙ Ø´ÙØ§Ù Ø®Ø¯ÙØ§Øª Ù¾ÛØ±Ø§ÛØ´ ÙØ±Ø¯Ø§ÙÙ." />
+	<meta property="og:url" content="https://rajtm.ir/demos/men-barber/" />
+	<meta property="og:image" content="assets/images/hero-grooming.webp" />
+
+	<link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+	<link rel="preload" href="assets/fonts/Vazirmatn-Variable.woff2" as="font" type="font/woff2" crossorigin />
+	<link rel="stylesheet" href="css/tokens.css" />
+	<link rel="stylesheet" href="css/styles.css" />
+	<script src="/assets/rajh-demo.js"></script>
+	<link rel="stylesheet" href="/assets/rajh-demo.css">
+
+	<!-- Appropriate LocalBusiness / BarberShop JSON-LD Schema -->
+	<script type="application/ld+json">
+		{
+    "@context": "https://schema.org",
+    "@type": "HairSalon",
+    "name": "Ø®Ø§ÙÙ Ù¾ÛØ±Ø§ÛØ´ Ø¨ÙØ±Ø´ (ÙØ³Ø®Ù ÙÙØ§ÛØ´Û Ù¾ÙØ±ØªÙÙÙÛÙ)",
+    "alternateName": "BORESH Grooming Atelier",
+    "description": "Ø³Ø§ÙØ§ÙÙ ÙÙØ¨ØªâØ¯ÙÛ Ø¢ÙÙØ§ÛÙ Ø¢Ø±Ø§ÛØ´Ú¯Ø§Ù ØªØ®ØµØµÛ ÙØ±Ø¯Ø§ÙÙ Ø¨Ø§ Ø§ÙÚ©Ø§Ù Ø§ÙØªØ®Ø§Ø¨ Ø±ÙØ² Ù Ø³Ø§Ø¹Øª ÙØ± Ø¢Ø±Ø§ÛØ´Ú¯Ø±Ø ÙØ´Ø§ÙØ¯Ù ÙÙÙÙÙâÚ©Ø§Ø± Ø§Ø³ÙØ§ÛØ¯Û Ù Ø¬Ø¯ÙÙ Ø´ÙØ§Ù ØªØ¹Ø±ÙÙ Ø®Ø¯ÙØ§Øª.",
+    "url": "https://rajtm.ir/demos/boresh-grooming/",
+    "telephone": "+98-21-26408910",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Ø¨ÙÙØ§Ø± ÙÙØ³ÙÙ ÙØ§ÙØ¯ÙØ§Ø Ø®ÛØ§Ø¨Ø§Ù ÙØ§ÙÛØ¯ Ø´Ø±ÙÛØ Ù¾ÙØ§Ú© Û²Û´",
+      "addressLocality": "ØªÙØ±Ø§Ù",
+      "addressCountry": "IR"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Saturday", "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"],
+        "opens": "10:00",
+        "closes": "22:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Friday",
+        "opens": "11:00",
+        "closes": "20:30"
+      }
+    ]
+  }
+	</script>
+</head>
+
+<body>
+	<a href="#mainContent" class="skip-link">Ù¾Ø±Ø´ Ø¨Ù ÙØ­ØªÙØ§Û Ø§ØµÙÛ</a>
+
+	<!-- Top Live Salon Availability Utility Bar -->
+	<div class="top-utility-bar">
+		<div class="container top-utility-inner">
+			<div class="utility-live-pill">
+				<span class="pulse-dot" aria-hidden="true"></span>
+				<span id="liveNearestSlotText">Ø§ÙØ±ÙØ² Ø¨Ø§Ø² ÙØ³ØªÛÙ (Û±Û°:Û°Û° Ø§ÙÛ Û²Û²:Û°Û°) â Ø¯Ø± Ø­Ø§Ù Ø¨Ø±Ø±Ø³Û ÙØ²Ø¯ÛÚ©âØªØ±ÛÙ ÙÙØ¨Øª Ø®Ø§ÙÛ...</span>
+			</div>
+			<div class="utility-meta-links">
+				<span>ØªØ¶ÙÛÙ Ù¾Ø°ÛØ±Ø´ Ø¯ÙÛÙ Ø±Ø§Ø³ Ø³Ø§Ø¹Øª Ø±Ø²Ø±Ù</span>
+				<span>â¢</span>
+				<a href="tel:02126408910">ÙØ´Ø§ÙØ±Ù ØªÙÙÙÛ: Û°Û²Û±-Û²Û¶Û´Û°Û¸Û¹Û±Û°</a>
+			</div>
+		</div>
+	</div>
+
+	<!-- Sticky Sartorial Glass Header -->
+	<header class="site-header">
+		<div class="container header-inner">
+			<a href="#top" class="brand-logo" aria-label="Ø®Ø§ÙÙ Ù¾ÛØ±Ø§ÛØ´ Ø¨ÙØ±Ø´ â Ø¨Ø§Ø²Ú¯Ø´Øª Ø¨Ù Ø¨Ø§ÙØ§Û ØµÙØ­Ù">
+				<span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="26" height="26" fill="none">
+            <g transform="translate(20 20) rotate(-28) translate(-20 -20)">
+              <path d="M8 15.5L33 21.8L10 19.2Z" fill="#FFFFFF" />
+              <path d="M8 24.5L33 18.2L10 20.8Z" fill="#38BDF8" />
+              <circle cx="7.5" cy="14.2" r="3.6" stroke="#FFFFFF" stroke-width="1.8" />
+              <circle cx="7.5" cy="25.8" r="3.6" stroke="#38BDF8" stroke-width="1.8" />
+              <circle cx="19" cy="20" r="1.9" fill="#0B1B34" stroke="#BAE6FD" stroke-width="1.4" />
+            </g>
+          </svg>
+        </span>
+				<span class="brand-text-wrap">
+          <span class="brand-name-fa">Ø®Ø§ÙÙ Ù¾ÛØ±Ø§ÛØ´ Ø¨ÙØ±Ø´</span>
+				<span class="brand-name-en">BORESH GROOMING</span>
+				</span>
+			</a>
+
+			<nav class="main-nav" aria-label="ÙÙÙÛ Ø§ØµÙÛ Ø³Ø§ÛØª">
+				<a href="#barbers" class="nav-link" data-scroll-to="barbers">Ø¢Ø±Ø§ÛØ´Ú¯Ø±Ø§Ù Ù ÙÙÙÙÙâÚ©Ø§Ø±ÙØ§</a>
+				<a href="#style-advisor" class="nav-link" data-scroll-to="style-advisor">ÙØ´Ø§ÙØ± ÙÙØ´ÙÙØ¯ Ø§Ø³ØªØ§ÛÙ</a>
+				<a href="#services" class="nav-link" data-scroll-to="services">Ø®Ø¯ÙØ§Øª Ù ØªØ¹Ø±ÙÙâÙØ§</a>
+				<a href="#booking-studio" class="nav-link" data-scroll-to="booking-studio">ÙÙØ¨ØªâØ¯ÙÛ Ø¢ÙÙØ§ÛÙ</a>
+				<a href="#trust" class="nav-link" data-scroll-to="trust">Ø³ÙØ§ÙØ§Øª ÙØªØ¯Ø§ÙÙ</a>
+			</nav>
+
+			<div class="header-actions">
+				<button type="button"
+                class="btn btn-ghost-light btn-sm my-bookings-btn"
+                data-open-modal="myBookingsDrawer"
+                aria-label="ÙØ´Ø§ÙØ¯Ù ÙÙØ¨ØªâÙØ§Û Ø«Ø¨ØªâØ´Ø¯Ù ÙÙ">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="4" width="18" height="17" rx="2.5"></rect>
+            <path d="M8 2v4M16 2v4M3 10h18"></path>
+          </svg>
+          <span>ÙÙØ¨ØªâÙØ§Û ÙÙ</span>
+          <span class="count-badge" data-my-bookings-count hidden>Û°</span>
+        </button>
+
+				<button type="button"
+                class="btn btn-sky btn-sm header-desktop-cta"
+                data-scroll-to="booking-studio">
+          Ø±Ø²Ø±Ù ÙÙØ¨Øª Ø¢ÙÙØ§ÛÙ
+        </button>
+
+				<button type="button"
+                class="mobile-menu-toggle"
+                data-open-modal="mobileMenuDrawer"
+                aria-label="Ø¨Ø§Ø²Ú©Ø±Ø¯Ù ÙÙÙÛ ÙÙØ¨Ø§ÛÙ">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M4 7h16M4 12h16M4 17h11"></path>
+          </svg>
+        </button>
+			</div>
+		</div>
+	</header>
+
+	<main id="mainContent">
+		<!-- ======================================================================
+         01 â CINEMATIC FIRST IMPRESSION HERO
+         ====================================================================== -->
+		<section id="top" class="hero-section">
+			<div class="container hero-grid">
+				<!-- Hero Narrative & Express Booking -->
+				<div class="hero-copy-col">
+					<div class="hero-eyebrow-row">
+						<span>Ø¢ØªÙÛÙ ØªØ®ØµØµÛ Ù¾ÛØ±Ø§ÛØ´ Ø¢ÙØ§ÛØ§Ù</span>
+						<span>â¢</span>
+						<span>Ø±Ø²Ø±Ù Ø¯ÙÛÙ Ø¯Ø± Û³Û° Ø«Ø§ÙÛÙ</span>
+					</div>
+
+					<h1 class="hero-title">
+						Ø¨ÙØ±Ø´ Ø¯ÙÛÙ Ø§Ø³ØªØ§ÛÙ ÙØ±Ø¯Ø§ÙÙØ
+						<span class="sky-highlight">Ø¨Ø¯ÙÙ Ø­ØªÛ ÛÚ© Ø¯ÙÛÙÙ ÙØ¹Ø·ÙÛ.</span>
+					</h1>
+
+					<p class="hero-lead">
+						Ù¾ÛØ´ Ø§Ø² ÙØ±Ø§Ø¬Ø¹ÙØ Ø§Ø³ÙØ§ÛØ¯ ÙÙÙÙÙâÚ©Ø§Ø±ÙØ§Û ÙØ± Ø¢Ø±Ø§ÛØ´Ú¯Ø± Ø±Ø§ Ø¨Ø¨ÛÙÛØ¯Ø Ø®Ø¯ÙØ§Øª ÙÙØ±Ø¯ ÙØ¸Ø± Ø±Ø§ Ø¨Ø§ ØªØ¹Ø±ÙÙ Ú©Ø§ÙÙØ§Ù Ø´ÙØ§Ù
+						Ø§ÙØªØ®Ø§Ø¨ Ú©ÙÛØ¯ Ù Ø±ÙØ² Ù Ø³Ø§Ø¹Øª Ø®Ø§ÙÛ Ø§Ø³ØªØ§Ø¯Ú©Ø§Ø± Ø¯ÙØ®ÙØ§ÙØªØ§Ù Ø±Ø§ Ø¢ÙÙØ§ÛÙ Ø±Ø²Ø±Ù ÙÙØ§ÛÛØ¯.
+					</p>
+
+					<div class="hero-cta-group">
+						<button type="button" class="btn btn-sky btn-lg" data-scroll-to="booking-studio">
+              <span>Ø§ÙØªØ®Ø§Ø¨ Ø±ÙØ² Ù Ø³Ø§Ø¹Øª ÙÙØ¨Øª</span>
+              <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M19 12H5M12 5l-7 7 7 7"></path>
+              </svg>
+            </button>
+						<button type="button" class="btn btn-ghost-light btn-lg" data-scroll-to="barbers">
+              ÙØ´Ø§ÙØ¯Ù Ø§Ø³ÙØ§ÛØ¯Û ÙÙÙÙÙâÚ©Ø§Ø± Ø¢Ø±Ø§ÛØ´Ú¯Ø±Ø§Ù
+            </button>
+					</div>
+
+					<!-- Instant Express Booking Bar -->
+					<div class="hero-express-card" aria-label="Ø¯Ø³ØªØ±Ø³Û Ø³Ø±ÛØ¹ ÙÙØ¨ØªâØ¯ÙÛ">
+						<div class="express-card-label">
+							<span>Ø±Ø²Ø±Ù Ø³Ø±ÛØ¹ Ø¨Ø± Ø§Ø³Ø§Ø³ Ø¨Ø±ÙØ§ÙÙ Ú©Ø§Ø±Û ÙØ± Ø¢Ø±Ø§ÛØ´Ú¯Ø±</span>
+							<span>ØªØ¹Ø±ÙÙ Ø´ÙØ§Ù ÙØµÙØ¨</span>
+						</div>
+						<div class="express-controls-grid">
+							<div class="express-field">
+								<label for="expressBarberSelect">Ø§ÙØªØ®Ø§Ø¨ Ø¢Ø±Ø§ÛØ´Ú¯Ø±</label>
+								<select id="expressBarberSelect"></select>
+							</div>
+							<div class="express-field">
+								<label for="expressDaySelect">Ø±ÙØ² ÙØ±Ø§Ø¬Ø¹Ù</label>
+								<select id="expressDaySelect"></select>
+							</div>
+							<div class="express-field">
+								<label for="expressServiceSelect">Ø®Ø¯ÙØª Ø§ØµÙÛ</label>
+								<select id="expressServiceSelect"></select>
+							</div>
+							<button type="button" class="btn btn-primary" id="expressGoBtn">
+                ÙØ´Ø§ÙØ¯Ù Ø³Ø§Ø¹ØªâÙØ§
+              </button>
+						</div>
+					</div>
+
+					<div class="hero-trust-strip">
+						<div class="trust-metric">
+							<strong>Û´ Ø§Ø³ØªØ§Ø¯Ú©Ø§Ø± ØªØ®ØµØµÛ</strong>
+							<span>Ø¨Ø§ Ø¨Ø±ÙØ§ÙÙ Ø±ÙØ² Ù Ø³Ø§Ø¹Øª ÙØ¬Ø²Ø§</span>
+						</div>
+						<div class="trust-metric">
+							<strong>Ù¾Ú© Ø§Ø³ØªØ±ÛÙ ÙØ±Ø¯Û</strong>
+							<span>ØªÛØº ÙÙ Ù Ø¶Ø¯Ø¹ÙÙÙÛ UV</span>
+						</div>
+						<div class="trust-metric">
+							<strong>Û±Û°Û°Ùª Ø´ÙØ§ÙÛØª ÙÛÙØª</strong>
+							<span>Ø¨Ø¯ÙÙ ÙØ²ÛÙÙ Ù¾ÙÙØ§Ù Ø¯Ø± Ø³Ø§ÙÙ</span>
+						</div>
+					</div>
+				</div>
+
+				<!-- Hero Visual Stage: Editorial Portrait + Animated Scissors + Animated Taft Spray -->
+				<div class="hero-stage-col">
+					<div class="hero-editorial-frame">
+						<!-- 1. Animated Cobalt-Steel Barber Shears (ÙÛÚÛ Ø¯Ø± Ø­Ø§Ù Ø¨Ø§Ø² Ù Ø¨Ø³ØªÙ Ø´Ø¯Ù) -->
+						<div class="hero-shears-floating" id="heroShearsWidget" role="button" tabindex="0"
+							aria-label="Ø§ÙÛÙÛØ´Ù ÙÛÚÛ Ù¾ÛØ±Ø§ÛØ´ Ø­Ø±ÙÙâØ§Û â Ø¨Ø±Ø§Û Ø¨ÙØ±Ø´ Ø³Ø±ÛØ¹ Ú©ÙÛÚ© Ú©ÙÛØ¯">
+							<svg class="shears-svg" viewBox="0 0 116 48" fill="none" aria-hidden="true">
+								<defs>
+									<linearGradient id="steelGradTop" x1="0" y1="0" x2="116" y2="24"
+										gradientUnits="userSpaceOnUse">
+										<stop offset="0%" stop-color="#FFFFFF" />
+										<stop offset="55%" stop-color="#BAE6FD" />
+										<stop offset="100%" stop-color="#38BDF8" />
+									</linearGradient>
+									<linearGradient id="steelGradBottom" x1="0" y1="48" x2="116" y2="24"
+										gradientUnits="userSpaceOnUse">
+										<stop offset="0%" stop-color="#7DD3FC" />
+										<stop offset="55%" stop-color="#E0F2FE" />
+										<stop offset="100%" stop-color="#FFFFFF" />
+									</linearGradient>
+								</defs>
+								<!-- Upper Articulated Blade + Finger Ring -->
+								<g class="shear-blade-upper">
+									<path d="M56 23.5L112 18.5C105 22.8 82 25.4 56 26.2L29 22.2Z"
+										fill="url(#steelGradTop)" />
+									<circle cx="20" cy="16.5" r="8.5" stroke="#FFFFFF" stroke-width="3" />
+									<path d="M11.5 14C7.5 12.2 5.5 9.8 4.5 7.5" stroke="#38BDF8" stroke-width="2.4"
+										stroke-linecap="round" />
+									<path d="M28 19L58 24" stroke="#E0F2FE" stroke-width="3.2" stroke-linecap="round" />
+								</g>
+								<!-- Lower Articulated Blade + Thumb Ring -->
+								<g class="shear-blade-lower">
+									<path d="M56 24.5L112 29.5C105 25.2 82 22.6 56 21.8L29 25.8Z"
+										fill="url(#steelGradBottom)" />
+									<circle cx="20" cy="31.5" r="8.5" stroke="#38BDF8" stroke-width="3" />
+									<path d="M28 29L58 24" stroke="#7DD3FC" stroke-width="3.2" stroke-linecap="round" />
+								</g>
+								<!-- Center Precision Tension Screw -->
+								<circle cx="58" cy="24" r="3.6" fill="#09172E" stroke="#FFFFFF" stroke-width="2" />
+								<circle cx="58" cy="24" r="1.2" fill="#38BDF8" />
+							</svg>
+							<div class="shears-meta">
+								<strong>Ø¨ÙØ±Ø´ ÙÛÚÛ Ú©Ø¨Ø§ÙØª</strong>
+								<span>Ú©ÙÛÚ© Ø¨Ø±Ø§Û ØªØ³Øª Ø­Ø±Ú©Øª ÙÛÚÛ</span>
+							</div>
+						</div>
+
+						<!-- 2. Animated Taft Styling Spray Canister + Mist Emitter (ØªØ§ÙØª Ø¯Ø± Ø­Ø§Ù Ø§Ø³Ù¾Ø±Û Ø´Ø¯Ù) -->
+						<div class="hero-taft-dock">
+							<div class="taft-canister-card" id="heroTaftCanister" role="button" tabindex="0"
+								aria-label="Ø§Ø³Ù¾Ø±Û ØªØ§ÙØª ÙÛÚ©Ø³ Ø§Ø³ØªØ§ÛÙ â Ú©ÙÛÚ© Ø¨Ø±Ø§Û Ù¾Ø§Ø´Ø´ Ø§Ø³Ù¾Ø±Û">
+								<svg class="taft-canister-svg" viewBox="0 0 64 128" fill="none" aria-hidden="true">
+									<defs>
+										<linearGradient id="canisterBody" x1="12" y1="30" x2="52" y2="122"
+											gradientUnits="userSpaceOnUse">
+											<stop offset="0%" stop-color="#17376B" />
+											<stop offset="45%" stop-color="#0B1D3A" />
+											<stop offset="100%" stop-color="#071224" />
+										</linearGradient>
+										<linearGradient id="chromeRim" x1="14" y1="26" x2="50" y2="26"
+											gradientUnits="userSpaceOnUse">
+											<stop offset="0%" stop-color="#94A3B8" />
+											<stop offset="50%" stop-color="#FFFFFF" />
+											<stop offset="100%" stop-color="#64748B" />
+										</linearGradient>
+									</defs>
+									<!-- Nozzle Spray Cone Flash -->
+									<polygon class="taft-nozzle-cone" points="24,15 0,4 0,27" fill="url(#chromeRim)"
+										opacity="0.32" />
+									<!-- Depressible Spray Nozzle Head -->
+									<g class="taft-nozzle-head">
+										<rect x="25" y="10" width="14" height="11" rx="3" fill="#E0F2FE" />
+										<circle cx="27.5" cy="15.5" r="1.8" fill="#0284C7" />
+										<rect x="22" y="21" width="20" height="5" rx="2" fill="url(#chromeRim)" />
+									</g>
+									<!-- Metallic Dome Shoulder -->
+									<path d="M14 36C14 28.5 20 25 32 25C44 25 50 28.5 50 36H14Z"
+										fill="url(#chromeRim)" />
+									<!-- Main Navy & Sky-Blue Aerosol Cylinder -->
+									<rect x="14" y="35" width="36" height="84" rx="6" fill="url(#canisterBody)"
+										stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.4" />
+									<rect x="14" y="47" width="36" height="16" fill="#0EA5E9" fill-opacity="0.24" />
+									<line x1="18" y1="55" x2="46" y2="55" stroke="#38BDF8" stroke-width="2" />
+									<text x="32" y="79" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif"
+										font-size="8.5" font-weight="800" letter-spacing="1">TAFT</text>
+									<text x="32" y="91" text-anchor="middle" fill="#38BDF8" font-family="sans-serif"
+										font-size="6.5" font-weight="700">HOLD 05</text>
+									<rect x="20" y="103" width="24" height="3" rx="1.5" fill="#BAE6FD"
+										fill-opacity="0.45" />
+								</svg>
+							</div>
+							<button type="button" class="taft-trigger-pill gleam-btn" id="triggerHeroSprayBtn">
+                Ù¾Ø§Ø´Ø´ Ø§Ø³Ù¾Ø±Û ØªØ§ÙØª
+              </button>
+						</div>
+
+						<!-- Main Studio Portrait + Live Mist Canvas -->
+						<div class="hero-portrait-inner">
+							<img src="assets/images/hero-grooming.webp"
+                   alt="Ø§Ø³ØªØ§Ø¯Ú©Ø§Ø± Ø®Ø§ÙÙ Ù¾ÛØ±Ø§ÛØ´ Ø¨ÙØ±Ø´ Ø¯Ø± Ø­Ø§Ù Ø§ØµÙØ§Ø­ Ø¯ÙÛÙ ÙÙ Ø¨Ø§ ÙÛÚÛ"
+                   width="960"
+                   height="1120"
+                   fetchpriority="high" />
+							<canvas id="heroSprayCanvas" class="hero-spray-canvas" aria-hidden="true"></canvas>
+
+							<div class="hero-nearest-slot-card">
+								<div id="heroNearestCardBody">
+									<div class="hero-live-slot-meta">
+										<span class="pulse-dot"></span>
+										<span>ÙÙØ¨Øª Ø¢Ø²Ø§Ø¯ ÙÙØ±Û</span>
+									</div>
+									<strong>Ø¯Ø± Ø­Ø§Ù Ø¨Ø§Ø±Ú¯Ø°Ø§Ø±Û Ø§ÙÙÛÙ Ø³Ø§Ø¹Øª Ø®Ø§ÙÛ...</strong>
+								</div>
+								<button type="button" class="btn btn-primary btn-sm" id="heroInstantSlotBtn">
+                  Ø±Ø²Ø±Ù ÙÙÛÙ Ø³Ø§Ø¹Øª
+                </button>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Interactive Scissor Cut-Line Section Transition -->
+		<div class="scissor-cut-divider" id="scissorCutDivider" role="presentation"
+			title="Ø®Ø· Ø¨ÙØ±Ø´ Ø¯ÙÛÙ â Ø¨Ø§ Ø§Ø³Ú©Ø±ÙÙ Ù Ø­Ø±Ú©Øª ÙØ§ÙØ³ ÙÛÚÛ Ø­Ø±Ú©Øª ÙÛâÚ©ÙØ¯">
+			<div class="cut-dashed-line"></div>
+			<div class="divider-scissor-shuttle" id="dividerScissorShuttle">
+				<svg viewBox="0 0 52 28" width="38" height="22" fill="none" aria-hidden="true">
+					<g class="shuttle-upper">
+						<path d="M24 14L49 9.5L25 16Z" fill="#0D1F3C" />
+						<circle cx="9.5" cy="8.5" r="5" stroke="#0D1F3C" stroke-width="2" />
+						<line x1="14" y1="10.5" x2="24" y2="14" stroke="#0D1F3C" stroke-width="2.2" />
+					</g>
+					<g class="shuttle-lower">
+						<path d="M24 14L49 18.5L25 12Z" fill="#0284C7" />
+						<circle cx="9.5" cy="19.5" r="5" stroke="#0284C7" stroke-width="2" />
+						<line x1="14" y1="17.5" x2="24" y2="14" stroke="#0284C7" stroke-width="2.2" />
+					</g>
+					<circle cx="24" cy="14" r="2" fill="#38BDF8" />
+				</svg>
+				<span class="shuttle-hint">Ø¸Ø±Ø§ÙØª Ø¯Ø± ÙØ± Ø¨ÙØ±Ø´</span>
+			</div>
+		</div>
+
+		<!-- ======================================================================
+         02 â MASTER BARBERS & INDIVIDUAL SLIDING PORTFOLIOS
+         ====================================================================== -->
+		<section id="barbers" class="section-block" data-reveal>
+			<div class="container">
+				<div class="section-header-split">
+					<div>
+						<span class="section-eyebrow">Ø§Ø³ØªØ§Ø¯Ú©Ø§Ø±Ø§Ù Ù Ú¯Ø§ÙØ±Û ÙÙÙÙÙâÚ©Ø§Ø±ÙØ§</span>
+						<h2 class="section-title">Ø¢Ø±Ø§ÛØ´Ú¯Ø± Ø®ÙØ¯ Ø±Ø§ Ø§Ø² Ø±ÙÛ ÙÙÙÙÙâÚ©Ø§Ø± ÙØ§ÙØ¹Û Ø§ÙØªØ®Ø§Ø¨ Ú©ÙÛØ¯</h2>
+						<p class="section-subtitle">
+							ÙØ± Ø§Ø³ØªØ§Ø¯Ú©Ø§Ø± Ø¨ÙØ±Ø´ Ø¨Ø±ÙØ§ÙÙ Ø±ÙØ²ÙØ§ Ù Ø³Ø§Ø¹Ø§Øª Ú©Ø§Ø±Û Ø§Ø®ØªØµØ§ØµÛ Ø¯Ø§Ø±Ø¯. ÙÙÙÙÙâÚ©Ø§Ø±ÙØ§Û ÙØ± Ø¢Ø±Ø§ÛØ´Ú¯Ø± Ø±Ø§ Ø¨ÙâØµÙØ±Øª
+							Ø§Ø³ÙØ§ÛØ¯Û ÙØ±Ù Ø¨Ø²ÙÛØ¯ Ù ÙØ³ØªÙÛÙØ§Ù Ø¨Ø§ ÙÙØ§Ù ÙØ±Ø¯ ÙÙØ¨Øª Ø¨Ú¯ÛØ±ÛØ¯.
+						</p>
+					</div>
+
+					<div class="filter-pills-row" role="group" aria-label="ÙÛÙØªØ± Ø­Ø¶ÙØ± Ø¢Ø±Ø§ÛØ´Ú¯Ø±Ø§Ù">
+						<button type="button" class="filter-pill is-active" data-barber-filter="all" aria-pressed="true">
+              ÙÙÙ Ø§Ø³ØªØ§Ø¯Ú©Ø§Ø±Ø§Ù (Û´ ÙÙØ±)
+            </button>
+						<button type="button" class="filter-pill" data-barber-filter="today" aria-pressed="false">
+              Ø­Ø§Ø¶Ø± Ø¯Ø± Ø§ÙØ±ÙØ²
+            </button>
+						<button type="button" class="filter-pill" data-barber-filter="tomorrow" aria-pressed="false">
+              Ø­Ø§Ø¶Ø± Ø¯Ø± ÙØ±Ø¯Ø§
+            </button>
+					</div>
+				</div>
+
+				<div id="barbersGrid" class="barbers-grid"></div>
+			</div>
+		</section>
+
+		<!-- ======================================================================
+         03 â SIGNATURE INTERACTION: SMART FACE-SHAPE & STYLE ADVISOR
+         ====================================================================== -->
+		<section id="style-advisor" class="section-block advisor-section" data-reveal>
+			<div class="container">
+				<div class="section-header-split">
+					<div>
+						<span class="section-eyebrow" id="advisorTaftBadge">Ø§ÙØ¶Ø§Û Ø¯ÛØ¬ÛØªØ§Ù Ø¨ÙØ±Ø´ â¢ ÙØ´Ø§ÙØ± ÙÙØ´ÙÙØ¯ Ø§Ø³ØªØ§ÛÙ</span>
+						<h2 class="section-title">Ú©Ø¯Ø§Ù ÙØ¯Ù ÙÙ Ù Ø±ÛØ´ Ø¯ÙÛÙØ§Ù ÙÙØ§Ø³Ø¨ ÚÙØ±Ù Ø´ÙØ§Ø³ØªØ</h2>
+						<p class="section-subtitle">
+							ÙØ±Ù ØµÙØ±ØªØ Ø¬ÙØ³ ÙÙ Ù Ø³Ø¨Ú© Ø¯ÙØ®ÙØ§ÙØªØ§Ù Ø±Ø§ ÙØ´Ø®Øµ Ú©ÙÛØ¯ ØªØ§ Ø¨ÙØªØ±ÛÙ Ø§Ø³ØªØ§ÛÙØ Ø§Ø³ØªØ§Ø¯Ú©Ø§Ø± ÙØªØ®ØµØµ ÙÙØ§Ù ÙØ¯Ù Ù
+							ÙØ²ÛÙÙ Ø¯ÙÛÙ Ø®Ø¯ÙØª Ø¨Ù Ø´ÙØ§ Ù¾ÛØ´ÙÙØ§Ø¯ Ø´ÙØ¯.
+						</p>
+					</div>
+				</div>
+
+				<div class="advisor-layout">
+					<div class="advisor-controls-card">
+						<div>
+							<span class="advisor-step-label">Û±. ÙØ±Ù Ú©ÙÛ ØµÙØ±Øª Ø´ÙØ§ ÚÛØ³ØªØ</span>
+							<div id="advisorFaceOptions" class="advisor-face-grid"></div>
+						</div>
+						<div>
+							<span class="advisor-step-label">Û². Ø¬ÙØ³ Ù Ø­Ø§ÙØª Ø·Ø¨ÛØ¹Û ÙÙÛ Ø´ÙØ§:</span>
+							<div id="advisorHairOptions" class="advisor-compact-row"></div>
+						</div>
+						<div>
+							<span class="advisor-step-label">Û³. ÚÙ Ø­Ø³ Ù Ø§Ø³ØªØ§ÛÙÛ Ø±Ø§ ØªØ±Ø¬ÛØ­ ÙÛâØ¯ÙÛØ¯Ø</span>
+							<div id="advisorVibeOptions" class="advisor-compact-row"></div>
+						</div>
+					</div>
+
+					<div class="advisor-output-wrapper">
+						<canvas id="advisorSprayCanvas" class="advisor-spray-canvas" aria-hidden="true"></canvas>
+						<div id="advisorResultPanel" class="advisor-result-panel" aria-live="polite"></div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- ======================================================================
+         04 â TRANSPARENT MEN'S GROOMING SERVICES & PRICING
+         ====================================================================== -->
+		<section id="services" class="section-block services-section" data-reveal>
+			<div class="container">
+				<div class="section-header-split">
+					<div>
+						<span class="section-eyebrow">ÙÙØ±Ø³Øª Ø´ÙØ§Ù Ø®Ø¯ÙØ§Øª Ù ÙØ²ÛÙÙâÙØ§</span>
+						<h2 class="section-title">ÙÙÙÛ Ø®Ø¯ÙØ§Øª Ù¾ÛØ±Ø§ÛØ´ ÙØ±Ø¯Ø§ÙÙ Ø¨Ø§ ÙÛÙØª ÙØ·Ø¹Û</h2>
+						<p class="section-subtitle">
+							ÙÛâØªÙØ§ÙÛØ¯ ÛÚ© ÛØ§ ÚÙØ¯ Ø®Ø¯ÙØª Ø±Ø§ ÙÙØ²ÙØ§Ù Ø§ÙØªØ®Ø§Ø¨ Ú©ÙÛØ¯Ø ÙØ¬ÙÙØ¹ Ø²ÙØ§Ù Ø§Ø¬Ø±Ø§ Ù ÙØ²ÛÙÙ Ú©Ù Ø¨Ø¯ÙÙ ÙÛÚ ÙØ¨ÙØº
+							Ù¾ÙÙØ§ÙÛ Ø¯Ø± Ú©Ø§Ø±Øª ÙÙØ¨Øª Ø´ÙØ§ ÙØ­Ø§Ø³Ø¨Ù ÙÛâØ´ÙØ¯.
+						</p>
+					</div>
+				</div>
+
+				<div class="services-toolbar">
+					<div id="serviceCategoryPills" class="filter-pills-row" role="group" aria-label="Ø¯Ø³ØªÙâØ¨ÙØ¯Û Ø®Ø¯ÙØ§Øª">
+					</div>
+
+					<div class="search-sort-group">
+						<div class="search-input-wrap">
+							<label for="serviceSearchInput" class="sr-only" hidden>Ø¬Ø³ØªØ¬ÙÛ Ø®Ø¯ÙØª</label>
+							<input type="search"
+                     id="serviceSearchInput"
+                     placeholder="Ø¬Ø³ØªØ¬Ù (ÙØ«ÙØ§Ù: ÙÛØ¯Ø Ø±ÛØ´Ø Ø¯Ø§ÙØ§Ø¯Ø ÙÛØ´ÛØ§Ù)..."
+                     aria-label="Ø¬Ø³ØªØ¬Ù Ø¯Ø± Ø®Ø¯ÙØ§Øª Ø¢Ø±Ø§ÛØ´Ú¯Ø§Ù" />
+							<svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor"
+								stroke-width="2">
+								<circle cx="8.5" cy="8.5" r="5.5"></circle>
+								<path d="M13 13l4 4"></path>
+							</svg>
+						</div>
+
+						<select id="serviceSortSelect" class="sort-select" aria-label="ÙØ±ØªØ¨âØ³Ø§Ø²Û Ø®Ø¯ÙØ§Øª">
+              <option value="popular">ÙØ±ØªØ¨âØ³Ø§Ø²Û: ÙØ­Ø¨ÙØ¨âØªØ±ÛÙâÙØ§</option>
+              <option value="price-asc">Ú©ÙØªØ±ÛÙ ÙØ²ÛÙÙ</option>
+              <option value="price-desc">Ø¨ÛØ´ØªØ±ÛÙ ÙØ²ÛÙÙ</option>
+              <option value="duration-asc">Ú©ÙØªØ§ÙâØªØ±ÛÙ Ø²ÙØ§Ù Ø§Ø¬Ø±Ø§</option>
+            </select>
+					</div>
+				</div>
+
+				<div class="services-count-bar">
+					<span id="servicesCountSummary">Û±Û´ Ø®Ø¯ÙØª ÙØ¹Ø§Ù</span>
+					<span>ØªÙØ§ÙÛ ÙÛÙØªâÙØ§ Ø¨Ù ØªÙÙØ§Ù Ù Ø´Ø§ÙÙ Ù¾Ú© Ø¨ÙØ¯Ø§Ø´ØªÛ Ø§Ø³ØªØ±ÛÙ Ø§Ø³Øª.</span>
+				</div>
+
+				<div id="servicesMenuGrid" class="services-menu-grid"></div>
+			</div>
+		</section>
+
+		<!-- ======================================================================
+         05 â FULL INTERACTIVE MULTI-BARBER DAY & HOUR BOOKING STUDIO
+         ====================================================================== -->
+		<section id="booking-studio" class="section-block booking-studio-section" data-reveal>
+			<div class="container">
+				<div class="section-header-split">
+					<div>
+						<span class="section-eyebrow">Ø±Ø²Ø±Ù Ø¢ÙÙØ§ÛÙ Ù ÙÙØ±Û ÙÙØ¨Øª</span>
+						<h2 class="section-title">ØªØ¹ÛÛÙ Ø¢Ø±Ø§ÛØ´Ú¯Ø±Ø Ø±ÙØ² Ù Ø³Ø§Ø¹Øª Ø¯ÙÛÙ ÙØ±Ø§Ø¬Ø¹Ù</h2>
+						<p class="section-subtitle">
+							Ø¯Ø± Û´ Ú¯Ø§Ù Ø³Ø§Ø¯Ù ÙÙØ¨Øª Ø®ÙØ¯ Ø±Ø§ Ø«Ø¨Øª Ú©ÙÛØ¯. Ø³Ø§Ø¹ØªâÙØ§Û ÙÙØ§ÛØ´âØ¯Ø§Ø¯ÙâØ´Ø¯Ù ÙØ®ØªØµ ÙÙØ§Ù Ø¢Ø±Ø§ÛØ´Ú¯Ø± Ø§ÙØªØ®Ø§Ø¨Û Ø´ÙØ§Ø³Øª
+							Ù Ø¨ÙØ§ÙØ§ØµÙÙ Ø¨Ø±Ø§ÛØªØ§Ù Ø±Ø²Ø±Ù ÙÛâØ´ÙØ¯.
+						</p>
+					</div>
+				</div>
+
+				<form id="appointmentBookingForm" class="booking-studio-grid" novalidate>
+					<div class="booking-steps-column">
+						<!-- Step 1: Services -->
+						<div class="booking-step-card">
+							<div class="step-card-header">
+								<span class="step-num-badge">Û±</span>
+								<h3>Ø§ÙØªØ®Ø§Ø¨ Ø®Ø¯ÙØ§Øª ÙÙØ±Ø¯ ÙØ¸Ø±</h3>
+								<small>Ø§ÙÚ©Ø§Ù Ø§ÙØªØ®Ø§Ø¨ ÙÙØ²ÙØ§Ù ÚÙØ¯ Ø®Ø¯ÙØª</small>
+							</div>
+							<div id="bookingSelectedServicesBox" class="booking-services-chips"></div>
+						</div>
+
+						<!-- Step 2: Master Barber -->
+						<div class="booking-step-card">
+							<div class="step-card-header">
+								<span class="step-num-badge">Û²</span>
+								<h3>Ø§ÙØªØ®Ø§Ø¨ Ø¢Ø±Ø§ÛØ´Ú¯Ø± (Ø¨Ø± Ø§Ø³Ø§Ø³ Ø±ÙØ² Ù Ø³Ø§Ø¹Øª Ø­Ø¶ÙØ±)</h3>
+								<small>ÙØ± Ø§Ø³ØªØ§Ø¯Ú©Ø§Ø± Ø´ÛÙØª ÙØ¬Ø²Ø§ Ø¯Ø§Ø±Ø¯</small>
+							</div>
+							<div id="bookingBarberCards" class="booking-barber-cards"></div>
+						</div>
+
+						<!-- Step 3: Day & Exact Time Slot -->
+						<div class="booking-step-card" id="step-time-slots">
+							<div class="step-card-header">
+								<span class="step-num-badge">Û³</span>
+								<h3>Ø§ÙØªØ®Ø§Ø¨ Ø±ÙØ² Ù Ø³Ø§Ø¹Øª Ø®Ø§ÙÛ</h3>
+								<small>ØªÙÙÛÙ Û±Û° Ø±ÙØ² Ø¢ÛÙØ¯Ù</small>
+							</div>
+							<div id="bookingDaysStrip" class="days-scroll-strip" role="group"
+								aria-label="Ø§ÙØªØ®Ø§Ø¨ Ø±ÙØ² ÙØ±Ø§Ø¬Ø¹Ù"></div>
+							<div id="bookingTimeSlotsContainer" aria-live="polite"></div>
+						</div>
+
+						<!-- Step 4: Visitor Details -->
+						<div class="booking-step-card">
+							<div class="step-card-header">
+								<span class="step-num-badge">Û´</span>
+								<h3>ÙØ´Ø®ØµØ§Øª ÙØ±Ø§Ø¬Ø¹ÙâÚ©ÙÙØ¯Ù</h3>
+								<small>Ø§Ø±Ø³Ø§Ù Ú©Ø¯ Ø±ÙÚ¯ÛØ±Û ÙÙØ¨Øª</small>
+							</div>
+							<div class="booking-form-grid">
+								<div class="form-field">
+									<label for="clientFullName">ÙØ§Ù Ù ÙØ§Ù Ø®Ø§ÙÙØ§Ø¯Ú¯Û *</label>
+									<input type="text"
+                         id="clientFullName"
+                         name="fullName"
+                         placeholder="ÙØ«ÙØ§Ù: Ø¹ÙÛ ÙØ­ÙØ¯Û"
+                         autocomplete="name"
+                         required />
+								</div>
+								<div class="form-field">
+									<label for="clientMobile">Ø´ÙØ§Ø±Ù ÙÙØ¨Ø§ÛÙ Ø¬ÙØª ÙÙØ§ÙÙÚ¯Û *</label>
+									<input type="tel"
+                         id="clientMobile"
+                         name="mobile"
+                         dir="ltr"
+                         placeholder="09123456789"
+                         autocomplete="tel"
+                         required />
+								</div>
+								<div class="form-field full-span">
+									<label for="clientStyleNote">ØªÙØ¶ÛØ­ Ø¯ÙØ®ÙØ§Ù Ø¯Ø±Ø¨Ø§Ø±Ù ÙØ¯Ù ÙÙ ÛØ§ Ø±ÛØ´ (Ø§Ø®ØªÛØ§Ø±Û)</label>
+									<textarea id="clientStyleNote"
+                            rows="2"
+                            placeholder="ÙØ«ÙØ§Ù: Ú©ÙØ§Ø±ÙâÙØ§ Ø³Ø§ÛÙ ÙÙØ§ÛÙ Ø¨Ø®ÙØ±Ø¯ Ù Ø±ÙÛ Ø³Ø± ÙÙØ· Ø¨Ø§ ÙÛÚÛ ÙØ±ØªØ¨ Ø´ÙØ¯..."></textarea>
+								</div>
+							</div>
+							<div id="bookingFormError" class="form-error-banner" role="alert" hidden></div>
+						</div>
+					</div>
+
+					<!-- Sticky Digital Appointment Ticket Summary -->
+					<aside class="sticky-ticket-aside" aria-label="Ø®ÙØ§ØµÙ Ú©Ø§Ø±Øª ÙÙØ¨Øª Ø´ÙØ§">
+						<div class="digital-ticket-card">
+							<div class="ticket-header">
+								<strong>Ú©Ø§Ø±Øª ÙÙØ¨Øª Ø¯ÛØ¬ÛØªØ§Ù Ø¨ÙØ±Ø´</strong>
+								<span class="ticket-badge">Ø±Ø²Ø±Ù Ø¢ÙÛ</span>
+							</div>
+
+							<div id="stickyTicketBody"></div>
+
+							<button type="submit" class="btn btn-sky btn-lg btn-block">
+                <span>Ø«Ø¨Øª ÙØ·Ø¹Û ÙÙØ¨Øª Ù Ø¯Ø±ÛØ§ÙØª Ú©Ø¯ Ø±ÙÚ¯ÛØ±Û</span>
+                <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.3">
+                  <path d="M5 12.5l4.5 4.5L19 7.5"></path>
+                </svg>
+              </button>
+						</div>
+					</aside>
+				</form>
+			</div>
+		</section>
+
+		<!-- ======================================================================
+         06 â HYGIENE CRAFT, REVIEWS & ACCESSIBLE FAQ
+         ====================================================================== -->
+		<section id="trust" class="section-block" data-reveal>
+			<div class="container">
+				<div class="standards-strip">
+					<div class="standard-card">
+						<div class="standard-icon">
+							<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor"
+								stroke-width="2">
+								<path d="M12 2l7 4v6c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6l7-4z"></path>
+								<path d="M9 12l2 2 4-4"></path>
+							</svg>
+						</div>
+						<h3>Ø§Ø³ØªØ±ÛÙ Ø¯Ù ÙØ±Ø­ÙÙâØ§Û Ø§Ø¨Ø²Ø§Ø±</h3>
+						<p>Ø¶Ø¯Ø¹ÙÙÙÛ Ú©Ø§ÙÙ Ø´Ø§ÙÙâÙØ§ Ù ÙÛÚÛâÙØ§ Ø¯Ø± ÙØ­ÙØ¸Ù UV Ù Ø¨Ø§Ø²Ø´Ø¯Ù ØªÛØº ÛÚ©âØ¨Ø§Ø±ÙØµØ±Ù Ø¯Ø± Ø­Ø¶ÙØ± Ø´ÙØ§.</p>
+					</div>
+
+					<div class="standard-card">
+						<div class="standard-icon">
+							<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor"
+								stroke-width="2">
+								<circle cx="12" cy="12" r="9"></circle>
+								<path d="M12 7v5l3 2"></path>
+							</svg>
+						</div>
+						<h3>Ø§Ø­ØªØ±Ø§Ù ÙØ·ÙÙ Ø¨Ù Ø²ÙØ§Ù</h3>
+						<p>Ø¨Ø±ÙØ§ÙÙâØ±ÛØ²Û ÙÙØ¨ØªâÙØ§ Ø¨Ø± Ø§Ø³Ø§Ø³ ÙØ¯Øª ÙØ§ÙØ¹Û ÙØ± Ø®Ø¯ÙØª Ø§Ø³Øª ØªØ§ ÙØ±Ú¯Ø² Ø¯Ø± Ø³Ø§ÙÙ ÙØ¹Ø·Ù ÙÙØ§ÙÛØ¯.</p>
+					</div>
+
+					<div class="standard-card">
+						<div class="standard-icon">
+							<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor"
+								stroke-width="2">
+								<path d="M4 19h16M6 15l6-10 6 10H6z"></path>
+							</svg>
+						</div>
+						<h3>ÙØ­ØµÙÙØ§Øª Ø§Ø³ØªØ§ÛÙÛÙÚ¯ Ø§Ø³ØªØ§ÙØ¯Ø§Ø±Ø¯</h3>
+						<p>Ø§Ø³ØªÙØ§Ø¯Ù Ø§Ø² ØªØ§ÙØªâÙØ§Ø Ù¾ÙÙØ§Ø¯ÙØ§Û Ù¾Ø§ÛÙ Ø¢Ø¨ Ù ØªÙÙÛÚ©âÙØ§Û Ø§Ø³ØªØ§ÙØ¯Ø§Ø±Ø¯ Ø¨Ø¯ÙÙ Ø§ÛØ¬Ø§Ø¯ Ø´ÙØ±Ù ÛØ§ Ø³ÙÚ¯ÛÙÛ ÙÙ.</p>
+					</div>
+
+					<div class="standard-card">
+						<div class="standard-icon">
+							<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor"
+								stroke-width="2">
+								<rect x="3" y="5" width="18" height="14" rx="2"></rect>
+								<path d="M3 10h18"></path>
+							</svg>
+						</div>
+						<h3>Ø´ÙØ§ÙÛØª Ú©Ø§ÙÙ ÙØ²ÛÙÙâÙØ§</h3>
+						<p>ØªÙØ§Ù ØªØ¹Ø±ÙÙâÙØ§ Ù¾ÛØ´ Ø§Ø² Ø±Ø²Ø±Ù ÙØ´Ø®Øµ Ø§Ø³Øª Ù ÙÛÚ ÙØ²ÛÙÙ Ø§Ø¶Ø§ÙÛ ÙÙÚ¯Ø§Ù ØªØ³ÙÛÙ Ø¯Ø±ÛØ§ÙØª ÙÙÛâØ´ÙØ¯.</p>
+					</div>
+				</div>
+
+				<div class="reviews-faq-grid">
+					<div>
+						<span class="section-eyebrow">ØªØ¬Ø±Ø¨Ù ÙØ±Ø§Ø¬Ø¹ÛÙ</span>
+						<h2 class="section-title" style="margin-bottom: 1.25rem;">ÙØ¸Ø±Ø§Øª ÙØ´ØªØ±ÛØ§Ù Ø®Ø§ÙÙ Ù¾ÛØ±Ø§ÛØ´ Ø¨ÙØ±Ø´</h2>
+						<div id="reviewsGrid" class="reviews-stack"></div>
+					</div>
+
+					<div>
+						<span class="section-eyebrow">Ø±Ø§ÙÙÙØ§Û ÙÙØ¨ØªâØ¯ÙÛ</span>
+						<h2 class="section-title" style="margin-bottom: 1.25rem;">Ø³ÙØ§ÙØ§Øª Ù¾Ø±ØªÚ©Ø±Ø§Ø±</h2>
+						<div id="faqAccordionList" class="faq-list"></div>
+					</div>
+				</div>
+
+				<!-- Final Business-Specific Conversion Banner -->
+				<div class="final-cta-banner" style="margin-top: 4rem;">
+					<div>
+						<h2>Ø¢ÙØ§Ø¯Ù ØªØ¬Ø±Ø¨Ù ÛÚ© Ø§ØµÙØ§Ø­ Ø¯ÙÛÙ Ù Ø¨Ø¯ÙÙ Ø§ÙØªØ¸Ø§Ø± ÙØ³ØªÛØ¯Ø</h2>
+						<p>Ø§Ø³ØªØ§Ø¯Ú©Ø§Ø± Ø¯ÙØ®ÙØ§Ù Ø®ÙØ¯ Ø±Ø§ Ø§ÙØªØ®Ø§Ø¨ Ú©ÙÛØ¯ Ù Ø¯Ø± Ú©ÙØªØ± Ø§Ø² ÙÛÙ Ø¯ÙÛÙÙ ÙÙØ¨Øª ÙØ·Ø¹Û Ø®ÙØ¯ Ø±Ø§ Ø«Ø¨Øª ÙÙØ§ÛÛØ¯.</p>
+					</div>
+					<div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
+						<button type="button" class="btn btn-sky btn-lg" data-scroll-to="booking-studio">
+              Ø±Ø²Ø±Ù Ø¢ÙÙØ§ÛÙ ÙÙØ¨Øª ÙÙÛÙ Ø­Ø§ÙØ§
+            </button>
+						<button type="button" class="btn btn-ghost-light btn-lg" data-scroll-to="services">
+              ÙØ´Ø§ÙØ¯Ù Ø¬Ø¯ÙÙ ÙÛÙØªâÙØ§
+            </button>
+					</div>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<!-- Architectural Dark Navy Footer -->
+	<footer class="site-footer">
+		<div class="container">
+			<div class="footer-grid">
+				<div class="footer-col">
+					<div class="brand-logo" style="margin-bottom: 0.85rem;">
+						<span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 40 40" width="24" height="24" fill="none">
+                <g transform="translate(20 20) rotate(-28) translate(-20 -20)">
+                  <path d="M8 15.5L33 21.8L10 19.2Z" fill="#FFFFFF" />
+                  <path d="M8 24.5L33 18.2L10 20.8Z" fill="#38BDF8" />
+                  <circle cx="7.5" cy="14.2" r="3.6" stroke="#FFFFFF" stroke-width="1.8" />
+                  <circle cx="7.5" cy="25.8" r="3.6" stroke="#38BDF8" stroke-width="1.8" />
+                </g>
+              </svg>
+            </span>
+						<span class="brand-text-wrap">
+              <span class="brand-name-fa">Ø®Ø§ÙÙ Ù¾ÛØ±Ø§ÛØ´ Ø¨ÙØ±Ø´</span>
+						<span class="brand-name-en">BORESH GROOMING ATELIER</span>
+						</span>
+					</div>
+					<p style="margin: 0; font-size: var(--text-sm); line-height: 1.8;">
+						ÙÙÙØ¯Ø³Û Ø§Ø³ØªØ§ÛÙ ÙØ±Ø¯Ø§ÙÙ Ø¨Ø§ ØªÙØ±Ú©Ø² Ø¨Ø± Ú©ÙØªØ§ÙÛâÙØ§Û Ø¯ÙÛÙØ Ø¢ÙÚ©Ø§Ø±Ø¯ ØªØ®ØµØµÛ Ø±ÛØ´Ø Ø¨ÙØ¯Ø§Ø´Øª Ø¨ÛâÙÙØµ Ù ÙÙØ¨ØªâØ¯ÙÛ
+						ÙÙØ´ÙÙØ¯ Ø¨Ø¯ÙÙ ÙØ¹Ø·ÙÛ.
+					</p>
+				</div>
+
+				<div class="footer-col">
+					<h4>Ø¯Ø³ØªØ±Ø³Û Ø³Ø±ÛØ¹</h4>
+					<ul class="footer-links">
+						<li><a href="#barbers" data-scroll-to="barbers">Ø§Ø³ØªØ§Ø¯Ú©Ø§Ø±Ø§Ù Ù Ø§Ø³ÙØ§ÛØ¯Ø± ÙÙÙÙÙâÚ©Ø§Ø±</a></li>
+						<li><a href="#style-advisor" data-scroll-to="style-advisor">ÙØ´Ø§ÙØ± ÙÙØ´ÙÙØ¯ ÙØ±Ù ØµÙØ±Øª</a></li>
+						<li><a href="#services" data-scroll-to="services">ØªØ¹Ø±ÙÙ Ø®Ø¯ÙØ§Øª ÙØ±Ø¯Ø§ÙÙ</a></li>
+						<li><a href="#booking-studio" data-scroll-to="booking-studio">Ø«Ø¨Øª ÙÙØ¨Øª Ø¢ÙÙØ§ÛÙ</a></li>
+					</ul>
+				</div>
+
+				<div class="footer-col">
+					<h4>ÙØ´Ø§ÙÛ Ù Ø³Ø§Ø¹Ø§Øª Ù¾Ø°ÛØ±Ø´</h4>
+					<ul class="footer-links">
+						<li>ØªÙØ±Ø§ÙØ Ø¨ÙÙØ§Ø± ÙÙØ³ÙÙ ÙØ§ÙØ¯ÙØ§ (Ø¬Ø±Ø¯Ù)Ø ÙØ§ÙÛØ¯ Ø´Ø±ÙÛØ Ù¾ÙØ§Ú© Û²Û´</li>
+						<li>Ø´ÙØ¨Ù ØªØ§ Ù¾ÙØ¬âØ´ÙØ¨Ù: Û±Û°:Û°Û° Ø§ÙÛ Û²Û²:Û°Û°</li>
+						<li>Ø¬ÙØ¹ÙâÙØ§: Û±Û±:Û°Û° Ø§ÙÛ Û²Û°:Û³Û°</li>
+						<li><a href="tel:02126408910">ØªÙÙÙ Ø±Ø²Ø±Ù Ù ÙÙØ§ÙÙÚ¯Û: Û°Û²Û±-Û²Û¶Û´Û°Û¸Û¹Û±Û°</a></li>
+					</ul>
+				</div>
+			</div>
+
+			<div class="footer-bottom">
+				<span>Â© Û±Û´Û°Ûµ Ø®Ø§ÙÙ Ù¾ÛØ±Ø§ÛØ´ Ø¨ÙØ±Ø´ â Ø·Ø±Ø§Ø­ÛâØ´Ø¯Ù Ø¨Ù Ø¹ÙÙØ§Ù Ø¯ÙÙÛ Ù¾ÙØ±ØªÙÙÙÛÙ Ø¨Ø±Ø§Û ÙØ¬ÙÙØ¹Ù <strong>rajtm.ir/demos</strong></span>
+				<span>Ø±ÙÚ¯âØ¨ÙØ¯Û Ø§Ø®ØªØµØ§ØµÛ Ø³Ø±ÙÙâØ§ÛØ Ø¢Ø¨Û Ø¢Ø³ÙØ§ÙÛ Ù Ø³ÙÛØ¯ Ø¨Ø§ ØªØ¬Ø±Ø¨Ù Ú©Ø§Ø±Ø¨Ø±Û ÙØ§Ú©ÙØ´âÚ¯Ø±Ø§</span>
+			</div>
+		</div>
+	</footer>
+
+	<!-- Mobile-First Thumb Reach Sticky Bottom Bar -->
+	<div class="mobile-sticky-bar" aria-label="ÙÙØ§Ø± Ø¯Ø³ØªØ±Ø³Û Ø³Ø±ÛØ¹ ÙÙØ¨Ø§ÛÙ">
+		<div id="mobileBarSummary" class="mobile-bar-summary">
+			<strong>Û± Ø®Ø¯ÙØª â¢ Û³Û¸Û°,Û°Û°Û° ØªÙÙØ§Ù</strong>
+			<span>ÙØ¬ÙÙØ¹ Ø²ÙØ§Ù: Û´Ûµ Ø¯ÙÛÙÙ</span>
+		</div>
+		<div style="display: flex; gap: 0.45rem;">
+			<button type="button"
+              class="btn btn-ghost-light btn-sm"
+              data-open-modal="myBookingsDrawer"
+              aria-label="ÙÙØ¨ØªâÙØ§Û ÙÙ">
+        <span>ÙÙØ¨ØªâÙØ§</span>
+        <span class="count-badge" data-my-bookings-count hidden>Û°</span>
+      </button>
+			<button type="button" class="btn btn-sky btn-sm" data-scroll-to="booking-studio">
+        Ø±Ø²Ø±Ù Ø³Ø§Ø¹Øª
+      </button>
+		</div>
+	</div>
+
+	<!-- Portfolio Quick-View Lightbox Modal -->
+	<div id="portfolioLightboxModal" class="modal-backdrop" role="dialog" aria-modal="true"
+		aria-label="Ø¬Ø²Ø¦ÛØ§Øª ÙÙÙÙÙâÚ©Ø§Ø± Ø¢Ø±Ø§ÛØ´Ú¯Ø±" hidden>
+		<div class="modal-dialog">
+			<button type="button"
+              class="modal-close-btn"
+              data-close-modal="portfolioLightboxModal"
+              aria-label="Ø¨Ø³ØªÙ Ù¾ÙØ¬Ø±Ù">â</button>
+			<div id="portfolioLightboxBody"></div>
+		</div>
+	</div>
+
+	<!-- Booking Confirmed Pass Modal -->
+	<div id="bookingSuccessModal" class="modal-backdrop" role="dialog" aria-modal="true"
+		aria-label="Ú©Ø§Ø±Øª ØªØ§ÛÛØ¯ ÙÙØ¨Øª Ø±Ø²Ø±ÙØ´Ø¯Ù" hidden>
+		<div class="modal-dialog">
+			<button type="button"
+              class="modal-close-btn"
+              data-close-modal="bookingSuccessModal"
+              aria-label="Ø¨Ø³ØªÙ Ù¾ÙØ¬Ø±Ù">â</button>
+			<div id="bookingSuccessModalBody"></div>
+		</div>
+	</div>
+
+	<!-- My Saved Bookings Drawer -->
+	<div id="myBookingsDrawer" class="drawer-backdrop" role="dialog" aria-modal="true" aria-label="ÙÙØ¨ØªâÙØ§Û Ø«Ø¨ØªâØ´Ø¯Ù ÙÙ"
+		hidden>
+		<div class="side-drawer">
+			<div class="drawer-head">
+				<h3>ÙÙØ¨ØªâÙØ§Û Ø«Ø¨ØªâØ´Ø¯Ù ÙÙ</h3>
+				<button type="button" class="btn btn-xs btn-outline" data-close-modal="myBookingsDrawer">Ø¨Ø³ØªÙ</button>
+			</div>
+			<div id="myBookingsList"></div>
+		</div>
+	</div>
+
+	<!-- Mobile Navigation Drawer -->
+	<div id="mobileMenuDrawer" class="drawer-backdrop" role="dialog" aria-modal="true" aria-label="ÙÙÙÛ ÙØ§ÙØ¨Ø±Û ÙÙØ¨Ø§ÛÙ"
+		hidden>
+		<div class="side-drawer">
+			<div class="drawer-head">
+				<h3>Ø®Ø§ÙÙ Ù¾ÛØ±Ø§ÛØ´ Ø¨ÙØ±Ø´</h3>
+				<button type="button" class="btn btn-xs btn-outline" data-close-modal="mobileMenuDrawer">Ø¨Ø³ØªÙ</button>
+			</div>
+			<nav style="display: flex; flex-direction: column; gap: 0.65rem;">
+				<a href="#barbers" class="btn btn-outline btn-block" data-scroll-to="barbers">Ø§Ø³ØªØ§Ø¯Ú©Ø§Ø±Ø§Ù Ù ÙÙÙÙÙâÚ©Ø§Ø±
+					Ø§Ø³ÙØ§ÛØ¯Û</a>
+				<a href="#style-advisor" class="btn btn-outline btn-block" data-scroll-to="style-advisor">ÙØ´Ø§ÙØ± ÙÙØ´ÙÙØ¯
+					Ø§Ø³ØªØ§ÛÙ Ù ÙØ±Ù ØµÙØ±Øª</a>
+				<a href="#services" class="btn btn-outline btn-block" data-scroll-to="services">ÙÛØ³Øª Ø®Ø¯ÙØ§Øª Ù
+					ØªØ¹Ø±ÙÙâÙØ§</a>
+				<a href="#booking-studio" class="btn btn-primary btn-block" data-scroll-to="booking-studio">ÙÙØ¨ØªâØ¯ÙÛ
+					Ø¢ÙÙØ§ÛÙ</a>
+				<a href="#trust" class="btn btn-outline btn-block" data-scroll-to="trust">ÙØ¸Ø±Ø§Øª Ù Ø³ÙØ§ÙØ§Øª ÙØªØ¯Ø§ÙÙ</a>
+			</nav>
+		</div>
+	</div>
+
+	<!-- Live Toast Container -->
+	<div id="toastContainer" class="toast-container"></div>
+
+	<script src="js/config.js"></script>
+	<script src="js/effects.js"></script>
+	<script src="js/app.js"></script>
+</body>
+
+</html>
