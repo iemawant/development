@@ -388,14 +388,14 @@ Task #15 زمانی برای Review نهایی آماده است که:
 
 ### A2 update — Raj Industrial user-reported post-change (13 December 2026)
 
-The user clarified that Raj Industrial is a showcase demo and that all pages must canonicalize to the demo homepage `https://rajtm.ir/demos/raj-industrial/`. The user reports replacing every `rajindustrial.ir` occurrence on every page in hosting, with no page omitted.
+Management comment 7671296899 is controlling: each of the 73 Raj Industrial pages must canonicalize to its own exact Final URL, preserving its language and nested path; a shared homepage canonical is explicitly not the target. The user reports that the remaining 31 pages (industries 8, insights 9, services 1, solutions 13) have now been updated on hosting to follow this per-page self-canonical policy. This is OWNER_REPORTED pending a fresh 73-page live capture.
 
 This later direction differs from the earlier path-preserving self-canonical interpretation of management comment 7671296899. The discrepancy is explicitly recorded; management confirmation is required before treating the revised policy as jointly approved. No Issue comment is posted.
 
-The 73 matrix rows now record the shared-homepage expectation and the host change as OWNER_REPORTED. The 14:31 capture predates the reported change. A new read-only capture of all 73 source URLs must verify status/redirects, exactly one canonical per page, the exact shared canonical, and zero remaining old-host references across raw HTML. Do not edit production during verification.
+The 73 matrix rows now record the shared-homepage expectation and the host change as OWNER_REPORTED. The 14:31 capture predates the reported change. A new read-only capture of all 73 source URLs must verify status/redirects, exactly one canonical per page equal to that page's own source/final URL, and zero remaining old-host references across raw HTML. Do not edit production during verification.
 
 The 19 same-host decisions and RI7-132 are unchanged. Ten same-host canonical-only candidates still require current source inspection and local-only patch validation. See `ALL-eslahi/A2-RAJ-INDUSTRIAL-POSTCHANGE-OWNER-REPORT-2026-12-13.md`.
 
 **Current A2 status:** decision/matrix documentation updated; reported Raj Industrial host change pending independent verification; ten same-host local source/patch checks remain open.
 
-A PowerShell 5.1 read-only verifier is now stored at `ALL-eslahi/scripts/Task15-A2-RajIndustrial-PostChange-ReadOnly.ps1`. It contains the 73 approved source URLs, blocks automatic redirects, and checks HTTP status, one exact homepage canonical, and zero old-host references. Run on the owner's Desktop and review the resulting CSV/HTML capture before changing the status from OWNER_REPORTED to verified.
+A PowerShell 5.1 read-only verifier is now stored at `ALL-eslahi/scripts/Task15-A2-RajIndustrial-PostChange-ReadOnly.ps1`. It contains the 73 approved source URLs, blocks automatic redirects, and checks HTTP status, one exact per-page self-canonical, and zero old-host references. Run on the owner's Desktop and review the resulting CSV/HTML capture before changing the status from OWNER_REPORTED to verified.
