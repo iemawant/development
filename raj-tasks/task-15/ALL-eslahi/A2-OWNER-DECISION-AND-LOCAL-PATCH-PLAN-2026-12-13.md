@@ -95,3 +95,22 @@ No patch is generated from stale capture HTML, no whole-file replacement is prop
 
 **A2 — OWNER DECISIONS COMPLETE; LOCAL PATCH PREPARATION BLOCKED ON CURRENT SOURCE COPY.**  
 The 93-row decision requirement is satisfied. A2 must not be labelled fully implementation-complete until source inspection, minimal diffs, per-page canonical tests, non-regression checks, and rollback artifacts are completed. No production deployment is authorized.
+
+## 8. Later user clarification — Raj Industrial shared demo canonical (2026-12-13)
+
+The user subsequently clarified that Raj Industrial is a showcase demo and that, like the other demo pages, all 73 pages must canonicalize to the demo homepage `https://rajtm.ir/demos/raj-industrial/`. The user reports replacing every `rajindustrial.ir` occurrence on every page in hosting and says no page was missed.
+
+This is recorded as **OWNER_REPORTED**, not independently verified. The 73 corresponding matrix rows have been updated to carry the shared-homepage expectation, the reported host change, and the requirement for post-change recapture.
+
+**Policy conflict:** management comment 7671296899 was previously interpreted as requiring each page to self-canonicalize to its own final URL. That conflicts with this later user clarification. The latest user direction is documented, but management confirmation that the demo-wide homepage policy supersedes the earlier instruction is still required. No issue comment is being posted.
+
+Post-change checks still required for all 73 URLs:
+1. HTTP status and redirect behavior;
+2. exactly one canonical tag per response;
+3. canonical href exactly `https://rajtm.ir/demos/raj-industrial/`;
+4. zero `rajindustrial.ir` occurrences in raw HTML (including OG, hreflang, JSON-LD and internal references);
+5. no unexpected changes to routes, content, assets, language, robots directives, or navigation.
+
+The 14:31 capture remains pre-change evidence and is not post-change proof. The 19 same-host dispositions and RI7-132 are unchanged. The ten same-host canonical-only candidates still need current source inspection/local patch validation. No assistant production changes, deployment, redirects, robots/sitemap changes, indexing requests, issue comments, or board changes were made.
+
+See [A2 Raj Industrial post-change owner report](./A2-RAJ-INDUSTRIAL-POSTCHANGE-OWNER-REPORT-2026-12-13.md).
