@@ -16,8 +16,8 @@
 - RI7-019 Classic و RI7-037 Mahrokh: Capture پس از اصلاح تأیید کرد هر دو slash URL با 200 و یک canonical self کار می‌کنند و variant بدون slash با یک 301 به مقصد می‌رود.
 - RI7-004 تا RI7-007: در HTML خام SPA shell فاقد H1 هستند، اما مالک DOM رندرشده را با یک H1 برای هر صفحه تأیید کرده؛ False Positive و بدون Patch.
 - RI7-027 Ivan: دو H1 در دو route container؛ Home و Shop هرکدام یک H1 قابل مشاهده طبق تست گزارش‌شده مالک؛ بدون Patch heading.
-- Ambra: مالک جایگزینی همه ambra-eyewear با ambra را گزارش کرده؛ Capture پس از اصلاح برای تأیید OG/JSON-LD و دسترسی تصاویر/Shop لازم است.
-- Dig-e-Aval: مالک جایگزینی digeaval.example با rajtm.ir/demos/dig-e-aval را گزارش کرده؛ Capture پس از اصلاح و اعتبارسنجی URLهای JSON-LD لازم است.
+- Ambra: Capture پس از اصلاح HTTP 200، یک canonical، یک og:url مطابق canonical، سه JSON-LD و صفر occurrence از ambra-eyewear را تأیید کرد؛ asset fetch مستقل انجام نشده است.
+- Dig-e-Aval: Capture پس از اصلاح HTTP 200، یک canonical، یک JSON-LD و صفر occurrence از digeaval.example را تأیید کرد؛ URLهای JSON-LD به مسیر جدید اشاره می‌کنند. og:url وجود ندارد (یادداشت غیرمسدودکننده؛ خارج از معیار A1).
 
 ## Change control
-هیچ Production patch، Deploy، Rollback، درخواست Indexing یا Issue comment توسط دستیار انجام نشده است. Redirect/Canonical شامل Classic و Mahrokh با Capture پس از اصلاح PASS شده است. A1 تا دریافت Capture پس از اصلاح متادیتای Ambra و Dig-e-Aval، COMPLETE نهایی نیست.
+هیچ Production patch، Deploy، Rollback، درخواست Indexing یا Issue comment توسط دستیار انجام نشده است. Redirect/Canonical شامل Classic و Mahrokh با Capture پس از اصلاح PASS شده است. A1 / Activity 3 با Captureهای پس از اصلاح Ambra و Dig-e-Aval معیارهای پذیرش را تکمیل کرده است.
