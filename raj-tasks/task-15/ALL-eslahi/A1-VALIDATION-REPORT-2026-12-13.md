@@ -3,7 +3,7 @@
 - مرجع اجرایی: `raj-tasks/task-15/planing/eslahi.md`، بخش A1 (Activity 3)
 - Issue: `arshiayazdani2020-cmd/raj-web-ops#15`
 - تاریخ بررسی مستندات و Captureها: 2026-12-13
-- وضعیت: `IN_PROGRESS — محدود به دو تأیید پس از اصلاح و دو تصمیم محتوایی`
+- وضعیت: `IN_PROGRESS — Redirect/Canonical تکمیل؛ دو تأیید متادیتا پس از اصلاح باقی است`
 - Production change توسط دستیار: هیچ
 - Issue comment / Board change: هیچ
 
@@ -125,9 +125,43 @@ JSON-LD شامل `https://digeaval.example/`، تصویر زیر آن و `/menu.
 بخش هفت Finding اصلی تا حد زیادی تعیین تکلیف شده است:
 - چهار Redirect از نظر HTTP chain و مقصد فنی معتبرند.
 - Cherie False Positive است.
-- Classic و Mahrokh اصلاح‌شده گزارش شده‌اند، اما Capture پس از اصلاح لازم است.
+- Classic و Mahrokh با Capture پس از اصلاح تأیید شده‌اند؛ هر دو variant دارای redirect/canonical صحیح هستند.
 - چهار H1 خام به‌درستی به‌عنوان SPA shell false positive تفسیر می‌شوند و شواهد owner-run rendered DOM در رجیستر/Execution Log موجود است.
 - Ivan با دو route جدا و یک H1 قابل مشاهده در هر route، نقص چند H1 هم‌زمان ندارد؛ شواهد از نوع OWNER_REPORTED است.
-- دو ناسازگاری متادیتا (Ambra و Dig-e-Aval) نیازمند تصمیم مالک برای مسیرهای صحیح هستند؛ هیچ URL جایگزینی حدس زده نشده است.
+- مالک اصلاح Ambra و Dig-e-Aval را گزارش کرده است؛ Capture پس از اصلاح برای تأیید کامل لازم است.
 
-**A1 هنوز قابل اعلام COMPLETE نهایی نیست**؛ دو capture پس از اصلاح Canonical و دو تصمیم محتوایی بالا باقی مانده‌اند. این‌ها دقیقاً و با مسئول/سؤال ثبت شده‌اند. هیچ Production patch، Deploy، Rollback، درخواست Indexing یا Issue comment توسط دستیار انجام نشده است.
+**A1 هنوز قابل اعلام COMPLETE نهایی نیست**؛ فقط Capture پس از اصلاح Ambra و Dig-e-Aval برای تأیید نهایی متادیتا باقی مانده است. این‌ها دقیقاً و با مسئول/سؤال ثبت شده‌اند. هیچ Production patch، Deploy، Rollback، درخواست Indexing یا Issue comment توسط دستیار انجام نشده است.
+
+
+## 2.5 Post-fix Canonical Capture — 2026-12-13 11:46:50
+
+- مالک بسته `Task15-A1-PostFix-20261213-114650.zip` را ارسال کرد.
+- اندازه: 9,455 bytes
+- SHA-256: `ef53d0a374674f2b57a1f19e13a41563924b43d858ece003b806c3e0d711cbca`
+- چهار variant بررسی شدند: Classic slash/no-slash و Mahrokh slash/no-slash.
+- هر دو URL slashدار مستقیماً HTTP 200 می‌دهند و دقیقاً یک canonical self-referential با slash پایانی دارند.
+- هر دو URL بدون slash دقیقاً یک 301 به نسخه slashدار می‌دهند؛ مقصد 200 است و HTML مقصد دقیقاً یک canonical صحیح با slash پایانی دارد.
+- Headerها Location مورد انتظار را نشان می‌دهند؛ زنجیره redirect یک‌مرحله‌ای است و خطای HTTP در CSV خالی است.
+- نتیجه: RI7-019 Classic و RI7-037 Mahrokh از نظر Redirect و Canonical پس از اصلاح، `PASS — OWNER_RUN_POSTFIX_CAPTURE` هستند.
+- این بسته DOM/H1 را اندازه‌گیری نکرده است؛ نتیجه‌ای درباره H1 جدید از این Capture استخراج نمی‌شود.
+- Raw HTMLهای چهارگانه و headerها در ZIP ارسالی مالک هستند؛ SHA-256 بالا برای provenance ثبت شده است.
+
+### اصلاح وضعیت دو تغییر متادیتا
+
+پس از Capture قبلی، مالک گزارش کرده است:
+- تمام ارجاعات `ambra-eyewear` در هاست به `ambra` تغییر داده شده‌اند.
+- تمام ارجاعات `digeaval.example` به `rajtm.ir/demos/dig-e-aval` تغییر داده شده‌اند.
+
+این دو مورد اکنون `OWNER_REPORTED_FIXED_PENDING_RECAPTURE` هستند، نه `DECISION_REQUIRED`. هنوز Capture پس از اصلاح برای اثبات حذف تمام occurrenceها و صحت URL نهایی OG/JSON-LD دریافت نشده است. در مورد Dig-e-Aval، مقدار جایگزین باید URL کامل و قابل resolve باشد؛ رشته جایگزین گزارش‌شده به‌تنهایی تست دسترسی asset/menu را اثبات نمی‌کند.
+
+### وضعیت نهایی به‌روزشده
+
+- چهار Redirect اصلی: PASS.
+- Cherie canonical: False Positive.
+- Classic و Mahrokh: PASS با Capture پس از اصلاح.
+- چهار SPA H1: False Positive طبق شواهد DOM تأییدشده توسط مالک؛ DOM ZIP خراب قبلی به‌عنوان شاهد منفی استفاده نشده است.
+- Ivan: بدون Patch؛ شواهد route-based مالک حفظ شده است.
+- Ambra metadata: اصلاح گزارش‌شده، منتظر Capture پس از اصلاح.
+- Dig-e-Aval JSON-LD: اصلاح گزارش‌شده، منتظر Capture پس از اصلاح.
+
+بنابراین بخش Redirect/Canonical فعالیت A1 تکمیل و تأیید شده است. کل A1 تا دریافت Capture پس از اصلاح Ambra و Dig-e-Aval هنوز `IN_PROGRESS` می‌ماند. هیچ Production patch، Deploy، Rollback، درخواست Indexing یا Issue comment توسط دستیار انجام نشده است.
