@@ -152,3 +152,20 @@ The current editable source inventory at `A14-DEC/Task15-A2-Source-Inventory-202
 - RI7-132: keep Volta self-canonical at rajtm.ir.
 - Missing `og:url`: out of scope; no action.
 - No issue comment or Project Board status change.
+## 9. Final live recapture independently reviewed — 2026-12-14 12:53
+
+The capture at `A14-DEC/Task15-A2-Final-Live-Recapture-20261214-125306/` has been reviewed using both its CSV/summary and all ten raw HTML files. The generated PowerShell summary reports REVIEW REQUIRED, but its detailed errors are script-side array/parameter-binding defects and conflict with the captured HTML.
+
+Independent raw-HTML review confirms:
+- HTTP 200: 10/10.
+- Requested URL equals final URL: 10/10.
+- Exactly one exact expected self-canonical: 10/10.
+- Existing `og:url`: 5/5 present tags exactly match the expected self URL.
+- `og:url` absent: 5 pages (Banafsheh, Elora Beauty, Rahgozar, Shekofeh, Shoko); explicitly out of scope and not failures.
+- One JSON-LD block per page; independent JSON parsing succeeds: 10/10.
+- Arka Phone JSON-LD contains `@type: MobilePhoneStore`; the previous invalid type is absent.
+- Targeted legacy alias scan: 10/10 PASS, within the script's limited alias list.
+
+The PowerShell report incorrectly counts absent OG tags as one empty tag, and its JSON parsing throws `System.Object[]` parameter conversion errors on every page. It also marks Arka's schema check failed despite the raw HTML showing `MobilePhoneStore`. Therefore do not quote the script's 0/10 overall result as a site failure. Full independent findings: [A2 Final Live Recapture Review](./A2-FINAL-LIVE-RECAPTURE-2026-12-14.md).
+
+**Updated ten-page status: PASS by independent review of raw captured HTML.** The script requires repair before reuse. This does not itself close all A2 matrix rows; the full 93-row matrix still needs final reconciliation. No Issue comment or Board change.
