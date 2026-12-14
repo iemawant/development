@@ -103,3 +103,18 @@ undefined
 - The 14:31 capture is pre-change and cannot verify the user's hosting edits. A read-only recapture of all 73 URLs is still pending.
 - Ten same-host canonical-only candidates still require current editable source inspection and local-only patch validation. RI7-132 and nine same-host KEEP dispositions remain unchanged.
 - No assistant production changes, deployment, redirect/robots/sitemap changes, indexing requests, issue comments, or Project Board changes.
+
+
+## 2026-12-14 — A1 / Activity 3 final reconciliation and completion
+
+- A1 report, findings matrix, post-fix capture manifests, Activity 3 scope/acceptance criteria, and existing execution records were re-read.
+- Four index.html aliases (RI7-013, RI7-022, RI7-042, RI7-129): owner-run evidence records one 301 to the matching directory URL and final HTTP 200, with a self-canonical at destination. Source href search was limited to 53 Sitemap URLs; no source href was found there. No broader inlink absence is claimed.
+- RI7-018 Cherie: HTTP 200 and one matching self-canonical; false positive.
+- RI7-019 Classic and RI7-037 Mahrokh: owner-run post-fix capture confirms slash URL 200 + exactly one self-canonical, and no-slash variant one 301 to slash URL then 200. Both PASS.
+- RI7-004–RI7-007: rendered DOM one-H1 result remains owner-verified in existing Findings Register / earlier execution evidence. Six zero-byte DOM outputs from the 11:13 ZIP are invalid and were not used as negative evidence.
+- RI7-027 Ivan: Home and Shop each one visible H1 per owner-reported route test; retain ACCEPTED_WITH_LIMITATION, no heading patch.
+- Ambra post-fix capture: HTTP 200, one self-canonical, matching og:url, three JSON-LD blocks, zero legacy ambra-eyewear occurrence. Asset/Shop endpoints not independently fetched.
+- Dig-e-Aval post-fix capture: HTTP 200, one self-canonical, one JSON-LD block, zero digeaval.example occurrence. og:url absent in that capture; owner later reported insertion but no post-insertion capture was reviewed. This optional OG observation is outside A1 acceptance criteria. Image/menu endpoints not independently fetched.
+- Updated A1 validation report, evidence README, detailed A1 findings matrix, main Findings Register A1 rows, and plan progress table.
+- A1 / Activity 3 = COMPLETE against the acceptance criteria in planing/eslahi.md. Evidence provenance and scope limits remain explicit; no independent network execution is claimed.
+- Production changes / deploy / rollback / indexing requests by assistant: 0. Issue comments: 0. Board changes / issue closure: 0.
