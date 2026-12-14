@@ -133,3 +133,18 @@ The 10 Same-host candidates remain blocked because the repository contains captu
 **Current status:** 73-page live verification complete; overall A2 remains NOT CLOSED pending current source inspection, local-only patches/tests/rollback for the ten Same-host candidates, and current Work-source inspection for RI7-025. No production changes, issue comments, or board changes were made.
 
 See A2-FINAL-RECONCILIATION-2026-12-14.md for the complete evidence summary and remaining closure checklist.
+
+## 10. Superseding execution update — 2026-12-14
+
+See [A2 Same-host change record and remaining verification](./A2-SAME-HOST-OWNER-REPORTED-CHANGES-2026-12-14.md) and [A2 Final Evidence Reconciliation](./A2-FINAL-RECONCILIATION-2026-12-14.md#8-superseding-same-host-and-work-source-update--2026-12-14).
+
+- Current source inventory now exists for all ten Same-host target folders and `work.html`; the earlier source-missing blocker is no longer accurate for these targets.
+- The current Work source report contains the `/demos/raj-industrial/` card link and does not list `/demos/industrial-demo/`. RI7-025 current-source link check is complete; its 404 lifecycle remains separate.
+- User-reported hosting edits for the ten Same-host candidates are recorded as `OWNER_REPORTED`, not as assistant-executed changes. The controlling owner instruction authorized local-only preparation/testing; no production action was performed by this assistant.
+- The 12:12:28 live capture is pre-final-edit evidence, not final post-change verification. It showed 10/10 HTTP 200, 10/10 no redirect, and 9/10 canonical exact matches.
+- Missing `og:url` is explicitly out of scope per the user's instruction. Existing `og:url` values should be checked for alignment; absent tags should not be added or counted as failures.
+- The supplied Ambra `shop.html` currently has malformed canonical `https://rajtm.ir/demos//shop.html`; correct it to `https://rajtm.ir/demos/ambra/shop.html` before final recapture.
+- The supplied Arka Phone JSON-LD uses unrecognized Schema.org type `arka-phonePhoneStore`; use `MobilePhoneStore` for the described mobile phone retailer, subject to factual property review.
+- Banafsheh's supplied replacement JSON-LD removes the old alias; Voltage's supplied canonical and OG URL are correctly slash-terminated.
+
+**Updated status:** 73-page industrial live verification PASS; current Work-source check complete; ten Same-host final live recapture pending; A2 remains NOT CLOSED. No Issue comment or Project Board change.
