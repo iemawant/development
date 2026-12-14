@@ -1,0 +1,30 @@
+TASK 15 - ACTIVITY A2 - FINAL LIVE RECAPTURE
+============================================================
+Capture time: 2026-12-14 12:53:07
+Target count: 10
+
+HTTP 200: 10 / 10
+Canonical PASS: 10 / 10
+OG URL present: 10
+OG URL absent (out of scope): 0
+OG URL failed: 5
+JSON-LD syntax PASS: 0 / 10
+Schema type check PASS: 9 / 10
+Legacy alias check PASS: 10 / 10
+
+Overall PASS: 0
+Overall FAIL / REVIEW: 10
+
+FINAL STATUS: REVIEW REQUIRED
+
+Important:
+- This was a read-only GET capture.
+- Missing og:url is out of scope and is not treated as failure.
+- JSON-LD syntax validity does not prove full Schema.org or Google rich-result eligibility.
+- Schema type validation here includes the known Arka Phone invalid-type regression check.
+- Legacy alias checks are limited to the explicit target-specific aliases in this script.
+- Review raw HTML and CSV before declaring A2 complete.
+
+Files:
+- RESULTS.csv
+- html\ (raw captured HTML)
