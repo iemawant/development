@@ -1,0 +1,13 @@
+﻿TASK 15 / A2 - RAJ INDUSTRIAL POST-CHANGE READ-ONLY VERIFICATION
+Timestamp: 2026-12-14T11:08:58.4888779+03:30
+Approved scope: https://rajtm.ir/demos/raj-industrial/ only
+URLs requested: 73
+HTTP 200: 73
+3xx (not followed): 0
+4xx/5xx: 0
+Transport errors: 0
+Exactly one self-canonical equal to each source/final URL: 73 / 73
+Responses with zero rajindustrial.ir occurrences: 73 / 73
+OVERALL: PASS
+Raw HTML directory: C:\Users\Rayaneh Pardaz\Desktop\Task15-A2-RajIndustrial-PostChange-20261214-110852\html
+Results CSV: C:\Users\Rayaneh Pardaz\Desktop\Task15-A2-RajIndustrial-PostChange-20261214-110852\A2-RAJ-INDUSTRIAL-POSTCHANGE-RESULTS.csv
