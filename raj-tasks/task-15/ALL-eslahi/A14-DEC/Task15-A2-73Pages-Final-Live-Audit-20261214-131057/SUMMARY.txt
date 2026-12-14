@@ -1,0 +1,33 @@
+﻿TASK 15 - ACTIVITY A2
+FINAL LIVE SOURCE AUDIT
+Date: 2026-12-14 13:11:05
+Target: https://rajtm.ir/demos/raj-industrial
+
+EXPECTED PAGES: 73
+PROCESSED PAGES: 73
+HTML CAPTURED: 73
+
+HTTP 200: 73
+HTTP OTHER / FAILED: 0
+
+CANONICAL PASS: 73
+CANONICAL MISSING: 0
+CANONICAL DUPLICATE: 0
+CANONICAL MISMATCH / INVALID: 0
+
+TOTAL JSON-LD: 203
+VALID JSON-LD: 203
+INVALID JSON-LD: 0
+
+LEGACY DOMAIN MATCH ROWS: 0
+
+IMPORTANT:
+- This was a live, read-only HTTP audit.
+- No website files were modified.
+- HTML files are saved in the html directory.
+- HTTP errors are saved in the errors directory.
+- Hreflang targets are recorded for manual/automated reconciliation.
+- JSON-LD validation checks JSON syntax, not schema.org semantic validity.
+- Legacy-domain matches require contextual review.
+
+OUTPUT: C:\Users\Rayaneh Pardaz\Desktop\Task15-A2-73Pages-Final-Live-Audit-20261214-131057
