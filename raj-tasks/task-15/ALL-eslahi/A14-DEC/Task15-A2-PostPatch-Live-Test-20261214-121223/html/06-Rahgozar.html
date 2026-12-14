@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>رهگذر — آژانس سفرهای روایت‌محور | طراحی سفر اختصاصی</title>
+	<meta name="description"
+		content="رهگذر یک آژانس گردشگری روایت‌محور است. ما تور نمی‌فروشیم؛ برای هر مسافر یک داستان سفر اختصاصی طراحی می‌کنیم. از کویر لوت تا سواحل هرمز، از جنگل‌های هیرکانی تا کوچه‌های شیراز." />
+	<meta name="theme-color" content="#111814" />
+	<link rel="canonical" href="https://rajtm.ir/demos/rahgozar/" />
+	<meta property="og:title" content="رهگذر — آژانس سفرهای روایت‌محور" />
+	<meta property="og:description" content="سفر را از کاتالوگ انتخاب نکن، زندگی کن. طراحی سفر اختصاصی با رهگذر." />
+	<meta property="og:type" content="website" />
+	<meta property="og:image" content="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200" />
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link
+		href="https://fonts.googleapis.com/css2?family=Vazirmatin:wght@300;400;500;700;900&family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..900,0..100,0..1&display=swap"
+		rel="stylesheet">
+	<link rel="stylesheet" href="styles.css" />
+	<script src="/assets/rajh-demo.js"></script>
+	<link rel="stylesheet" href="/assets/rajh-demo.css">
+	<script type="application/ld+json">
+		{
+    "@context":"https://schema.org",
+    "@type":"TravelAgency",
+    "name":"رهگذر",
+    "alternateName":"Rahgozar",
+    "description":"آژانس طراحی سفرهای روایت‌محور و اختصاصی",
+    "url":"https://rajtm.ir/demos/rahgozar",
+    "telephone":"+98-21-8820-4410",
+    "address":{"@type":"PostalAddress","addressLocality":"تهران","addressCountry":"IR"},
+    "priceRange":"$$",
+    "sameAs":["https://instagram.com/rahgozar.travel"]
+  }
+	</script>
+</head>
+
+<body>
+	<div class="grain" aria-hidden="true"></div>
+
+	<!-- NAV -->
+	<nav class="nav" id="nav">
+		<div class="nav__inner">
+			<a class="nav__logo" href="#">
+				<span class="logo-mark">ر</span>
+				<span class="logo-type">
+          <b>رهگذر</b>
+          <i>RAHGOZAR — 2018</i>
+        </span>
+			</a>
+			<div class="nav__links" id="navLinks">
+				<a href="#journeys">سفرها</a>
+				<a href="#builder">سفرت را بساز</a>
+				<a href="#journal">روزنامه سفر</a>
+				<a href="#how">چطور کار می‌کنیم</a>
+			</div>
+			<div class="nav__actions">
+				<button class="icon-btn" id="searchBtn" aria-label="جستجو">
+          <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M10 2a8 8 0 105.293 14.293l4.707 4.707 1.414-1.414-4.707-4.707A8 8 0 0010 2zm0 2a6 6 0 110 12A6 6 0 0110 4z"/></svg>
+        </button>
+				<button class="icon-btn" id="wishlistBtn" aria-label="علاقه‌مندی‌ها">
+          <svg viewBox="0 0 24 24" width="18" height="18"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M12 20l-1.5-1.3C5 13.5 2 11 2 8.2 2 5.5 4.2 3.5 7 3.5c1.6 0 3.1.8 4 2 1-1.2 2.4-2 4-2 2.8 0 5 2 5 4.7 0 2.8-3 5.3-8.5 10.5L12 20z"/></svg>
+          <span class="badge" id="wishlistCount">0</span>
+        </button>
+				<button class="btn btn--ghost nav__cta-mobile-hide" id="cartBtn">
+          لیست سفر <span id="cartCount">0</span>
+        </button>
+				<button class="btn btn--primary" id="openBuilderBtn">طراحی سفر</button>
+				<button class="nav__burger" id="burger" aria-label="منو">
+          <span></span><span></span>
+        </button>
+			</div>
+		</div>
+	</nav>
+
+	<!-- MOBILE MENU -->
+	<div class="mobile-menu" id="mobileMenu">
+		<div class="mobile-menu__head">
+			<span>فهرست</span>
+			<button id="closeMobile" class="icon-btn">✕</button>
+		</div>
+		<a href="#journeys">سفرها</a>
+		<a href="#builder">سفرت را بساز</a>
+		<a href="#journal">روزنامه</a>
+		<a href="#how">رویکرد</a>
+		<div class="mobile-menu__foot">
+			<p>هر سفر یک روایت است.<br>روایت تو چیست؟</p>
+			<button class="btn btn--primary btn--full">شروع گفتگو در واتساپ</button>
+		</div>
+	</div>
+
+	<!-- HERO -->
+	<header class="hero">
+		<div class="hero__bg">
+			<svg viewBox="0 0 1200 600" preserveAspectRatio="none" class="hero__topo" aria-hidden="true">
+				<path d="M0 120 Q300 80 600 140 T1200 120" fill="none" stroke="#E8E0D0" stroke-width="1"
+					opacity="0.8" />
+				<path d="M0 200 Q300 160 600 220 T1200 200" fill="none" stroke="#E8E0D0" stroke-width="1"
+					opacity="0.6" />
+				<path d="M0 280 Q300 240 600 300 T1200 280" fill="none" stroke="#E8E0D0" stroke-width="1"
+					opacity="0.5" />
+				<path d="M0 360 Q400 320 800 380 T1200 360" fill="none" stroke="#E8E0D0" stroke-width="1"
+					opacity="0.4" />
+			</svg>
+		</div>
+		<div class="container hero__grid">
+			<div class="hero__content">
+				<div class="eyebrow reveal"><span class="dot"></span> آژانس سفرهای روایت‌محور — از ۱۳۹۷</div>
+				<h1 class="hero__title">
+					<span class="line reveal" style="--d:0.05s">سفر،</span>
+					<span class="line serif reveal" style="--d:0.15s">روایتی‌ست</span>
+					<span class="line reveal" style="--d:0.25s">که <em>زندگی</em> می‌کنی</span>
+				</h1>
+				<p class="hero__desc reveal" style="--d:0.35s">
+					ما کاتالوگ تور نمی‌فروشیم. برای تو، با توجه به حال و هوایت، زمانت و آدم‌های کنارت، یک مسیر اختصاصی
+					می‌سازیم. از اقامت در خانه‌ی بلوطی هیرکانی تا شب‌مانی زیر آسمان کویر لوت.
+				</p>
+				<div class="hero__actions reveal" style="--d:0.45s">
+					<button class="btn btn--primary btn--lg" id="heroCTA">طراحی سفر من — رایگان</button>
+					<button class="btn btn--ghost btn--lg" id="heroSecondary">دیدن سفرهای آماده <span>↗</span></button>
+				</div>
+				<div class="hero__meta reveal" style="--d:0.55s">
+					<div class="meta-item"><b>۳۲۰+</b><span>سفر طراحی‌شده</span></div>
+					<div class="meta-item"><b>۴.۹/۵</b><span>رضایت مسافران</span></div>
+					<div class="meta-item"><b>۴۰</b><span>مقصد بکر</span></div>
+				</div>
+			</div>
+			<div class="hero__visual">
+				<div class="visual-stack">
+					<div class="v-card v-card--1 reveal" style="--d:0.2s">
+						<img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80" alt="کویر لوت" loading="eager" />
+						<div class="v-card__label"><span>لوت • ۳ شب</span><b>سکوت مطلق</b></div>
+					</div>
+					<div class="v-card v-card--2 reveal" style="--d:0.35s">
+						<img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600&q=80" alt="جنگل" loading="eager" />
+						<div class="v-card__label"><span>هیرکانی • ۲ شب</span><b>خانه بلوطی</b></div>
+					</div>
+					<div class="v-card v-card--3 reveal" style="--d:0.5s">
+						<img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?w=600&q=80" alt="هرمز" loading="eager" />
+						<div class="v-card__pin">● در حال سفر — سارا و کیان، هرمز</div>
+					</div>
+				</div>
+				<div class="hero__stamp reveal" style="--d:0.6s">
+					<svg viewBox="0 0 100 100" width="92" height="92">
+						<circle cx="50" cy="50" r="48" fill="none" stroke="#111814" stroke-dasharray="4 4" /><text
+							font-size="7" font-family="Fraunces" letter-spacing="1.5">
+							<textPath href="#circlePath">RAHGOZAR • DESIGNED JOURNEYS • SINCE 2018 • </textPath>
+						</text>
+						<defs>
+							<path id="circlePath" d="M50 10 A40 40 0 1 1 49.9 10" />
+						</defs>
+					</svg>
+					<span>هرمز<br>۱۴۰۳</span>
+				</div>
+			</div>
+		</div>
+	</header>
+
+	<!-- MARQUEE -->
+	<div class="marquee" aria-hidden="true">
+		<div class="marquee__track">
+			<span>شیراز • </span><span>هرمز • </span><span>ماسوله • </span><span>کویر لوت • </span><span>قلعه رودخان • </span><span>چابهار • </span><span>اورامان • </span><span>کلوت شهداد • </span>
+			<span>شیراز • </span><span>هرمز • </span><span>ماسوله • </span><span>کویر لوت • </span><span>قلعه رودخان • </span><span>چابهار • </span><span>اورامان • </span><span>کلوت شهداد • </span>
+		</div>
+	</div>
+
+	<!-- PROMISE -->
+	<section class="promise">
+		<div class="container promise__grid">
+			<div class="promise__left">
+				<h2 class="section-title">ما تور نمی‌فروشیم،<br><span class="serif">روایت می‌سازیم.</span></h2>
+			</div>
+			<div class="promise__right">
+				<p>تفاوت رهگذر این است: سفر از یک فایل PDF شروع نمی‌شود، از یک گفتگوی یک‌ساعته شروع می‌شود. می‌پرسیم اهل
+					سکوتی یا هیاهو؟ طلوع را دوست داری یا غروب؟ با کی سفر می‌کنی؟ بعد مسیر را مثل یک داستان کوتاه
+					می‌نویسیم.</p>
+				<div class="promise__points">
+					<div><b>۰۱</b><span>اقامت‌های منتخب، نه هتل‌های زنجیره‌ای</span></div>
+					<div><b>۰۲</b><span>راهنمای محلیِ قصه‌گو، نه لیدرِ بلندگو به دست</span></div>
+					<div><b>۰۳</b><span>زمان آزادِ عمدی در برنامه، نه دویدن از جاذبه به جاذبه</span></div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- MOOD EXPLORER (Signature) -->
+	<section class="moods" id="builderAnchor">
+		<div class="container">
+			<div class="section-head">
+				<div>
+					<div class="eyebrow">نقشه‌ی حال و هوا — تعامل امضایی</div>
+					<h2>الان دلت کجا می‌خواهد باشد؟</h2>
+				</div>
+				<p>به جای انتخاب از روی نقشه، از روی حس انتخاب کن. هر حال و هوا یک جهان متفاوت است.</p>
+			</div>
+			<div class="moods__grid" id="moodGrid">
+				<!-- JS injects -->
+			</div>
+		</div>
+	</section>
+
+	<!-- BUILDER (Signature Interaction) -->
+	<section class="builder" id="builder">
+		<div class="container builder__grid">
+			<div class="builder__controls">
+				<div class="eyebrow">سفرت را بساز — پیش‌نمایش زنده</div>
+				<h3>سه سوال، یک مسیر پیشنهادی</h3>
+
+				<div class="control-group">
+					<label>حال و هوا</label>
+					<div class="pills" id="pillMood">
+						<button data-value="desert" class="pill active">کویری و خلوت</button>
+						<button data-value="forest" class="pill">جنگلی و مه‌آلود</button>
+						<button data-value="sea" class="pill">ساحلی و رنگی</button>
+						<button data-value="culture" class="pill">شهری و فرهنگی</button>
+					</div>
+				</div>
+				<div class="control-group">
+					<label>چند روز وقت داری؟</label>
+					<div class="pills" id="pillDays">
+						<button data-value="2" class="pill">۲ روزه</button>
+						<button data-value="3" class="pill active">۳ روزه</button>
+						<button data-value="5" class="pill">۵ روزه</button>
+						<button data-value="7" class="pill">یک هفته</button>
+					</div>
+				</div>
+				<div class="control-group">
+					<label>با کی می‌روی؟</label>
+					<div class="pills" id="pillComp">
+						<button data-value="solo" class="pill">تنها</button>
+						<button data-value="couple" class="pill active">دو نفره</button>
+						<button data-value="friends" class="pill">دوستان</button>
+						<button data-value="family" class="pill">خانواده</button>
+					</div>
+				</div>
+
+				<div class="builder__hint">
+					<svg viewBox="0 0 24 24" width="16" height="16">
+						<path fill="currentColor"
+							d="M12 2a10 10 0 1010 10A10 10 0 0012 2zm0 18a8 8 0 118-8 8 8 0 01-8 8zm1-13h-2v6h2zm0 8h-2v2h2z" />
+					</svg>
+					این یک پیشنهاد زنده است. تیم رهگذر آن را با جزئیات، اقامت و هزینه دقیق برایت شخصی‌سازی می‌کند.
+				</div>
+			</div>
+
+			<div class="builder__preview" id="builderPreview">
+				<!-- JS injects -->
+			</div>
+		</div>
+	</section>
+
+	<!-- JOURNEYS -->
+	<section class="journeys" id="journeys">
+		<div class="container">
+			<div class="journeys__head">
+				<div>
+					<div class="eyebrow">سفرهای طراحی‌شده</div>
+					<h2>از پیش طراحی شده، اما قابل شخصی‌سازی</h2>
+				</div>
+				<div class="journeys__tools">
+					<div class="search-box">
+						<input id="searchInput" placeholder="جستجوی مقصد، حس، فصل..." />
+						<svg viewBox="0 0 24 24" width="16" height="16">
+							<path fill="currentColor"
+								d="M10 2a8 8 0 105.293 14.293l4.707 4.707 1.414-1.414-4.707-4.707A8 8 0 0010 2zm0 2a6 6 0 110 12A6 6 0 0110 4z" />
+						</svg>
+					</div>
+					<select id="sortSelect" class="select">
+            <option value="featured">پیشنهادی</option>
+            <option value="price-asc">ارزان‌ترین</option>
+            <option value="price-desc">لوکس‌ترین</option>
+            <option value="days-asc">کوتاه‌ترین</option>
+            <option value="rating">محبوب‌ترین</option>
+          </select>
+				</div>
+			</div>
+
+			<div class="filter-bar">
+				<div class="filter-chips" id="filterChips">
+					<button class="chip active" data-filter="all">همه</button>
+					<button class="chip" data-filter="desert">کویری</button>
+					<button class="chip" data-filter="forest">جنگلی</button>
+					<button class="chip" data-filter="sea">ساحلی</button>
+					<button class="chip" data-filter="culture">فرهنگی</button>
+				</div>
+				<div class="filter-meta"><span id="resultCount">۱۲</span> سفر پیدا شد</div>
+			</div>
+
+			<div class="journeys__grid" id="journeysGrid">
+				<!-- JS -->
+			</div>
+		</div>
+	</section>
+
+	<!-- ITINERARY SPOTLIGHT -->
+	<section class="spotlight">
+		<div class="container spotlight__grid">
+			<div class="spotlight__map">
+				<div class="map-paper">
+					<svg viewBox="0 0 400 520" class="route-svg" id="routeSvg">
+						<path id="routePath" d="M80 80 C120 120 180 100 200 160 S260 240 220 300 S180 380 240 440"
+							fill="none" stroke="#111814" stroke-width="1.5" stroke-dasharray="6 8" />
+						<g id="routeDots"></g>
+					</svg>
+					<div class="map-labels">
+						<span style="top:12%;left:18%">تهران</span>
+						<span style="top:32%;left:52%">کاشان</span>
+						<span style="top:58%;left:48%">یزد</span>
+						<span style="top:86%;left:62%">شهداد</span>
+					</div>
+					<div class="map-grain"></div>
+				</div>
+			</div>
+			<div class="spotlight__content">
+				<div class="eyebrow">مسیر هفته — انتخاب سردبیر</div>
+				<h2>از حیاط‌های کاشان<br><span class="serif">تا سکوت کلوت‌ها</span></h2>
+				<p class="spotlight__desc">۴ روز، ۳ اقامت خاص: یک خانه قاجاری در کاشان، یک اقامتگاه خشتی در یزد و یک کمپ
+					کویری خصوصی در شهداد. بدون اتوبوس ۴۰ نفره، بدون برنامه فشرده.</p>
+
+				<div class="accordion" id="itineraryAcc">
+					<div class="acc-item active">
+						<button class="acc-head"><b>روز اول — کاشان، کندیِ قاجاری</b><span>اقامت: خانه عامری‌ها</span><i>—</i></button>
+						<div class="acc-body">
+							<p>رسیدن عصرگاهی، چای در حیاط مرکزی، گشت شبانه در بازار. شام در خانه محلی با خانواده میزبان.
+							</p>
+							<div class="acc-tags"><span>خانه تاریخی</span><span>گشت پیاده</span></div>
+						</div>
+					</div>
+					<div class="acc-item">
+						<button class="acc-head"><b>روز دوم — یزد، شهر بادگیرها</b><span>اقامت: بوتیک خشتی</span><i>+</i></button>
+						<div class="acc-body">
+							<p>رانندگی از کاشان، توقف در ابیانه، عصر در بافت قدیم یزد و تماشای غروب از بام.</p>
+							<div class="acc-tags"><span>ابیانه</span><span>بافت تاریخی</span></div>
+						</div>
+					</div>
+					<div class="acc-item">
+						<button class="acc-head"><b>روز سوم — کلوت‌های شهداد</b><span>کمپ خصوصی + ستاره‌نگری</span><i>+</i></button>
+						<div class="acc-body">
+							<p>ورود به بیابان لوت، آفرود سبک تا کلوت‌ها، کمپ خصوصی با شام آتش و راهنمای ستاره‌شناسی.</p>
+							<div class="acc-tags"><span>آفرود</span><span>نجوم</span></div>
+						</div>
+					</div>
+					<div class="acc-item">
+						<button class="acc-head"><b>روز چهارم — طلوع و بازگشت</b><span>صبحانه کویری</span><i>+</i></button>
+						<div class="acc-body">
+							<p>بیدار شدن قبل طلوع، عکاسی در کلوت‌ها، صبحانه محلی و بازگشت به کرمان برای پرواز.</p>
+						</div>
+					</div>
+				</div>
+
+				<div class="spotlight__cta">
+					<button class="btn btn--primary" data-open-trip="lot-desert">دیدن جزئیات این سفر</button>
+					<span class="price-note">از <b>۱۸.۵</b> میلیون تومان / هر نفر — گروه ۴ نفره</span>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- JOURNAL -->
+	<section class="journal" id="journal">
+		<div class="container">
+			<div class="section-head">
+				<div>
+					<div class="eyebrow">روزنامه رهگذر</div>
+					<h2>قصه‌هایی که از سفر برگشته‌اند</h2>
+				</div>
+				<a class="link" href="#">همه یادداشت‌ها ↗</a>
+			</div>
+			<div class="journal__grid">
+				<article class="j-card j-card--large">
+					<img src="https://images.unsplash.com/photo-1501554728187-ce583db33af7?w=1000&q=80" alt="یادداشت" />
+					<div class="j-card__body">
+						<div class="j-meta"><span>هرمز</span><span>•</span><span>آذر ۱۴۰۳</span></div>
+						<h3>چرا هرمز قرمز است و چرا باید آن را آرام دید؟</h3>
+						<p>سه روز بدون اینترنت، با یک اقامتگاه رنگی و یک راهنمای بومی که خاک هرمز را مثل تاریخ می‌خواند.
+						</p>
+						<div class="j-author">
+							<img src="https://i.pravatar.cc/40?img=12" alt=""/><span>نوشته سارا رضایی — راهنمای هرمز</span>
+						</div>
+					</div>
+				</article>
+				<div class="j-side">
+					<article class="j-card j-card--small">
+						<img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=600&q=80" alt="" />
+						<div class="j-card__body">
+							<div class="j-meta"><span>یزد</span><span>•</span><span>۵ دقیقه</span></div>
+							<h3>خانه‌هایی که باد را نگه می‌دارند</h3>
+						</div>
+					</article>
+					<article class="j-card j-card--small">
+						<img src="https://images.unsplash.com/photo-1473496169904-658ba7c44d8a?w=600&q=80" alt="" />
+						<div class="j-card__body">
+							<div class="j-meta"><span>ماسال</span><span>•</span><span>۴ دقیقه</span></div>
+							<h3>صبحانه در مه — راهنمای اقامت در کلبه‌های ماسال</h3>
+						</div>
+					</article>
+					<article class="j-card j-card--small j-card--quote">
+						<blockquote>«سفر خوب مثل یک رمان کوتاه است؛ نه خیلی طولانی که خسته شوی، نه خیلی کوتاه که چیزی
+							نفهمی.»</blockquote>
+						<span>— کیان، هم‌بنیان‌گذار رهگذر</span>
+					</article>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- HOW IT WORKS -->
+	<section class="how" id="how">
+		<div class="container how__grid">
+			<div class="how__sticky">
+				<div class="eyebrow">چطور کار می‌کنیم</div>
+				<h2>سه قدم تا سفری<br>که مال توست</h2>
+				<p>ما برای همه یک نسخه نمی‌پیچیم. فرآیند ما مثل دوختن یک لباس سفارشی است.</p>
+				<button class="btn btn--primary" id="howCTA">شروع طراحی سفر</button>
+			</div>
+			<div class="how__steps">
+				<div class="step">
+					<div class="step__num">۰۱</div>
+					<div class="step__content">
+						<h3>گفتگو — ۴۵ دقیقه</h3>
+						<p>یک تماس تصویری یا حضوری در دفتر ما در خیابان ولیعصر. درباره حال و هوایت، بودجه‌ات، ترس‌هایت
+							از سفر و چیزهایی که دوست داری می‌پرسیم. بدون فرم خشک.</p>
+						<ul>
+							<li>تعیین بودجه واقعی</li>
+							<li>شناخت همراهان</li>
+							<li>محدودیت‌ها و علاقه‌ها</li>
+						</ul>
+					</div>
+				</div>
+				<div class="step">
+					<div class="step__num">۰۲</div>
+					<div class="step__content">
+						<h3>طراحی — ۴۸ ساعت</h3>
+						<p>تیم ما یک مسیر اختصاصی با سه اقامت پیشنهادی، نقشه روز به روز، هزینه شفاف و گزینه‌های جایگزین
+							طراحی می‌کند. می‌توانی نظر بدهی و تغییر دهی.</p>
+						<ul>
+							<li>نقشه تعاملی سفر</li>
+							<li>اقامت‌های منتخب با عکس واقعی</li>
+							<li>هزینه شفاف بدون هزینه پنهان</li>
+						</ul>
+					</div>
+				</div>
+				<div class="step">
+					<div class="step__num">۰۳</div>
+					<div class="step__content">
+						<h3>سفر — با پشتیبانی</h3>
+						<p>در طول سفر یک پشتیبان رهگذر همراهت است (نه مزاحم). اقامت‌ها چک شده، راهنمای محلی منتظرت است و
+							اگر برنامه تغییر کرد، ما پشت خطیم.</p>
+						<ul>
+							<li>پشتیبانی واتساپی ۲۴/۷</li>
+							<li>بیمه سفر</li>
+							<li>امکان تغییر در لحظه</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- REVIEWS -->
+	<section class="reviews">
+		<div class="container">
+			<div class="reviews__head">
+				<h2>مسافران چه می‌گویند؟</h2>
+				<div class="reviews__nav">
+					<button id="revPrev" class="icon-btn">←</button>
+					<button id="revNext" class="icon-btn">→</button>
+				</div>
+			</div>
+			<div class="reviews__track" id="reviewsTrack">
+				<!-- JS -->
+			</div>
+		</div>
+	</section>
+
+	<!-- FAQ -->
+	<section class="faq">
+		<div class="container faq__grid">
+			<div>
+				<div class="eyebrow">سوالات پرتکرار</div>
+				<h2>قبل از رزرو<br>بدانید</h2>
+				<p class="muted">اگر سوالت اینجا نبود، در واتساپ بپرس — معمولا زیر ۲ ساعت جواب می‌دهیم.</p>
+			</div>
+			<div class="faq__list" id="faqList">
+				<!-- JS -->
+			</div>
+		</div>
+	</section>
+
+	<!-- FINAL CTA -->
+	<section class="final-cta">
+		<div class="container final-cta__inner">
+			<div class="final-cta__content">
+				<h2>سفر بعدی‌ات را<br><span class="serif">مثل یک داستان</span> بنویسیم؟</h2>
+				<p>یک گفتگوی ۳۰ دقیقه‌ای رایگان. بدون تعهد. فقط برای اینکه بفهمیم چه جور سفری حالت را خوب می‌کند.</p>
+				<div class="final-cta__actions">
+					<button class="btn btn--primary btn--lg" id="finalCTA">درخواست طراحی سفر رایگان</button>
+					<span class="cta-note">پاسخ در کمتر از ۲۴ ساعت • مشاوره رایگان</span>
+				</div>
+			</div>
+			<div class="final-cta__visual">
+				<div class="cta-paper">
+					<div class="cta-paper__top"><span>RAHGOZAR • TRIP BRIEF</span><span>۱۴۰۳/۰۹</span></div>
+					<div class="cta-paper__lines">
+						<div><span>مقصد:</span><b>— هنوز نامشخص —</b></div>
+						<div><span>حال و هوا:</span><b>خلوت، عکاسی، طلوع</b></div>
+						<div><span>همراهان:</span><b>۲ نفر</b></div>
+						<div><span>بودجه:</span><b>حدود ۲۰ میلیون / نفر</b></div>
+					</div>
+					<div class="cta-paper__stamp">READY TO DESIGN</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- FOOTER -->
+	<footer class="footer">
+		<div class="container footer__grid">
+			<div class="footer__brand">
+				<div class="footer__logo"><span class="logo-mark">ر</span><b>رهگذر</b></div>
+				<p>آژانس سفرهای روایت‌محور.<br>ما از ۱۳۹۷ سفرهای کوچک، عمیق و شخصی طراحی می‌کنیم. دفتر ما در تهران است، اما دلمان در جاده.
+				</p>
+				<div class="footer__socials">
+					<a href="#">اینستاگرام</a><a href="#">تلگرام</a><a href="#">واتساپ</a>
+				</div>
+			</div>
+			<div class="footer__col">
+				<h4>سفرها</h4>
+				<a href="#">کویری</a><a href="#">جنگلی</a><a href="#">ساحلی</a><a href="#">فرهنگی</a><a href="#">سفرهای
+					۲ روزه</a>
+			</div>
+			<div class="footer__col">
+				<h4>رهگذر</h4>
+				<a href="#">درباره ما</a><a href="#">روزنامه سفر</a><a href="#">همکاری با راهنمایان محلی</a><a
+					href="#">فرصت شغلی</a>
+			</div>
+			<div class="footer__col">
+				<h4>تماس</h4>
+				<p>تهران، ولیعصر، بالاتر از پارک ساعی، کوچه ۳۲، پلاک ۱۲<br>۰۲۱-۸۸۲۰۴۴۱۰<br>سلام@رهگذر.کام</p>
+			</div>
+		</div>
+		<div class="container footer__bottom">
+			<span>© ۱۴۰۳ رهگذر — تمام حقوق محفوظ. این یک دموی پرتفولیو برای rajtm.ir/demos است.</span>
+			<span>طراحی شده با <i>♥</i> برای مسافران کنجکاو</span>
+		</div>
+	</footer>
+
+	<!-- SEARCH MODAL -->
+	<div class="modal" id="searchModal" aria-hidden="true">
+		<div class="modal__backdrop"></div>
+		<div class="modal__panel search-panel">
+			<div class="search-panel__head">
+				<input id="modalSearchInput" placeholder="کجا می‌خواهی بروی؟ مثلا: کویر، هرمز، پاییز..." autofocus />
+				<button class="icon-btn" id="closeSearch">✕</button>
+			</div>
+			<div class="search-panel__results" id="searchResults"></div>
+		</div>
+	</div>
+
+	<!-- TRIP MODAL -->
+	<div class="modal" id="tripModal" aria-hidden="true">
+		<div class="modal__backdrop"></div>
+		<div class="modal__panel trip-panel" id="tripPanel"></div>
+	</div>
+
+	<!-- CART DRAWER -->
+	<div class="drawer" id="cartDrawer" aria-hidden="true">
+		<div class="drawer__backdrop"></div>
+		<div class="drawer__panel">
+			<div class="drawer__head">
+				<h3>لیست سفرهای منتخب</h3>
+				<button class="icon-btn" id="closeCart">✕</button>
+			</div>
+			<div class="drawer__body" id="cartBody"></div>
+			<div class="drawer__foot">
+				<div class="drawer__total"><span>جمع تقریبی</span><b id="cartTotal">۰ تومان</b></div>
+				<button class="btn btn--primary btn--full" id="checkoutBtn">درخواست مشاوره برای این سفرها</button>
+				<span class="drawer__note">قیمت نهایی پس از گفتگو و شخصی‌سازی اعلام می‌شود</span>
+			</div>
+		</div>
+	</div>
+
+	<!-- WISHLIST DRAWER -->
+	<div class="drawer" id="wishlistDrawer" aria-hidden="true">
+		<div class="drawer__backdrop"></div>
+		<div class="drawer__panel">
+			<div class="drawer__head">
+				<h3>علاقه‌مندی‌ها</h3>
+				<button class="icon-btn" id="closeWishlist">✕</button>
+			</div>
+			<div class="drawer__body" id="wishlistBody"></div>
+		</div>
+	</div>
+
+	<!-- TOAST -->
+	<div class="toast-stack" id="toastStack"></div>
+
+	<!-- CONSULT MODAL -->
+	<div class="modal" id="consultModal" aria-hidden="true">
+		<div class="modal__backdrop"></div>
+		<div class="modal__panel consult-panel">
+			<button class="icon-btn consult-close" id="closeConsult">✕</button>
+			<div class="consult-grid">
+				<div>
+					<div class="eyebrow">طراحی سفر رایگان</div>
+					<h2>بگو چه جور سفری می‌خواهی</h2>
+					<p class="muted">فرم زیر را پر کن. تیم رهگذر تا ۲۴ ساعت آینده با یک پیشنهاد اولیه بهت پیام می‌دهد.
+					</p>
+					<form id="consultForm" class="form">
+						<div class="form-row">
+							<div class="field"><label>نام</label><input required name="name" placeholder="مثلا سارا" />
+							</div>
+							<div class="field"><label>شماره تماس</label><input required name="phone" placeholder="۰۹..." />
+							</div>
+						</div>
+						<div class="field"><label>کجا در ذهنت هست؟</label><input name="dest" placeholder="مثلا: کویر، شمال، هرمز..." />
+						</div>
+						<div class="field">
+							<label>چیزی که دوست داری تجربه کنی</label><textarea name="note" rows="3" placeholder="مثلا: طلوع در کویر، اقامت بوم‌گردی ساکت، عکاسی..."></textarea>
+						</div>
+						<button class="btn btn--primary btn--full btn--lg" type="submit">ارسال درخواست — رایگان</button>
+						<span class="form-note">اطلاعات شما محفوظ می‌ماند. بدون اسپم.</span>
+					</form>
+				</div>
+				<div class="consult-side">
+					<div class="consult-side__card">
+						<h4>چه اتفاقی بعدش می‌افتد؟</h4>
+						<ol>
+							<li>تماس ۲۰ دقیقه‌ای برای شناخت سلیقه‌ات</li>
+							<li>ارسال ۲ پیشنهاد مسیر با جزئیات</li>
+							<li>انتخاب و رزرو نهایی</li>
+						</ol>
+						<div class="consult-side__trust">
+							<div><b>۴.۹/۵</b><span>از ۱۸۰ نظر</span></div>
+							<div><b>۷۲ ساعت</b><span>میانگین طراحی</span></div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>آرکافون | فروشگاه تخصصی موبایل، ساعت هوشمند و لوازم جانبی</title>
+	<meta name="description"
+		content="آرکافون — فروشگاه تخصصی موبایل با گارانتی معتبر، امکان مقایسهٔ تخصصی گوشی‌ها، طرح تعویض گوشی قدیمی و ارسال سریع. گوشی درست، برای آدم درست.">
+	<link rel="canonical" href="https://rajtm.ir/demos/arka-phone/">
+	<meta property="og:type" content="website">
+	<meta property="og:locale" content="fa_IR">
+	<meta property="og:title" content="آرکافون | فروشگاه تخصصی موبایل">
+	<meta property="og:description" content="خرید هوشمندانهٔ موبایل با مقایسهٔ تخصصی، گارانتی معتبر و طرح تعویض.">
+	<meta property="og:url" content="https://rajtm.ir/demos/mobile/">
+	<meta property="og:site_name" content="آرکافون">
+	<meta name="theme-color" content="#16171C">
+	<link rel="icon"
+		href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2316171C'/%3E%3Crect x='22' y='8' width='20' height='48' rx='5' fill='%23C9F24D'/%3E%3C/svg%3E">
+	<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+	<link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="styles.css">
+	<script src="/assets/rajh-demo.js"></script>
+	<link rel="stylesheet" href="/assets/rajh-demo.css">
+	<script type="application/ld+json">
+		{
+  "@context": "https://schema.org",
+  "@type": "MobilePhoneStore",
+  "name": "آرکافون",
+  "alternateName": "ARKAFONE",
+  "description": "فروشگاه تخصصی موبایل، ساعت هوشمند و لوازم جانبی با گارانتی معتبر و طرح تعویض.",
+  "url": "https://rajtm.ir/demos/mobile/",
+  "telephone": "+98-21-91002233",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "تهران",
+    "streetAddress": "خیابان ولیعصر، مجتمع تجاری پایتخت، طبقه ۳، واحد ۳۱۲"
+  },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Saturday","Sunday","Monday","Tuesday","Wednesday","Thursday"],
+    "opens": "10:00", "closes": "21:00"
+  }],
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.7", "reviewCount": "2840" }
+}
+	</script>
+</head>
+
+<body>
+
+	<a class="skip-link" href="#shop">پرش به فروشگاه</a>
+
+	<!-- ═══════════ HEADER ═══════════ -->
+	<header class="header" id="header">
+		<div class="container header__inner">
+			<a href="#top" class="logo" aria-label="آرکافون — صفحه اصلی">
+				<span class="logo__mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" width="34" height="34"><rect x="9" y="3" width="22" height="34" rx="6" fill="none" stroke="currentColor" stroke-width="2.6"/><rect x="14.5" y="8" width="11" height="24" rx="3" fill="var(--accent)"/><circle cx="20" cy="6.2" r="1.1" fill="currentColor"/></svg>
+      </span>
+				<span class="logo__text"><b>آرکافون</b><em>ARKAFONE</em></span>
+			</a>
+
+			<nav class="nav" aria-label="ناوبری اصلی">
+				<a href="#shop">فروشگاه</a>
+				<a href="#compare">مقایسه گوشی</a>
+				<a href="#bestsellers">پرفروش‌ها</a>
+				<a href="#tradein">طرح تعویض</a>
+				<a href="#faq">سؤالات</a>
+			</nav>
+
+			<div class="header__actions">
+				<button class="icon-btn" id="btnSearch" aria-label="جستجوی محصول">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      </button>
+				<button class="icon-btn" id="btnWish" aria-label="علاقه‌مندی‌ها">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 20.5 4.2 12.9a4.8 4.8 0 0 1 0-6.8 4.9 4.9 0 0 1 6.9 0l.9.9.9-.9a4.9 4.9 0 0 1 6.9 0 4.8 4.8 0 0 1 0 6.8Z"/></svg>
+        <span class="badge" id="wishCount" hidden>۰</span>
+      </button>
+				<button class="icon-btn icon-btn--cart" id="btnCart" aria-label="سبد خرید">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h2l2 11h10l2.5-8H7"/><circle cx="10" cy="20" r="1.6"/><circle cx="18" cy="20" r="1.6"/></svg>
+        <span class="badge" id="cartCount" hidden>۰</span>
+      </button>
+				<a href="tel:+982191002233" class="btn btn--sm btn--ghost header__call">
+					<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"
+						stroke-linecap="round">
+						<path
+							d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" />
+					</svg>
+					۹۱۰۰۲۲۳۳
+				</a>
+				<button class="icon-btn nav-toggle" id="navToggle" aria-label="منو" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+			</div>
+		</div>
+	</header>
+
+	<!-- منوی موبایل -->
+	<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+		<nav aria-label="ناوبری موبایل">
+			<a href="#shop">فروشگاه</a>
+			<a href="#compare">آزمایشگاه مقایسه</a>
+			<a href="#bestsellers">پرفروش‌ها</a>
+			<a href="#tradein">طرح تعویض</a>
+			<a href="#faq">سؤالات متداول</a>
+			<a href="tel:+982191002233" class="mobile-menu__tel">☏ ۰۲۱-۹۱۰۰۲۲۳۳</a>
+		</nav>
+	</div>
+
+	<main id="top">
+
+		<!-- ═══════════ HERO ═══════════ -->
+		<section class="hero" aria-label="معرفی آرکافون">
+			<div class="hero__bg" aria-hidden="true">
+				<div class="hero__grid"></div>
+				<div class="hero__glow"></div>
+				<div class="grain"></div>
+			</div>
+			<div class="container hero__inner">
+
+				<div class="hero__copy">
+					<p class="eyebrow" data-reveal><span class="eyebrow__dot"></span> فروشگاه تخصصی موبایل — از ۱۳۹۲</p>
+					<h1 class="hero__title" data-reveal>
+						گوشیِ <span class="hl">درست</span>،<br>
+        برای آدمِ درست.
+					</h1>
+					<p class="hero__lead" data-reveal>
+						ما فقط گوشی نمی‌فروشیم؛ با «آزمایشگاه مقایسهٔ آرکافون» دقیقاً همان مدلی را پیدا می‌کنید که به
+						بودجه و سبک استفاده‌تان می‌خورد — با گارانتی معتبر، مهلت تست ۷ روزه و طرح تعویض گوشی قدیمی.
+					</p>
+					<div class="hero__cta" data-reveal>
+						<a href="#shop" class="btn btn--primary btn--lg">شروع خرید</a>
+						<a href="#compare" class="btn btn--outline btn--lg">مقایسهٔ دو گوشی
+							<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor"
+								stroke-width="2.2" stroke-linecap="round">
+								<path d="M8 7 3 12l5 5M16 7l5 5-5 5" />
+							</svg>
+						</a>
+					</div>
+					<dl class="hero__stats" data-reveal>
+						<div>
+							<dt data-count="12">۰</dt>
+							<dd>سال تجربه</dd>
+						</div>
+						<div>
+							<dt data-count="48000" data-suffix="+">۰</dt>
+							<dd>مشتری راضی</dd>
+						</div>
+						<div>
+							<dt data-count="230" data-suffix="+">۰</dt>
+							<dd>مدل موجود</dd>
+						</div>
+					</dl>
+				</div>
+
+				<div class="hero__stage" data-reveal aria-label="نمایش دستگاه ویژه">
+					<div class="stage__phone" id="heroPhone"></div>
+					<div class="stage__float stage__float--chip" id="heroChip"></div>
+					<div class="stage__float stage__float--price" id="heroPrice"></div>
+					<div class="stage__thumbs" id="heroThumbs" role="tablist" aria-label="انتخاب دستگاه ویژه"></div>
+				</div>
+
+			</div>
+
+			<!-- نوار اعتماد -->
+			<div class="marquee" aria-hidden="true">
+				<div class="marquee__track">
+					<span>✦ گارانتی ۱۸ ماههٔ معتبر</span><span>✦ مهلت تست ۷ روزه</span><span>✦ ارسال همان روز در تهران</span><span>✦ طرح تعویض گوشی قدیمی</span><span>✦ مشاورهٔ تخصصی رایگان</span><span>✦ ضمانت اصالت کالا</span>
+					<span>✦ گارانتی ۱۸ ماههٔ معتبر</span><span>✦ مهلت تست ۷ روزه</span><span>✦ ارسال همان روز در تهران</span><span>✦ طرح تعویض گوشی قدیمی</span><span>✦ مشاورهٔ تخصصی رایگان</span><span>✦ ضمانت اصالت کالا</span>
+				</div>
+			</div>
+		</section>
+
+		<!-- ═══════════ دسته‌ها ═══════════ -->
+		<section class="cats section" aria-labelledby="catsTitle">
+			<div class="container">
+				<header class="sec-head" data-reveal>
+					<p class="sec-num">۰۱ — دسته‌بندی</p>
+					<h2 id="catsTitle" class="sec-title">هر آنچه برای یک ستاپ کامل لازم دارید</h2>
+				</header>
+				<div class="cats__grid">
+					<button class="cat-tile cat-tile--tall" data-cat="phone" data-reveal>
+        <span class="cat-tile__art cat-art--phone"></span>
+        <span class="cat-tile__label"><b>گوشی هوشمند</b><em id="catCountPhone"></em></span>
+      </button>
+					<button class="cat-tile" data-cat="watch" data-reveal>
+        <span class="cat-tile__art cat-art--watch"></span>
+        <span class="cat-tile__label"><b>ساعت هوشمند</b><em id="catCountWatch"></em></span>
+      </button>
+					<button class="cat-tile" data-cat="audio" data-reveal>
+        <span class="cat-tile__art cat-art--audio"></span>
+        <span class="cat-tile__label"><b>هدفون و هندزفری</b><em id="catCountAudio"></em></span>
+      </button>
+					<button class="cat-tile cat-tile--wide" data-cat="acc" data-reveal>
+        <span class="cat-tile__art cat-art--acc"></span>
+        <span class="cat-tile__label"><b>لوازم جانبی</b><em id="catCountAcc"></em></span>
+      </button>
+				</div>
+			</div>
+		</section>
+
+		<!-- ═══════════ فروشگاه ═══════════ -->
+		<section class="shop section section--surface" id="shop" aria-labelledby="shopTitle">
+			<div class="container">
+				<header class="sec-head sec-head--split" data-reveal>
+					<div>
+						<p class="sec-num">۰۲ — فروشگاه</p>
+						<h2 id="shopTitle" class="sec-title">ویترین محصولات</h2>
+					</div>
+					<p class="sec-sub">قیمت‌ها به تومان و به‌روز است. برای مشاورهٔ خرید با کارشناسان ما تماس بگیرید.</p>
+				</header>
+
+				<div class="shop__toolbar" data-reveal>
+					<div class="shop__search">
+						<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor"
+							stroke-width="2" stroke-linecap="round" aria-hidden="true">
+							<circle cx="11" cy="11" r="7" />
+							<path d="m20 20-3.5-3.5" />
+						</svg>
+						<label class="sr-only" for="shopSearch">جستجو در محصولات</label>
+						<input id="shopSearch" type="search" placeholder="جستجوی مدل یا برند… مثلاً S25">
+					</div>
+					<div class="shop__chips" id="brandChips" role="group" aria-label="فیلتر برند"></div>
+					<div class="shop__sort">
+						<label class="sr-only" for="sortSelect">مرتب‌سازی</label>
+						<select id="sortSelect">
+          <option value="popular">محبوب‌ترین</option>
+          <option value="cheap">ارزان‌ترین</option>
+          <option value="expensive">گران‌ترین</option>
+          <option value="discount">بیشترین تخفیف</option>
+          <option value="rating">بالاترین امتیاز</option>
+        </select>
+					</div>
+				</div>
+
+				<div class="shop__catbar" id="catChips" role="group" aria-label="فیلتر دسته" data-reveal></div>
+
+				<p class="shop__meta" id="shopMeta" aria-live="polite"></p>
+				<div class="grid" id="productGrid"></div>
+				<p class="shop__empty" id="shopEmpty" hidden>نتیجه‌ای پیدا نشد. فیلترها را تغییر دهید یا عبارت دیگری
+					جستجو کنید.</p>
+			</div>
+		</section>
+
+		<!-- ═══════════ آزمایشگاه مقایسه (تعامل امضا) ═══════════ -->
+		<section class="lab section" id="compare" aria-labelledby="labTitle">
+			<div class="grain grain--dark" aria-hidden="true"></div>
+			<div class="container">
+				<header class="sec-head sec-head--dark" data-reveal>
+					<p class="sec-num sec-num--volt">۰۳ — تعامل ویژه</p>
+					<h2 id="labTitle" class="sec-title sec-title--light">آزمایشگاه مقایسه</h2>
+					<p class="sec-sub sec-sub--light">دو گوشی را انتخاب کنید؛ برندهٔ هر ردیف مشخصات را خودِ آزمایشگاه
+						تشخیص می‌دهد.</p>
+				</header>
+
+				<div class="lab__panel" data-reveal>
+					<div class="lab__picker">
+						<div class="lab__slot">
+							<label for="cmpA">گوشی اول</label>
+							<select id="cmpA"></select>
+							<div class="lab__device" id="cmpDeviceA"></div>
+						</div>
+						<span class="lab__vs" aria-hidden="true">VS</span>
+						<div class="lab__slot">
+							<label for="cmpB">گوشی دوم</label>
+							<select id="cmpB"></select>
+							<div class="lab__device" id="cmpDeviceB"></div>
+						</div>
+					</div>
+					<div class="lab__table" id="cmpTable" role="table" aria-label="جدول مقایسهٔ مشخصات"></div>
+					<p class="lab__verdict" id="cmpVerdict" aria-live="polite"></p>
+				</div>
+			</div>
+		</section>
+
+		<!-- ═══════════ پرفروش‌ها ═══════════ -->
+		<section class="best section" id="bestsellers" aria-labelledby="bestTitle">
+			<div class="container">
+				<header class="sec-head sec-head--split" data-reveal>
+					<div>
+						<p class="sec-num">۰۴ — اعتماد اجتماعی</p>
+						<h2 id="bestTitle" class="sec-title">پرفروش‌های این فصل</h2>
+					</div>
+					<div class="best__arrows">
+						<button class="icon-btn" id="bestPrev" aria-label="قبلی"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="m9 6 6 6-6 6"/></svg></button>
+						<button class="icon-btn" id="bestNext" aria-label="بعدی"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="m15 6-6 6 6 6"/></svg></button>
+					</div>
+				</header>
+				<div class="best__scroller" id="bestScroller" tabindex="0" aria-label="فهرست پرفروش‌ها"></div>
+			</div>
+		</section>
+
+		<!-- ═══════════ طرح تعویض / خدمات ═══════════ -->
+		<section class="trade section section--dark" id="tradein" aria-labelledby="tradeTitle">
+			<div class="container trade__inner">
+				<div class="trade__copy" data-reveal>
+					<p class="sec-num sec-num--volt">۰۵ — خدمات آرکافون</p>
+					<h2 id="tradeTitle" class="sec-title sec-title--light">گوشی قدیمی‌تان را<br>پولِ گوشی نو کنید.</h2>
+					<p class="sec-sub sec-sub--light">
+						در طرح تعویض آرکافون، کارشناسان ما گوشی فعلی شما را رایگان قیمت‌گذاری می‌کنند و مبلغ آن را از
+						فاکتور گوشی جدید کم می‌کنیم. کل فرآیند کمتر از ۳۰ دقیقه طول می‌کشد.
+					</p>
+					<ol class="trade__steps">
+						<li><b>۱</b> مدل گوشی قدیمی را اعلام کنید</li>
+						<li><b>۲</b> قیمت کارشناسی‌شده را دریافت کنید</li>
+						<li><b>۳</b> مابه‌التفاوت را بپردازید و نو تحویل بگیرید</li>
+					</ol>
+					<a href="#finalCta" class="btn btn--volt btn--lg">درخواست قیمت‌گذاری رایگان</a>
+				</div>
+				<div class="trade__cards" data-reveal>
+					<article class="svc-card"><span class="svc-card__ic" aria-hidden="true">🛡</span>
+						<h3>گارانتی ۱۸ ماهه</h3>
+						<p>تمام گوشی‌ها با گارانتی رسمی و ضمانت اصالت فیزیکی عرضه می‌شوند.</p>
+					</article>
+					<article class="svc-card"><span class="svc-card__ic" aria-hidden="true">⚡</span>
+						<h3>ارسال همان روز</h3>
+						<p>سفارش‌های تهران تا ساعت ۱۷ همان روز با پیک اختصاصی ارسال می‌شود.</p>
+					</article>
+					<article class="svc-card"><span class="svc-card__ic" aria-hidden="true">🔁</span>
+						<h3>مهلت تست ۷ روزه</h3>
+						<p>اگر از خرید پشیمان شدید، تا ۷ روز بدون قید و شرط مرجوع کنید.</p>
+					</article>
+					<article class="svc-card"><span class="svc-card__ic" aria-hidden="true">🎧</span>
+						<h3>مشاورهٔ تخصصی</h3>
+						<p>قبل از خرید، با کارشناسان فنی ما رایگان مشورت کنید — نه با فروشنده.</p>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<!-- ═══════════ نظرات ═══════════ -->
+		<section class="revs section" aria-labelledby="revsTitle">
+			<div class="container">
+				<header class="sec-head" data-reveal>
+					<p class="sec-num">۰۶ — تجربهٔ مشتریان</p>
+					<h2 id="revsTitle" class="sec-title">حرف مشتری‌ها، نه تبلیغ ما</h2>
+				</header>
+				<div class="revs__grid">
+					<figure class="rev" data-reveal>
+						<div class="rev__stars" aria-label="امتیاز ۵ از ۵">★★★★★</div>
+						<blockquote>بین دو مدل مردد بودم؛ با مقایسهٔ سایت فهمیدم مدل گران‌تر هیچ فرقی برای مصرف من
+							ندارد. نزدیک ۱۵ میلیون صرفه‌جویی کردم.</blockquote>
+						<figcaption><b>سعید محمدی</b><span>خریدار Galaxy S25 Ultra</span></figcaption>
+					</figure>
+					<figure class="rev rev--tilt" data-reveal>
+						<div class="rev__stars" aria-label="امتیاز ۵ از ۵">★★★★★</div>
+						<blockquote>گوشی قدیمی‌ام را در طرح تعویض بردم، همان‌جا قیمت زدند و با تخفیف، گوشی نو را تحویل
+							گرفتم. بدون معطلی و چانه‌زنی.</blockquote>
+						<figcaption><b>نگار کریمی</b><span>طرح تعویض — iPhone 16</span></figcaption>
+					</figure>
+					<figure class="rev" data-reveal>
+						<div class="rev__stars" aria-label="امتیاز ۴ از ۵">★★★★☆</div>
+						<blockquote>ساعت ۹ شب زنگ زدم چون روی انتقال اطلاعات گیر کرده بودم؛ پشتیبانی قدم‌به‌قدم
+							راهنمایی‌ام کرد. این یعنی فروشندهٔ واقعی.</blockquote>
+						<figcaption><b>امیر توکلی</b><span>خریدار Xiaomi 14T Pro</span></figcaption>
+					</figure>
+				</div>
+			</div>
+		</section>
+
+		<!-- ═══════════ سؤالات متداول ═══════════ -->
+		<section class="faq section section--surface" id="faq" aria-labelledby="faqTitle">
+			<div class="container faq__inner">
+				<header class="sec-head" data-reveal>
+					<p class="sec-num">۰۷ — سؤالات</p>
+					<h2 id="faqTitle" class="sec-title">قبل از خرید، اینها را بدانید</h2>
+				</header>
+				<div class="faq__list" data-reveal>
+					<div class="acc">
+						<button class="acc__q" aria-expanded="false">گوشی‌ها رجیستر شده هستند؟<span class="acc__ic" aria-hidden="true"></span></button>
+						<div class="acc__a">
+							<p>بله. تمام گوشی‌های آرکافون پیش از ارسال در سامانه رجیستری ثبت می‌شوند و کد فعال‌سازی
+								همراه بسته‌بندی تحویل شما داده می‌شود.</p>
+						</div>
+					</div>
+					<div class="acc">
+						<button class="acc__q" aria-expanded="false">مهلت تست ۷ روزه شامل چه مواردی می‌شود؟<span class="acc__ic" aria-hidden="true"></span></button>
+						<div class="acc__a">
+							<p>اگر گوشی ایراد فنی داشته باشد یا صرفاً از خرید منصرف شوید، تا ۷ روز با حفظ کارتن و لوازم،
+								بدون کسر هزینه مرجوع می‌شود.</p>
+						</div>
+					</div>
+					<div class="acc">
+						<button class="acc__q" aria-expanded="false">در طرح تعویض، قیمت گوشی قدیمی را چطور تعیین می‌کنید؟<span class="acc__ic" aria-hidden="true"></span></button>
+						<div class="acc__a">
+							<p>کارشناس فنی، سلامت بدنه، باتری و صفحه نمایش را با چک‌لیست استاندارد بررسی می‌کند و قیمت
+								نهایی همان لحظه اعلام می‌شود — بدون چانه‌زنی.</p>
+						</div>
+					</div>
+					<div class="acc">
+						<button class="acc__q" aria-expanded="false">امکان خرید اقساطی وجود دارد؟<span class="acc__ic" aria-hidden="true"></span></button>
+						<div class="acc__a">
+							<p>بله، برای گوشی‌های بالای ۳۰ میلیون تومان، اقساط ۶ تا ۱۲ ماهه با چک صیادی یا ضمانت معتبر
+								ارائه می‌شود. برای جزئیات با شمارهٔ ۹۱۰۰۲۲۳۳ تماس بگیرید.</p>
+						</div>
+					</div>
+					<div class="acc">
+						<button class="acc__q" aria-expanded="false">ارسال به شهرستان چقدر طول می‌کشد؟<span class="acc__ic" aria-hidden="true"></span></button>
+						<div class="acc__a">
+							<p>ارسال به مراکز استان ۱ روز کاری و سایر شهرها ۲ تا ۳ روز کاری از طریق پست پیشتاز بیمه‌شده
+								انجام می‌شود.</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- ═══════════ CTA نهایی ═══════════ -->
+		<section class="cta section--dark" id="finalCta" aria-labelledby="ctaTitle">
+			<div class="grain grain--dark" aria-hidden="true"></div>
+			<div class="container cta__inner" data-reveal>
+				<h2 id="ctaTitle" class="cta__title">هنوز مطمئن نیستید<br>کدام گوشی برای شماست؟</h2>
+				<p class="cta__sub">۵ دقیقه با کارشناس فنی ما حرف بزنید — بدون فشار فروش، فقط مشاورهٔ صادقانه.</p>
+				<form class="cta__form" id="ctaForm" novalidate>
+					<div class="cta__field">
+						<label class="sr-only" for="ctaPhone">شمارهٔ تماس</label>
+						<input id="ctaPhone" type="tel" inputmode="tel" placeholder="۰۹۱۲۳۴۵۶۷۸۹" autocomplete="tel" required>
+						<p class="cta__err" id="ctaErr" role="alert" hidden>شمارهٔ موبایل معتبر وارد کنید (مثال:
+							۰۹۱۲۳۴۵۶۷۸۹)</p>
+					</div>
+					<button type="submit" class="btn btn--volt btn--lg">درخواست مشاورهٔ رایگان</button>
+				</form>
+				<p class="cta__note">این یک دموهای نمایشی است؛ اطلاعات شما جایی ذخیره نمی‌شود.</p>
+			</div>
+		</section>
+
+	</main>
+
+	<!-- ═══════════ FOOTER ═══════════ -->
+	<footer class="footer">
+		<div class="container footer__grid">
+			<div class="footer__brand">
+				<a href="#top" class="logo logo--light" aria-label="آرکافون">
+					<span class="logo__mark" aria-hidden="true"><svg viewBox="0 0 40 40" width="34" height="34"><rect x="9" y="3" width="22" height="34" rx="6" fill="none" stroke="currentColor" stroke-width="2.6"/><rect x="14.5" y="8" width="11" height="24" rx="3" fill="var(--accent)"/><circle cx="20" cy="6.2" r="1.1" fill="currentColor"/></svg></span>
+					<span class="logo__text"><b>آرکافون</b><em>ARKAFONE</em></span>
+				</a>
+				<p>فروشگاه تخصصی موبایل و لوازم جانبی — تهران، خیابان ولیعصر، مجتمع پایتخت، طبقهٔ ۳، واحد ۳۱۲</p>
+				<p class="footer__hours">شنبه تا پنجشنبه ۱۰ تا ۲۱</p>
+			</div>
+			<nav class="footer__col" aria-label="دسترسی سریع">
+				<h3>دسترسی سریع</h3>
+				<a href="#shop">فروشگاه</a><a href="#compare">مقایسه گوشی</a><a href="#tradein">طرح تعویض</a><a
+					href="#faq">سؤالات متداول</a>
+			</nav>
+			<div class="footer__col">
+				<h3>تماس</h3>
+				<a href="tel:+982191002233">۰۲۱-۹۱۰۰۲۲۳۳</a>
+				<a href="https://wa.me/989120000000" rel="noopener">واتساپ: ۰۹۱۲۰۰۰۰۰۰۰</a>
+				<a href="https://instagram.com" rel="noopener">اینستاگرام: @arkafone</a>
+			</div>
+			<div class="footer__col">
+				<h3>نمادها</h3>
+				<div class="footer__trust">
+					<span class="trust-chip">✓ ضمانت اصالت</span>
+					<span class="trust-chip">✓ گارانتی رسمی</span>
+					<span class="trust-chip">✓ نماد اعتماد (دمو)</span>
+				</div>
+			</div>
+		</div>
+		<div class="container footer__bottom">
+			<p>© ۱۴۰۵ آرکافون — دموهای نمایشی ساخته‌شده توسط استودیو RAJ</p>
+			<p class="footer__raj">rajtm.ir/demos</p>
+		</div>
+	</footer>
+
+	<!-- ═══════════ نوار چسبان موبایل ═══════════ -->
+	<nav class="bottombar" aria-label="دسترسی سریع موبایل">
+		<a href="#top" class="bb__item"><svg viewBox="0 0 24 24" width="19" height="19" fill="none"
+				stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+				<path d="m3 11 9-7 9 7v9a1.5 1.5 0 0 1-1.5 1.5h-4.2V15H8.7v6.5H4.5A1.5 1.5 0 0 1 3 20Z" />
+			</svg>خانه</a>
+		<a href="#shop" class="bb__item"><svg viewBox="0 0 24 24" width="19" height="19" fill="none"
+				stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+				<path d="M9 3h6v3l4 13H5L9 6Z" />
+				<path d="M9 3v3M15 3v3" />
+			</svg>فروشگاه</a>
+		<a href="#compare" class="bb__item"><svg viewBox="0 0 24 24" width="19" height="19" fill="none"
+				stroke="currentColor" stroke-width="2" stroke-linecap="round">
+				<path d="M8 7 3 12l5 5M16 7l5 5-5 5" />
+			</svg>مقایسه</a>
+		<button class="bb__item bb__item--cart" id="bbCart">
+    <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h2l2 11h10l2.5-8H7"/><circle cx="10" cy="20" r="1.6"/><circle cx="18" cy="20" r="1.6"/></svg>
+    سبد<span class="badge" id="bbCartCount" hidden>۰</span>
+  </button>
+	</nav>
+
+	<!-- ═══════════ OVERLAYها ═══════════ -->
+	<div class="scrim" id="scrim"></div>
+
+	<!-- سبد خرید -->
+	<aside class="drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle"
+		aria-hidden="true">
+		<header class="drawer__head">
+			<h2 id="cartTitle">سبد خرید</h2>
+			<button class="icon-btn drawer__close" data-close aria-label="بستن سبد">✕</button>
+		</header>
+		<div class="drawer__body" id="cartBody"></div>
+		<footer class="drawer__foot" id="cartFoot" hidden>
+			<div class="drawer__total"><span>جمع سبد</span><b id="cartTotal">۰ تومان</b></div>
+			<p class="drawer__ship" id="shipNote"></p>
+			<button class="btn btn--primary btn--block" id="btnCheckout">ادامهٔ فرآیند خرید</button>
+		</footer>
+	</aside>
+
+	<!-- علاقه‌مندی‌ها -->
+	<div class="modal" id="wishModal" role="dialog" aria-modal="true" aria-labelledby="wishTitle" aria-hidden="true">
+		<div class="modal__box">
+			<header class="modal__head">
+				<h2 id="wishTitle">علاقه‌مندی‌ها</h2><button class="icon-btn" data-close aria-label="بستن">✕</button>
+			</header>
+			<div class="modal__body" id="wishBody"></div>
+		</div>
+	</div>
+
+	<!-- مشاهده سریع -->
+	<div class="modal" id="quickModal" role="dialog" aria-modal="true" aria-labelledby="quickTitle" aria-hidden="true">
+		<div class="modal__box modal__box--wide">
+			<header class="modal__head">
+				<h2 id="quickTitle">مشاهدهٔ سریع</h2><button class="icon-btn" data-close aria-label="بستن">✕</button>
+			</header>
+			<div class="modal__body" id="quickBody"></div>
+		</div>
+	</div>
+
+	<!-- جستجو -->
+	<div class="search-overlay" id="searchOverlay" role="dialog" aria-modal="true" aria-label="جستجوی محصول"
+		aria-hidden="true">
+		<div class="container search-overlay__box">
+			<form id="searchForm" role="search" autocomplete="off">
+				<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"
+					stroke-linecap="round" aria-hidden="true">
+					<circle cx="11" cy="11" r="7" />
+					<path d="m20 20-3.5-3.5" />
+				</svg>
+				<label class="sr-only" for="searchInput">جستجو</label>
+				<input id="searchInput" type="search" placeholder="جستجوی مدل، برند یا دسته… مثلاً آیفون">
+				<button type="button" class="icon-btn" data-close aria-label="بستن جستجو">✕</button>
+			</form>
+			<div class="search-overlay__results" id="searchResults"></div>
+			<p class="search-overlay__hint">Enter = جستجو در فروشگاه • Esc = بستن</p>
+		</div>
+	</div>
+
+	<div class="toasts" id="toasts" aria-live="polite" aria-atomic="false"></div>
+
+	<script src="script.js"></script>
+</body>
+
+</html>
