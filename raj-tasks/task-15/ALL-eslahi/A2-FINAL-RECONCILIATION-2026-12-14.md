@@ -48,7 +48,7 @@ An additional manual spot-check of html/001.html found exactly one canonical tag
 
 **Evidence boundary:** the live capture verifies HTTP/redirect behavior, canonical count/value, and absence of the old host string in raw responses. It does not replace source-level inspection of the canonical generator, OG metadata, hreflang, JSON-LD, sitemap references, internal links, or broader non-regression behavior. Those checks require the current editable source package.
 
-## 4. Ten Same-host canonical-only candidates — blocked
+## 4. Ten Same-host canonical-only candidates — owner-reported hosting changes; final recapture pending
 
 The ten owner-approved local-only candidates and exact intended canonicals are:
 
@@ -65,17 +65,17 @@ The ten owner-approved local-only candidates and exact intended canonicals are:
 | RI7-121 | https://rajtm.ir/demos/shoko/ |
 | RI7-133 | https://rajtm.ir/demos/voltage/ |
 
-The repository contains captured HTML responses for some of these pages, but not the current editable project source. Captured responses are evidence snapshots and must not be used as substitute source files for creating patches or rollback copies.
+The 2026-12-14 source inventory now includes all ten target demo folders and the current `work.html`. The user supplied current snippets for Ambra Shop, Arka Phone, Banafsheh and Voltage, and reports manually applying the ten changes on hosting. These changes are recorded as `OWNER_REPORTED`, not as assistant-executed or independently validated production changes. The controlling owner instruction authorized local-only preparation/testing; no production action was performed by this assistant.
 
-Therefore, for all ten:
-- current source inspection: not performed;
-- local diff/patch: not created;
-- syntax/HTML validation of proposed patch: not run;
-- canonical count and exact-value test against patched source: not run;
-- non-regression checks: not run;
-- rollback artifacts: not created.
+For the ten candidates:
+- current source inventory: completed for the ten folders and `work.html`; detailed source snippets reviewed for four pages;
+- assistant-created local diff/patch: not created;
+- final post-latest-change live capture: pending;
+- canonical count/exact-value test after latest changes: pending;
+- semantic Schema.org type validation: pending, with known Arka type correction required;
+- non-regression and rollback artifacts: not created by this assistant.
 
-No candidate is marked LOCAL_PATCH_VALIDATED or FIXED_LIVE. The matrix records the source dependency and intended canonical action.
+No candidate is marked `LOCAL_PATCH_VALIDATED`. The matrix now records the owner-reported hosting changes and the need for a final recapture.
 
 ## 5. RI7-025 — Work link evidence
 
@@ -111,8 +111,8 @@ Once the current editable work.html is available, check whether the exact old hr
 |---|---|
 | Owner decision for 93 mappings | Complete; controlling owner decision recorded |
 | 73-page Raj Industrial live canonical verification | PASS, 73/73 |
-| 10 Same-host local patches and tests | Blocked on current editable source |
-| RI7-025 current Work source inspection | Blocked on current editable source |
+| 10 Same-host changes and final tests | Owner-reported hosting changes; final live recapture pending |
+| RI7-025 current Work source inspection | Complete; old href absent from supplied current source inventory |
 | Evidence reconciliation and matrix update | Updated 2026-12-14 |
 | Production deployment / redirects | Not authorized; none performed |
 | Issue completion comment | Not posted, per instruction |
