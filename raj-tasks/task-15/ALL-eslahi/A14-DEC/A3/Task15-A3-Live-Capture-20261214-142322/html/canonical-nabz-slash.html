@@ -1,0 +1,544 @@
+﻿<!doctype html>
+<html lang="fa" dir="rtl">
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+	<title>نبض | نوبت‌دهی آنلاین پزشکان تهران، اصفهان، شیراز، مشهد و تبریز</title>
+	<meta name="description"
+		content="نوبت پزشک متخصص را آنلاین و بدون صف رزرو کنید؛ ساعات حضور، آدرس مطب، مدرک و تخصص پزشکان و نظر بیمارانی که واقعاً ویزیت شده‌اند.">
+	<link rel="canonical" href="https://rajtm.ir/demos/nabz/">
+	<meta name="theme-color" content="#1E5B57">
+	<meta name="robots" content="index, follow">
+	<meta property="og:type" content="website">
+	<meta property="og:locale" content="fa_IR">
+	<meta property="og:site_name" content="نبض — NABZ">
+	<meta property="og:title" content="نبض | نوبت پزشک، بی‌صف و به وقتِ تو">
+	<meta property="og:description" content="پزشکان پنج شهر، ساعات حضور، آدرس مطب و رزرو آنلاین در کمتر از یک دقیقه.">
+	<meta property="og:url" content="https://rajtm.ir/demos/nabz/">
+	<meta property="og:image" content="https://rajtm.ir/demos/nabz/assets/og.jpg">
+	<meta name="twitter:card" content="summary_large_image">
+	<link rel="icon"
+		href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231E5B57'/%3E%3Cpath d='M8 34h12l5-12 8 22 6-14 4 4h13' fill='none' stroke='%23fff' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+	<link rel="preload" href="assets/fonts/Vazirmatn-var.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="stylesheet" href="styles.css">
+	<script src="/assets/rajh-demo.js"></script>
+	<link rel="stylesheet" href="/assets/rajh-demo.css">
+	<script>
+		document.documentElement.classList.add("js")
+	</script>
+	<script type="application/ld+json">
+		{
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MedicalOrganization",
+        "@id": "https://rajtm.ir/demos/nabz/#org",
+        "name": "نبض — NABZ (نسخه نمایشی)",
+        "alternateName": "NABZ",
+        "url": "https://rajtm.ir/demos/nabz/",
+        "description": "پلتفرم نمایشی نوبت‌دهی آنلاین پزشکان؛ تمام پزشکان و اطلاعات فرضی هستند.",
+        "medicalSpecialty": ["Cardiovascular", "Neurologic", "Dermatologic", "Pediatric", "Obstetric", "Gynecologic", "Psychiatric", "Otolaryngologic", "Dentistry"],
+        "areaServed": ["تهران", "اصفهان", "شیراز", "مشهد", "تبریز"],
+        "availableLanguage": "fa"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://rajtm.ir/demos/nabz/#site",
+        "url": "https://rajtm.ir/demos/nabz/",
+        "name": "نبض",
+        "inLanguage": "fa-IR",
+        "publisher": { "@id": "https://rajtm.ir/demos/nabz/#org" }
+      }
+    ]
+  }
+	</script>
+</head>
+
+<body>
+	<a class="skip-link" href="#main">پرش به محتوای اصلی</a>
+
+	<div class="demo-strip" role="note">
+		<div class="container demo-strip__in">
+			<span><span class="pulse-dot" aria-hidden="true"></span> نسخه نمایشی — پزشکان، مطب‌ها و نظرها
+			فرضی‌اند.</span>
+			<span class="demo-strip__em">در شرایط اورژانسی با <a href="tel:115"><b>۱۱۵</b></a> تماس بگیرید.</span>
+		</div>
+	</div>
+
+	<header class="site-header" id="top">
+		<div class="container site-header__in">
+			<a href="#/" class="logo" data-route="home" aria-label="نبض — صفحه اصلی">
+				<span class="logo__mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><rect width="48" height="48" rx="13"/><path d="M6 26h9l4-9 6 17 5-11 3 3h9"/></svg>
+        </span>
+				<span class="logo__txt"><b>نبض</b><small>NABZ · CLINIC FINDER</small></span>
+			</a>
+
+			<nav class="main-nav" aria-label="منوی اصلی">
+				<a href="#board">پذیرش امروز</a>
+				<a href="#wings">شهرها</a>
+				<a href="#doctors">پزشکان</a>
+				<a href="#pathway">مسیر بیمار</a>
+				<a href="#voices">نظر بیماران</a>
+			</nav>
+
+			<div class="site-header__actions">
+				<button class="btn-ghost appts-btn" type="button" data-open-appts aria-label="نوبت‌های من">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>
+          <span class="hide-sm">نوبت‌های من</span>
+          <span class="count-badge" data-appts-count hidden>۰</span>
+        </button>
+				<a class="btn-ghost hide-md" href="#/admin">پنل مدیریت</a>
+				<a class="btn btn--primary hide-sm" href="#doctors">رزرو نوبت</a>
+				<button class="icon-btn menu-btn" type="button" aria-label="باز کردن منو" aria-controls="dlg-menu" data-open="dlg-menu">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+        </button>
+			</div>
+		</div>
+	</header>
+
+	<main id="main" tabindex="-1">
+		<!-- ================= HOME VIEW ================= -->
+		<div id="view-home" class="view">
+
+			<!-- HERO -->
+			<section class="hero" aria-labelledby="hero-title">
+				<div class="hero__grid-paper" aria-hidden="true"></div>
+				<svg class="hero__ecg" viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true">
+					<path
+						d="M0 96 H360 l18 -10 14 10 H520 l14 -64 18 112 16 -78 12 30 H760 l12 -8 10 8 H1040 l14 -52 16 92 14 -60 10 20 H1440" />
+				</svg>
+
+				<div class="container hero__in">
+					<div class="hero__copy">
+						<p class="eyebrow reveal"><span class="eyebrow__plate">پذیرش آنلاین</span>
+							<span data-hero-meta>۵ شهر · ۱۲ پزشک · رزرو در کمتر از یک دقیقه</span></p>
+						<h1 id="hero-title" class="hero__title reveal">
+							نوبت پزشک،
+							<span class="hero__line2">بی‌صف و <em class="ecg-mark">به وقتِ تو<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0 12 H70 l8 -9 8 15 7 -10 5 4 H200"/></svg></em></span>
+						</h1>
+						<p class="hero__lead reveal">ساعت حضور پزشک، آدرس دقیق مطب، مدرک و نظر بیمارانی که واقعاً ویزیت
+							شده‌اند — همه روی یک تابلو. ساعت خالی را انتخاب کنید، دستبند نوبتتان آماده است.</p>
+
+						<form class="reception reveal" id="hero-search" role="search" aria-label="جستجوی پزشک">
+							<span class="reception__tab">فرم پذیرش</span>
+							<div class="reception__fields">
+								<label class="field field--select">
+                  <span class="field__label">شهر</span>
+                  <select name="city" id="hs-city"><option value="all">همه شهرها</option></select>
+                </label>
+								<label class="field field--select">
+                  <span class="field__label">تخصص</span>
+                  <select name="spec" id="hs-spec"><option value="all">همه تخصص‌ها</option></select>
+                </label>
+								<label class="field field--grow">
+                  <span class="field__label">نام پزشک یا بیماری</span>
+                  <input type="search" name="q" id="hs-q" placeholder="مثلاً میگرن، توکلی، آکنه…" autocomplete="off">
+                </label>
+								<button class="btn btn--accent reception__go" type="submit">
+                  <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.3-4.3"/></svg>
+                  پیدا کردن پزشک
+                </button>
+							</div>
+						</form>
+
+						<ul class="hero__facts reveal" aria-label="آمار نبض">
+							<li><b data-count="doctors">۰</b><span>پزشک فعال</span></li>
+							<li><b data-count="today">۰</b><span>پزشک در مطبِ امروز</span></li>
+							<li><b data-count="rating">۰</b><span>میانگین رضایت پس از ویزیت</span></li>
+						</ul>
+					</div>
+
+					<div class="hero__visual" aria-hidden="false">
+						<div class="sign" role="group" aria-label="تابلوی راهنمای تخصص‌ها">
+							<div class="sign__rods" aria-hidden="true"></div>
+							<div class="sign__board">
+								<p class="sign__title">راهنمای بخش‌ها <small>DEPARTMENTS</small></p>
+								<ul class="sign__rows" id="sign-rows"></ul>
+							</div>
+						</div>
+
+						<article class="hero-badge" id="hero-badge" aria-label="پزشک در مطب امروز"></article>
+
+						<div class="ticket" id="hero-ticket" aria-label="نمونه برگه نوبت">
+							<span class="ticket__k">شماره نوبت</span>
+							<b class="ticket__n">۰۴۷</b>
+							<span class="ticket__meta">اتاق ۳ · ساعت ۱۷:۲۰</span>
+							<span class="ticket__bar" aria-hidden="true"></span>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- LED RECEPTION BOARD (signature) -->
+			<section class="board-sec" id="board" aria-labelledby="board-title">
+				<div class="container">
+					<div class="board" role="region" aria-label="تابلوی پذیرش امروز">
+						<header class="board__head">
+							<div>
+								<p class="board__kicker">LIVE · RECEPTION</p>
+								<h2 id="board-title" class="board__title">تابلوی پذیرش امروز</h2>
+							</div>
+							<div class="board__clock">
+								<span id="board-date">—</span>
+								<b id="board-clock" aria-live="off">--:--</b>
+							</div>
+						</header>
+						<div class="board__filters" role="tablist" aria-label="فیلتر شهر تابلو" id="board-filters">
+						</div>
+						<div class="board__cols" aria-hidden="true">
+							<span>بخش</span><span>پزشک</span><span>ساعت حضور</span><span>اولین نوبت خالی</span><span>وضعیت</span><span></span>
+						</div>
+						<ul class="board__rows" id="board-rows" aria-live="polite"></ul>
+						<p class="board__foot">ساعت‌ها به وقت محلی شما به‌روز می‌شوند · روی هر ردیف بزنید تا مستقیم رزرو
+							کنید</p>
+					</div>
+				</div>
+			</section>
+
+			<!-- CITY WINGS -->
+			<section class="wings" id="wings" aria-labelledby="wings-title">
+				<div class="container wings__in">
+					<header class="wings__intro reveal">
+						<p class="kicker"><span class="kicker__num">۰۱</span> بخش‌ها</p>
+						<h2 id="wings-title" class="h-display">هر شهر،<br>یک بخش.</h2>
+						<p class="muted">مثل راهروهای یک بیمارستان، پزشکان هر شهر در بخش خودشان قرار دارند. بخش شهرتان
+							را انتخاب کنید تا فقط پزشکانِ همان‌جا را ببینید.</p>
+						<div class="floor-lines floor-lines--short" aria-hidden="true"><i></i><i></i><i></i></div>
+					</header>
+					<div class="wings__plates" id="wing-plates"></div>
+				</div>
+			</section>
+
+			<!-- DIRECTORY -->
+			<section class="directory" id="doctors" aria-labelledby="dir-title">
+				<div class="container">
+					<header class="dir-head reveal">
+						<div>
+							<p class="kicker"><span class="kicker__num">۰۲</span> پزشکان</p>
+							<h2 id="dir-title" class="h-display">کارت
+								پزشکان<span class="h-display__soft"> را ورق بزنید</span></h2>
+						</div>
+						<p class="dir-head__count" id="dir-count" aria-live="polite">—</p>
+					</header>
+
+					<div class="filters" id="filters">
+						<div class="filters__row filters__row--top">
+							<label class="search-field">
+                <span class="visually-hidden">جستجو در پزشکان</span>
+                <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.3-4.3"/></svg>
+                <input type="search" id="f-q" placeholder="نام پزشک، تخصص، خدمت یا محله…" autocomplete="off">
+              </label>
+							<div class="seg" id="f-city" role="radiogroup" aria-label="شهر"></div>
+							<label class="sort-field">
+                <span class="visually-hidden">مرتب‌سازی</span>
+                <select id="f-sort">
+                  <option value="wing">ترتیب بخش‌ها</option>
+                  <option value="soon">نزدیک‌ترین نوبت خالی</option>
+                  <option value="rating">بیشترین امتیاز</option>
+                  <option value="exp">بیشترین سابقه</option>
+                </select>
+              </label>
+						</div>
+						<div class="filters__row">
+							<div class="chips" id="f-spec" role="radiogroup" aria-label="تخصص"></div>
+						</div>
+						<div class="filters__row filters__row--days">
+							<span class="filters__label">حضور در روز:</span>
+							<div class="days" id="f-day" role="group" aria-label="روز حضور"></div>
+							<button class="link-btn" type="button" id="f-reset" hidden>پاک کردن فیلترها</button>
+						</div>
+					</div>
+
+					<div id="dir-results" class="dir-results"></div>
+				</div>
+			</section>
+
+			<!-- PATHWAY -->
+			<section class="pathway" id="pathway" aria-labelledby="path-title">
+				<div class="container">
+					<header class="pathway__head reveal">
+						<p class="kicker"><span class="kicker__num">۰۳</span> مسیر بیمار</p>
+						<h2 id="path-title" class="h-display">خط سبز را دنبال کنید.</h2>
+						<p class="muted">در بیمارستان‌ها خطوط رنگی کف راهرو، شما را به بخش درست می‌رسانند. در نبض هم
+							مسیر همین‌قدر روشن است — از جستجو تا ثبت نظر.</p>
+					</header>
+					<ol class="stations">
+						<li class="station reveal" style="--d:0">
+							<span class="station__dot">۱</span>
+							<h3>پزشک را پیدا کنید</h3>
+							<p>بر اساس شهر، تخصص، روز حضور یا حتی نام بیماری. مدرک و سابقه روی کارت پزشک است.</p>
+						</li>
+						<li class="station reveal" style="--d:1">
+							<span class="station__dot">۲</span>
+							<h3>ساعت خالی را بردارید</h3>
+							<p>تقویم ۱۴ روز آینده با نوبت‌های آزاد و پُر؛ بدون تماس تلفنی و بدون انتظار پشت خط.</p>
+						</li>
+						<li class="station reveal" style="--d:2">
+							<span class="station__dot">۳</span>
+							<h3>سر ساعت ویزیت شوید</h3>
+							<p>دستبند نوبت با کد پیگیری، آدرس مطب و امکان افزودن به تقویم گوشی.</p>
+						</li>
+						<li class="station reveal" style="--d:3">
+							<span class="station__dot">۴</span>
+							<h3>نظرتان را ثبت کنید</h3>
+							<p>بعد از ویزیت، لینک نظرسنجی برایتان پیامک می‌شود. فقط بیمارِ ویزیت‌شده می‌تواند امتیاز
+								بدهد.</p>
+						</li>
+					</ol>
+					<div class="floor-lines floor-lines--path" aria-hidden="true"><i></i><i></i><i></i></div>
+				</div>
+			</section>
+
+			<!-- VOICES / REVIEWS -->
+			<section class="voices" id="voices" aria-labelledby="voices-title">
+				<div class="container voices__in">
+					<div class="voices__side reveal">
+						<p class="kicker"><span class="kicker__num">۰۴</span> صدای بیماران</p>
+						<h2 id="voices-title" class="h-display">نظری که<br>بعد از ویزیت<br>نوشته شده.</h2>
+						<div class="score-card" id="score-card"></div>
+						<div class="sms-phone" aria-label="نمونه پیامک نظرسنجی">
+							<div class="sms-phone__notch" aria-hidden="true"></div>
+							<p class="sms-phone__from">NABZ · پیامک</p>
+							<div class="sms-phone__bubble">
+								ویزیت شما با پزشک انجام شد. لطفاً در کمتر از یک دقیقه به خدمات امتیاز دهید:
+								<span class="sms-phone__link" dir="ltr">nabz.ir/s/7KQ2MD</span>
+							</div>
+							<button class="btn btn--small btn--primary" type="button" id="demo-survey-btn">امتحان نظرسنجی نمونه</button>
+						</div>
+					</div>
+					<div class="voices__main">
+						<figure class="quote reveal" id="quote" aria-live="polite"></figure>
+						<div class="quote__nav">
+							<button class="icon-btn" type="button" id="quote-prev" aria-label="نظر قبلی"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+							<span id="quote-pos" class="quote__pos">۱ / ۵</span>
+							<button class="icon-btn" type="button" id="quote-next" aria-label="نظر بعدی"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+						</div>
+						<ul class="review-wall" id="review-wall"></ul>
+					</div>
+				</div>
+			</section>
+
+			<!-- FAQ -->
+			<section class="faq" id="faq" aria-labelledby="faq-title">
+				<div class="container faq__in">
+					<header class="reveal">
+						<p class="kicker"><span class="kicker__num">۰۵</span> پرسش‌های پذیرش</p>
+						<h2 id="faq-title" class="h-display">قبل از رزرو<br>بدانید.</h2>
+					</header>
+					<div class="faq__list">
+						<details class="acc reveal" open>
+							<summary>رزرو نوبت در نبض هزینه دارد؟</summary>
+							<p>خیر. رزرو رایگان است و هزینه ویزیت همان مبلغی است که روی کارت پزشک نوشته شده و در مطب
+								پرداخت می‌شود.</p>
+						</details>
+						<details class="acc reveal">
+							<summary>اگر نتوانم سر ساعت بروم چه کنم؟</summary>
+							<p>از بخش «نوبت‌های من» نوبت را لغو کنید تا ساعت برای بیمار دیگری آزاد شود. لغو تا دو ساعت
+								قبل از ویزیت بدون محدودیت است.</p>
+						</details>
+						<details class="acc reveal">
+							<summary>نظرسنجی بعد از ویزیت چطور ارسال می‌شود؟</summary>
+							<p>وقتی مطب ویزیت شما را ثبت کند (یا ساعت نوبت به پایان برسد)، یک لینک یک‌بارمصرف به شماره
+								موبایلتان پیامک می‌شود. هر نوبت فقط یک نظر دارد؛ برای همین امتیازها واقعی‌اند.</p>
+						</details>
+						<details class="acc reveal">
+							<summary>چطور مطمئن شوم پزشک واقعاً متخصص است؟</summary>
+							<p>روی هر کارت، شماره نظام پزشکی، مدارک تحصیلی و سال اخذ آن‌ها درج شده است. در نسخه واقعی،
+								این شماره‌ها با سامانه نظام پزشکی تطبیق داده می‌شوند. (در این دمو همه اطلاعات فرضی است.)
+							</p>
+						</details>
+						<details class="acc reveal">
+							<summary>پزشک هستم؛ چطور پروفایلم را اضافه یا ویرایش کنم؟</summary>
+							<p>از «پنل مدیریت» وارد شوید؛ می‌توانید پزشک جدید با عکس، مدرک، آدرس مطب و برنامه هفتگی
+								اضافه کنید یا پروفایل‌های موجود را ویرایش کنید.</p>
+						</details>
+					</div>
+				</div>
+			</section>
+
+			<!-- FINAL CTA -->
+			<section class="final" aria-labelledby="final-title">
+				<div class="container">
+					<div class="final__card reveal">
+						<svg class="final__ecg" viewBox="0 0 800 120" preserveAspectRatio="none" aria-hidden="true">
+							<path d="M0 70 H260 l14 -50 18 90 14 -64 10 24 H520 l10 -6 10 6 H800" />
+						</svg>
+						<p class="final__kicker">نوبت بعدی</p>
+						<h2 id="final-title">نوبتِ بعدی،<br>مالِ شماست.</h2>
+						<p class="final__lead">پزشکان امروز هنوز ساعت خالی دارند. قبل از اینکه پُر شوند، یکی را بردارید.
+						</p>
+						<div class="final__actions">
+							<a class="btn btn--accent btn--lg" href="#board">دیدن نوبت‌های خالی امروز</a>
+							<a class="btn btn--line-light btn--lg" href="#/admin">ثبت پزشک جدید</a>
+						</div>
+					</div>
+				</div>
+			</section>
+		</div>
+
+		<!-- ================= SURVEY VIEW ================= -->
+		<div id="view-survey" class="view" hidden></div>
+
+		<!-- ================= ADMIN VIEW ================= -->
+		<div id="view-admin" class="view" hidden></div>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container site-footer__in">
+			<div class="site-footer__brand">
+				<a href="#/" class="logo logo--light" aria-label="نبض">
+					<span class="logo__mark" aria-hidden="true"><svg viewBox="0 0 48 48"><rect width="48" height="48" rx="13"/><path d="M6 26h9l4-9 6 17 5-11 3 3h9"/></svg></span>
+					<span class="logo__txt"><b>نبض</b><small>NABZ · CLINIC FINDER</small></span>
+				</a>
+				<p>نوبت پزشک، بی‌صف و به وقتِ تو. یک نمونه‌کار مفهومی از استودیو RAJ — تمام پزشکان، آدرس‌ها و نظرها فرضی
+					هستند.</p>
+			</div>
+			<nav aria-label="شهرها">
+				<h2 class="site-footer__h">بخش‌ها</h2>
+				<ul id="footer-cities"></ul>
+			</nav>
+			<nav aria-label="دسترسی سریع">
+				<h2 class="site-footer__h">دسترسی سریع</h2>
+				<ul>
+					<li><a href="#board">پذیرش امروز</a></li>
+					<li><a href="#doctors">همه پزشکان</a></li>
+					<li><button class="link-btn link-btn--light" type="button" data-open-appts>نوبت‌های من</button></li>
+					<li><a href="#/admin">پنل مدیریت پزشکان</a></li>
+				</ul>
+			</nav>
+			<div>
+				<h2 class="site-footer__h">پشتیبانی</h2>
+				<ul>
+					<li><a href="tel:02191000000" dir="ltr">۰۲۱-۹۱۰۰۰۰۰۰</a></li>
+					<li>شنبه تا پنجشنبه، ۸ تا ۲۲</li>
+					<li><a href="mailto:hello@nabz.demo">hello@nabz.demo</a></li>
+				</ul>
+			</div>
+		</div>
+		<div class="container site-footer__base">
+			<span>© ۱۴۰۵ نبض — نسخه نمایشی برای rajtm.ir/demos</span>
+			<span>این وب‌سایت جایگزین مشاوره پزشکی یا خدمات اورژانس نیست.</span>
+		</div>
+	</footer>
+
+	<!-- Mobile bottom navigation -->
+	<nav class="bottom-nav" aria-label="ناوبری پایین">
+		<a href="#/" data-bn="home"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+				stroke-width="1.7" stroke-linejoin="round" aria-hidden="true">
+				<path d="M4 11l8-7 8 7v9h-5.5v-6h-5v6H4z" />
+			</svg><span>خانه</span></a>
+		<a href="#board" data-bn="board"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+				stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+				<rect x="3" y="4.5" width="18" height="12" rx="2" />
+				<path d="M8 20.5h8M12 16.5v4M7 9h4M7 12h7" />
+			</svg><span>امروز</span></a>
+		<a href="#doctors" class="bottom-nav__main" data-bn="doctors"><svg class="ic" viewBox="0 0 24 24" fill="none"
+				stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+				<path d="M12 5v14M5 12h14" />
+			</svg><span>رزرو</span></a>
+		<button type="button" data-open-appts data-bn="appts"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>نوبت‌ها</span><i class="count-dot" data-appts-dot hidden></i></button>
+		<a href="#/admin" data-bn="admin"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+				stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+				<rect x="4" y="4" width="7" height="7" rx="1.5" />
+				<rect x="13" y="4" width="7" height="7" rx="1.5" />
+				<rect x="4" y="13" width="7" height="7" rx="1.5" />
+				<rect x="13" y="13" width="7" height="7" rx="1.5" />
+			</svg><span>پنل</span></a>
+	</nav>
+
+	<!-- ================= DIALOGS ================= -->
+	<dialog id="dlg-menu" class="dlg dlg--sheet" aria-label="منو">
+		<div class="dlg__panel">
+			<div class="dlg__head">
+				<b>منو</b><button class="icon-btn" type="button" data-close aria-label="بستن"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+			</div>
+			<nav class="menu-list" aria-label="منوی موبایل">
+				<a href="#board" data-close>پذیرش امروز <small>LIVE BOARD</small></a>
+				<a href="#wings" data-close>شهرها و بخش‌ها <small>WINGS</small></a>
+				<a href="#doctors" data-close>پزشکان <small>DOCTORS</small></a>
+				<a href="#pathway" data-close>مسیر بیمار <small>PATHWAY</small></a>
+				<a href="#voices" data-close>نظر بیماران <small>VOICES</small></a>
+				<a href="#/admin" data-close>پنل مدیریت <small>ADMIN</small></a>
+			</nav>
+		</div>
+	</dialog>
+
+	<dialog id="dlg-profile" class="dlg dlg--wide" aria-labelledby="profile-title">
+		<div class="dlg__panel">
+			<button class="icon-btn dlg__x" type="button" data-close aria-label="بستن پروفایل"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+			<div class="dlg__body" id="profile-body"></div>
+		</div>
+	</dialog>
+
+	<dialog id="dlg-book" class="dlg dlg--wide" aria-labelledby="book-title">
+		<div class="dlg__panel">
+			<button class="icon-btn dlg__x" type="button" data-close aria-label="بستن رزرو"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+			<div class="dlg__body" id="book-body"></div>
+		</div>
+	</dialog>
+
+	<dialog id="dlg-appts" class="dlg dlg--drawer" aria-labelledby="appts-title">
+		<div class="dlg__panel">
+			<div class="dlg__head">
+				<div>
+					<p class="kicker kicker--sm">پرونده شما</p>
+					<h2 id="appts-title" class="dlg__title">نوبت‌های من</h2>
+				</div>
+				<button class="icon-btn" type="button" data-close aria-label="بستن"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+			</div>
+			<div class="dlg__body" id="appts-body"></div>
+		</div>
+	</dialog>
+
+	<dialog id="dlg-doctor-form" class="dlg dlg--drawer dlg--drawer-wide" aria-labelledby="df-title">
+		<div class="dlg__panel">
+			<div class="dlg__head">
+				<div>
+					<p class="kicker kicker--sm">پنل مدیریت</p>
+					<h2 id="df-title" class="dlg__title">پزشک جدید</h2>
+				</div>
+				<button class="icon-btn" type="button" data-close aria-label="بستن"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+			</div>
+			<div class="dlg__body" id="df-body"></div>
+		</div>
+	</dialog>
+
+	<dialog id="dlg-confirm" class="dlg dlg--small" aria-labelledby="confirm-title">
+		<div class="dlg__panel">
+			<div class="dlg__body">
+				<h2 id="confirm-title" class="dlg__title">مطمئن هستید؟</h2>
+				<p id="confirm-text" class="muted"></p>
+				<div class="dlg__actions">
+					<button class="btn btn--line" type="button" data-close>انصراف</button>
+					<button class="btn btn--danger" type="button" id="confirm-ok">تأیید</button>
+				</div>
+			</div>
+		</div>
+	</dialog>
+
+	<!-- SMS notification (mock) -->
+	<div class="sms-notif" id="sms-notif" role="status" aria-live="polite" hidden>
+		<div class="sms-notif__app"><span class="sms-notif__icon" aria-hidden="true">✉</span> پیامک · NABZ
+			<small>همین حالا</small></div>
+		<p class="sms-notif__text" id="sms-text"></p>
+		<div class="sms-notif__actions">
+			<a class="btn btn--small btn--primary" id="sms-link" href="#">باز کردن لینک نظرسنجی</a>
+			<button class="btn btn--small btn--line" type="button" id="sms-close">بعداً</button>
+		</div>
+	</div>
+
+	<div class="toasts" id="toasts" aria-live="polite"></div>
+
+	<script src="js/config.js" defer></script>
+	<script src="js/data.js" defer></script>
+	<script src="js/core.js" defer></script>
+	<script src="js/home.js" defer></script>
+	<script src="js/booking.js" defer></script>
+	<script src="js/survey.js" defer></script>
+	<script src="js/admin.js" defer></script>
+	<script src="js/main.js" defer></script>
+</body>
+
+</html>
