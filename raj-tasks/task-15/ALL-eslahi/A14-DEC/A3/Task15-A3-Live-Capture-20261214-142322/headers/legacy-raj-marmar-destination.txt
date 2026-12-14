@@ -1,0 +1,9 @@
+﻿Transfer-Encoding: chunked
+Connection: keep-alive
+Vary: Accept-Encoding
+Content-Encoding: 
+Content-Type: text/html
+Date: Mon, 14 Dec 2026 10:53:24 GMT
+ETag: W/"6ada0a54-d947"
+Last-Modified: Thu, 22 Oct 2026 13:06:28 GMT
+Server: nginx

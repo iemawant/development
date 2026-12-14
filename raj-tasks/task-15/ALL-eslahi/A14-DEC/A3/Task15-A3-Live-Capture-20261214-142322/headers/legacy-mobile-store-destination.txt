@@ -1,0 +1,6 @@
+﻿Connection: keep-alive
+Content-Length: 282
+Content-Type: text/html; charset=iso-8859-1
+Date: Mon, 14 Dec 2026 10:53:26 GMT
+Location: https://rajtm.ir/demos/arka-phone/
+Server: nginx
