@@ -399,3 +399,10 @@ The 19 same-host decisions and RI7-132 are unchanged. Ten same-host canonical-on
 **Current A2 status:** decision/matrix documentation updated; reported Raj Industrial host change pending independent verification; ten same-host local source/patch checks remain open.
 
 A PowerShell 5.1 read-only verifier is now stored at `ALL-eslahi/scripts/Task15-A2-RajIndustrial-PostChange-ReadOnly.ps1`. It contains the 73 approved source URLs, blocks automatic redirects, and checks HTTP status, one exact per-page self-canonical, and zero old-host references. Run on the owner's Desktop and review the resulting CSV/HTML capture before changing the status from OWNER_REPORTED to verified.
+
+
+## A2 final evidence update — 2026-12-14
+
+The 73-page Raj Industrial read-only live verification now **PASSES 73/73**. The controlling owner instruction is issue comment 7671296899: each page self-canonicalizes to its exact own final URL, preserving language and nested path. Capture timestamp: 2026-12-14T11:08:58.4888779+03:30. Results: 73 HTTP 200, no redirects/errors, 73/73 exact single self-canonical, and zero rajindustrial.ir occurrences in all 73 raw HTML responses. Evidence: ALL-eslahi/A14-DEC/Task15-A2-RajIndustrial-PostChange-20261214-110852/.
+
+This completes the 73-page live verification only. A2 is **not closed**: the ten Same-host canonical-only candidates still need current editable source inspection, local diffs, tests, non-regression checks, and rollback preparation. RI7-025 still needs inspection of the current editable work.html; archived 7/10 December captures contain /demos/industrial-demo/, but current-source presence is unverified. The repository currently has no current editable source package for these tasks. No production changes or issue comments were made. See ALL-eslahi/A2-FINAL-RECONCILIATION-2026-12-14.md.
