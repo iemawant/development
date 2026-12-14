@@ -218,3 +218,47 @@ JSON-LD شامل `https://digeaval.example/`، تصویر زیر آن و `/menu.
 ```
 
 این وضعیت فعلاً با برچسب `OWNER_REPORTED` ثبت می‌شود؛ Capture زنده پس از اعمال هنوز دریافت/بررسی نشده است. بنابراین وجود دقیقاً یک تگ و تطابق مقدار آن با canonical از نظر مستقل تأیید نشده و نباید به‌عنوان `INDEPENDENT_CAPTURE` یا `OWNER_RUN_CAPTURE` گزارش شود. معیار اصلی A1 / Activity 3 (Redirect و Canonical و تعیین تکلیف اختلاف‌ها) تکمیل شده بود؛ این کنترل OG فرعی خارج از معیار پذیرش A1 است. اگر Capture بعدی ارائه شود، تعداد تگ و مقدار آن با canonical مقایسه خواهد شد.
+
+
+## 3. Final A1 reconciliation — 2026-12-14
+
+این بخش آخرین وضعیت اجرایی A1 را تعیین می‌کند و عبارت‌های قدیمی‌تر گزارش درباره pending بودن Classic، Mahrokh، Ambra یا Dig-e-Aval را با شواهد پس از اصلاح زیر جایگزین می‌کند.
+
+### 3.1 تعیین تکلیف معیارهای A1 / Activity 3
+
+| مورد | شاهد نهایی موجود | وضعیت نهایی | اقدام باقی‌مانده در A1 |
+|---|---|---|---|
+| RI7-013 — Ambra index.html | Capture مالک: یک 301 به /demos/ambra/ و مقصد 200؛ canonical مقصد self | PASS — VALID_HTTP_REDIRECT | هیچ Patch؛ source href در اسکن محدود 53 URL پیدا نشد. |
+| RI7-022 — Dig-e-Aval index.html | Capture مالک: یک 301 به /demos/dig-e-aval/ و مقصد 200؛ canonical مقصد self | PASS — VALID_HTTP_REDIRECT | هیچ Patch؛ source href در اسکن محدود 53 URL پیدا نشد. |
+| RI7-042 — Producer Academy index.html | Capture مالک: یک 301 به /demos/producer-academy/ و مقصد 200؛ canonical مقصد self | PASS — VALID_HTTP_REDIRECT | هیچ Patch؛ source href در اسکن محدود 53 URL پیدا نشد. |
+| RI7-129 — Tala Javaher index.html | Capture مالک: یک 301 به /demos/tala-javaher/ و مقصد 200؛ canonical مقصد self | PASS — VALID_HTTP_REDIRECT | هیچ Patch؛ source href در اسکن محدود 53 URL پیدا نشد. |
+| RI7-018 — Cherie | HTTP 200 و دقیقاً یک canonical self؛ Raw HTML با DOM مالکانه تطبیق داده شد | PASS — FALSE_POSITIVE | هیچ Patch canonical یا H1. |
+| RI7-019 — Classic | Capture پس از اصلاح: slash URL = 200 و یک canonical self؛ no-slash = یک 301 به slash URL و مقصد 200 | PASS — OWNER_RUN_POSTFIX_CAPTURE | هیچ Patch دیگری. |
+| RI7-037 — Mahrokh | Capture پس از اصلاح: slash URL = 200 و یک canonical self؛ no-slash = یک 301 به slash URL و مقصد 200 | PASS — OWNER_RUN_POSTFIX_CAPTURE | هیچ Patch دیگری. |
+| RI7-027 — Ivan | دو route container؛ تست route-based مالک برای Home و Shop هرکدام یک H1 قابل مشاهده گزارش کرده | ACCEPTED_WITH_LIMITATION — OWNER_REPORTED | بدون تغییر Heading؛ DOM مستقل در بسته Capture موجود نیست. |
+| RI7-004 تا RI7-007 — چهار H1 | Findings Register و Execution Log: DOM رندرشده هر چهار صفحه با یک H1 توسط مالک تأیید شده؛ صفر Raw HTML مربوط به SPA shell است | PASS — FALSE_POSITIVE_RAW_HTML_SPA_SHELL | هیچ Heading patch؛ فایل‌های DOM صفر بایتی Capture 11:13 شاهد منفی نیستند. |
+
+### 3.2 اصلاحات متادیتا پس از Capture
+
+- Ambra: Capture پس از اصلاح HTTP 200، یک canonical self، یک og:url مطابق canonical، سه بلوک JSON-LD و صفر occurrence از ambra-eyewear را نشان می‌دهد. GET مستقل فایل OG image یا Shop endpoint در A1 انجام نشده است.
+- Dig-e-Aval: Capture پس از اصلاح HTTP 200، یک canonical self، یک بلوک JSON-LD و صفر occurrence از digeaval.example را نشان می‌دهد؛ URLهای اصلی JSON-LD به مسیر جدید rajtm.ir/demos/dig-e-aval/ اشاره دارند. og:url در همان Capture غایب بوده است. مالک بعداً افزودن آن را گزارش کرده، اما Capture پس از این افزودن در شواهد بررسی‌شده وجود ندارد. این مورد اختیاری و خارج از معیار پذیرش A1 است.
+- URLهای OG image / image / menu به‌صورت مستقل fetch نشده‌اند؛ ادعای PASS دسترسی asset مطرح نمی‌شود.
+
+### 3.3 محدودیت‌های شواهد
+
+1. Captureهای HTTP/HTML از نوع OWNER_RUN_CAPTURE هستند؛ دستیار آن درخواست‌های شبکه را مستقلاً اجرا نکرده است.
+2. source href برای چهار alias دارای index.html در اسکن محدود 53 URL استخراج‌شده از Sitemap پیدا نشد؛ این نتیجه به کل وب‌سایت تعمیم داده نمی‌شود.
+3. شش فایل DOM در ZIP ساعت 11:13 صفر بایت و نامعتبر بودند؛ نتیجه H1 از آن‌ها استخراج نشده است. وضعیت چهار H1 بر مبنای تأیید DOM ثبت‌شده مالک در Findings Register / Execution Log است.
+4. وضعیت Ivan نیز OWNER_REPORTED باقی می‌ماند؛ Capture مستقل DOM برای هر دو route در بسته موجود نیست.
+5. A1 وضعیت Google Index یا URL Inspection را دوباره بررسی نکرده است؛ پاسخ HTTP و نبود directive منع‌کننده به‌تنهایی اثبات ایندکس‌شدن در Google نیست.
+
+### 3.4 تصمیم نهایی
+
+**A1 / Activity 3: COMPLETE** — معیارهای پذیرش تعریف‌شده در planing/eslahi.md تکمیل شده‌اند. هر هفت Finding اصلی تعیین تکلیف شده‌اند؛ اختلاف Ivan و چهار H1 نیز با شواهد و محدودیت‌های متناسب ثبت شده‌اند. موارد اختیاری OG/asset و محدودیت‌های provenance blocker معیار پذیرش A1 نیستند.
+
+- Production patch / deploy / rollback توسط دستیار: صفر.
+- Issue comment: انجام نشده.
+- Project Board transition یا Issue closure: انجام نشده.
+- فقط مستندات مخزن و جدول پیشرفت برنامه به‌روزرسانی می‌شوند.
+
+شواهد مرتبط: A1-FINDINGS-MATRIX.csv، A1-FINAL-CAPTURE-MANIFEST-2026-12-13.md، A1-POSTFIX-CAPTURE-2026-12-13.md، A1-AMBRA-DIG-E-AVAL-POSTFIX-CAPTURE-2026-12-13.md و Task15-A1-Capture-20261213-110001/.
