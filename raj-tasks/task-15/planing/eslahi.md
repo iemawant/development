@@ -373,7 +373,7 @@ Task #15 زمانی برای Review نهایی آماده است که:
 
 | کد | مرحله | وضعیت اولیه | تاریخ اجرا | خروجی/شاهد | مانع یا تصمیم لازم |
 |---|---|---|---|---|---|
-| A1 | Activity 3 — هفت Redirect/Canonical و اختلاف‌ها | NOT_STARTED | — | — | — |
+| A1 | Activity 3 — هفت Redirect/Canonical و اختلاف‌ها | COMPLETE | 2026-12-14 | ALL-eslahi/A1-VALIDATION-REPORT-2026-12-13.md; A1-FINDINGS-MATRIX.csv; A1-POSTFIX-CAPTURE-2026-12-13.md; A1-AMBRA-DIG-E-AVAL-POSTFIX-CAPTURE-2026-12-13.md | معیارهای A1 تکمیل؛ provenance و محدودیت‌های owner-run capture / source-href scan / DOM و asset صریح ثبت شد؛ بدون کامنت یا Board change |
 | A2 | Decision Matrix — ۹۳ Canonical mapping | EVIDENCE_RECONCILED_93_93; OVERALL_SOURCE_DEPENDENCY_OPEN | 2026-12-14 | ALL-eslahi/A2-93-ROW-FINAL-EVIDENCE-RECONCILIATION-2026-12-14.md; A2-CANONICAL-DECISION-MATRIX.csv | Current editable source/template for 73 industrial pages, local diff/rollback, sitemap and internal-link validation not available; do not mark A2 fully closed |
 | A3 | Activity 6 — Redirect/Canonical/Schema captures | NOT_STARTED | — | — | — |
 | B1 | Activity 8 — Cache/Extraction/Security | NOT_STARTED | — | — | — |
