@@ -73,3 +73,10 @@ A1 / Activity 3: **COMPLETE**. هفت Finding اصلی و اختلاف‌های 
 
 
 **Latest A2 blocker (2026-12-13):** The owner-reported homepage tag uses `href="/https://rajtm.ir/demos/raj-industrial"`, which is malformed and does not equal its approved Final URL. Required value: `href="https://rajtm.ir/demos/raj-industrial/"`. A fresh live recapture of all 73 pages is required after correction. Do not post an A2 completion comment until the corrected homepage and all 73 pages pass.
+
+
+## A3 — Activity 6 post-change reconciliation (2026-12-14)
+- [A3 report](./A3-ACTIVITY6-POSTCHANGE-RECONCILIATION-2026-12-14.md): reconciles owner-reported redirects/schema replacements, archived Work hrefs, canonical evidence already available, local patch validation for RI7-155/156/157, and exact remaining live-capture limitation.
+- [A3 read-only live capture script](./scripts/Task15-A3-PostChange-Live-Capture.ps1): PowerShell 5.1 GET-only script for the two redirects, Work hrefs, Roastkhaneh/Aniline/Volta JSON-LD, and Darokhaneh/Nabz canonical checks. Run locally and provide the generated ZIP to finish independent post-change evidence.
+
+**A3 status:** local patches RI7-155/156/157 validated; redirect and three live schema updates remain OWNER_REPORTED; independent post-change HTTP/HTML capture is blocked pending owner-run script output. No Issue comment or Board change.
