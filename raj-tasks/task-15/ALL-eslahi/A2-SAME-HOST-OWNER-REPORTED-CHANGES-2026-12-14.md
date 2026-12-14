@@ -134,3 +134,18 @@ Independent findings:
 Per-page table and script limitations are recorded in [A2 Final Live Recapture Review](./A2-FINAL-LIVE-RECAPTURE-2026-12-14.md).
 
 **Ten Same-host live verification: PASS by independent raw-HTML review.** The test script is defective and must be fixed before future reuse. This evidence closes the final live recapture dependency for these ten URLs; it does not authorize or perform any production change. No Issue comment or Project Board status change.
+
+
+## 7. Superseding final live recapture — 2026-12-14 12:53
+
+The 12:53 package and all ten raw HTML files were independently reviewed. Final live status is PASS for all ten: HTTP 200, exact requested/final URL, exactly one exact self-canonical, existing og:url 5/5 exact (five absent tags are explicitly out of scope), and JSON-LD syntax 10/10 valid. Arka Phone uses MobilePhoneStore in the captured live HTML. The PowerShell summary's aggregate REVIEW REQUIRED/0 PASS/10 FAIL is a script-side defect (array binding, absent OG handling and schema comparison); it is not the page result. See A2-FINAL-LIVE-RECAPTURE-2026-12-14.md.
+
+The earlier 11:43 source inventory predates the later owner-reported host edits. Four later source excerpts were supplied; a complete post-change source package/diff/rollback set was not created. Do not mark the host changes as assistant-created LOCAL_PATCH_VALIDATED. Live verification is complete; local diff validation remains unproven.
+
+## 8. Final A2 matrix reconciliation — 2026-12-14
+
+All 93 rows now have an explicit current disposition. Ten Same-host live recapture rows are updated to PASS by independent raw-HTML review; RI7-025 is complete for current Work href presence (/demos/raj-industrial/ present, /demos/industrial-demo/ absent); eight keep rows and RI7-132 remain NO_PATCH_REQUIRED. The 73-page live metadata audit is PASS for the exact checks in the 13:11 report.
+
+The 73 editable-source/template checks, local before/after diff/rollback, sitemap membership/consistency and internal-link validation remain NOT TESTED/BLOCKED because the current editable 73-page source/generator is not in the repository or supplied source inventory. A live HTML capture does not replace those owner-requested source-level artifacts. Detailed reconciliation: A2-93-ROW-FINAL-EVIDENCE-RECONCILIATION-2026-12-14.md.
+
+**Status: 93-row evidence/decision reconciliation COMPLETE; A2 overall PARTIAL / SOURCE-DEPENDENT.** No Issue comment or Board change.
