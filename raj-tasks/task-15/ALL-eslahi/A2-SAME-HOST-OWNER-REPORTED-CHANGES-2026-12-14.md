@@ -118,3 +118,19 @@ This does not change the separate lifecycle status of `/demos/industrial-demo/` 
 4. Reconcile the final capture into the matrix and this report.
 
 No issue comment was posted and no Project Board status was changed.
+
+## 7. Final ten-page live recapture — 2026-12-14 12:53
+
+The final capture folder `A14-DEC/Task15-A2-Final-Live-Recapture-20261214-125306/` was reviewed, including all ten HTML files. The script's aggregate REVIEW REQUIRED is not a valid site-failure result: PowerShell collection handling caused JSON parser binding errors, false OG failures for absent tags, and a false Arka schema-type failure.
+
+Independent findings:
+- HTTP 200 and exact final URL: 10/10.
+- Exactly one expected self-canonical: 10/10.
+- Existing `og:url` values: 5/5 exact match; five absent tags are explicitly out of scope.
+- JSON-LD: one block per page; all ten parse as valid JSON independently.
+- Arka Phone's live JSON-LD uses `MobilePhoneStore`.
+- Targeted legacy alias check: 10/10 PASS within the limited alias list.
+
+Per-page table and script limitations are recorded in [A2 Final Live Recapture Review](./A2-FINAL-LIVE-RECAPTURE-2026-12-14.md).
+
+**Ten Same-host live verification: PASS by independent raw-HTML review.** The test script is defective and must be fixed before future reuse. This evidence closes the final live recapture dependency for these ten URLs; it does not authorize or perform any production change. No Issue comment or Project Board status change.
