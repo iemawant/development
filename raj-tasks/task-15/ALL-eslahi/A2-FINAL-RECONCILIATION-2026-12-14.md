@@ -183,3 +183,23 @@ Current split:
 - RI7-025 current Work href check: complete; old href absent.
 - RI7-132 Volta: keep self-canonical on rajtm.ir.
 - No production changes, Issue comment, or Board transition performed.
+
+
+## 9. Superseding 73-page live HTML audit — 2026-12-14, 13:11 (+03:30)
+
+A further owner-run read-only live capture was supplied and independently reviewed: `A14-DEC/Task15-A2-73Pages-Final-Live-Audit-20261214-131057/`. This supplements, but does not replace, the 11:08 canonical-only capture.
+
+**Verified in the 13:11 package:**
+- 73/73 approved URLs returned HTTP 200; all 73 final URLs equal the requested URLs.
+- 73/73 have exactly one canonical equal to that page's exact URL.
+- 219 hreflang entries: exactly one each for `fa`, `en`, and `x-default` on every page. A separate mapping reconciliation found 0 deviations from the expected Persian/English counterpart mapping.
+- 73/73 matching `og:url`; 73/73 have one `og:image`.
+- 203/203 JSON-LD blocks parse as valid JSON (syntax only).
+- 0 occurrences of `rajindustrial.ir` and `demos.rajtm.ir` in the captured HTML bodies.
+- 73 raw HTML files and a SHA-256 manifest are present.
+
+Detailed report: [A2-73-PAGE-LIVE-HTML-AUDIT-2026-12-14.md](./A2-73-PAGE-LIVE-HTML-AUDIT-2026-12-14.md).
+
+**Coverage boundary:** this script did not test internal links, sitemap membership/consistency, robots/indexability, Schema.org semantic validity, OG title/description, linked assets, or browser-rendered DOM/runtime behavior. Those checks remain NOT TESTED by this package and must not be inferred as PASS. The package is a live raw-HTML-response audit, not a complete inspection of the editable source/templates.
+
+**A2 status:** 73-page live HTML metadata verification is PASS for the checks listed above. This does not close all A2 work. Separate Same-host/RI7-025 records and any remaining source/local validation requirements continue to govern closure. No Issue comment was posted and no Board status was changed.
