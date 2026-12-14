@@ -1,0 +1,26 @@
+TASK 15 - ACTIVITY A2
+POST-PATCH LIVE VERIFICATION
+Timestamp: 2026-12-14 12:12:28 +03:30
+
+Scope:
+10 approved URLs under https://rajtm.ir/demos/
+
+Results:
+URLs tested: 10
+HTTP 200: 10/10
+No redirect / final URL match: 10/10
+Exactly one expected self-canonical: 9/10
+Exactly one matching og:url: 2/10
+JSON-LD present and all blocks valid: 10/10
+Old alias absent from OG/meta and JSON-LD: 7/10
+Request errors: 0
+
+OVERALL: REVIEW REQUIRED
+
+Files:
+RESULTS.csv
+html\*.html
+
+Note:
+This is a read-only live capture.
+No files, settings, redirects, sitemap, robots.txt, or production content were modified.
