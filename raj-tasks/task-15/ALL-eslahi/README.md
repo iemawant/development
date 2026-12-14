@@ -76,8 +76,8 @@ A1 / Activity 3: **COMPLETE**. هفت Finding اصلی و اختلاف‌های 
 
 
 ## A3 — Activity 6 post-change reconciliation (2026-12-14)
-- [A3 report](./A3-ACTIVITY6-POSTCHANGE-RECONCILIATION-2026-12-14.md): reconciles owner-reported redirects/schema replacements, archived Work hrefs, canonical evidence already available, local patch validation for RI7-155/156/157, and exact remaining live-capture limitation.
-- [A3 read-only live capture script](./scripts/Task15-A3-PostChange-Live-Capture.ps1): PowerShell 5.1 GET-only script for the two redirects, Work hrefs, Roastkhaneh/Aniline/Volta JSON-LD, and Darokhaneh/Nabz canonical checks. Run locally and provide the generated ZIP to finish independent post-change evidence.
+- [A3 report](./A3-ACTIVITY6-POSTCHANGE-RECONCILIATION-2026-12-14.md): final reconciliation and management summary for Activity 6, including independent capture, owner manual redirect verification, evidence boundaries, and Darokhaneh robots limitation.
+- [A3 read-only live capture script](./scripts/Task15-A3-PostChange-Live-Capture.ps1): PowerShell 5.1 GET-only script used to capture redirects, Work hrefs, three Demo JSON-LD blocks, and Darokhaneh/Nabz canonical checks.
 
 **A3 status (final, 2026-12-14): `COMPLETE_WITH_EVIDENCE_LIMITATIONS`.** Independent owner capture confirms Marmar redirect/destination, current Work hrefs, three Demo JSON-LD graphs, and Nabz canonical variants. Subsequent separate manual tests by the owner confirm both legacy redirects are one-hop and both final targets return HTTP 200 (`OWNER_RUN_TEST`; no raw trace attached). Darokhaneh has one self-canonical; indexability remains unconfirmed because no robots signal was captured. RI7-155/156/157 remain local-only validated patches, not deployed. No Issue comment or Board change.
 - [A3 owner live-capture evidence](./A14-DEC/A3/Task15-A3-Live-Capture-20261214-142322/): CSV summary, raw headers and HTML for all 10 checks.
