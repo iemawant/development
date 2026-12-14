@@ -114,3 +114,22 @@ Post-change checks still required for all 73 URLs:
 The 14:31 capture remains pre-change evidence and is not post-change proof. The 19 same-host dispositions and RI7-132 are unchanged. The ten same-host canonical-only candidates still need current source inspection/local patch validation. No assistant production changes, deployment, redirects, robots/sitemap changes, indexing requests, issue comments, or board changes were made.
 
 See [A2 Raj Industrial post-change owner report](./A2-RAJ-INDUSTRIAL-POSTCHANGE-OWNER-REPORT-2026-12-13.md).
+
+
+## 9. Superseding verification addendum — 2026-12-14
+
+This addendum supersedes the outdated shared-homepage/policy-conflict language in Section 8. The controlling management instruction is issue comment [7671296899](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/15#issuecomment-7671296899): each of the 73 Raj Industrial pages is independent and must self-canonicalize to its own exact final URL, preserving language and nested path. The target is not a shared homepage canonical.
+
+The owner-run read-only capture at 2026-12-14T11:08:58.4888779+03:30 verified all 73 approved URLs:
+- 73 HTTP 200; zero 3xx, 4xx/5xx, or transport errors;
+- exactly one canonical equal to each page's source/final URL on 73/73;
+- zero rajindustrial.ir occurrences in 73/73 raw HTML responses;
+- overall PASS.
+
+Evidence is in A14-DEC/Task15-A2-RajIndustrial-PostChange-20261214-110852/. The matrix was reconciled to the observed canonical values and now records the live verification while retaining the source-level review as pending.
+
+The 10 Same-host candidates remain blocked because the repository contains capture HTML but no current editable source files. RI7-025 is also not closed: archived Work captures dated 7 and 10 December contain both /demos/industrial-demo/ and /demos/raj-industrial/, but current editable work.html is absent, so current link presence is not verified. No patch, redirect, or merge is authorized by this evidence.
+
+**Current status:** 73-page live verification complete; overall A2 remains NOT CLOSED pending current source inspection, local-only patches/tests/rollback for the ten Same-host candidates, and current Work-source inspection for RI7-025. No production changes, issue comments, or board changes were made.
+
+See A2-FINAL-RECONCILIATION-2026-12-14.md for the complete evidence summary and remaining closure checklist.
