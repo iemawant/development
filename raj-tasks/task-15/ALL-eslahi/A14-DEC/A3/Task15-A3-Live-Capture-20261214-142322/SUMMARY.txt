@@ -1,0 +1,8 @@
+﻿Task 15 - A3 read-only live capture
+Generated: 2026-12-14T14:23:27.3124629+03:30
+Output: C:\Users\Rayaneh Pardaz\Desktop\Task15-A3-Live-Capture-20261214-142322
+GET-only; redirects are not auto-followed; no production writes or indexing requests.
+Checks: 10
+HTTP 200 rows: 7
+Transport errors: 0
+Review A3-RESULTS.csv and raw headers/html folders. Do not treat blank fields as PASS.
