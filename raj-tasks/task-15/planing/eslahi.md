@@ -375,7 +375,7 @@ Task #15 زمانی برای Review نهایی آماده است که:
 |---|---|---|---|---|---|
 | A1 | Activity 3 — هفت Redirect/Canonical و اختلاف‌ها | COMPLETE | 2026-12-14 | ALL-eslahi/A1-VALIDATION-REPORT-2026-12-13.md; A1-FINDINGS-MATRIX.csv; A1-POSTFIX-CAPTURE-2026-12-13.md; A1-AMBRA-DIG-E-AVAL-POSTFIX-CAPTURE-2026-12-13.md | معیارهای A1 تکمیل؛ provenance و محدودیت‌های owner-run capture / source-href scan / DOM و asset صریح ثبت شد؛ بدون کامنت یا Board change |
 | A2 | Decision Matrix — ۹۳ Canonical mapping | EVIDENCE_RECONCILED_93_93; OVERALL_SOURCE_DEPENDENCY_OPEN | 2026-12-14 | ALL-eslahi/A2-93-ROW-FINAL-EVIDENCE-RECONCILIATION-2026-12-14.md; A2-CANONICAL-DECISION-MATRIX.csv | Current editable source/template for 73 industrial pages, local diff/rollback, sitemap and internal-link validation not available; do not mark A2 fully closed |
-| A3 | Activity 6 — Redirect/Canonical/Schema captures | NOT_STARTED | — | — | — |
+| A3 | Activity 6 — Redirect/Canonical/Schema captures | IN_PROGRESS / BLOCKED_ON_LIVE_CAPTURE | 2026-12-14 | ALL-eslahi/A3-ACTIVITY6-POSTCHANGE-RECONCILIATION-2026-12-14.md; ALL-eslahi/scripts/Task15-A3-PostChange-Live-Capture.ps1; activity5/patches/ (RI7-155/156/157) | Owner-reported redirect/schema deployments lack raw post-change traces; live fetch unavailable in this run. Execute A3 script and reconcile ZIP before marking complete |
 | B1 | Activity 8 — Cache/Extraction/Security | NOT_STARTED | — | — | — |
 | B2 | Sitemap/Blog Hub/۶ Case Studies | NOT_STARTED | — | — | — |
 | C1 | H1 Change Control | NOT_STARTED | — | — | — |
