@@ -169,3 +169,17 @@ Independent raw-HTML review confirms:
 The PowerShell report incorrectly counts absent OG tags as one empty tag, and its JSON parsing throws `System.Object[]` parameter conversion errors on every page. It also marks Arka's schema check failed despite the raw HTML showing `MobilePhoneStore`. Therefore do not quote the script's 0/10 overall result as a site failure. Full independent findings: [A2 Final Live Recapture Review](./A2-FINAL-LIVE-RECAPTURE-2026-12-14.md).
 
 **Updated ten-page status: PASS by independent review of raw captured HTML.** The script requires repair before reuse. This does not itself close all A2 matrix rows; the full 93-row matrix still needs final reconciliation. No Issue comment or Board change.
+
+
+## 10. Full 93-row matrix review after final recapture — 2026-12-14
+
+The 93-row matrix was re-read after updating the ten Same-host findings. It now records all ten recaptured candidates as `FINAL_LIVE_RECAPTURE_PASS_INDEPENDENT_RAW_HTML_2026-12-14`. RI7-025's stale next-action text was corrected: the current Work source inventory contains `/demos/raj-industrial/` and no `/demos/industrial-demo/` href; the separate 404 lifecycle remains separate.
+
+**Do not mark all of A2 closed yet.** The matrix still has 73 Raj Industrial rows whose implementation status explicitly includes `SOURCE_REVIEW_PENDING`. Their 73-page live canonical verification is PASS, but the matrix's next-action field still calls for current editable-source review of OG, hreflang, JSON-LD, sitemap and internal links. That remaining source-level review must either be completed or explicitly excluded/waived by the task owner before A2 can be declared fully closed. The matrix also retains eight `NO_PATCH_REQUIRED` rows and one Volta `KEEP_SELF_CANONICAL` row, which are decisions rather than outstanding production patches.
+
+Current split:
+- 73-page live canonical verification: PASS; source-level metadata/internal-link review still pending in matrix.
+- 10 Same-host final live checks: PASS by independent raw HTML review.
+- RI7-025 current Work href check: complete; old href absent.
+- RI7-132 Volta: keep self-canonical on rajtm.ir.
+- No production changes, Issue comment, or Board transition performed.
