@@ -127,3 +127,16 @@ undefined
 - Revalidated local patches for RI7-155 Nova Pet, RI7-156 Pari Gold and RI7-157 Takapo under `activity5/patches/`: one JSON-LD script each, JSON parse 3/3, WebPage type, matching canonical, and unsupported merchant/operational fields absent. Takapo runtime/hash-search remains unverified; no SearchAction asserted. Findings Register statuses updated to LOCAL_PATCH_VALIDATED (Takapo with limitation).
 - Added `ALL-eslahi/A3-ACTIVITY6-POSTCHANGE-RECONCILIATION-2026-12-14.md` and read-only PowerShell 5.1 capture script `ALL-eslahi/scripts/Task15-A3-PostChange-Live-Capture.ps1`. The script covers both redirects, current Work hrefs, three live JSON-LD pages and Darokhaneh/Nabz canonical candidates; GET-only, no auto-follow, no production writes or indexing requests.
 - A3 remains IN_PROGRESS / BLOCKED on fresh owner-run raw live capture ZIP. Existing redirects and three live schema replacements remain OWNER_REPORTED; local patch validation for RI7-155/156/157 is complete. No Production change, Deploy, Rollback, Indexing request, Issue comment or Board change was performed.
+
+## 2026-12-14 14:23 — A3 owner live capture reconciled
+
+- Owner-provided capture at `ALL-eslahi/A14-DEC/A3/Task15-A3-Live-Capture-20261214-142322/` was read in full: CSV, summary, all 13 header files and all 11 HTML captures.
+- Summary: 10 checks, 7 HTTP 200 rows, zero transport errors. The three 301 rows were interpreted as redirect hops, not failures.
+- `/demos/raj-marmar/`: source 301 to `/demos/marmar/`; destination 200, one matching self-canonical, index/follow. PASS.
+- `www.rajtm.ir/demos/mobile-store/`: 301 to non-www `/demos/mobile-store/`; intermediate URL responds 301 to `/demos/arka-phone/`. The final `/demos/arka-phone/` response was not captured; destination status remains unverified. Do not mark the entire chain destination PASS.
+- Current `work.html`: HTTP 200; both `/demos/marmar/` and `/demos/arka-phone/` hrefs found. PASS.
+- Roastkhaneh, Aniline and Volta: HTTP 200, one self-canonical each, index/follow, one JSON-LD script each; all parse; each @graph contains WebSite + WebPage whose URLs match the canonical. No Product/Offer/Review/Rating or merchant node observed in these graphs. This is not an external Rich Results/Schema Validator claim.
+- Darokhaneh: HTTP 200 and one self-canonical. No robots meta in HTML and no X-Robots-Tag recorded in captured headers; indexability not conclusively established from this evidence.
+- Nabz slash: HTTP 200, one self-canonical, index/follow. Nabz no-slash: 301 to slash version; target separately returns 200.
+- Local RI7-155/156/157 validation remains as previously recorded; no Production deploy.
+- Updated A3 report, README and plan. A3 is near-complete but the final Arka Phone target status/canonical/robots capture remains outstanding. No Issue comment or Board change; no Production mutation.
