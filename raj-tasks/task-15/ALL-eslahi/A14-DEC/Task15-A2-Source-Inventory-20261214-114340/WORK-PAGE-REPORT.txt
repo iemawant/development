@@ -1,0 +1,11 @@
+﻿TASK 15 - A2 WORK PAGE INSPECTION
+Root: C:\Users\Rayaneh Pardaz\Desktop\Task15-A2-Current-Editable-Source-20261214
+Generated: 2026-12-14T11:43:40
+
+FILE: work.html
+SIZE: 72383 bytes
+
+LINE 1146: <img src="/assets/img/work/raj-industrial.webp" alt="دمو طراحی سایت صنعتی" loading="lazy" />
+LINE 1149: <h2 class="work-demo-title">raj-industrial - دمو طراحی سایت صنعتی</h2>
+LINE 1151: <a class="work-demo-link" href="/demos/raj-industrial/" target="_blank" rel="noopener">
+

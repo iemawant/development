@@ -1,0 +1,32 @@
+﻿TASK 15 - A2 SOURCE INVENTORY
+Generated: 2026-12-14T11:43:41
+Source root: C:\Users\Rayaneh Pardaz\Desktop\Task15-A2-Current-Editable-Source-20261214
+
+TOTAL FILES: 206
+TEXT FILES SCANNED: 75
+MATCHED LINES: 88
+WORK PAGE FILES FOUND: 1
+
+EXPECTED DEMO FOLDERS
+[FOUND] demos/ambra/
+[FOUND] demos/arka-phone/
+[FOUND] demos/banafsheh/
+[FOUND] demos/elora-beauty/
+[FOUND] demos/kid-learning/
+[FOUND] demos/rahgozar/
+[FOUND] demos/saharkhiz/
+[FOUND] demos/shekofeh/
+[FOUND] demos/shoko/
+[FOUND] demos/voltage/
+
+ROOT-LEVEL FILES
+- work.html (72383 bytes)
+
+TOP-LEVEL DIRECTORIES
+- demos
+
+REPORT FILES:
+- FILES-INVENTORY.csv
+- CANONICAL-AND-LINK-REPORT.csv
+- WORK-PAGE-REPORT.txt
+- SOURCE-HASHES.csv
