@@ -2,7 +2,7 @@
 
 **تاریخ بررسی:** ۱۴ دسامبر ۲۰۲۶  
 **دامنه:** دو Redirect قدیمی، hrefهای Work، Canonicalهای اصلاح‌شده فاقد Capture دقیق، JSON-LD سه Demo و Patchهای محلی RI7-155/156/157.  
-**وضعیت پس از Capture مورخ ۱۴ دسامبر:** `CAPTURE_RECONCILED_WITH_ONE_OPEN_DESTINATION_VERIFICATION`
+**وضعیت نهایی پس از Capture و تست دستی مالک در ۱۴ دسامبر:** `COMPLETE_WITH_EVIDENCE_LIMITATIONS`
 
 ## 1) دو Redirect قدیمی
 
@@ -141,6 +141,30 @@ Capture فقط GET بوده، Redirectها را خودکار دنبال نکرد
 - Canonical Nabz در هر دو variant: PASS.
 - Patchهای محلی RI7-155/156/157 طبق بخش ۵ همین گزارش و Findings Register معتبرند؛ هیچ‌کدام Production deploy نشده‌اند.
 
-**تنها مورد مسدودکننده برای بستن کامل معیار Redirect مقصدها:** پاسخ مستقیم `https://rajtm.ir/demos/arka-phone/` هنوز در بسته Capture وجود ندارد. لازم است status نهایی 200، URL نهایی، دقیقاً یک self-canonical و robots/indexability آن ثبت شود. ابزار مرور وب نیز در این اجرا نتوانست این URL را مستقل باز کند؛ بنابراین از حدس یا تعمیم استفاده نشده است.
+**خلأ مقصد نهایی Arka Phone با تست دستی مالک تکمیل شد:** مالک تأیید کرد هر چهار URL به‌صورت جداگانه تست شده‌اند؛ هر دو URL مبدأ قدیمی Redirect یک‌مرحله‌ای به مقصد مصوب دارند و هر دو مقصد نهایی HTTP 200 برمی‌گردانند. این شاهد از نوع `OWNER_RUN_TEST` است و به‌عنوان Capture مستقل یا raw HTTP trace معرفی نمی‌شود.
 
-تا دریافت این شاهد، وضعیت A3 برابر `NEAR_COMPLETE — ONE FINAL TARGET CHECK REQUIRED` است؛ نه ادعای تکمیل بی‌قیدوشرط. هیچ تغییری در Production، Deploy، Rollback، Issue comment یا Board انجام نشده است.
+**وضعیت نهایی A3: `COMPLETE_WITH_EVIDENCE_LIMITATIONS`.** محدودیت Darokhaneh درباره نبود سیگنال صریح robots/indexability حفظ می‌شود؛ نبود سیگنال به‌تنهایی اثبات noindex یا خطای فنی نیست. Schemaها با Parse و تطبیق محتوایی بررسی شده‌اند، نه Google Rich Results Test یا Validator خارجی. Patchهای RI7-155/156/157 صرفاً local validated هستند و Deploy نشده‌اند. هیچ تغییر Production، Deploy، Rollback، درخواست Indexing، Issue comment یا Board change توسط دستیار انجام نشده است.
+
+
+## 9) تکمیل مقصد Arka Phone با تست دستی مالک — ۱۴ دسامبر ۲۰۲۶
+
+پس از بررسی ZIP، مالک اعلام کرد چهار URL زیر را جداگانه و به‌صورت دستی تست کرده است:
+
+| URL / نقش | نتیجه تأییدشده توسط مالک | نوع شاهد |
+|---|---|---|
+| `https://rajtm.ir/demos/raj-marmar/` — مبدأ قدیمی | Redirect یک‌مرحله‌ای به `/demos/marmar/` | `OWNER_RUN_TEST` |
+| `https://rajtm.ir/demos/marmar/` — مقصد نهایی | HTTP 200 | `OWNER_RUN_TEST` |
+| `https://www.rajtm.ir/demos/mobile-store/` — مبدأ قدیمی | Redirect یک‌مرحله‌ای مستقیم به `https://rajtm.ir/demos/arka-phone/`؛ زنجیره میانی `/demos/mobile-store/` وجود ندارد | `OWNER_RUN_TEST` |
+| `https://rajtm.ir/demos/arka-phone/` — مقصد نهایی | HTTP 200 | `OWNER_RUN_TEST` |
+
+این تأیید، خلأ مشخص Capture اولیه را از نظر نتیجه عملیاتی مقصد نهایی برطرف می‌کند. با این حال، چون برای تست دستی Header dump، HAR یا خروجی اسکریپت ضمیمه نشده، status و canonical/robots مقصد Arka Phone در این گزارش `OWNER_RUN_TEST` باقی می‌ماند و نباید به‌عنوان `INDEPENDENT_CAPTURE` بازنمایی شود.
+
+### جمع‌بندی پذیرش A3
+- Redirect مرمر: Capture مستقل مبدأ/مقصد PASS؛ تست دستی مالک نیز تأییدکننده است.
+- Redirect Mobile Store به Arka Phone: Capture مستقل وجود دو پاسخ 301 را نشان می‌داد؛ تست دستی مالک تأیید می‌کند redirect نهایی مستقیم و یک‌مرحله‌ای است و مقصد 200 است.
+- Work hrefها: هر دو href در HTML زنده Captureشده وجود دارند.
+- JSON-LD Roastkhaneh، Aniline و Volta: هر سه JSON معتبر، یک canonical self و graph سازگار WebSite + WebPage دارند.
+- Darokhaneh و Nabz: نتایج canonical طبق بخش 8.3؛ indexability داروخانه همچنان از این Capture قطعی نیست.
+- RI7-155/156/157: Patchهای محلی معتبر؛ بدون Deploy.
+
+**نتیجه:** A3 / Activity 6 از نظر خروجی و شواهد موجود تکمیل است؛ محدودیت‌های provenance و robots صریحاً حفظ شده‌اند. هیچ Issue comment یا Board update انجام نشده است.
