@@ -10,10 +10,10 @@
 A2 has a verified live result for the 73-page Raj Industrial cluster, but **A2 is not fully closed**. The remaining source-dependent work cannot be truthfully marked complete because the current editable project source and current editable Work page are not present in the repository snapshot.
 
 - Raj Industrial 73-page live canonical verification: **PASS (73/73)**.
-- Ten Same-host local patch preparation and tests: **BLOCKED — current editable source package missing**.
-- RI7-025 current Work-source link check: **BLOCKED — only archived Work captures are available**.
+- Ten Same-host candidates: owner-reported hosting edits are documented; the 12:12:28 capture predates the latest supplied snippets, so a final live recapture remains required.
+- RI7-025 current Work-source link check: **COMPLETE for current editable source** — the 11:43 source inventory reports the current Work link to `/demos/raj-industrial/` and does not list `/demos/industrial-demo/`.
 - Final evidence reconciliation: documented in this report and matrix.
-- Production changes, deployments, redirects, robots/sitemap changes, indexing requests: **0**.
+- Production changes by this assistant: **0**. The user reports manually editing hosting files; these are classified as `OWNER_REPORTED` and were not performed or independently authorized by this run.
 - Issue comments posted by this run: **0**.
 
 ## 2. Controlling canonical policy
@@ -122,3 +122,33 @@ Once the current editable work.html is available, check whether the exact old hr
 To finish the remaining work, provide one ZIP from the current local working copy containing the complete current demos/ tree (or at minimum the ten target demo folders/files) and the current work.html. Include any shared canonical-generation/configuration source needed to trace the 73-page output. Exclude credentials and secrets. The package must be the current editable source, not another live HTML capture.
 
 No issue comment was posted and no Issue/Project Board status was changed.
+
+## 8. Superseding same-host and Work-source update — 2026-12-14
+
+This section supersedes the earlier "source missing" status for the ten Same-host targets and the current Work-source check. Full details: [A2 Same-host change record and remaining verification](./A2-SAME-HOST-OWNER-REPORTED-CHANGES-2026-12-14.md).
+
+### Ten Same-host targets
+
+The user supplied the current source excerpt for Ambra Shop, Arka Phone, Banafsheh and Voltage, and reported updating all ten target pages on hosting. The changes are classified as `OWNER_REPORTED`; the 12:12:28 live capture is earlier than the latest supplied edits and is not final post-change proof.
+
+- The 12:12:28 capture verified 10/10 HTTP 200 and 10/10 no-redirect/final-URL match.
+- Its canonical score was 9/10; the CSV's `System.Object[]` values are not reliable literal evidence.
+- The previous aggregate OG score of 2/10 is not an A2 failure count: missing `og:url` is explicitly out of scope per the user's instruction. Validate only tags that already exist; do not add missing tags.
+- The supplied Ambra source currently has a malformed canonical (`https://rajtm.ir/demos//shop.html`). Correct it to `https://rajtm.ir/demos/ambra/shop.html` before recapture.
+- The supplied Arka Phone JSON-LD uses unrecognized Schema.org type `arka-phonePhoneStore`; replace it with the valid, semantically appropriate `MobilePhoneStore` type before recapture.
+- Banafsheh's replacement JSON-LD no longer contains the old `banfseh-cafe` alias in the supplied excerpt.
+- Voltage's supplied canonical and OG URL are both the correct slash-terminated self URL.
+- Final read-only live recapture of all ten URLs remains outstanding.
+
+### RI7-025 current Work-source check
+
+The current editable source inventory at `A14-DEC/Task15-A2-Source-Inventory-20261214-114340/` contains `work.html` (72,383 bytes). `WORK-PAGE-REPORT.txt` shows the current Raj Industrial href at line 1151 as `/demos/raj-industrial/`; the report contains no current `/demos/industrial-demo/` href. Thus the current editable-source link-presence check is complete: the old href is absent in the supplied current Work source. The separate 404 lifecycle of `/demos/industrial-demo/` remains unresolved and does not authorize a redirect or merge.
+
+### Updated A2 status
+
+- 73 Raj Industrial pages: live verification PASS, 73/73.
+- 10 Same-host changes: owner-reported; final live recapture and the two corrections above remain.
+- RI7-025 current Work source: checked; old href absent.
+- RI7-132: keep Volta self-canonical at rajtm.ir.
+- Missing `og:url`: out of scope; no action.
+- No issue comment or Project Board status change.
