@@ -19,6 +19,15 @@
 - Ambra: Capture پس از اصلاح HTTP 200، یک canonical، یک og:url مطابق canonical، سه JSON-LD و صفر occurrence از ambra-eyewear را تأیید کرد؛ asset fetch مستقل انجام نشده است.
 - Dig-e-Aval: Capture پس از اصلاح HTTP 200، یک canonical، یک JSON-LD و صفر occurrence از digeaval.example را تأیید کرد؛ URLهای JSON-LD به مسیر جدید اشاره می‌کنند. مالک اعلام کرده تگ og:url در هاست قرار داده شده است؛ Capture پس از اعمال هنوز بررسی نشده و وضعیت آن OWNER_REPORTED است (خارج از معیار A1).
 
+## جمع‌بندی نهایی A1 — 2026-12-14
+
+A1 / Activity 3: **COMPLETE**. هفت Finding اصلی و اختلاف‌های Ivan/H1 تعیین تکلیف شده‌اند. Captureهای پس از اصلاح Classic، Mahrokh، Ambra و Dig-e-Aval در گزارش نهایی ادغام شده‌اند. محدودیت‌های owner-run evidence، اسکن محدود 53 URL، DOM capture نامعتبر اولیه، عدم fetch مستقل assetها و og:url گزارش‌شده بدون recapture صریحاً حفظ شده‌اند. این موارد اختیاری blocker معیار A1 نیستند.
+
+- [گزارش نهایی و تاریخچه تصمیم‌ها](./A1-VALIDATION-REPORT-2026-12-13.md)
+- [ماتریس Findingهای A1](./A1-FINDINGS-MATRIX.csv)
+- [Capture پس از اصلاح Classic و Mahrokh](./A1-POSTFIX-CAPTURE-2026-12-13.md)
+- [Capture پس از اصلاح Ambra و Dig-e-Aval](./A1-AMBRA-DIG-E-AVAL-POSTFIX-CAPTURE-2026-12-13.md)
+
 ## Change control
 هیچ Production patch، Deploy، Rollback، درخواست Indexing یا Issue comment توسط دستیار انجام نشده است. Redirect/Canonical شامل Classic و Mahrokh با Capture پس از اصلاح PASS شده است. A1 / Activity 3 با Captureهای پس از اصلاح Ambra و Dig-e-Aval معیارهای پذیرش را تکمیل کرده است.
 
