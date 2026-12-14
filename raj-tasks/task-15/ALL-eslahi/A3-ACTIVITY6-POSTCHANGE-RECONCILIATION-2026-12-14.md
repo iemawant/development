@@ -53,7 +53,14 @@
 | RI7-156 Pari Gold | `activity5/patches/pari-gold.html` | 1/1 معتبر | self-canonical | `LOCAL_PATCH_VALIDATED` |
 | RI7-157 Takapo | `activity5/patches/takapo.html` | 1/1 معتبر | self-canonical | `LOCAL_PATCH_VALIDATED_WITH_LIMITATION` |
 
-هر سه Patch از `WebPage` استفاده می‌کنند و URL، نام، توضیح فارسی، زبان و تصویر صفحه را نگه می‌دارند. در JSON-LD جدید، نوع‌های LocalBusiness/JewelryStore/Organization/OnlineStore و داده‌های عملیاتی یا هویتی تأییدنشده حذف شده‌اند. بررسی قبلی 3/3 JSON parse، نوع WebPage و حذف فیلدهای نامعتبر را PASS کرده است.
+هر سه Patch از `WebPage` استفاده می‌کنند و URL، نام، توضیح فارسی، زبان و تصویر صفحه را نگه می‌دارند.
+
+SHA-1 blobهای فایل‌های بررسی‌شده در Git:
+- Nova Pet: `088cbc925b326b72bc342c7ecb137ec8f0b4f28e`
+- Pari Gold: `754dd3a1b2bde9ee70029ba26cfd376121e541da`
+- Takapo: `489776f0eeb7612aabc6455f39a697fce13fd403`
+
+بازبینی مجدد مستقل در ۱۴ دسامبر: هر فایل دقیقاً یک canonical و یک JSON-LD دارد؛ هر JSON با `JSON.parse` معتبر است؛ `@type` و `url` برابر WebPage و URL همان صفحه‌اند؛ فیلدهای LocalBusiness/JewelryStore/OnlineStore/Organization، تلفن، قیمت عملیاتی، ساعات کار و sameAs در payload جدید وجود ندارند. در JSON-LD جدید، نوع‌های LocalBusiness/JewelryStore/Organization/OnlineStore و داده‌های عملیاتی یا هویتی تأییدنشده حذف شده‌اند. بررسی قبلی 3/3 JSON parse، نوع WebPage و حذف فیلدهای نامعتبر را PASS کرده است.
 
 **محدودیت Takapo:** چون فایل JavaScript اجرایی در بسته آرشیوی مبنا موجود نبود، عملکرد جست‌وجوی hash و در نتیجه ادعای SearchAction تأیید نشده؛ SearchAction نیز در Patch جدید درج نشده است. این محدودیت در گزارش Activity 5 ثبت شده است.
 
