@@ -436,3 +436,16 @@ This verifies the live HTML response metadata listed above. It does not test int
 Detailed report: `ALL-eslahi/A2-73-PAGE-LIVE-HTML-AUDIT-2026-12-14.md`.
 
 **Status update:** 73-page live HTML metadata audit PASS for the explicitly tested checks. This does not independently close all A2 work; retain separate Same-host, RI7-025, and any remaining local/source validation requirements. No Issue comment or Board change.
+
+
+### A2 final 93-row evidence reconciliation — 14 December 2026
+
+The 93-row matrix has been reconciled against the controlling owner decisions, current source inventory, ten-page final live recapture, 73-page live HTML audit, and RI7-025 Work source evidence. Detailed report: ALL-eslahi/A2-93-ROW-FINAL-EVIDENCE-RECONCILIATION-2026-12-14.md.
+
+- 73 Raj Industrial rows: live HTML metadata PASS (73/73 HTTP 200 and exact self-canonical; 219 hreflang entries with 0 mapping deviations; 73/73 matching og:url and og:image; 203/203 JSON-LD syntax-valid; zero scanned legacy-domain strings). Editable source/template diff, local before/after/rollback, sitemap membership/consistency, and internal-link validation remain NOT TESTED/BLOCKED because the current editable 73-page source/generator is not available in the repository or supplied source inventory.
+- 10 Same-host candidates: final live recapture PASS by independent raw HTML review (10/10 HTTP 200, exact final URL and canonical; existing og:url 5/5 exact; JSON-LD syntax 10/10 valid). The 11:43 source inventory predates reported host edits; complete post-change local diff/rollback is not claimed.
+- 8 Same-host rows: NO_PATCH_REQUIRED.
+- RI7-025: current Work source inventory confirms /demos/raj-industrial/ and no /demos/industrial-demo/ href; old path 404 lifecycle remains separate; no redirect/merge.
+- RI7-132: keep Volta self-canonical on rajtm.ir.
+
+**A2 status:** evidence/decision reconciliation COMPLETE (93/93); overall technical closure remains PARTIAL / SOURCE-DEPENDENT until the 73-page editable source/template and source-level sitemap/internal-link checks are available, or the task owner explicitly waives that portion. No Issue comment, Board transition, or production change.
