@@ -2,7 +2,7 @@
 
 **تاریخ بررسی:** ۱۴ دسامبر ۲۰۲۶  
 **دامنه:** دو Redirect قدیمی، hrefهای Work، Canonicalهای اصلاح‌شده فاقد Capture دقیق، JSON-LD سه Demo و Patchهای محلی RI7-155/156/157.  
-**وضعیت:** `IN_PROGRESS — LOCAL PATCHES VALIDATED; OWNER-REPORTED LIVE CHANGES; FRESH LIVE CAPTURE BLOCKED`
+**وضعیت پس از Capture مورخ ۱۴ دسامبر:** `CAPTURE_RECONCILED_WITH_ONE_OPEN_DESTINATION_VERIFICATION`
 
 ## 1) دو Redirect قدیمی
 
@@ -90,3 +90,57 @@ SHA-1 blobهای فایل‌های بررسی‌شده در Git:
 - بدون این ZIP، دو Redirect و سه Schema همچنان `OWNER_REPORTED` هستند و Capture مستقل پس از تغییر `NOT_TESTED/BLOCKED` باقی می‌ماند.
 
 هیچ Production change، Deploy، Rollback، درخواست Indexing، Issue comment یا Board change توسط این اجرا انجام نشد.
+
+## 8) نتیجه Capture زنده مالک — ۱۴ دسامبر ۲۰۲۶، ۱۴:۲۳:۲۷ (+03:30)
+
+**منبع:** `ALL-eslahi/A14-DEC/A3/Task15-A3-Live-Capture-20261214-142322/`
+- `A3-RESULTS.csv`
+- `SUMMARY.txt`
+- `headers/*`
+- `html/*`
+
+Capture فقط GET بوده، Redirectها را خودکار دنبال نکرده، هیچ Production write یا Indexing request نداشته است. ۱۰ check ثبت شده؛ ۷ ردیف HTTP 200 و صفر خطای انتقال گزارش شده‌اند. عدد ۷/۱۰ به معنی شکست ۳ مورد نیست؛ سه مورد پاسخ 301 هستند که باید بر اساس Location/زنجیره تفسیر شوند.
+
+### 8.1 Redirectها و Work
+
+| مورد | شاهد خام | نتیجه |
+|---|---|---|
+| `/demos/raj-marmar/` | مبدأ 301 با Location برابر `https://rajtm.ir/demos/marmar/`; مقصد HTTP 200؛ Canonical مقصد دقیقاً ۱ و self؛ robots برابر `index, follow, max-image-preview:large` | `PASS` |
+| `/demos/mobile-store/` روی www | مبدأ `https://www.rajtm.ir/demos/mobile-store/` پاسخ 301 به `https://rajtm.ir/demos/mobile-store/`; URL میانی نیز 301 با Location برابر `https://rajtm.ir/demos/arka-phone/` | `CHAIN_CONFIRMED_TO_TARGET; FINAL_TARGET_NOT_CAPTURED` |
+| Work | `https://rajtm.ir/work.html` پاسخ 200؛ هر دو href دقیق `/demos/marmar/` و `/demos/arka-phone/` در HTML فعلی پیدا شدند | `PASS` |
+
+**محدودیت مهم زنجیره Mobile Store:** اسکریپت پاسخ مبدأ و URL میانی را ذخیره کرده است، اما پاسخ نهایی `/demos/arka-phone/` را دریافت نکرده است. در CSV برای check مقصد Mobile Store، `DestinationStatus=301` و `DestinationFinalUrl=https://rajtm.ir/demos/mobile-store/` ثبت شده؛ بنابراین نباید آن را HTTP 200 یا مقصد نهایی تأییدشده اعلام کرد. هنوز باید پاسخ مستقیم مقصد نهایی، Canonical و robots آن ثبت شود.
+
+### 8.2 JSON-LD سه Demo
+
+هر سه صفحه HTTP 200، دقیقاً یک canonical self، robots index/follow و دقیقاً یک JSON-LD script دارند. هر سه JSON با Parse واقعی معتبرند و از `@graph` شامل دو موجودیت `WebSite` و `WebPage` استفاده می‌کنند:
+
+| صفحه | HTTP | Canonical | Robots | JSON-LD | نتیجه |
+|---|---:|---|---|---|---|
+| Roastkhaneh | 200 | 1، self | index,follow | 1 script؛ معتبر؛ WebSite + WebPage | `PASS` |
+| Aniline | 200 | 1، self | index, follow, max-image-preview:large | 1 script؛ معتبر؛ WebSite + WebPage | `PASS` |
+| Volta | 200 | 1، self | index, follow, max-image-preview:large | 1 script؛ معتبر؛ WebSite + WebPage | `PASS` |
+
+در گراف‌های Parseشده، URL هر دو node با URL همان Demo منطبق است و ساختار Product/Offer/Review/Rating یا ادعای Merchant در گراف جدید مشاهده نشد. هر سه node دارای creator از نوع Organization با نام RAJ هستند؛ این با معرفی صفحه به‌عنوان نمونه طراحی RAJ سازگار است. این بررسی Parse و تطبیق محتوایی است، نه ادعای نتیجه Google Rich Results Test یا Schema Validator خارجی.
+
+### 8.3 Canonicalهای تکمیلی
+
+| صفحه | نتیجه Capture |
+|---|---|
+| Darokhaneh `/demos/darokhaneh/` | HTTP 200؛ دقیقاً یک self-canonical. در HTML، meta robots پیدا نشد و در فایل Header نیز X-Robots-Tag ثبت نشده است؛ بنابراین indexability را از این Capture به‌صورت قطعی PASS اعلام نمی‌کنیم. |
+| Nabz با slash | HTTP 200؛ دقیقاً یک self-canonical؛ robots برابر `index, follow`. |
+| Nabz بدون slash | HTTP 301 با Location برابر نسخه slashدار؛ HTML پاسخ 301 است و انتظار نداشتیم در آن canonical مستقل وجود داشته باشد. مقصد slashدار جداگانه HTTP 200 و self-canonical است. |
+
+### 8.4 وضعیت نهایی A3
+
+**بخش‌های تکمیل‌شده با شاهد زنده:**
+- Redirect مرمر، مقصد، Canonical و robots: PASS.
+- Work page و هر دو href فعلی: PASS.
+- JSON-LD هر سه Demo، parse و سازگاری URL/Canonical: PASS.
+- Canonical داروخانه مهرگان: یک self-canonical ثبت شد؛ robots/indexability به‌علت نبود سیگنال صریح در Capture، نامشخص باقی است.
+- Canonical Nabz در هر دو variant: PASS.
+- Patchهای محلی RI7-155/156/157 طبق بخش ۵ همین گزارش و Findings Register معتبرند؛ هیچ‌کدام Production deploy نشده‌اند.
+
+**تنها مورد مسدودکننده برای بستن کامل معیار Redirect مقصدها:** پاسخ مستقیم `https://rajtm.ir/demos/arka-phone/` هنوز در بسته Capture وجود ندارد. لازم است status نهایی 200، URL نهایی، دقیقاً یک self-canonical و robots/indexability آن ثبت شود. ابزار مرور وب نیز در این اجرا نتوانست این URL را مستقل باز کند؛ بنابراین از حدس یا تعمیم استفاده نشده است.
+
+تا دریافت این شاهد، وضعیت A3 برابر `NEAR_COMPLETE — ONE FINAL TARGET CHECK REQUIRED` است؛ نه ادعای تکمیل بی‌قیدوشرط. هیچ تغییری در Production، Deploy، Rollback، Issue comment یا Board انجام نشده است.
