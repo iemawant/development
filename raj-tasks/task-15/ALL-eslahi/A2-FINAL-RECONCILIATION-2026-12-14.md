@@ -203,3 +203,12 @@ Detailed report: [A2-73-PAGE-LIVE-HTML-AUDIT-2026-12-14.md](./A2-73-PAGE-LIVE-HT
 **Coverage boundary:** this script did not test internal links, sitemap membership/consistency, robots/indexability, Schema.org semantic validity, OG title/description, linked assets, or browser-rendered DOM/runtime behavior. Those checks remain NOT TESTED by this package and must not be inferred as PASS. The package is a live raw-HTML-response audit, not a complete inspection of the editable source/templates.
 
 **A2 status:** 73-page live HTML metadata verification is PASS for the checks listed above. This does not close all A2 work. Separate Same-host/RI7-025 records and any remaining source/local validation requirements continue to govern closure. No Issue comment was posted and no Board status was changed.
+
+
+## A2 final 93-row reconciliation — 2026-12-14
+
+The full 93-row matrix has been reconciled. Detailed roll-up: [A2-93-ROW-FINAL-EVIDENCE-RECONCILIATION-2026-12-14.md](./A2-93-ROW-FINAL-EVIDENCE-RECONCILIATION-2026-12-14.md).
+
+Disposition: 73 Raj Industrial rows have PASS for the 13:11 live raw-HTML metadata checks, but current editable-source/template, local before/after/rollback, sitemap and internal-link validation remains NOT TESTED/BLOCKED because the repository/source inventory does not contain the 73-page editable source/generator. Ten Same-host candidates have final live recapture PASS by independent raw HTML review; the 11:43 source inventory predates reported host edits, so a complete post-change editable diff/rollback is not claimed. Eight rows remain NO_PATCH_REQUIRED; RI7-025 current Work href check is complete (new href present, old href absent; old 404 lifecycle separate); RI7-132 remains self-canonical on rajtm.ir.
+
+**A2 status: evidence/decision reconciliation COMPLETE (93/93); overall technical closure PARTIAL / SOURCE-DEPENDENT.** No Issue comment, Board transition, or production action.
