@@ -423,3 +423,16 @@ Full record: `ALL-eslahi/A2-SAME-HOST-OWNER-REPORTED-CHANGES-2026-12-14.md`. Cur
 ### A2 final ten-page live recapture — 14 December 2026, 12:53
 
 The final read-only capture is stored at `ALL-eslahi/A14-DEC/Task15-A2-Final-Live-Recapture-20261214-125306/`. Independent inspection of all ten raw HTML files confirms 10/10 HTTP 200, 10/10 exact final URL, 10/10 exactly one exact self-canonical, 5/5 matching existing `og:url` values, 5 absent `og:url` tags (out of scope), 10/10 valid JSON-LD blocks, Arka Phone `@type=MobilePhoneStore`, and 10/10 targeted legacy-alias checks passing. The generated script summary's REVIEW REQUIRED is caused by PowerShell array/parameter handling: JSON parser binding errors, absent OG tags miscounted as empty entries, and Arka's corrected schema type falsely marked failed. Do not treat its 0/10 overall score as a site failure. See `ALL-eslahi/A2-FINAL-LIVE-RECAPTURE-2026-12-14.md`. Ten-page live verification is PASS by independent raw-HTML review. Full A2 closure still requires reconciliation of all 93 decision-matrix rows. No Issue comment or Board status change.
+
+
+### A2 live HTML source-response audit — 14 December 2026, 13:11
+
+The owner supplied a new read-only live capture for all 73 approved Raj Industrial URLs (RI7-044–RI7-116): `ALL-eslahi/A14-DEC/Task15-A2-73Pages-Final-Live-Audit-20261214-131057/`.
+
+Results: 73/73 HTTP 200; 73/73 final URL equals requested URL; 73/73 exactly one exact per-page self-canonical; 219 hreflang entries (fa/en/x-default, three per page) with 0 mapping deviations; 73/73 matching og:url; 73/73 og:image; 203/203 JSON-LD blocks valid as JSON syntax; and zero occurrences of rajindustrial.ir or demos.rajtm.ir in captured HTML.
+
+This verifies the live HTML response metadata listed above. It does not test internal links, sitemap membership/consistency, robots/indexability, Schema.org semantic validity, OG title/description, linked assets, or browser-rendered DOM/runtime behavior. Those remain NOT TESTED by this capture. Do not describe this as a full editable-source/template audit.
+
+Detailed report: `ALL-eslahi/A2-73-PAGE-LIVE-HTML-AUDIT-2026-12-14.md`.
+
+**Status update:** 73-page live HTML metadata audit PASS for the explicitly tested checks. This does not independently close all A2 work; retain separate Same-host, RI7-025, and any remaining local/source validation requirements. No Issue comment or Board change.
