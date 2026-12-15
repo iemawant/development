@@ -12,7 +12,7 @@ B2's three outputs were reconciled using the existing sitemap, the 2026-12-10 53
 |---|---|---|
 | B2-a — Sitemap 53 URLs | 53 unique sitemap entries joined to 53 live-audit rows and 53 saved HTML captures; all 53 HTTP 200, zero redirects, one matching canonical; no explicit noindex signal observed | `ACCEPTED_WITH_LIMITATION` |
 | B2-b — Blog Hub | Raw HTML and rendered DOM saved; 29 distinct article URLs / 58 article anchors; six visible cards initially; owner manually confirmed Next/Previous change page numbers and article sets | `ACCEPTED_WITH_LIMITATION` |
-| B2-c — Six Case Studies | Six-page HTTP/robots/canonical/sitemap/title/meta/schema matrix prepared; all six linked from Work; per-URL GSC Inspection evidence not located | `ACCEPTED_WITH_LIMITATION` |
+| B2-c — Six Case Studies | Six-page HTTP/robots/canonical/sitemap/title/meta/schema matrix prepared; all six linked from Work; historical per-URL GSC evidence located for 2/6 (Hamisa, Nova Pet), with four records not located in the reviewed repository | `ACCEPTED_WITH_LIMITATION` |
 
 ## 2. B2-a — Sitemap / 53 URL matrix
 
