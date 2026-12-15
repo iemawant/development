@@ -12,7 +12,7 @@ The 53-row matrix now includes:
 
 All 53 sitemap URLs map to one live-audit row and one HTML capture. The live audit records HTTP 200, no redirect, exactly one matching canonical, and no explicit noindex for all 53 URLs. The 2026-12-15 XML file is archived as `sitemap-depth-0-e9952d70.xml`; the summary reports 53 loc entries, 53 unique, zero duplicates. The separate 2026-12-10 page audit remains the provenance for the historical title/meta/robots fields in the original matrix.
 
-The live-audit `XRobotsTag` field is blank for all 53 rows. This is recorded as **not captured / unknown**, not as proof that the response header was absent.
+The live-audit `XRobotsTag` field is blank for all 53 rows because that initial audit did not collect the response header. This field is superseded by the dedicated raw-header capture in Section 6, which confirms `ABSENT_IN_FINAL_RESPONSE` for all 53 sitemap responses.
 
 ## 2. Blog Hub raw/DOM reconciliation
 Evidence:
