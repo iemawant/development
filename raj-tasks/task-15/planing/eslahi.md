@@ -376,7 +376,7 @@ Task #15 زمانی برای Review نهایی آماده است که:
 | A1 | Activity 3 — هفت Redirect/Canonical و اختلاف‌ها | COMPLETE | 2026-12-14 | ALL-eslahi/A1-VALIDATION-REPORT-2026-12-13.md; A1-FINDINGS-MATRIX.csv; A1-POSTFIX-CAPTURE-2026-12-13.md; A1-AMBRA-DIG-E-AVAL-POSTFIX-CAPTURE-2026-12-13.md | معیارهای A1 تکمیل؛ provenance و محدودیت‌های owner-run capture / source-href scan / DOM و asset صریح ثبت شد؛ بدون کامنت یا Board change |
 | A2 | Decision Matrix — ۹۳ Canonical mapping | EVIDENCE_RECONCILED_93_93; OVERALL_SOURCE_DEPENDENCY_OPEN | 2026-12-14 | ALL-eslahi/A2-93-ROW-FINAL-EVIDENCE-RECONCILIATION-2026-12-14.md; A2-CANONICAL-DECISION-MATRIX.csv | Current editable source/template for 73 industrial pages, local diff/rollback, sitemap and internal-link validation not available; do not mark A2 fully closed |
 | A3 | Activity 6 — Redirect/Canonical/Schema captures | COMPLETE_WITH_EVIDENCE_LIMITATIONS | 2026-12-14 | ALL-eslahi/A3-ACTIVITY6-POSTCHANGE-RECONCILIATION-2026-12-14.md; ALL-eslahi/A14-DEC/A3/Task15-A3-Live-Capture-20261214-142322/; ALL-eslahi/scripts/Task15-A3-PostChange-Live-Capture.ps1; activity5/patches/ (RI7-155/156/157) | گزارش مدیریتی تکمیل شد. Capture مستقل: Marmar، Work hrefها، سه JSON-LD و Nabz PASS؛ تست دستی مالک: دو Redirect یک‌مرحله‌ای و دو مقصد HTTP 200. محدودیت‌ها: تست دستی raw trace ندارد؛ robots/indexability داروخانه نامشخص؛ RI7 patches فقط Local و بدون Deploy. برای پذیرش مدیریتی؛ بدون تغییر Board/Issue status |
-| B1 | Activity 8 — Cache/Extraction/Security | NOT_STARTED | — | — | — |
+| B1 | Activity 8 — Cache/Extraction/Security | ACCEPTED_WITH_LIMITATION | 2026-12-15 | ALL-eslahi/A14-DEC/B-15-DEC/B1-ACTIVITY8-RECONCILIATION-2026-12-15.md; Task15-B1-Capture-20261215-125413/; Task15-B1-Encoding-Validation-20261215-131707/ | Cache 6/6 completed; main extraction reviewed for 6/6; passive security observations recorded for 6/6. Encoding test's 1/6 summary was a decoder false negative: raw bytes valid UTF-8 6/6 and one UTF-8 meta per page. Original article/case-study browser confirmation URLs differ from the original capture URLs; TLS certificate metadata and browser DOM remain unobserved. No production changes, Issue comment, Board transition, or closure. |
 | B2 | Sitemap/Blog Hub/۶ Case Studies | NOT_STARTED | — | — | — |
 | C1 | H1 Change Control | NOT_STARTED | — | — | — |
 | C2 | CWV Blog Hub و Tala | NOT_STARTED | — | — | — |
@@ -449,3 +449,16 @@ The 93-row matrix has been reconciled against the controlling owner decisions, c
 - RI7-132: keep Volta self-canonical on rajtm.ir.
 
 **A2 status:** evidence/decision reconciliation COMPLETE (93/93); overall technical closure remains PARTIAL / SOURCE-DEPENDENT until the 73-page editable source/template and source-level sitemap/internal-link checks are available, or the task owner explicitly waives that portion. No Issue comment, Board transition, or production change.
+
+
+## B1 execution update — 2026-12-15
+
+B1 / Activity 8 is recorded as `ACCEPTED_WITH_LIMITATION`. The reconciliation report is `ALL-eslahi/A14-DEC/B-15-DEC/B1-ACTIVITY8-RECONCILIATION-2026-12-15.md`.
+
+- Cache behavior: six pages received first and repeated HTTP 200 responses; five conditional requests returned 304; Blog Hub had no ETag/Last-Modified validator. Missing Cache-Control/Expires/Age are observations, not automatic defects.
+- Main extraction: all six captured HTML files contain a main element and exactly one H1. Main text, paragraphs, links, navigation and footer were reviewed. The original text corruption was caused by the capture decoder treating the .NET ISO-8859-1 default as an explicit response charset. The independent raw-byte run validated UTF-8 for all six pages. Four URLs in that run match the original capture; its article and Case Study URLs differ.
+- Passive security: HTTPS responses, mixed-content scan and sensitive-pattern heuristic scan passed within their stated scope. Four security headers were not observed on any page. Default .NET TLS validation was not bypassed; certificate metadata itself was not captured.
+- Owner browser confirmation covers Home, Services and Work for the original B1 set. The owner also checked a different Blog Article and Case Study URL pair; those checks are not attributed to the original capture URLs.
+- Limitations: no browser-rendered DOM extraction/full network scan; certificate metadata absent; direct owner browser confirmation for the original captured Blog Article and Case Study URLs absent.
+- No production change, Issue comment, Board transition or Issue closure.
+
