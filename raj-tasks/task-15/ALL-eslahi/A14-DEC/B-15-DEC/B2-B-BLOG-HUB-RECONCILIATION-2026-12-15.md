@@ -1,7 +1,7 @@
 # B2-b — Blog Hub source, links and pagination reconciliation
 **Execution date:** 2026-12-15  
 **Primary source:** B1 owner-run capture generated 2026-12-15 12:54:31 +03:30  
-**Status:** `ACCEPTED_WITH_LIMITATION` (raw HTML + DOM captured; pagination manually verified by owner)  
+**Status:** `ACCEPTED_WITH_LIMITATION` (raw HTML + DOM captured; pagination manually verified by owner; automated click/boundary test pending)  
 **Production changes:** None
 
 ## Evidence and capture provenance
@@ -39,6 +39,6 @@ The pagination container is initially `display:none` in the HTML and the initial
 - Pagination implementation: source inspected; 5-page calculation and controls present.
 - Browser DOM after render: `PASS` (saved capture; 29 candidates, six initially visible).
 - Owner manual Next/Previous test: `PASS` (page number and article set change).
-- Automated click assertions / individual boundary-state checks: not claimed.
+- Automated click assertions / individual boundary-state checks: pending. A read-only Playwright/CDP-based browser test is being supplied separately; status remains NOT_TESTED until the owner runs it and returns the capture.
 - Raw-vs-DOM reconciliation: both identify the same 29 article cards/destinations; DOM additionally includes navigation/footer and other non-article anchors, which are excluded from the article manifest.
 - Overall: `ACCEPTED_WITH_LIMITATION`, with GSC and header-evidence limits tracked separately.
