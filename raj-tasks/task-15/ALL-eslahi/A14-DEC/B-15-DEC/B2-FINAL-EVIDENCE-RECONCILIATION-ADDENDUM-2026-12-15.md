@@ -37,9 +37,9 @@ This is recorded as **OWNER_MANUAL_TEST = PASS**. The report does not claim that
 The 18-article count in the plan is stale against the captured live page; the observed 29 articles are retained without changing site content.
 
 ## 3. Six Case Study matrix — X-Robots-Tag provenance
-The six-page audit contains no X-Robots-Tag response-header field. The prior matrix's blank cells therefore did not establish header absence. Those cells are now explicitly set to `NOT_CAPTURED_IN_AVAILABLE_HEADER_EVIDENCE`.
+The original six-page audit did not contain X-Robots-Tag response-header evidence. This gap was closed by two owner-run HTTP captures on 2026-12-15, covering all six Case Studies and all 53 sitemap URLs. All 59 final responses returned HTTP 200, no redirects and no request errors; all 59 reported `ABSENT_IN_FINAL_RESPONSE` for X-Robots-Tag. The CSVs and raw-header files are preserved in the two capture directories linked below.
 
-The following remain evidenced for all six pages: HTTP 200, zero redirects, one self-canonical, Sitemap membership, explicit `index, follow`, Title, Meta Description, and an inbound link from Work. JSON-LD was not detected in the captured HTML. Per-URL GSC Inspection evidence/date/type remains not located in the reviewed records. No new URL Inspection or indexing request was made.
+The following remain evidenced for all six pages: HTTP 200, zero redirects, one self-canonical, Sitemap membership, explicit `index, follow`, Title, Meta Description, and an inbound link from Work. JSON-LD was not detected in the captured HTML. Historical per-URL GSC records were found for Hamisa (Submitted and indexed; last crawl 2026-12-07 16:11:41 UTC) and Nova Pet (Submitted and indexed; last crawl 2026-11-23 09:46:12 UTC). No matching record was located for Rafting Parsi, Raika, Takapo or Pari Gold in the reviewed repository evidence. The last-crawl time is not the Inspection execution date. No new URL Inspection or indexing request was made.
 
 ## 4. Plan-method deviations and limitations
 - B2-a performed a fresh 53-URL live audit even though the plan preferred targeted rechecks only for stale or missing evidence. This was an additional verification, not a production change; it is disclosed as a method deviation.
@@ -52,3 +52,25 @@ The following remain evidenced for all six pages: HTTP 200, zero redirects, one 
 B2-a's 53-URL live audit and XML evidence are complete. B2-b has raw HTML, rendered DOM evidence, a 29-article manifest, and an owner-confirmed manual pagination result. B2-c has a six-page technical matrix with explicit provenance limitations.
 
 **Final status: `ACCEPTED_WITH_LIMITATION`.** The remaining limitations are evidence availability, not unperformed Production work. No Issue comment, Board transition, Issue closure, Production edit, Search Console mutation, or new URL Inspection was performed.
+
+
+## 6. X-Robots-Tag response-header capture — completed
+
+Owner-run capture folders:
+- `Task15-B2-XRobots-Capture-20261215-171455/`: six Case Study URLs.
+- `Task15-B2-XRobots-Capture-20261215-171532/`: all 53 sitemap URLs.
+
+Both folders were reviewed across Summary, CSV and individual raw-header files. Results:
+- Case Studies: 6/6 HTTP 200; 6/6 no redirect; 6/6 `ABSENT_IN_FINAL_RESPONSE`; 0 errors.
+- Sitemap URLs: 53/53 HTTP 200; 53/53 no redirect; 53/53 `ABSENT_IN_FINAL_RESPONSE`; 0 errors.
+- Combined: 59/59 final HTTP responses have no X-Robots-Tag header.
+
+This is a confirmed header absence at the capture time, not an indexability failure. Existing HTML evidence records explicit `index, follow` on the six Case Studies; absence of X-Robots-Tag alone does not imply noindex.
+
+## 7. Historical GSC evidence coverage — 2/6
+
+Exact URL lookup in `ITEM13-SEARCH-INDEXATION-VERIFICATION-2026-12-12.md` found:
+- Hamisa: `Submitted and indexed`; last crawl 2026-12-07 16:11:41 UTC.
+- Nova Pet: `Submitted and indexed`; last crawl 2026-11-23 09:46:12 UTC.
+
+No matching per-URL record was located for Rafting Parsi, Raika, Takapo or Pari Gold in the reviewed repository evidence. This means not located in this evidence set, not proof that Google never inspected them. No new URL Inspection, Live Test, indexing request or Search Console mutation was performed.
