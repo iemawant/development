@@ -17,7 +17,7 @@ B2's three outputs were reconciled using the existing sitemap, the 2026-12-10 53
 ## 2. B2-a — Sitemap / 53 URL matrix
 
 ### Sitemap inventory
-Source: [owner-downloaded sitemap.xml](../../ALL-left-evidence/sitemap.xml), blob SHA `118f6e358a12fd7c13b2302b358147a1d5dbbd51`, captured/downloaded and committed 2026-12-12.
+Source: [owner-downloaded sitemap.xml](../../../ALL-left-evidence/sitemap.xml), blob SHA `118f6e358a12fd7c13b2302b358147a1d5dbbd51`, captured/downloaded and committed 2026-12-12.
 - XML root: `urlset`.
 - `loc` count: **53**.
 - Unique normalized URLs: **53**.
