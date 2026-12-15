@@ -46,12 +46,13 @@ The following remain evidenced for all six pages: HTTP 200, zero redirects, one 
 - At the time of the initial reconciliation, X-Robots-Tag had not been captured. This gap was closed by the dedicated captures documented in Section 6; the final response-header result is confirmed absent for 59/59 URLs.
 - Per-URL Search Console Inspection evidence for the six Case Studies remains unavailable in the reviewed evidence.
 - The historical 52/53 parser discrepancy remains unresolved; no root cause is inferred.
+- Automated pagination click and boundary-state assertions have not yet been executed; owner manual verification remains recorded separately as PASS.
 - No complete internal-link graph or 138-destination ledger was regenerated.
 
 ## 5. Final disposition
 B2-a's 53-URL live audit and XML evidence are complete. B2-b has raw HTML, rendered DOM evidence, a 29-article manifest, and an owner-confirmed manual pagination result. B2-c has a six-page technical matrix with explicit provenance limitations.
 
-**Final status: `ACCEPTED_WITH_LIMITATION`.** The remaining limitations are evidence availability, not unperformed Production work. No Issue comment, Board transition, Issue closure, Production edit, Search Console mutation, or new URL Inspection was performed.
+**Final status: `ACCEPTED_WITH_LIMITATION`.** Remaining limits are the four historical per-URL GSC records not located in the reviewed repository and the automated pagination click/boundary test still awaiting owner execution. The 52/53 parser discrepancy is retained as a historical reporting limitation under the execution plan. No Issue comment, Board transition, Issue closure, Production edit, Search Console mutation, or new URL Inspection was performed.
 
 
 ## 6. X-Robots-Tag response-header capture — completed
