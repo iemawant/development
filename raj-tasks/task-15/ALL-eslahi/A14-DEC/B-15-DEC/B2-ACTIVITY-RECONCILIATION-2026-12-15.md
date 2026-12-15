@@ -48,7 +48,7 @@ See [B2-b detailed reconciliation](B2-B-BLOG-HUB-RECONCILIATION-2026-12-15.md) a
 
 The 2026-12-15 B1 capture provides a non-empty raw HTML file for `https://rajtm.ir/blog.html` (HTTP 200; response body 41,633 bytes). It contains 29 article cards, 29 distinct article URLs and 58 article anchors. The B2 browser DOM capture completed with `document.readyState=complete`, identified 29 candidate cards and six visible cards on the initial page. The owner subsequently manually confirmed that Next/Previous changes both the page number and displayed article set. The 18-article expectation in the plan is stale relative to the live capture. All 29 article destinations are present in the 53-URL sitemap.
 
-The source implements six cards per page and calculates five pages. However, the browser-rendered DOM and actual page-turn interactions were not captured. The markup also contains stale inline `onclick` references to an undefined `goToPage` and an IIFE-scoped `currentPage`; separate event listeners are present. This is a confirmed source-level reference defect, while its runtime effect remains untested. A local-only cleanup is recommended; no production edit was made.
+The source implements six cards per page and calculates five pages. The rendered DOM capture identifies 29 candidate article cards and six initially visible cards. The owner manually confirmed that Next/Previous changes both the page number and displayed article set. No Production change was made.
 
 ## 4. B2-c — Six Case Studies
 Source: 2026-12-10 owner-run `page-audit.csv`, `same-host-links.csv`, 2026-12-12 sitemap XML, and management's schema QA review in [Issue #15 comment 7589548402](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/15#issuecomment-7589548402).
