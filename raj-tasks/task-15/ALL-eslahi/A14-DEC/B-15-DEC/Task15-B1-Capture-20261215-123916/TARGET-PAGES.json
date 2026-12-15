@@ -1,0 +1,32 @@
+﻿[
+    {
+        "Id":  "HOME",
+        "Name":  "Home",
+        "Url":  "https://rajtm.ir/"
+    },
+    {
+        "Id":  "SERVICES",
+        "Name":  "Services",
+        "Url":  "https://rajtm.ir/services.html"
+    },
+    {
+        "Id":  "WORK",
+        "Name":  "Work",
+        "Url":  "https://rajtm.ir/work.html"
+    },
+    {
+        "Id":  "BLOG_HUB",
+        "Name":  "Blog Hub",
+        "Url":  "https://rajtm.ir/blog.html"
+    },
+    {
+        "Id":  "BLOG_ARTICLE",
+        "Name":  "One Blog Article",
+        "Url":  "https://rajtm.ir/blog/digital-investment-roi.html"
+    },
+    {
+        "Id":  "CASE_STUDY",
+        "Name":  "One Case Study",
+        "Url":  "https://rajtm.ir/case-studies/rafting-parsi.html"
+    }
+]

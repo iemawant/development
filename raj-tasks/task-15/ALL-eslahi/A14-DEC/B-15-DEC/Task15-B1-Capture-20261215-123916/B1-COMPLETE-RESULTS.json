@@ -1,0 +1,899 @@
+﻿{
+    "GeneratedAt":  "2026-12-15T12:41:01.1492091+03:30",
+    "Computer":  "DESKTOP-FHM0M98",
+    "PowerShellVersion":  "5.1.26100.10248",
+    "Scope":  "HTTPS only; rajtm.ir only; GET only; no login; no writes",
+    "TargetPages":  [
+                        {
+                            "Id":  "HOME",
+                            "Name":  "Home",
+                            "Url":  "https://rajtm.ir/"
+                        },
+                        {
+                            "Id":  "SERVICES",
+                            "Name":  "Services",
+                            "Url":  "https://rajtm.ir/services.html"
+                        },
+                        {
+                            "Id":  "WORK",
+                            "Name":  "Work",
+                            "Url":  "https://rajtm.ir/work.html"
+                        },
+                        {
+                            "Id":  "BLOG_HUB",
+                            "Name":  "Blog Hub",
+                            "Url":  "https://rajtm.ir/blog.html"
+                        },
+                        {
+                            "Id":  "BLOG_ARTICLE",
+                            "Name":  "One Blog Article",
+                            "Url":  "https://rajtm.ir/blog/digital-investment-roi.html"
+                        },
+                        {
+                            "Id":  "CASE_STUDY",
+                            "Name":  "One Case Study",
+                            "Url":  "https://rajtm.ir/case-studies/rafting-parsi.html"
+                        }
+                    ],
+    "PageResults":  [
+                        {
+                            "PageId":  "HOME",
+                            "PageName":  "Home",
+                            "Url":  "https://rajtm.ir/",
+                            "SelectedFinalUrl":  "https://rajtm.ir/",
+                            "HTTPStatus":  null,
+                            "BodyBytes":  0,
+                            "CaptureStatus":  "INCOMPLETE",
+                            "RawHtmlFile":  "html\\HOME.html",
+                            "FirstDurationMs":  223.7,
+                            "RepeatDurationMs":  207.64
+                        },
+                        {
+                            "PageId":  "SERVICES",
+                            "PageName":  "Services",
+                            "Url":  "https://rajtm.ir/services.html",
+                            "SelectedFinalUrl":  "https://rajtm.ir/services.html",
+                            "HTTPStatus":  null,
+                            "BodyBytes":  0,
+                            "CaptureStatus":  "INCOMPLETE",
+                            "RawHtmlFile":  "html\\SERVICES.html",
+                            "FirstDurationMs":  228.23,
+                            "RepeatDurationMs":  225.01
+                        },
+                        {
+                            "PageId":  "WORK",
+                            "PageName":  "Work",
+                            "Url":  "https://rajtm.ir/work.html",
+                            "SelectedFinalUrl":  "https://rajtm.ir/work.html",
+                            "HTTPStatus":  null,
+                            "BodyBytes":  0,
+                            "CaptureStatus":  "INCOMPLETE",
+                            "RawHtmlFile":  "html\\WORK.html",
+                            "FirstDurationMs":  226.27,
+                            "RepeatDurationMs":  189.28
+                        },
+                        {
+                            "PageId":  "BLOG_HUB",
+                            "PageName":  "Blog Hub",
+                            "Url":  "https://rajtm.ir/blog.html",
+                            "SelectedFinalUrl":  "https://rajtm.ir/blog.html",
+                            "HTTPStatus":  null,
+                            "BodyBytes":  0,
+                            "CaptureStatus":  "INCOMPLETE",
+                            "RawHtmlFile":  "html\\BLOG_HUB.html",
+                            "FirstDurationMs":  198.68,
+                            "RepeatDurationMs":  212.95
+                        },
+                        {
+                            "PageId":  "BLOG_ARTICLE",
+                            "PageName":  "One Blog Article",
+                            "Url":  "https://rajtm.ir/blog/digital-investment-roi.html",
+                            "SelectedFinalUrl":  "https://rajtm.ir/blog/digital-investment-roi.html",
+                            "HTTPStatus":  null,
+                            "BodyBytes":  0,
+                            "CaptureStatus":  "INCOMPLETE",
+                            "RawHtmlFile":  "html\\BLOG_ARTICLE.html",
+                            "FirstDurationMs":  217.45,
+                            "RepeatDurationMs":  201.18
+                        },
+                        {
+                            "PageId":  "CASE_STUDY",
+                            "PageName":  "One Case Study",
+                            "Url":  "https://rajtm.ir/case-studies/rafting-parsi.html",
+                            "SelectedFinalUrl":  "https://rajtm.ir/case-studies/rafting-parsi.html",
+                            "HTTPStatus":  null,
+                            "BodyBytes":  0,
+                            "CaptureStatus":  "INCOMPLETE",
+                            "RawHtmlFile":  "html\\CASE_STUDY.html",
+                            "FirstDurationMs":  214.8,
+                            "RepeatDurationMs":  214.89
+                        }
+                    ],
+    "RequestLog":  [
+                       {
+                           "Label":  "SITEMAP_DISCOVERY",
+                           "RequestedUrl":  "https://rajtm.ir/sitemap.xml",
+                           "FinalUrl":  "https://rajtm.ir/sitemap.xml",
+                           "StatusCode":  null,
+                           "DurationMs":  208.96,
+                           "RedirectCount":  0,
+                           "BlockedRedirect":  "",
+                           "Error":  "There is no Runspace available to run scripts in this thread. You can provide one in the DefaultRunspace property of the System.Management.Automation.Runspaces.Runspace type. The script block you attempted to invoke was: \n    param($Req...Errors]::None)\n",
+                           "BodyBytes":  0
+                       },
+                       {
+                           "Label":  "HOME_FIRST_GET",
+                           "RequestedUrl":  "https://rajtm.ir/",
+                           "FinalUrl":  "https://rajtm.ir/",
+                           "StatusCode":  null,
+                           "DurationMs":  223.7,
+                           "RedirectCount":  0,
+                           "BlockedRedirect":  "",
+                           "Error":  "There is no Runspace available to run scripts in this thread. You can provide one in the DefaultRunspace property of the System.Management.Automation.Runspaces.Runspace type. The script block you attempted to invoke was: \n    param($Req...Errors]::None)\n",
+                           "BodyBytes":  0
+                       },
+                       {
+                           "Label":  "HOME_REPEAT_GET",
+                           "RequestedUrl":  "https://rajtm.ir/",
+                           "FinalUrl":  "https://rajtm.ir/",
+                           "StatusCode":  null,
+                           "DurationMs":  207.64,
+                           "RedirectCount":  0,
+                           "BlockedRedirect":  "",
+                           "Error":  "There is no Runspace available to run scripts in this thread. You can provide one in the DefaultRunspace property of the System.Management.Automation.Runspaces.Runspace type. The script block you attempted to invoke was: \n    param($Req...Errors]::None)\n",
+                           "BodyBytes":  0
+                       },
+                       {
+                           "Label":  "SERVICES_FIRST_GET",
+                           "RequestedUrl":  "https://rajtm.ir/services.html",
+                           "FinalUrl":  "https://rajtm.ir/services.html",
+                           "StatusCode":  null,
+                           "DurationMs":  228.23,
+                           "RedirectCount":  0,
+                           "BlockedRedirect":  "",
+                           "Error":  "There is no Runspace available to run scripts in this thread. You can provide one in the DefaultRunspace property of the System.Management.Automation.Runspaces.Runspace type. The script block you attempted to invoke was: \n    param($Req...Errors]::None)\n",
+                           "BodyBytes":  0
+                       },
+                       {
+                           "Label":  "SERVICES_REPEAT_GET",
+                           "RequestedUrl":  "https://rajtm.ir/services.html",
+                           "FinalUrl":  "https://rajtm.ir/services.html",
+                           "StatusCode":  null,
+                           "DurationMs":  225.01,
+                           "RedirectCount":  0,
+                           "BlockedRedirect":  "",
+                           "Error":  "There is no Runspace available to run scripts in this thread. You can provide one in the DefaultRunspace property of the System.Management.Automation.Runspaces.Runspace type. The script block you attempted to invoke was: \n    param($Req...Errors]::None)\n",
+                           "BodyBytes":  0
+                       },
+                       {
+                           "Label":  "WORK_FIRST_GET",
+                           "RequestedUrl":  "https://rajtm.ir/work.html",
+                           "FinalUrl":  "https://rajtm.ir/work.html",
+                           "StatusCode":  null,
+                           "DurationMs":  226.27,
+                           "RedirectCount":  0,
+                           "BlockedRedirect":  "",
+                           "Error":  "There is no Runspace available to run scripts in this thread. You can provide one in the DefaultRunspace property of the System.Management.Automation.Runspaces.Runspace type. The script block you attempted to invoke was: \n    param($Req...Errors]::None)\n",
+                           "BodyBytes":  0
+                       },
+                       {
+                           "Label":  "WORK_REPEAT_GET",
+                           "RequestedUrl":  "https://rajtm.ir/work.html",
+                           "FinalUrl":  "https://rajtm.ir/work.html",
+                           "StatusCode":  null,
+                           "DurationMs":  189.28,
+                           "RedirectCount":  0,
+                           "BlockedRedirect":  "",
+                           "Error":  "There is no Runspace available to run scripts in this thread. You can provide one in the DefaultRunspace property of the System.Management.Automation.Runspaces.Runspace type. The script block you attempted to invoke was: \n    param($Req...Errors]::None)\n",
+                           "BodyBytes":  0
+                       },
+                       {
+                           "Label":  "BLOG_HUB_FIRST_GET",
+                           "RequestedUrl":  "https://rajtm.ir/blog.html",
+                           "FinalUrl":  "https://rajtm.ir/blog.html",
+                           "StatusCode":  null,
+                           "DurationMs":  198.68,
+                           "RedirectCount":  0,
+                           "BlockedRedirect":  "",
+                           "Error":  "There is no Runspace available to run scripts in this thread. You can provide one in the DefaultRunspace property of the System.Management.Automation.Runspaces.Runspace type. The script block you attempted to invoke was: \n    param($Req...Errors]::None)\n",
+                           "BodyBytes":  0
+                       },
+                       {
+                           "Label":  "BLOG_HUB_REPEAT_GET",
+                           "RequestedUrl":  "https://rajtm.ir/blog.html",
+                           "FinalUrl":  "https://rajtm.ir/blog.html",
+                           "StatusCode":  null,
+                           "DurationMs":  212.95,
+                           "RedirectCount":  0,
+                           "BlockedRedirect":  "",
+                           "Error":  "There is no Runspace available to run scripts in this thread. You can provide one in the DefaultRunspace property of the System.Management.Automation.Runspaces.Runspace type. The script block you attempted to invoke was: \n    param($Req...Errors]::None)\n",
+                           "BodyBytes":  0
+                       },
+                       {
+                           "Label":  "BLOG_ARTICLE_FIRST_GET",
+                           "RequestedUrl":  "https://rajtm.ir/blog/digital-investment-roi.html",
+                           "FinalUrl":  "https://rajtm.ir/blog/digital-investment-roi.html",
+                           "StatusCode":  null,
+                           "DurationMs":  217.45,
+                           "RedirectCount":  0,
+                           "BlockedRedirect":  "",
+                           "Error":  "There is no Runspace available to run scripts in this thread. You can provide one in the DefaultRunspace property of the System.Management.Automation.Runspaces.Runspace type. The script block you attempted to invoke was: \n    param($Req...Errors]::None)\n",
+                           "BodyBytes":  0
+                       },
+                       {
+                           "Label":  "BLOG_ARTICLE_REPEAT_GET",
+                           "RequestedUrl":  "https://rajtm.ir/blog/digital-investment-roi.html",
+                           "FinalUrl":  "https://rajtm.ir/blog/digital-investment-roi.html",
+                           "StatusCode":  null,
+                           "DurationMs":  201.18,
+                           "RedirectCount":  0,
+                           "BlockedRedirect":  "",
+                           "Error":  "There is no Runspace available to run scripts in this thread. You can provide one in the DefaultRunspace property of the System.Management.Automation.Runspaces.Runspace type. The script block you attempted to invoke was: \n    param($Req...Errors]::None)\n",
+                           "BodyBytes":  0
+                       },
+                       {
+                           "Label":  "CASE_STUDY_FIRST_GET",
+                           "RequestedUrl":  "https://rajtm.ir/case-studies/rafting-parsi.html",
+                           "FinalUrl":  "https://rajtm.ir/case-studies/rafting-parsi.html",
+                           "StatusCode":  null,
+                           "DurationMs":  214.8,
+                           "RedirectCount":  0,
+                           "BlockedRedirect":  "",
+                           "Error":  "There is no Runspace available to run scripts in this thread. You can provide one in the DefaultRunspace property of the System.Management.Automation.Runspaces.Runspace type. The script block you attempted to invoke was: \n    param($Req...Errors]::None)\n",
+                           "BodyBytes":  0
+                       },
+                       {
+                           "Label":  "CASE_STUDY_REPEAT_GET",
+                           "RequestedUrl":  "https://rajtm.ir/case-studies/rafting-parsi.html",
+                           "FinalUrl":  "https://rajtm.ir/case-studies/rafting-parsi.html",
+                           "StatusCode":  null,
+                           "DurationMs":  214.89,
+                           "RedirectCount":  0,
+                           "BlockedRedirect":  "",
+                           "Error":  "There is no Runspace available to run scripts in this thread. You can provide one in the DefaultRunspace property of the System.Management.Automation.Runspaces.Runspace type. The script block you attempted to invoke was: \n    param($Req...Errors]::None)\n",
+                           "BodyBytes":  0
+                       }
+                   ],
+    "Cache":  [
+                  {
+                      "PageId":  "HOME",
+                      "PageName":  "Home",
+                      "RequestedUrl":  "https://rajtm.ir/",
+                      "FirstStatus":  null,
+                      "FirstDurationMs":  223.7,
+                      "FirstBodyBytes":  0,
+                      "RepeatStatus":  null,
+                      "RepeatDurationMs":  207.64,
+                      "RepeatBodyBytes":  0,
+                      "CacheControl":  "",
+                      "ETag":  "",
+                      "LastModified":  "",
+                      "Vary":  "",
+                      "Expires":  "",
+                      "Age":  "",
+                      "ConditionalAttempted":  false,
+                      "ConditionalStatus":  "",
+                      "ConditionalDurationMs":  "",
+                      "FirstFinalUrl":  "https://rajtm.ir/",
+                      "RepeatFinalUrl":  "https://rajtm.ir/",
+                      "FirstRedirectChain":  "",
+                      "RepeatRedirectChain":  "",
+                      "FirstError":  "There is no Runspace available to run scripts in this thread. You can provide one in the DefaultRunspace property of the System.Management.Automation.Runspaces.Runspace type. The script block you attempted to invoke was: \n    param($Req...Errors]::None)\n",
+                      "RepeatError":  "There is no Runspace available to run scripts in this thread. You can provide one in the DefaultRunspace property of the System.Management.Automation.Runspaces.Runspace type. The script block you attempted to invoke was: \n    param($Req...Errors]::None)\n"
+                  },
+                  {
+                      "PageId":  "SERVICES",
+                      "PageName":  "Services",
+                      "RequestedUrl":  "https://rajtm.ir/services.html",
+                      "FirstStatus":  null,
+                      "FirstDurationMs":  228.23,
+                      "FirstBodyBytes":  0,
+                      "RepeatStatus":  null,
+                      "RepeatDurationMs":  225.01,
+                      "RepeatBodyBytes":  0,
+                      "CacheControl":  "",
+                      "ETag":  "",
+                      "LastModified":  "",
+                      "Vary":  "",
+                      "Expires":  "",
+                      "Age":  "",
+                      "ConditionalAttempted":  false,
+                      "ConditionalStatus":  "",
+                      "ConditionalDurationMs":  "",
+                      "FirstFinalUrl":  "https://rajtm.ir/services.html",
+                      "RepeatFinalUrl":  "https://rajtm.ir/services.html",
+                      "FirstRedirectChain":  "",
+                      "RepeatRedirectChain":  "",
+                      "FirstError":  "There is no Runspace available to run scripts in this thread. You can provide one in the DefaultRunspace property of the System.Management.Automation.Runspaces.Runspace type. The script block you attempted to invoke was: \n    param($Req...Errors]::None)\n",
+                      "RepeatError":  "There is no Runspace available to run scripts in this thread. You can provide one in the DefaultRunspace property of the System.Management.Automation.Runspaces.Runspace type. The script block you attempted to invoke was: \n    param($Req...Errors]::None)\n"
+                  },
+                  {
+                      "PageId":  "WORK",
+                      "PageName":  "Work",
+                      "RequestedUrl":  "https://rajtm.ir/work.html",
+                      "FirstStatus":  null,
+                      "FirstDurationMs":  226.27,
+                      "FirstBodyBytes":  0,
+                      "RepeatStatus":  null,
+                      "RepeatDurationMs":  189.28,
+                      "RepeatBodyBytes":  0,
+                      "CacheControl":  "",
+                      "ETag":  "",
+                      "LastModified":  "",
+                      "Vary":  "",
+                      "Expires":  "",
+                      "Age":  "",
+                      "ConditionalAttempted":  false,
+                      "ConditionalStatus":  "",
+                      "ConditionalDurationMs":  "",
+                      "FirstFinalUrl":  "https://rajtm.ir/work.html",
+                      "RepeatFinalUrl":  "https://rajtm.ir/work.html",
+                      "FirstRedirectChain":  "",
+                      "RepeatRedirectChain":  "",
+                      "FirstError":  "There is no Runspace available to run scripts in this thread. You can provide one in the DefaultRunspace property of the System.Management.Automation.Runspaces.Runspace type. The script block you attempted to invoke was: \n    param($Req...Errors]::None)\n",
+                      "RepeatError":  "There is no Runspace available to run scripts in this thread. You can provide one in the DefaultRunspace property of the System.Management.Automation.Runspaces.Runspace type. The script block you attempted to invoke was: \n    param($Req...Errors]::None)\n"
+                  },
+                  {
+                      "PageId":  "BLOG_HUB",
+                      "PageName":  "Blog Hub",
+                      "RequestedUrl":  "https://rajtm.ir/blog.html",
+                      "FirstStatus":  null,
+                      "FirstDurationMs":  198.68,
+                      "FirstBodyBytes":  0,
+                      "RepeatStatus":  null,
+                      "RepeatDurationMs":  212.95,
+                      "RepeatBodyBytes":  0,
+                      "CacheControl":  "",
+                      "ETag":  "",
+                      "LastModified":  "",
+                      "Vary":  "",
+                      "Expires":  "",
+                      "Age":  "",
+                      "ConditionalAttempted":  false,
+                      "ConditionalStatus":  "",
+                      "ConditionalDurationMs":  "",
+                      "FirstFinalUrl":  "https://rajtm.ir/blog.html",
+                      "RepeatFinalUrl":  "https://rajtm.ir/blog.html",
+                      "FirstRedirectChain":  "",
+                      "RepeatRedirectChain":  "",
+                      "FirstError":  "There is no Runspace available to run scripts in this thread. You can provide one in the DefaultRunspace property of the System.Management.Automation.Runspaces.Runspace type. The script block you attempted to invoke was: \n    param($Req...Errors]::None)\n",
+                      "RepeatError":  "There is no Runspace available to run scripts in this thread. You can provide one in the DefaultRunspace property of the System.Management.Automation.Runspaces.Runspace type. The script block you attempted to invoke was: \n    param($Req...Errors]::None)\n"
+                  },
+                  {
+                      "PageId":  "BLOG_ARTICLE",
+                      "PageName":  "One Blog Article",
+                      "RequestedUrl":  "https://rajtm.ir/blog/digital-investment-roi.html",
+                      "FirstStatus":  null,
+                      "FirstDurationMs":  217.45,
+                      "FirstBodyBytes":  0,
+                      "RepeatStatus":  null,
+                      "RepeatDurationMs":  201.18,
+                      "RepeatBodyBytes":  0,
+                      "CacheControl":  "",
+                      "ETag":  "",
+                      "LastModified":  "",
+                      "Vary":  "",
+                      "Expires":  "",
+                      "Age":  "",
+                      "ConditionalAttempted":  false,
+                      "ConditionalStatus":  "",
+                      "ConditionalDurationMs":  "",
+                      "FirstFinalUrl":  "https://rajtm.ir/blog/digital-investment-roi.html",
+                      "RepeatFinalUrl":  "https://rajtm.ir/blog/digital-investment-roi.html",
+                      "FirstRedirectChain":  "",
+                      "RepeatRedirectChain":  "",
+                      "FirstError":  "There is no Runspace available to run scripts in this thread. You can provide one in the DefaultRunspace property of the System.Management.Automation.Runspaces.Runspace type. The script block you attempted to invoke was: \n    param($Req...Errors]::None)\n",
+                      "RepeatError":  "There is no Runspace available to run scripts in this thread. You can provide one in the DefaultRunspace property of the System.Management.Automation.Runspaces.Runspace type. The script block you attempted to invoke was: \n    param($Req...Errors]::None)\n"
+                  },
+                  {
+                      "PageId":  "CASE_STUDY",
+                      "PageName":  "One Case Study",
+                      "RequestedUrl":  "https://rajtm.ir/case-studies/rafting-parsi.html",
+                      "FirstStatus":  null,
+                      "FirstDurationMs":  214.8,
+                      "FirstBodyBytes":  0,
+                      "RepeatStatus":  null,
+                      "RepeatDurationMs":  214.89,
+                      "RepeatBodyBytes":  0,
+                      "CacheControl":  "",
+                      "ETag":  "",
+                      "LastModified":  "",
+                      "Vary":  "",
+                      "Expires":  "",
+                      "Age":  "",
+                      "ConditionalAttempted":  false,
+                      "ConditionalStatus":  "",
+                      "ConditionalDurationMs":  "",
+                      "FirstFinalUrl":  "https://rajtm.ir/case-studies/rafting-parsi.html",
+                      "RepeatFinalUrl":  "https://rajtm.ir/case-studies/rafting-parsi.html",
+                      "FirstRedirectChain":  "",
+                      "RepeatRedirectChain":  "",
+                      "FirstError":  "There is no Runspace available to run scripts in this thread. You can provide one in the DefaultRunspace property of the System.Management.Automation.Runspaces.Runspace type. The script block you attempted to invoke was: \n    param($Req...Errors]::None)\n",
+                      "RepeatError":  "There is no Runspace available to run scripts in this thread. You can provide one in the DefaultRunspace property of the System.Management.Automation.Runspaces.Runspace type. The script block you attempted to invoke was: \n    param($Req...Errors]::None)\n"
+                  }
+              ],
+    "Extraction":  [
+                       {
+                           "PageId":  "HOME",
+                           "PageName":  "Home",
+                           "PageUrl":  "https://rajtm.ir/",
+                           "CaptureStatus":  null,
+                           "CaptureBytes":  0,
+                           "Title":  "",
+                           "H1Count":  0,
+                           "H1":  "",
+                           "MainSource":  "body-fallback",
+                           "MainTextLength":  0,
+                           "MainTextSample":  "",
+                           "ParagraphSampleCount":  0,
+                           "MainLinkCount":  0,
+                           "MainLinks":  {
+
+                                         },
+                           "BoilerplateSamples":  {
+
+                                                  },
+                           "CtaSamples":  ""
+                       },
+                       {
+                           "PageId":  "SERVICES",
+                           "PageName":  "Services",
+                           "PageUrl":  "https://rajtm.ir/services.html",
+                           "CaptureStatus":  null,
+                           "CaptureBytes":  0,
+                           "Title":  "",
+                           "H1Count":  0,
+                           "H1":  "",
+                           "MainSource":  "body-fallback",
+                           "MainTextLength":  0,
+                           "MainTextSample":  "",
+                           "ParagraphSampleCount":  0,
+                           "MainLinkCount":  0,
+                           "MainLinks":  {
+
+                                         },
+                           "BoilerplateSamples":  {
+
+                                                  },
+                           "CtaSamples":  ""
+                       },
+                       {
+                           "PageId":  "WORK",
+                           "PageName":  "Work",
+                           "PageUrl":  "https://rajtm.ir/work.html",
+                           "CaptureStatus":  null,
+                           "CaptureBytes":  0,
+                           "Title":  "",
+                           "H1Count":  0,
+                           "H1":  "",
+                           "MainSource":  "body-fallback",
+                           "MainTextLength":  0,
+                           "MainTextSample":  "",
+                           "ParagraphSampleCount":  0,
+                           "MainLinkCount":  0,
+                           "MainLinks":  {
+
+                                         },
+                           "BoilerplateSamples":  {
+
+                                                  },
+                           "CtaSamples":  ""
+                       },
+                       {
+                           "PageId":  "BLOG_HUB",
+                           "PageName":  "Blog Hub",
+                           "PageUrl":  "https://rajtm.ir/blog.html",
+                           "CaptureStatus":  null,
+                           "CaptureBytes":  0,
+                           "Title":  "",
+                           "H1Count":  0,
+                           "H1":  "",
+                           "MainSource":  "body-fallback",
+                           "MainTextLength":  0,
+                           "MainTextSample":  "",
+                           "ParagraphSampleCount":  0,
+                           "MainLinkCount":  0,
+                           "MainLinks":  {
+
+                                         },
+                           "BoilerplateSamples":  {
+
+                                                  },
+                           "CtaSamples":  ""
+                       },
+                       {
+                           "PageId":  "BLOG_ARTICLE",
+                           "PageName":  "One Blog Article",
+                           "PageUrl":  "https://rajtm.ir/blog/digital-investment-roi.html",
+                           "CaptureStatus":  null,
+                           "CaptureBytes":  0,
+                           "Title":  "",
+                           "H1Count":  0,
+                           "H1":  "",
+                           "MainSource":  "body-fallback",
+                           "MainTextLength":  0,
+                           "MainTextSample":  "",
+                           "ParagraphSampleCount":  0,
+                           "MainLinkCount":  0,
+                           "MainLinks":  {
+
+                                         },
+                           "BoilerplateSamples":  {
+
+                                                  },
+                           "CtaSamples":  ""
+                       },
+                       {
+                           "PageId":  "CASE_STUDY",
+                           "PageName":  "One Case Study",
+                           "PageUrl":  "https://rajtm.ir/case-studies/rafting-parsi.html",
+                           "CaptureStatus":  null,
+                           "CaptureBytes":  0,
+                           "Title":  "",
+                           "H1Count":  0,
+                           "H1":  "",
+                           "MainSource":  "body-fallback",
+                           "MainTextLength":  0,
+                           "MainTextSample":  "",
+                           "ParagraphSampleCount":  0,
+                           "MainLinkCount":  0,
+                           "MainLinks":  {
+
+                                         },
+                           "BoilerplateSamples":  {
+
+                                                  },
+                           "CtaSamples":  ""
+                       }
+                   ],
+    "Security":  [
+                     {
+                         "PageId":  "HOME",
+                         "PageUrl":  "https://rajtm.ir/",
+                         "Control":  "Strict-Transport-Security",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "HOME",
+                         "PageUrl":  "https://rajtm.ir/",
+                         "Control":  "Content-Security-Policy",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "HOME",
+                         "PageUrl":  "https://rajtm.ir/",
+                         "Control":  "X-Content-Type-Options",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "HOME",
+                         "PageUrl":  "https://rajtm.ir/",
+                         "Control":  "Referrer-Policy",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "HOME",
+                         "PageUrl":  "https://rajtm.ir/",
+                         "Control":  "HTTPS",
+                         "Status":  "PASS",
+                         "ObservedValue":  "https://rajtm.ir/"
+                     },
+                     {
+                         "PageId":  "HOME",
+                         "PageUrl":  "https://rajtm.ir/",
+                         "Control":  "TLS certificate validation",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  "No TLS details captured"
+                     },
+                     {
+                         "PageId":  "HOME",
+                         "PageUrl":  "https://rajtm.ir/",
+                         "Control":  "Mixed content",
+                         "Status":  "PASS",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "HOME",
+                         "PageUrl":  "https://rajtm.ir/",
+                         "Control":  "Sensitive pattern scan",
+                         "Status":  "PASS",
+                         "ObservedValue":  {
+
+                                           }
+                     },
+                     {
+                         "PageId":  "SERVICES",
+                         "PageUrl":  "https://rajtm.ir/services.html",
+                         "Control":  "Strict-Transport-Security",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "SERVICES",
+                         "PageUrl":  "https://rajtm.ir/services.html",
+                         "Control":  "Content-Security-Policy",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "SERVICES",
+                         "PageUrl":  "https://rajtm.ir/services.html",
+                         "Control":  "X-Content-Type-Options",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "SERVICES",
+                         "PageUrl":  "https://rajtm.ir/services.html",
+                         "Control":  "Referrer-Policy",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "SERVICES",
+                         "PageUrl":  "https://rajtm.ir/services.html",
+                         "Control":  "HTTPS",
+                         "Status":  "PASS",
+                         "ObservedValue":  "https://rajtm.ir/services.html"
+                     },
+                     {
+                         "PageId":  "SERVICES",
+                         "PageUrl":  "https://rajtm.ir/services.html",
+                         "Control":  "TLS certificate validation",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  "No TLS details captured"
+                     },
+                     {
+                         "PageId":  "SERVICES",
+                         "PageUrl":  "https://rajtm.ir/services.html",
+                         "Control":  "Mixed content",
+                         "Status":  "PASS",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "SERVICES",
+                         "PageUrl":  "https://rajtm.ir/services.html",
+                         "Control":  "Sensitive pattern scan",
+                         "Status":  "PASS",
+                         "ObservedValue":  {
+
+                                           }
+                     },
+                     {
+                         "PageId":  "WORK",
+                         "PageUrl":  "https://rajtm.ir/work.html",
+                         "Control":  "Strict-Transport-Security",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "WORK",
+                         "PageUrl":  "https://rajtm.ir/work.html",
+                         "Control":  "Content-Security-Policy",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "WORK",
+                         "PageUrl":  "https://rajtm.ir/work.html",
+                         "Control":  "X-Content-Type-Options",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "WORK",
+                         "PageUrl":  "https://rajtm.ir/work.html",
+                         "Control":  "Referrer-Policy",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "WORK",
+                         "PageUrl":  "https://rajtm.ir/work.html",
+                         "Control":  "HTTPS",
+                         "Status":  "PASS",
+                         "ObservedValue":  "https://rajtm.ir/work.html"
+                     },
+                     {
+                         "PageId":  "WORK",
+                         "PageUrl":  "https://rajtm.ir/work.html",
+                         "Control":  "TLS certificate validation",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  "No TLS details captured"
+                     },
+                     {
+                         "PageId":  "WORK",
+                         "PageUrl":  "https://rajtm.ir/work.html",
+                         "Control":  "Mixed content",
+                         "Status":  "PASS",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "WORK",
+                         "PageUrl":  "https://rajtm.ir/work.html",
+                         "Control":  "Sensitive pattern scan",
+                         "Status":  "PASS",
+                         "ObservedValue":  {
+
+                                           }
+                     },
+                     {
+                         "PageId":  "BLOG_HUB",
+                         "PageUrl":  "https://rajtm.ir/blog.html",
+                         "Control":  "Strict-Transport-Security",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "BLOG_HUB",
+                         "PageUrl":  "https://rajtm.ir/blog.html",
+                         "Control":  "Content-Security-Policy",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "BLOG_HUB",
+                         "PageUrl":  "https://rajtm.ir/blog.html",
+                         "Control":  "X-Content-Type-Options",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "BLOG_HUB",
+                         "PageUrl":  "https://rajtm.ir/blog.html",
+                         "Control":  "Referrer-Policy",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "BLOG_HUB",
+                         "PageUrl":  "https://rajtm.ir/blog.html",
+                         "Control":  "HTTPS",
+                         "Status":  "PASS",
+                         "ObservedValue":  "https://rajtm.ir/blog.html"
+                     },
+                     {
+                         "PageId":  "BLOG_HUB",
+                         "PageUrl":  "https://rajtm.ir/blog.html",
+                         "Control":  "TLS certificate validation",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  "No TLS details captured"
+                     },
+                     {
+                         "PageId":  "BLOG_HUB",
+                         "PageUrl":  "https://rajtm.ir/blog.html",
+                         "Control":  "Mixed content",
+                         "Status":  "PASS",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "BLOG_HUB",
+                         "PageUrl":  "https://rajtm.ir/blog.html",
+                         "Control":  "Sensitive pattern scan",
+                         "Status":  "PASS",
+                         "ObservedValue":  {
+
+                                           }
+                     },
+                     {
+                         "PageId":  "BLOG_ARTICLE",
+                         "PageUrl":  "https://rajtm.ir/blog/digital-investment-roi.html",
+                         "Control":  "Strict-Transport-Security",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "BLOG_ARTICLE",
+                         "PageUrl":  "https://rajtm.ir/blog/digital-investment-roi.html",
+                         "Control":  "Content-Security-Policy",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "BLOG_ARTICLE",
+                         "PageUrl":  "https://rajtm.ir/blog/digital-investment-roi.html",
+                         "Control":  "X-Content-Type-Options",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "BLOG_ARTICLE",
+                         "PageUrl":  "https://rajtm.ir/blog/digital-investment-roi.html",
+                         "Control":  "Referrer-Policy",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "BLOG_ARTICLE",
+                         "PageUrl":  "https://rajtm.ir/blog/digital-investment-roi.html",
+                         "Control":  "HTTPS",
+                         "Status":  "PASS",
+                         "ObservedValue":  "https://rajtm.ir/blog/digital-investment-roi.html"
+                     },
+                     {
+                         "PageId":  "BLOG_ARTICLE",
+                         "PageUrl":  "https://rajtm.ir/blog/digital-investment-roi.html",
+                         "Control":  "TLS certificate validation",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  "No TLS details captured"
+                     },
+                     {
+                         "PageId":  "BLOG_ARTICLE",
+                         "PageUrl":  "https://rajtm.ir/blog/digital-investment-roi.html",
+                         "Control":  "Mixed content",
+                         "Status":  "PASS",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "BLOG_ARTICLE",
+                         "PageUrl":  "https://rajtm.ir/blog/digital-investment-roi.html",
+                         "Control":  "Sensitive pattern scan",
+                         "Status":  "PASS",
+                         "ObservedValue":  {
+
+                                           }
+                     },
+                     {
+                         "PageId":  "CASE_STUDY",
+                         "PageUrl":  "https://rajtm.ir/case-studies/rafting-parsi.html",
+                         "Control":  "Strict-Transport-Security",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "CASE_STUDY",
+                         "PageUrl":  "https://rajtm.ir/case-studies/rafting-parsi.html",
+                         "Control":  "Content-Security-Policy",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "CASE_STUDY",
+                         "PageUrl":  "https://rajtm.ir/case-studies/rafting-parsi.html",
+                         "Control":  "X-Content-Type-Options",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "CASE_STUDY",
+                         "PageUrl":  "https://rajtm.ir/case-studies/rafting-parsi.html",
+                         "Control":  "Referrer-Policy",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "CASE_STUDY",
+                         "PageUrl":  "https://rajtm.ir/case-studies/rafting-parsi.html",
+                         "Control":  "HTTPS",
+                         "Status":  "PASS",
+                         "ObservedValue":  "https://rajtm.ir/case-studies/rafting-parsi.html"
+                     },
+                     {
+                         "PageId":  "CASE_STUDY",
+                         "PageUrl":  "https://rajtm.ir/case-studies/rafting-parsi.html",
+                         "Control":  "TLS certificate validation",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  "No TLS details captured"
+                     },
+                     {
+                         "PageId":  "CASE_STUDY",
+                         "PageUrl":  "https://rajtm.ir/case-studies/rafting-parsi.html",
+                         "Control":  "Mixed content",
+                         "Status":  "PASS",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "CASE_STUDY",
+                         "PageUrl":  "https://rajtm.ir/case-studies/rafting-parsi.html",
+                         "Control":  "Sensitive pattern scan",
+                         "Status":  "PASS",
+                         "ObservedValue":  {
+
+                                           }
+                     }
+                 ]
+}

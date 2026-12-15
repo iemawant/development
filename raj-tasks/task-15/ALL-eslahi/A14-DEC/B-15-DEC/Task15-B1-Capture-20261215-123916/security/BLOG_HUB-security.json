@@ -1,0 +1,45 @@
+﻿{
+    "PageId":  "BLOG_HUB",
+    "PageUrl":  "https://rajtm.ir/blog.html",
+    "Https":  "PASS",
+    "Tls":  "NOT OBSERVED",
+    "TlsSubject":  "",
+    "TlsIssuer":  "",
+    "TlsThumbprint":  "",
+    "TlsNotBefore":  "",
+    "TlsNotAfter":  "",
+    "TlsPolicyErrors":  "No TLS details captured",
+    "MixedContentStatus":  "PASS",
+    "MixedContentCount":  0,
+    "MixedContentSamples":  "",
+    "SensitivePatternStatus":  "PASS",
+    "SensitivePatternFindings":  [
+
+                                 ],
+    "HeaderObservations":  [
+                               {
+                                   "PageId":  "BLOG_HUB",
+                                   "Header":  "Strict-Transport-Security",
+                                   "State":  "NOT OBSERVED",
+                                   "Value":  ""
+                               },
+                               {
+                                   "PageId":  "BLOG_HUB",
+                                   "Header":  "Content-Security-Policy",
+                                   "State":  "NOT OBSERVED",
+                                   "Value":  ""
+                               },
+                               {
+                                   "PageId":  "BLOG_HUB",
+                                   "Header":  "X-Content-Type-Options",
+                                   "State":  "NOT OBSERVED",
+                                   "Value":  ""
+                               },
+                               {
+                                   "PageId":  "BLOG_HUB",
+                                   "Header":  "Referrer-Policy",
+                                   "State":  "NOT OBSERVED",
+                                   "Value":  ""
+                               }
+                           ]
+}
