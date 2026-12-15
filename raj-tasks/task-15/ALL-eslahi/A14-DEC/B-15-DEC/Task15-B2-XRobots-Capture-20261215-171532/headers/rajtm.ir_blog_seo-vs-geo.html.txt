@@ -1,0 +1,9 @@
+﻿Requested-URL: https://rajtm.ir/blog/seo-vs-geo.html
+Final-URL: https://rajtm.ir/blog/seo-vs-geo.html
+HTTP-Status: 200
+Redirected: False
+X-Robots-Tag-Status: ABSENT_IN_FINAL_RESPONSE
+X-Robots-Tag-Value: 
+Capture-Time: 2026-12-15T17:15:35.1395794+03:30
+
+----- RESPONSE HEADERS -----
