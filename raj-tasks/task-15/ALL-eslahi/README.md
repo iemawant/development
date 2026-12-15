@@ -81,3 +81,16 @@ A1 / Activity 3: **COMPLETE**. هفت Finding اصلی و اختلاف‌های 
 
 **A3 status (final, 2026-12-14): `COMPLETE_WITH_EVIDENCE_LIMITATIONS`.** Independent owner capture confirms Marmar redirect/destination, current Work hrefs, three Demo JSON-LD graphs, and Nabz canonical variants. Subsequent separate manual tests by the owner confirm both legacy redirects are one-hop and both final targets return HTTP 200 (`OWNER_RUN_TEST`; no raw trace attached). Darokhaneh has one self-canonical; indexability remains unconfirmed because no robots signal was captured. RI7-155/156/157 remain local-only validated patches, not deployed. No Issue comment or Board change.
 - [A3 owner live-capture evidence](./A14-DEC/A3/Task15-A3-Live-Capture-20261214-142322/): CSV summary, raw headers and HTML for all 10 checks.
+
+
+## B2 — Sitemap / Blog Hub / Six Case Studies (2026-12-15)
+
+**Status: `ACCEPTED_WITH_LIMITATION`.** The three B2 workstreams were reconciled using the 53-URL XML, existing page-audit and link inventory, and the 2026-12-15 Blog Hub raw HTML capture.
+
+- [B2 activity reconciliation](./A14-DEC/B-15-DEC/B2-ACTIVITY-RECONCILIATION-2026-12-15.md): executive result, evidence provenance, limitations and disposition.
+- [B2-a 53-URL Sitemap matrix](./A14-DEC/B-15-DEC/B2-A-53-URL-MATRIX-2026-12-15.csv): all 53 URLs joined to HTTP/canonical/robots evidence.
+- [B2-b Blog Hub reconciliation](./A14-DEC/B-15-DEC/B2-B-BLOG-HUB-RECONCILIATION-2026-12-15.md): raw HTML, 29 article links, pagination source review and browser-DOM limitation.
+- [B2-b 29-article link manifest](./A14-DEC/B-15-DEC/B2-B-BLOG-HUB-LINK-MANIFEST-2026-12-15.csv): unique article hrefs and title/CTA anchor counts.
+- [B2-c six Case Study matrix](./A14-DEC/B-15-DEC/B2-C-SIX-CASE-STUDY-MATRIX-2026-12-15.csv): HTTP, canonical, robots, sitemap, inbound links, schema and GSC evidence status.
+
+No Production changes, new URL Inspection, Sitemap submission, Issue comment, or Board change were made. Browser-rendered Blog Hub DOM and real pagination clicks remain NOT_TESTED; per-URL GSC Inspection evidence was not located; the latest 2026-12-15 sitemap response body was not archived.
