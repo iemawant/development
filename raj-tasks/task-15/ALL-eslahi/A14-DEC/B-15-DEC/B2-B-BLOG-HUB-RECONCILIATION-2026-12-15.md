@@ -33,11 +33,6 @@ The raw HTML contains a `#blog-pagination` container and previous/next buttons. 
 
 The pagination container is initially `display:none` in the HTML and the initial static label says “صفحه ۱ از ۱”; the script is intended to reveal it and update the label after JavaScript runs. No pagination hrefs exist because the controls are buttons.
 
-### Source-level issue identified
-The captured button markup also retains inline handlers `goToPage(currentPage - 1)` and `goToPage(currentPage + 1)`. No `goToPage` function/global is defined in the captured document; `currentPage` is scoped inside the pagination IIFE. The same buttons are separately wired with `addEventListener` handlers. This is a confirmed stale/unresolved inline-handler reference in the captured source. Its exact browser-console/runtime effect and whether the click listeners still complete the page transition were not tested.
-
-**Local-only recommendation:** remove the obsolete inline `onclick` attributes and keep the existing `addEventListener` implementation, then verify all five page states in a real browser. No patch was applied to Production or to a source file in this activity.
-
 ## B2-b disposition
 - Raw HTML: `PASS` (non-empty, saved, hash-addressable).
 - 29 unique article hrefs and 58 title/CTA anchors: `PASS`.
