@@ -1,0 +1,7 @@
+﻿"PageId","PageName","Url","SelectedFinalUrl","HTTPStatus","BodyBytes","CaptureStatus","RawHtmlFile","FirstDurationMs","RepeatDurationMs"
+"HOME","Home","https://rajtm.ir/","https://rajtm.ir/","200","36631","CAPTURED","html\HOME.html","172.5","170.01"
+"SERVICES","Services","https://rajtm.ir/services.html","https://rajtm.ir/services.html","200","20347","CAPTURED","html\SERVICES.html","150.13","147.41"
+"WORK","Work","https://rajtm.ir/work.html","https://rajtm.ir/work.html","200","91044","CAPTURED","html\WORK.html","167.76","198.77"
+"BLOG_HUB","Blog Hub","https://rajtm.ir/blog.html","https://rajtm.ir/blog.html","200","41633","CAPTURED","html\BLOG_HUB.html","248.23","193.29"
+"BLOG_ARTICLE","One Blog Article","https://rajtm.ir/blog/ai-brand-visibility.html","https://rajtm.ir/blog/ai-brand-visibility.html","200","83738","CAPTURED","html\BLOG_ARTICLE.html","177.8","157.17"
+"CASE_STUDY","One Case Study","https://rajtm.ir/case-studies/hamisa.html","https://rajtm.ir/case-studies/hamisa.html","200","42116","CAPTURED","html\CASE_STUDY.html","158.95","176.72"

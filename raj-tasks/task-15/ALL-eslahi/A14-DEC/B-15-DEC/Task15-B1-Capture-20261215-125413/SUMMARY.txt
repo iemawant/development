@@ -1,0 +1,25 @@
+TASK 15 - B1 / ACTIVITY 8
+Generated: 2026-12-15T12:54:31.1041003+03:30
+Computer: DESKTOP-FHM0M98
+PowerShell: 5.1.26100.10248
+Scope: HTTPS GET-only, rajtm.ir only.
+
+Pages expected: 6
+Pages captured with HTTP 200 and non-empty HTML: 6
+Incomplete page captures: 0
+Request records: 18
+Security rows marked FINDING: 0
+Security rows marked NOT OBSERVED: 30
+
+Important interpretation:
+- A missing cache or security header is not automatically a defect.
+- TLS uses default operating system/.NET certificate validation; no custom callback or validation bypass is configured. TLS metadata is PASS only when a response exposes the negotiated certificate; otherwise it is NOT OBSERVED.
+- HTTPS URL scheme PASS means only that the requested URL uses HTTPS; it does not by itself prove a successful TLS or HTTP response.
+- Mixed-content scan covers references visible in captured HTML; it is not a full browser-rendered scan.
+- Sensitive-pattern scan is heuristic and limited to the explicit patterns in the script.
+- Main-content extraction is a lightweight HTML heuristic, not a browser DOM or JavaScript-rendered extraction.
+- No active security testing, authentication testing, vulnerability scanning, or configuration testing was performed.
+- Any blank/error/zero-byte capture must be reviewed as incomplete, never PASS.
+- Redirects outside HTTPS://rajtm.ir are recorded but not followed.
+
+No production changes were made by this script.

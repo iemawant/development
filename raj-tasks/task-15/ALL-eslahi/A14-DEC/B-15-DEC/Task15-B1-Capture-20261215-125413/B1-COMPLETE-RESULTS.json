@@ -1,0 +1,930 @@
+﻿{
+    "GeneratedAt":  "2026-12-15T12:54:31.0951322+03:30",
+    "Computer":  "DESKTOP-FHM0M98",
+    "PowerShellVersion":  "5.1.26100.10248",
+    "Scope":  "HTTPS only; rajtm.ir only; GET only; no login; no writes",
+    "TargetPages":  [
+                        {
+                            "Id":  "HOME",
+                            "Name":  "Home",
+                            "Url":  "https://rajtm.ir/"
+                        },
+                        {
+                            "Id":  "SERVICES",
+                            "Name":  "Services",
+                            "Url":  "https://rajtm.ir/services.html"
+                        },
+                        {
+                            "Id":  "WORK",
+                            "Name":  "Work",
+                            "Url":  "https://rajtm.ir/work.html"
+                        },
+                        {
+                            "Id":  "BLOG_HUB",
+                            "Name":  "Blog Hub",
+                            "Url":  "https://rajtm.ir/blog.html"
+                        },
+                        {
+                            "Id":  "BLOG_ARTICLE",
+                            "Name":  "One Blog Article",
+                            "Url":  "https://rajtm.ir/blog/ai-brand-visibility.html"
+                        },
+                        {
+                            "Id":  "CASE_STUDY",
+                            "Name":  "One Case Study",
+                            "Url":  "https://rajtm.ir/case-studies/hamisa.html"
+                        }
+                    ],
+    "PageResults":  [
+                        {
+                            "PageId":  "HOME",
+                            "PageName":  "Home",
+                            "Url":  "https://rajtm.ir/",
+                            "SelectedFinalUrl":  "https://rajtm.ir/",
+                            "HTTPStatus":  200,
+                            "BodyBytes":  36631,
+                            "CaptureStatus":  "CAPTURED",
+                            "RawHtmlFile":  "html\\HOME.html",
+                            "FirstDurationMs":  172.5,
+                            "RepeatDurationMs":  170.01
+                        },
+                        {
+                            "PageId":  "SERVICES",
+                            "PageName":  "Services",
+                            "Url":  "https://rajtm.ir/services.html",
+                            "SelectedFinalUrl":  "https://rajtm.ir/services.html",
+                            "HTTPStatus":  200,
+                            "BodyBytes":  20347,
+                            "CaptureStatus":  "CAPTURED",
+                            "RawHtmlFile":  "html\\SERVICES.html",
+                            "FirstDurationMs":  150.13,
+                            "RepeatDurationMs":  147.41
+                        },
+                        {
+                            "PageId":  "WORK",
+                            "PageName":  "Work",
+                            "Url":  "https://rajtm.ir/work.html",
+                            "SelectedFinalUrl":  "https://rajtm.ir/work.html",
+                            "HTTPStatus":  200,
+                            "BodyBytes":  91044,
+                            "CaptureStatus":  "CAPTURED",
+                            "RawHtmlFile":  "html\\WORK.html",
+                            "FirstDurationMs":  167.76,
+                            "RepeatDurationMs":  198.77
+                        },
+                        {
+                            "PageId":  "BLOG_HUB",
+                            "PageName":  "Blog Hub",
+                            "Url":  "https://rajtm.ir/blog.html",
+                            "SelectedFinalUrl":  "https://rajtm.ir/blog.html",
+                            "HTTPStatus":  200,
+                            "BodyBytes":  41633,
+                            "CaptureStatus":  "CAPTURED",
+                            "RawHtmlFile":  "html\\BLOG_HUB.html",
+                            "FirstDurationMs":  248.23,
+                            "RepeatDurationMs":  193.29
+                        },
+                        {
+                            "PageId":  "BLOG_ARTICLE",
+                            "PageName":  "One Blog Article",
+                            "Url":  "https://rajtm.ir/blog/ai-brand-visibility.html",
+                            "SelectedFinalUrl":  "https://rajtm.ir/blog/ai-brand-visibility.html",
+                            "HTTPStatus":  200,
+                            "BodyBytes":  83738,
+                            "CaptureStatus":  "CAPTURED",
+                            "RawHtmlFile":  "html\\BLOG_ARTICLE.html",
+                            "FirstDurationMs":  177.8,
+                            "RepeatDurationMs":  157.17
+                        },
+                        {
+                            "PageId":  "CASE_STUDY",
+                            "PageName":  "One Case Study",
+                            "Url":  "https://rajtm.ir/case-studies/hamisa.html",
+                            "SelectedFinalUrl":  "https://rajtm.ir/case-studies/hamisa.html",
+                            "HTTPStatus":  200,
+                            "BodyBytes":  42116,
+                            "CaptureStatus":  "CAPTURED",
+                            "RawHtmlFile":  "html\\CASE_STUDY.html",
+                            "FirstDurationMs":  158.95,
+                            "RepeatDurationMs":  176.72
+                        }
+                    ],
+    "RequestLog":  [
+                       {
+                           "Label":  "SITEMAP_DISCOVERY",
+                           "RequestedUrl":  "https://rajtm.ir/sitemap.xml",
+                           "FinalUrl":  "https://rajtm.ir/sitemap.xml",
+                           "StatusCode":  200,
+                           "DurationMs":  238.93,
+                           "RedirectCount":  0,
+                           "BlockedRedirect":  "",
+                           "Error":  "",
+                           "BodyBytes":  9849
+                       },
+                       {
+                           "Label":  "HOME_FIRST_GET",
+                           "RequestedUrl":  "https://rajtm.ir/",
+                           "FinalUrl":  "https://rajtm.ir/",
+                           "StatusCode":  200,
+                           "DurationMs":  172.5,
+                           "RedirectCount":  0,
+                           "BlockedRedirect":  "",
+                           "Error":  "",
+                           "BodyBytes":  36631
+                       },
+                       {
+                           "Label":  "HOME_REPEAT_GET",
+                           "RequestedUrl":  "https://rajtm.ir/",
+                           "FinalUrl":  "https://rajtm.ir/",
+                           "StatusCode":  200,
+                           "DurationMs":  170.01,
+                           "RedirectCount":  0,
+                           "BlockedRedirect":  "",
+                           "Error":  "",
+                           "BodyBytes":  36631
+                       },
+                       {
+                           "Label":  "HOME_CONDITIONAL_GET",
+                           "RequestedUrl":  "https://rajtm.ir/",
+                           "FinalUrl":  "https://rajtm.ir/",
+                           "StatusCode":  304,
+                           "DurationMs":  147.68,
+                           "RedirectCount":  0,
+                           "BlockedRedirect":  "",
+                           "Error":  "",
+                           "BodyBytes":  0
+                       },
+                       {
+                           "Label":  "SERVICES_FIRST_GET",
+                           "RequestedUrl":  "https://rajtm.ir/services.html",
+                           "FinalUrl":  "https://rajtm.ir/services.html",
+                           "StatusCode":  200,
+                           "DurationMs":  150.13,
+                           "RedirectCount":  0,
+                           "BlockedRedirect":  "",
+                           "Error":  "",
+                           "BodyBytes":  20347
+                       },
+                       {
+                           "Label":  "SERVICES_REPEAT_GET",
+                           "RequestedUrl":  "https://rajtm.ir/services.html",
+                           "FinalUrl":  "https://rajtm.ir/services.html",
+                           "StatusCode":  200,
+                           "DurationMs":  147.41,
+                           "RedirectCount":  0,
+                           "BlockedRedirect":  "",
+                           "Error":  "",
+                           "BodyBytes":  20347
+                       },
+                       {
+                           "Label":  "SERVICES_CONDITIONAL_GET",
+                           "RequestedUrl":  "https://rajtm.ir/services.html",
+                           "FinalUrl":  "https://rajtm.ir/services.html",
+                           "StatusCode":  304,
+                           "DurationMs":  178.71,
+                           "RedirectCount":  0,
+                           "BlockedRedirect":  "",
+                           "Error":  "",
+                           "BodyBytes":  0
+                       },
+                       {
+                           "Label":  "WORK_FIRST_GET",
+                           "RequestedUrl":  "https://rajtm.ir/work.html",
+                           "FinalUrl":  "https://rajtm.ir/work.html",
+                           "StatusCode":  200,
+                           "DurationMs":  167.76,
+                           "RedirectCount":  0,
+                           "BlockedRedirect":  "",
+                           "Error":  "",
+                           "BodyBytes":  91044
+                       },
+                       {
+                           "Label":  "WORK_REPEAT_GET",
+                           "RequestedUrl":  "https://rajtm.ir/work.html",
+                           "FinalUrl":  "https://rajtm.ir/work.html",
+                           "StatusCode":  200,
+                           "DurationMs":  198.77,
+                           "RedirectCount":  0,
+                           "BlockedRedirect":  "",
+                           "Error":  "",
+                           "BodyBytes":  91044
+                       },
+                       {
+                           "Label":  "WORK_CONDITIONAL_GET",
+                           "RequestedUrl":  "https://rajtm.ir/work.html",
+                           "FinalUrl":  "https://rajtm.ir/work.html",
+                           "StatusCode":  304,
+                           "DurationMs":  147.83,
+                           "RedirectCount":  0,
+                           "BlockedRedirect":  "",
+                           "Error":  "",
+                           "BodyBytes":  0
+                       },
+                       {
+                           "Label":  "BLOG_HUB_FIRST_GET",
+                           "RequestedUrl":  "https://rajtm.ir/blog.html",
+                           "FinalUrl":  "https://rajtm.ir/blog.html",
+                           "StatusCode":  200,
+                           "DurationMs":  248.23,
+                           "RedirectCount":  0,
+                           "BlockedRedirect":  "",
+                           "Error":  "",
+                           "BodyBytes":  41633
+                       },
+                       {
+                           "Label":  "BLOG_HUB_REPEAT_GET",
+                           "RequestedUrl":  "https://rajtm.ir/blog.html",
+                           "FinalUrl":  "https://rajtm.ir/blog.html",
+                           "StatusCode":  200,
+                           "DurationMs":  193.29,
+                           "RedirectCount":  0,
+                           "BlockedRedirect":  "",
+                           "Error":  "",
+                           "BodyBytes":  41633
+                       },
+                       {
+                           "Label":  "BLOG_ARTICLE_FIRST_GET",
+                           "RequestedUrl":  "https://rajtm.ir/blog/ai-brand-visibility.html",
+                           "FinalUrl":  "https://rajtm.ir/blog/ai-brand-visibility.html",
+                           "StatusCode":  200,
+                           "DurationMs":  177.8,
+                           "RedirectCount":  0,
+                           "BlockedRedirect":  "",
+                           "Error":  "",
+                           "BodyBytes":  83738
+                       },
+                       {
+                           "Label":  "BLOG_ARTICLE_REPEAT_GET",
+                           "RequestedUrl":  "https://rajtm.ir/blog/ai-brand-visibility.html",
+                           "FinalUrl":  "https://rajtm.ir/blog/ai-brand-visibility.html",
+                           "StatusCode":  200,
+                           "DurationMs":  157.17,
+                           "RedirectCount":  0,
+                           "BlockedRedirect":  "",
+                           "Error":  "",
+                           "BodyBytes":  83738
+                       },
+                       {
+                           "Label":  "BLOG_ARTICLE_CONDITIONAL_GET",
+                           "RequestedUrl":  "https://rajtm.ir/blog/ai-brand-visibility.html",
+                           "FinalUrl":  "https://rajtm.ir/blog/ai-brand-visibility.html",
+                           "StatusCode":  304,
+                           "DurationMs":  182.28,
+                           "RedirectCount":  0,
+                           "BlockedRedirect":  "",
+                           "Error":  "",
+                           "BodyBytes":  0
+                       },
+                       {
+                           "Label":  "CASE_STUDY_FIRST_GET",
+                           "RequestedUrl":  "https://rajtm.ir/case-studies/hamisa.html",
+                           "FinalUrl":  "https://rajtm.ir/case-studies/hamisa.html",
+                           "StatusCode":  200,
+                           "DurationMs":  158.95,
+                           "RedirectCount":  0,
+                           "BlockedRedirect":  "",
+                           "Error":  "",
+                           "BodyBytes":  42116
+                       },
+                       {
+                           "Label":  "CASE_STUDY_REPEAT_GET",
+                           "RequestedUrl":  "https://rajtm.ir/case-studies/hamisa.html",
+                           "FinalUrl":  "https://rajtm.ir/case-studies/hamisa.html",
+                           "StatusCode":  200,
+                           "DurationMs":  176.72,
+                           "RedirectCount":  0,
+                           "BlockedRedirect":  "",
+                           "Error":  "",
+                           "BodyBytes":  42116
+                       },
+                       {
+                           "Label":  "CASE_STUDY_CONDITIONAL_GET",
+                           "RequestedUrl":  "https://rajtm.ir/case-studies/hamisa.html",
+                           "FinalUrl":  "https://rajtm.ir/case-studies/hamisa.html",
+                           "StatusCode":  304,
+                           "DurationMs":  163.85,
+                           "RedirectCount":  0,
+                           "BlockedRedirect":  "",
+                           "Error":  "",
+                           "BodyBytes":  0
+                       }
+                   ],
+    "Cache":  [
+                  {
+                      "PageId":  "HOME",
+                      "PageName":  "Home",
+                      "RequestedUrl":  "https://rajtm.ir/",
+                      "FirstStatus":  200,
+                      "FirstDurationMs":  172.5,
+                      "FirstBodyBytes":  36631,
+                      "RepeatStatus":  200,
+                      "RepeatDurationMs":  170.01,
+                      "RepeatBodyBytes":  36631,
+                      "CacheControl":  "",
+                      "ETag":  "W/\"6b02caa8-6a4d\"",
+                      "LastModified":  "Sun, 22 Nov 2026 10:57:44 GMT",
+                      "Vary":  "Accept-Encoding",
+                      "Expires":  "",
+                      "Age":  "",
+                      "ConditionalAttempted":  true,
+                      "ConditionalStatus":  304,
+                      "ConditionalDurationMs":  147.68,
+                      "FirstFinalUrl":  "https://rajtm.ir/",
+                      "RepeatFinalUrl":  "https://rajtm.ir/",
+                      "FirstRedirectChain":  "",
+                      "RepeatRedirectChain":  "",
+                      "FirstError":  "",
+                      "RepeatError":  ""
+                  },
+                  {
+                      "PageId":  "SERVICES",
+                      "PageName":  "Services",
+                      "RequestedUrl":  "https://rajtm.ir/services.html",
+                      "FirstStatus":  200,
+                      "FirstDurationMs":  150.13,
+                      "FirstBodyBytes":  20347,
+                      "RepeatStatus":  200,
+                      "RepeatDurationMs":  147.41,
+                      "RepeatBodyBytes":  20347,
+                      "CacheControl":  "",
+                      "ETag":  "W/\"6b16ac5e-3cea\"",
+                      "LastModified":  "Mon, 07 Dec 2026 12:53:50 GMT",
+                      "Vary":  "Accept-Encoding",
+                      "Expires":  "",
+                      "Age":  "",
+                      "ConditionalAttempted":  true,
+                      "ConditionalStatus":  304,
+                      "ConditionalDurationMs":  178.71,
+                      "FirstFinalUrl":  "https://rajtm.ir/services.html",
+                      "RepeatFinalUrl":  "https://rajtm.ir/services.html",
+                      "FirstRedirectChain":  "",
+                      "RepeatRedirectChain":  "",
+                      "FirstError":  "",
+                      "RepeatError":  ""
+                  },
+                  {
+                      "PageId":  "WORK",
+                      "PageName":  "Work",
+                      "RequestedUrl":  "https://rajtm.ir/work.html",
+                      "FirstStatus":  200,
+                      "FirstDurationMs":  167.76,
+                      "FirstBodyBytes":  91044,
+                      "RepeatStatus":  200,
+                      "RepeatDurationMs":  198.77,
+                      "RepeatBodyBytes":  91044,
+                      "CacheControl":  "",
+                      "ETag":  "W/\"6b1d5a1b-11abf\"",
+                      "LastModified":  "Sat, 12 Dec 2026 14:28:43 GMT",
+                      "Vary":  "Accept-Encoding",
+                      "Expires":  "",
+                      "Age":  "",
+                      "ConditionalAttempted":  true,
+                      "ConditionalStatus":  304,
+                      "ConditionalDurationMs":  147.83,
+                      "FirstFinalUrl":  "https://rajtm.ir/work.html",
+                      "RepeatFinalUrl":  "https://rajtm.ir/work.html",
+                      "FirstRedirectChain":  "",
+                      "RepeatRedirectChain":  "",
+                      "FirstError":  "",
+                      "RepeatError":  ""
+                  },
+                  {
+                      "PageId":  "BLOG_HUB",
+                      "PageName":  "Blog Hub",
+                      "RequestedUrl":  "https://rajtm.ir/blog.html",
+                      "FirstStatus":  200,
+                      "FirstDurationMs":  248.23,
+                      "FirstBodyBytes":  41633,
+                      "RepeatStatus":  200,
+                      "RepeatDurationMs":  193.29,
+                      "RepeatBodyBytes":  41633,
+                      "CacheControl":  "",
+                      "ETag":  "",
+                      "LastModified":  "",
+                      "Vary":  "Accept-Encoding,User-Agent",
+                      "Expires":  "",
+                      "Age":  "",
+                      "ConditionalAttempted":  false,
+                      "ConditionalStatus":  "",
+                      "ConditionalDurationMs":  "",
+                      "FirstFinalUrl":  "https://rajtm.ir/blog.html",
+                      "RepeatFinalUrl":  "https://rajtm.ir/blog.html",
+                      "FirstRedirectChain":  "",
+                      "RepeatRedirectChain":  "",
+                      "FirstError":  "",
+                      "RepeatError":  ""
+                  },
+                  {
+                      "PageId":  "BLOG_ARTICLE",
+                      "PageName":  "One Blog Article",
+                      "RequestedUrl":  "https://rajtm.ir/blog/ai-brand-visibility.html",
+                      "FirstStatus":  200,
+                      "FirstDurationMs":  177.8,
+                      "FirstBodyBytes":  83738,
+                      "RepeatStatus":  200,
+                      "RepeatDurationMs":  157.17,
+                      "RepeatBodyBytes":  83738,
+                      "CacheControl":  "",
+                      "ETag":  "W/\"6b1d346a-c6ad\"",
+                      "LastModified":  "Sat, 12 Dec 2026 11:47:54 GMT",
+                      "Vary":  "Accept-Encoding",
+                      "Expires":  "",
+                      "Age":  "",
+                      "ConditionalAttempted":  true,
+                      "ConditionalStatus":  304,
+                      "ConditionalDurationMs":  182.28,
+                      "FirstFinalUrl":  "https://rajtm.ir/blog/ai-brand-visibility.html",
+                      "RepeatFinalUrl":  "https://rajtm.ir/blog/ai-brand-visibility.html",
+                      "FirstRedirectChain":  "",
+                      "RepeatRedirectChain":  "",
+                      "FirstError":  "",
+                      "RepeatError":  ""
+                  },
+                  {
+                      "PageId":  "CASE_STUDY",
+                      "PageName":  "One Case Study",
+                      "RequestedUrl":  "https://rajtm.ir/case-studies/hamisa.html",
+                      "FirstStatus":  200,
+                      "FirstDurationMs":  158.95,
+                      "FirstBodyBytes":  42116,
+                      "RepeatStatus":  200,
+                      "RepeatDurationMs":  176.72,
+                      "RepeatBodyBytes":  42116,
+                      "CacheControl":  "",
+                      "ETag":  "W/\"6b02d5bb-62b0\"",
+                      "LastModified":  "Sun, 22 Nov 2026 11:44:59 GMT",
+                      "Vary":  "Accept-Encoding",
+                      "Expires":  "",
+                      "Age":  "",
+                      "ConditionalAttempted":  true,
+                      "ConditionalStatus":  304,
+                      "ConditionalDurationMs":  163.85,
+                      "FirstFinalUrl":  "https://rajtm.ir/case-studies/hamisa.html",
+                      "RepeatFinalUrl":  "https://rajtm.ir/case-studies/hamisa.html",
+                      "FirstRedirectChain":  "",
+                      "RepeatRedirectChain":  "",
+                      "FirstError":  "",
+                      "RepeatError":  ""
+                  }
+              ],
+    "Extraction":  [
+                       {
+                           "PageId":  "HOME",
+                           "PageName":  "Home",
+                           "PageUrl":  "https://rajtm.ir/",
+                           "CaptureStatus":  200,
+                           "CaptureBytes":  36631,
+                           "Title":  "Ø±Ø§Ú | Ø§Ø³ØªÙØ¯ÛÙÛ Ø±Ø§ÙÚ©Ø§Ø±ÙØ§Û Ú©Ø³Ø¨âÙÚ©Ø§Ø± | Ø§Ø² Ø´ÙØ§Ø®Øª Ù\u0085Ø³Ø¦ÙÙ ØªØ§ Ø§Ø¬Ø±Ø§Û Ø±Ø§ÙÚ©Ø§Ø±",
+                           "H1Count":  1,
+                           "H1":  "Ø§Ø² ÙÙÛØª Ø¨Ø±ÙØ¯ ØªØ§ Ø³ÛØ³ØªÙ Ø¯ÛØ¬ÛØªØ§Ù Ú©Ø³Ø¨âÙÚ©Ø§Ø±ØªØ§Ù",
+                           "MainSource":  "main",
+                           "MainTextLength":  7746,
+                           "MainTextSample":  "Ø§Ø³ØªÙØ¯ÛÙÛ Ø¨Ø±ÙØ¯ Ù Ø¯ÛØ¬ÛØªØ§ÙâØ³Ø§Ø²Û Ú©Ø³Ø¨âÙÚ©Ø§Ø± Ø§Ø² ÙÙÛØª Ø¨Ø±ÙØ¯ ØªØ§ Ø³ÛØ³ØªÙ Ø¯ÛØ¬ÛØªØ§Ù Ú©Ø³Ø¨âÙÚ©Ø§Ø±ØªØ§Ù Ø±Ø§Ú Ø¨Ù Ú©Ø³Ø¨âÙÚ©Ø§Ø±ÙØ§Û Ø±Ù Ø¨Ù Ø±Ø´Ø¯ Ú©Ù\u0085Ú© Ù\u0085ÛâÚ©ÙØ¯ ÙÙÛØª ÙØ§Ø¶Ø­Ø Ø­Ø¶ÙØ± Ø¯ÛØ¬ÛØªØ§Ù ÙÙÛ Ù Ø³ÛØ³ØªÙ Ú©Ø§Ø±Û Ù\u0085ÙØ¸Ù Ø¯Ø§Ø´ØªÙ Ø¨Ø§Ø´ÙØ¯ â ØªØ§ Ø¨ÙØªØ± Ø¯ÛØ¯Ù Ø´ÙÙØ¯ Ù Ø±Ø§Ø­ØªâØªØ± Ø±Ø´Ø¯ Ú©ÙÙØ¯. Ø´Ø±ÙØ¹ ÛÚ© Ú¯ÙØªâÙÚ¯Ù Ø¯ÛØ¯Ù Ø¨Ø³ØªÙâÙØ§Û ÙÙ\u0085Ú©Ø§Ø±Û Ø¢Ø³ÛØ¨âØ´ÙØ§Ø³ÛØ ØªØ­ÙÛÙ Ù Ø·Ø±Ø§Ø­Û Ù\u0085Ø¯Ù Ú©Ø³Ø¨âÙÚ©Ø§Ø± Ø´Ù\u0085Ø§ Ø¨Ø§ Ù\u0085Ø§ Ú©Ø§Ø±ÙØ§ Ù Ø¢Ù\u0085ÙØ®ØªÙâÙØ§ Ø¨ÙâØ¬Ø§Û ÙØ¹Ø¯ÙØ Ø¢ÙÚÙ Ø³Ø§Ø®ØªÙâØ§ÛÙ Ø±Ø§Ú Ø¬ÙØ§Ù Ø§Ø³Øª. ÙÙ\u0085ÙÙÙâÙØ§ÛÛ Ø§Ø² Ø·Ø±Ø§Ø­Û Ø³Ø§ÛØª Ù Ø¨Ø±ÙØ¯ÛÙÚ¯ Ú©Ø³Ø¨âÙÚ©Ø§Ø±ÙØ§Û Ù\u0085Ø®ØªÙÙ Ø±Ø§ Ù\u0085ÛâØ¨ÛÙÛØ¯. Ú©Ø§ÙÙ Ø±Ø§ÛÚ©Ø§ Ø·Ø±Ø§Ø­Û Ø³Ø§ÛØª Ú©Ø§ÙÙ â Ù\u0085ÙÙÛ Ø¢ÙÙØ§ÛÙ Ø·Ø±Ø§Ø­Û Ø³Ø§ÛØª Ú©Ø§ÙÙ Ø±Ø§ÛÚ©Ø§Ø Ø³Ø§Ø¯ÙâØªØ±ÛÙ Ù Ú©Ø§Ø±Ø¨Ø±Ø¯ÛâØªØ±ÛÙ Ø­Ø§ÙØª Ø³Ø§Ø®Øª Ø³Ø§ÛØª Ø¨Ø±Ø§Û Ú©Ø§ÙÙ Ù Ú©Ø³Ø¨âÙÚ©Ø§Ø±ÙØ§Û Ú©ÙÚÚ© Ù¾Ø±ÙÚÙ Ø³Ø§ÛØª Ø±ÙØªÛÙÚ¯ ÙØ¨Ø³Ø§ÛØª Ù\u0085Ø¹Ø±ÙÛ Ù ÙÙ\u0085Ø§ÙÙÚ¯Û ØªÙØ± Ø±ÙØªÛÙÚ¯ Ø§ÛÙ ÙØ¨Ø³Ø§ÛØª Ø¨Ø§ ÙØ¯Ù Ù\u0085Ø¹Ø±ÙÛ ØªÛÙ Ø±ÙØªÛÙÚ¯ Ù",
+                           "ParagraphSampleCount":  8,
+                           "MainLinkCount":  19,
+                           "MainLinks":  "[{\"Label\":\"Ø´Ø±ÙØ¹ ÛÚ© Ú¯ÙØªâÙÚ¯Ù\",\"Href\":\"/contact.html\",\"AbsoluteUrl\":\"https://rajtm.ir/contact.html\"},{\"Label\":\"Ø¯ÛØ¯Ù Ø¨Ø³ØªÙâÙØ§Û ÙÙ\\u0085Ú©Ø§Ø±Û\",\"Href\":\"/packages.html\",\"AbsoluteUrl\":\"https://rajtm.ir/packages.html\"},{\"Label\":\"Ø·Ø±Ø§Ø­Û Ù\\u0085Ø¯Ù Ú©Ø³Ø¨âÙÚ©Ø§Ø±\",\"Href\":\"/services.html\",\"AbsoluteUrl\":\"https://rajtm.ir/services.html\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù ÙØ¨Ø³Ø§ÛØª\",\"Href\":\"https://raikamenu.ir/\",\"AbsoluteUrl\":\"https://raikamenu.ir/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù ÙØ¨Ø³Ø§ÛØª\",\"Href\":\"https://raftingparsi.ir\",\"AbsoluteUrl\":\"https://raftingparsi.ir/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù ÙØ¨Ø³Ø§ÛØª\",\"Href\":\"https://hamisaesf.ir/\",\"AbsoluteUrl\":\"https://hamisaesf.ir/\"},{\"Label\":\"ÙÙ\\u0085ÙÙ Ù¾Ø±ÙÙØ¯ÙâÙØ§ Ø¯Ø± ØµÙØ­ÙÙ ÙÙ\\u0085ÙÙÙâÚ©Ø§Ø±ÙØ§\",\"Href\":\"/work.html\",\"AbsoluteUrl\":\"https://rajtm.ir/work.html\"},{\"Label\":\"Ø¨Ø¨ÛÙÛØ¯ Ø±Ø§Ú ÚØ·ÙØ± Ø§ÛÙ Ù¾Ø±Ø§Ú©ÙØ¯Ú¯ÛâÙØ§ Ø±Ø§ Ø­Ù Ù\\u0085ÛâÚ©ÙØ¯\",\"Href\":\"/services.html\",\"AbsoluteUrl\":\"https://rajtm.ir/services.html\"},{\"Label\":\"Ø¬Ø²Ø¦ÛØ§Øª ÙØ± Ø³ØªÙÙ Ø±Ø§ Ø¯Ø± ØµÙØ­ÙÙ Ø®Ø¯Ù\\u0085Ø§Øª Ø¨Ø¨ÛÙÛØ¯\",\"Href\":\"/services.html\",\"AbsoluteUrl\":\"https://rajtm.ir/services.html\"},{\"Label\":\"ÙÙ\\u0085ÙÙÙâØ§Û Ø§Ø² Ø±Ø§ÙÚ©Ø§Ø± ØªØ®ØµØµÛ Ø¨Ø±Ø§Û ÛÚ© ØµÙØ¹Øª\",\"Href\":\"/cafe-restaurant.html\",\"AbsoluteUrl\":\"https://rajtm.ir/cafe-restaurant.html\"},{\"Label\":\"Ø¬Ø²Ø¦ÛØ§Øª Ù Ù\\u0085ÙØ§Ø±Ø¯ Ø´Ø§Ù\\u0085Ù\",\"Href\":\"/packages.html#start\",\"AbsoluteUrl\":\"https://rajtm.ir/packages.html#start\"},{\"Label\":\"Ø¬Ø²Ø¦ÛØ§Øª Ù Ù\\u0085ÙØ§Ø±Ø¯ Ø´Ø§Ù\\u0085Ù\",\"Href\":\"/packages.html#growth\",\"AbsoluteUrl\":\"https://rajtm.ir/packages.html#growth\"},{\"Label\":\"Ø¬Ø²Ø¦ÛØ§Øª Ù Ù\\u0085ÙØ§Ø±Ø¯ Ø´Ø§Ù\\u0085Ù\",\"Href\":\"/packages.html#develop\",\"AbsoluteUrl\":\"https://rajtm.ir/packages.html#develop\"},{\"Label\":\"Ø¬Ø²Ø¦ÛØ§Øª Ù Ù\\u0085ÙØ§Ø±Ø¯ Ø´Ø§Ù\\u0085Ù\",\"Href\":\"/packages.html#partner\",\"AbsoluteUrl\":\"https://rajtm.ir/packages.html#partner\"},{\"Label\":\"Â«Ø´Ø±ÙØ¹Â»\",\"Href\":\"/packages.html#start\",\"AbsoluteUrl\":\"https://rajtm.ir/packages.html#start\"},{\"Label\":\"Ø¬Ø²Ø¦ÛØ§Øª ÙØ±Ø¢ÛÙØ¯ Ø±Ø§Ú\",\"Href\":\"/process.html\",\"AbsoluteUrl\":\"https://rajtm.ir/process.html\"},{\"Label\":\"Ø¢Ø´ÙØ§ÛÛ Ø¨Ø§ Ø±Ø§Ú\",\"Href\":\"/about.html\",\"AbsoluteUrl\":\"https://rajtm.ir/about.html\"},{\"Label\":\"Ø¨Ø±Ø§Û Ø¨Ø±Ø±Ø³Û Ù¾Ø±ÙÚÙ Ù¾ÛØ§Ù Ø¨Ø¯ÙÛØ¯\",\"Href\":\"/contact.html\",\"AbsoluteUrl\":\"https://rajtm.ir/contact.html\"},{\"Label\":\"Ø¯ÛØ¯Ù Ø¨Ø³ØªÙâÙØ§\",\"Href\":\"/packages.html\",\"AbsoluteUrl\":\"https://rajtm.ir/packages.html\"}]",
+                           "BoilerplateSamples":  "[{\"Block\":\"nav\",\"Sample\":\"Ø®Ø§ÙÙ Ø®Ø¯Ù\\u0085Ø§Øª ÙÙ\\u0085Ú©Ø§Ø±Û / Ø¨Ø³ØªÙâÙØ§ ÙÙ\\u0085ÙÙÙâÚ©Ø§Ø±ÙØ§ ÙØ±Ø¢ÛÙØ¯ ÙØ¨ÙØ§Ú¯ Ø¨Ø§Ø²ÛâØ®Ø§ÙÙ Ø¯Ø±Ø¨Ø§Ø±Ù Ø±Ø§Ú ØªÙ\\u0085Ø§Ø³ Ø´Ø±ÙØ¹ Ú¯ÙØªâÙÚ¯Ù\"},{\"Block\":\"nav\",\"Sample\":\"ØµÙØ­ÙâÙØ§ Ø®Ø§ÙÙ Ø®Ø¯Ù\\u0085Ø§Øª ÙÙ\\u0085Ú©Ø§Ø±Û / Ø¨Ø³ØªÙâÙØ§ ÙÙ\\u0085ÙÙÙâÚ©Ø§Ø±ÙØ§ ÙØ±Ø¢ÛÙØ¯ ÙØ¨ÙØ§Ú¯ Ø¨Ø§Ø²ÛâØ®Ø§ÙÙ Ø¯Ø±Ø¨Ø§Ø±Ù Ø±Ø§Ú ØªÙ\\u0085Ø§Ø³\"},{\"Block\":\"header\",\"Sample\":\"Ø±Ø§Ú Ø®Ø§ÙÙ Ø®Ø¯Ù\\u0085Ø§Øª ÙÙ\\u0085Ú©Ø§Ø±Û / Ø¨Ø³ØªÙâÙØ§ ÙÙ\\u0085ÙÙÙâÚ©Ø§Ø±ÙØ§ ÙØ±Ø¢ÛÙØ¯ ÙØ¨ÙØ§Ú¯ Ø¨Ø§Ø²ÛâØ®Ø§ÙÙ Ø¯Ø±Ø¨Ø§Ø±Ù Ø±Ø§Ú ØªÙ\\u0085Ø§Ø³ Ø´Ø±ÙØ¹ Ú¯ÙØªâÙÚ¯Ù Ø´Ø±ÙØ¹ Ú¯ÙØªâÙÚ¯Ù\"},{\"Block\":\"footer\",\"Sample\":\"Ø±Ø§Ú (RAJ) â Ø§Ø² Ø´ÙØ§Ø®Øª Ù\\u0085Ø³Ø¦ÙÙ ØªØ§ Ø§Ø¬Ø±Ø§Û Ø±Ø§ÙÚ©Ø§Ø± Ø§Ø³ØªÙØ¯ÛÙÛ Ø±Ø§ÙÚ©Ø§Ø±ÙØ§Û Ú©Ø³Ø¨âÙÚ©Ø§Ø± ØµÙØ­ÙâÙØ§ Ø®Ø§ÙÙ Ø®Ø¯Ù\\u0085Ø§Øª ÙÙ\\u0085Ú©Ø§Ø±Û / Ø¨Ø³ØªÙâÙØ§ ÙÙ\\u0085ÙÙÙâÚ©Ø§Ø±ÙØ§ ÙØ±Ø¢ÛÙØ¯ ÙØ¨ÙØ§Ú¯ Ø¨Ø§Ø²ÛâØ®Ø§ÙÙ Ø¯Ø±Ø¨Ø§Ø±Ù Ø±Ø§Ú ØªÙ\\u0085Ø§Ø³ Ø§Ø±ØªØ¨Ø§Ø· rajteam.co@gmail.com Ø­Ø±ÛÙ Ø®ØµÙØµÛ ÙØ±Ù \"},{\"Block\":\"aside\",\"Sample\":\"ÚØ§Ø±ÚÙØ¨ Ø±Ø§Ú ÙÙÛØª ÚÙ ÙØ³ØªÛØ¯ Ù ÚÚ¯ÙÙÙ Ø´ÙØ§Ø®ØªÙ Ù\\u0085ÛâØ´ÙÛØ¯Ø Ø­Ø¶ÙØ± Ù\\u0085Ø®Ø§Ø·Ø¨ ÚÚ¯ÙÙÙ Ø´Ù\\u0085Ø§ Ø±Ø§ Ù¾ÛØ¯Ø§ Ù Ø¯Ø±Ú© Ù\\u0085ÛâÚ©ÙØ¯Ø Ø³ÛØ³ØªÙ Ú©Ø§Ø±ÙØ§ ÚÚ¯ÙÙÙ Ù\\u0085ÙØ¸Ù\\u0085âØªØ± Ù Ú©Ù\\u0085âØ§ØµØ·Ú©Ø§Ú©âØªØ± Ù¾ÛØ´ Ù\\u0085ÛâØ±ÙÙØ¯Ø Ø±Ø´Ø¯ ÙØªÛØ¬ÙâÛ ÙÙ\\u0085Ø§ÙÙÚ¯âØ´Ø¯Ù Ø§ÛÙ Ø¨Ø®Ø´âÙØ§.\"}]",
+                           "CtaSamples":  "Ø´Ø±ÙØ¹ ÛÚ© Ú¯ÙØªâÙÚ¯Ù || Ø¯ÛØ¯Ù Ø¨Ø³ØªÙâÙØ§Û ÙÙ\u0085Ú©Ø§Ø±Û || Ø¢Ø´ÙØ§ÛÛ Ø¨Ø§ Ø±Ø§Ú || Ø¨Ø±Ø§Û Ø¨Ø±Ø±Ø³Û Ù¾Ø±ÙÚÙ Ù¾ÛØ§Ù Ø¨Ø¯ÙÛØ¯ || Ø¯ÛØ¯Ù Ø¨Ø³ØªÙâÙØ§"
+                       },
+                       {
+                           "PageId":  "SERVICES",
+                           "PageName":  "Services",
+                           "PageUrl":  "https://rajtm.ir/services.html",
+                           "CaptureStatus":  200,
+                           "CaptureBytes":  20347,
+                           "Title":  "Ø®Ø¯Ù\u0085Ø§Øª Ø±Ø§Ú | Ø·Ø±Ø§Ø­Û ÙÙÛØª Ø¨ØµØ±ÛØ Ø³Ø§ÛØª Ù Ø³ÛØ³ØªÙ\u0085âØ³Ø§Ø²Û Ú©Ø³Ø¨âÙÚ©Ø§Ø±",
+                           "H1Count":  1,
+                           "H1":  "Ø®Ø¯Ù\u0085Ø§Øª Ø±Ø§Ú: Ø·Ø±Ø§Ø­Û ÙÙÛØª Ø¨ØµØ±ÛØ Ø³Ø§ÛØª Ù Ø³ÛØ³ØªÙ\u0085âØ³Ø§Ø²Û Ú©Ø³Ø¨âÙÚ©Ø§Ø±",
+                           "MainSource":  "main",
+                           "MainTextLength":  3635,
+                           "MainTextSample":  "Ø®Ø¯Ù\u0085Ø§Øª Ø±Ø§Ú Ø®Ø¯Ù\u0085Ø§Øª Ø±Ø§Ú: Ø·Ø±Ø§Ø­Û ÙÙÛØª Ø¨ØµØ±ÛØ Ø³Ø§ÛØª Ù Ø³ÛØ³ØªÙ\u0085âØ³Ø§Ø²Û Ú©Ø³Ø¨âÙÚ©Ø§Ø± Ø®Ø¯Ù\u0085Ø§Øª Ø±Ø§Ú Ø¯Ø± Ø³Ù Ø³ØªÙÙ ÙÙÛØªØ Ø­Ø¶ÙØ± Ø¯ÛØ¬ÛØªØ§Ù Ù Ø³ÛØ³ØªÙ Ø§Ø±Ø§Ø¦Ù Ù\u0085ÛâØ´ÙØ¯ ØªØ§ Ú©Ø³Ø¨âÙÚ©Ø§Ø±ÙØ§ Ø¨ØªÙØ§ÙÙØ¯ Ù\u0085ÙØ³Ø¬Ù\u0085âØªØ± Ø±Ø´Ø¯ Ú©ÙÙØ¯. Ø§Ø² Ø·Ø±Ø§Ø­Û ÙÙÛØª Ø¨ØµØ±Û Ù ÙÙÚ¯Ù ØªØ§ Ø·Ø±Ø§Ø­Û Ø³Ø§ÛØª Ù Ø³ÛØ³ØªÙ\u0085âØ³Ø§Ø²Û ÙØ±Ø¢ÛÙØ¯ÙØ§. Ø§ÛÙ Ø³Ù Ø³ØªÙÙ Ø¬Ø¯Ø§ Ø§Ø² ÙÙ ÙÛØ³ØªÙØ¯. ÙÙÛØª ÙØ§Ø¶Ø­Ø Ø­Ø¶ÙØ± Ø¯ÛØ¬ÛØªØ§Ù Ø±Ø§ Ù\u0085Ø¤Ø«Ø±ØªØ± Ù\u0085ÛâÚ©ÙØ¯ Ù Ø³ÛØ³ØªÙ Ù\u0085ÙØ¸Ù\u0085Ø ÙØ± Ø¯Ù Ø±Ø§ Ù¾Ø§ÛØ¯Ø§Ø± ÙÚ¯Ù Ù\u0085ÛâØ¯Ø§Ø±Ø¯. Ø±Ø§Ú Ø§ÛÙ Ø³Ù Ø±Ø§ Ø¨ÙâØµÙØ±Øª ÛÚ©Ù¾Ø§Ø±ÚÙ Ù\u0085ÛâØ¨ÛÙØ¯. Û± ÙÙÛØª (BRAND) Ú©Ø³Ø¨âÙÚ©Ø§Ø±ØªØ§Ù ÙØ§Ø¶Ø­ Ù ÙØ§Ø¨ÙâØªØ´Ø®ÛØµ Ø´ÙØ¯. ÙÙÛØª ÛØ¹ÙÛ Ø¬ÙØ§Ø¨ Ø±ÙØ´Ù Ø¨Ù Ø§ÛÙ Ø³Ø¤Ø§Ù Ú©Ù Ø´Ù\u0085Ø§ ÚÙ ÙØ³ØªÛØ¯ Ù ÚØ±Ø§ Ø¨Ø§ÛØ¯ Ø´Ù\u0085Ø§ Ø±Ø§ Ø§ÙØªØ®Ø§Ø¨ Ú©Ø±Ø¯Ø ÙÙ ÙÙØ· ÛÚ© ÙÙÚ¯ÙØ Ø¨ÙÚ©Ù ÛÚ© Ø®Ø· Ù\u0085Ø´Ø®Øµ. Ø¬ÙØªâØ¯ÙÛ Ø¨Ø±ÙØ¯ Ø·Ø±Ø§Ø­Û ÙÙÛØª Ø¨ØµØ±Û Ù Ø¯ÛØ²Ø§ÛÙ ÙÙÚ¯Ù Ø¨Ø§Ø²Ø·Ø±Ø§Ø­Û Ø¨Ø±ÙØ¯ Ø·Ø±Ø§Ø­Û Ù¾ÛØ¬ Ø§ÛÙØ³ØªØ§Ú¯Ø±Ø§Ù Ù Ù\u0085Ø³ÛØ± Ø¨ØµØ±Û Ø´Ø¨Ú©ÙâÙØ§Û Ø§Ø¬ØªÙ\u0085Ø§Ø¹Û Ø§ÛÙ Ø³ØªÙÙ Ø¯Ø± Ú©Ø¯Ø",
+                           "ParagraphSampleCount":  8,
+                           "MainLinkCount":  5,
+                           "MainLinks":  "[{\"Label\":\"Ø§ÛÙ Ø³ØªÙÙ Ø¯Ø± Ú©Ø¯Ø§Ù Ø¨Ø³ØªÙâÙØ§Ø³ØªØ\",\"Href\":\"/packages.html\",\"AbsoluteUrl\":\"https://rajtm.ir/packages.html\"},{\"Label\":\"Ø·Ø±Ø§Ø­Û Ø³Ø§ÛØª Ú©Ø§ÙÙ Ù Ø±Ø³ØªÙØ±Ø§Ù\",\"Href\":\"/cafe-restaurant.html\",\"AbsoluteUrl\":\"https://rajtm.ir/cafe-restaurant.html\"},{\"Label\":\"Ø§ÛÙ Ø³ØªÙÙ Ø¯Ø± Ú©Ø¯Ø§Ù Ø¨Ø³ØªÙâÙØ§Ø³ØªØ\",\"Href\":\"/packages.html\",\"AbsoluteUrl\":\"https://rajtm.ir/packages.html\"},{\"Label\":\"Ø§ÛÙ Ø³ØªÙÙ Ø¯Ø± Ú©Ø¯Ø§Ù Ø¨Ø³ØªÙâÙØ§Ø³ØªØ\",\"Href\":\"/packages.html\",\"AbsoluteUrl\":\"https://rajtm.ir/packages.html\"},{\"Label\":\"Ù\\u0085Ø´ÙØ±Øª Ø¯Ø±Ø¨Ø§Ø±ÙÙ ÙÛØ§Ø² ÙØ§ÙØ¹Û\",\"Href\":\"/contact.html\",\"AbsoluteUrl\":\"https://rajtm.ir/contact.html\"}]",
+                           "BoilerplateSamples":  "[{\"Block\":\"nav\",\"Sample\":\"Ø®Ø§ÙÙ Ø®Ø¯Ù\\u0085Ø§Øª ÙÙ\\u0085Ú©Ø§Ø±Û / Ø¨Ø³ØªÙâÙØ§ ÙÙ\\u0085ÙÙÙâÚ©Ø§Ø±ÙØ§ ÙØ±Ø¢ÛÙØ¯ ÙØ¨ÙØ§Ú¯ Ø¨Ø§Ø²ÛâØ®Ø§ÙÙ Ø¯Ø±Ø¨Ø§Ø±Ù Ø±Ø§Ú ØªÙ\\u0085Ø§Ø³ Ø´Ø±ÙØ¹ Ú¯ÙØªâÙÚ¯Ù\"},{\"Block\":\"nav\",\"Sample\":\"ØµÙØ­ÙâÙØ§ Ø®Ø§ÙÙ Ø®Ø¯Ù\\u0085Ø§Øª Ø±Ø§ÙÚ©Ø§Ø± Ú©Ø§ÙÙ Ù Ø±Ø³ØªÙØ±Ø§Ù ÙÙ\\u0085Ú©Ø§Ø±Û / Ø¨Ø³ØªÙâÙØ§ ÙÙ\\u0085ÙÙÙâÚ©Ø§Ø±ÙØ§ ÙØ±Ø¢ÛÙØ¯ ÙØ¨ÙØ§Ú¯ Ø¨Ø§Ø²ÛâØ®Ø§ÙÙ Ø¯Ø±Ø¨Ø§Ø±Ù Ø±Ø§Ú ØªÙ\\u0085Ø§Ø³\"},{\"Block\":\"header\",\"Sample\":\"Ø±Ø§Ú Ø®Ø§ÙÙ Ø®Ø¯Ù\\u0085Ø§Øª ÙÙ\\u0085Ú©Ø§Ø±Û / Ø¨Ø³ØªÙâÙØ§ ÙÙ\\u0085ÙÙÙâÚ©Ø§Ø±ÙØ§ ÙØ±Ø¢ÛÙØ¯ ÙØ¨ÙØ§Ú¯ Ø¨Ø§Ø²ÛâØ®Ø§ÙÙ Ø¯Ø±Ø¨Ø§Ø±Ù Ø±Ø§Ú ØªÙ\\u0085Ø§Ø³ Ø´Ø±ÙØ¹ Ú¯ÙØªâÙÚ¯Ù Ø´Ø±ÙØ¹ Ú¯ÙØªâÙÚ¯Ù\"},{\"Block\":\"footer\",\"Sample\":\"ÙÙØ´Ù\\u0085ÙØ¯ÛÙ Ø¢Ø±Ø§Ù\\u0085Ø Ø§Ø«Ø±Ù Ø¯ÛØ¯ÙÛ. Ø§Ø³ØªÙØ¯ÛÙÛ Ø¨Ø±ÙØ¯ Ù Ø¯ÛØ¬ÛØªØ§ÙâØ³Ø§Ø²Û Ú©Ø³Ø¨âÙÚ©Ø§Ø±Ø Ø¨Ø±Ø¢Ù\\u0085Ø¯Ù Ø§Ø² Ø§Ú©ÙØ³ÛØ³ØªÙ Ø¯Ø§ÙØ´Ú¯Ø§Ù Ø¢Ø²Ø§Ø¯ Ø§Ø³ÙØ§Ù\\u0085ÛØ ÙØ§Ø­Ø¯ ÙØ¬ÙâØ¢Ø¨Ø§Ø¯. ØµÙØ­ÙâÙØ§ Ø®Ø§ÙÙ Ø®Ø¯Ù\\u0085Ø§Øª Ø±Ø§ÙÚ©Ø§Ø± Ú©Ø§ÙÙ Ù Ø±Ø³ØªÙØ±Ø§Ù ÙÙ\\u0085Ú©Ø§Ø±Û / Ø¨Ø³ØªÙâÙØ§ ÙÙ\\u0085ÙÙÙâÚ©Ø§Ø\"}]",
+                           "CtaSamples":  "Ù\u0085Ø´ÙØ±Øª Ø¯Ø±Ø¨Ø§Ø±ÙÙ ÙÛØ§Ø² ÙØ§ÙØ¹Û"
+                       },
+                       {
+                           "PageId":  "WORK",
+                           "PageName":  "Work",
+                           "PageUrl":  "https://rajtm.ir/work.html",
+                           "CaptureStatus":  200,
+                           "CaptureBytes":  91044,
+                           "Title":  "ÙÙ\u0085ÙÙÙâÚ©Ø§Ø±ÙØ§ Ù Ø¯Ù\u0085ÙÙØ§Û Ø·Ø±Ø§Ø­Û Ø³Ø§ÛØª | Ø±Ø§Ú",
+                           "H1Count":  1,
+                           "H1":  "ÙÙ\u0085ÙÙÙâÚ©Ø§Ø±ÙØ§Û Ø·Ø±Ø§Ø­Û Ø³Ø§ÛØª Ø±Ø§Ú",
+                           "MainSource":  "main",
+                           "MainTextLength":  11618,
+                           "MainTextSample":  "ÙÙ\u0085ÙÙÙâÚ©Ø§Ø±ÙØ§ ÙÙ\u0085ÙÙÙâÚ©Ø§Ø±ÙØ§Û Ø·Ø±Ø§Ø­Û Ø³Ø§ÛØª Ø±Ø§Ú Ø¯Ø± Ø§ÛÙ ØµÙØ­Ù Ù\u0085Ø¬Ù\u0085ÙØ¹ÙâØ§Û Ø§Ø² ÙÙ\u0085ÙÙÙâÙØ§Û Ø·Ø±Ø§Ø­Û Ø³Ø§ÛØª Ø±Ø§Ú Ø±Ø§ Ø¨Ø±Ø§Û Ø§ÙÙØ§Ø¹ Ú©Ø³Ø¨âÙÚ©Ø§Ø± Ù\u0085ÛâØ¨ÛÙÛØ¯Ø Ø§Ø² ÙØ±ÙØ´Ú¯Ø§ÙÛ Ù Ø®Ø¯Ù\u0085Ø§ØªÛ ØªØ§ Ø¢Ù\u0085ÙØ²Ø´Û Ù ØµÙØ¹ØªÛ. ÙØ± Ø¯Ù\u0085Ù ÛÚ© ÙÙ\u0085ÙÙÙ ÙÙ\u0085Ø§ÛØ´Û Ù\u0085Ø³ØªÙÙ Ø§Ø³Øª Ú©Ù Ø¨Ø±Ø§Û ÙÙ\u0085Ø§ÛØ´ Ø·Ø±Ø§Ø­Û Ø±Ø§Ø¨Ø· Ú©Ø§Ø±Ø¨Ø±Û Ù ØªØ¬Ø±Ø¨Ù Ú©Ø§Ø±Ø¨Ø±Û Ø³Ø§Ø®ØªÙ Ø´Ø¯Ù Ø§Ø³Øª. Ù¾Ø±ÙÚÙâÙØ§Û Ø§Ø¬Ø±Ø§ÛÛ Ù¾Ø±ÙÚÙâÙØ§Û ÙØ§ÙØ¹Û Ú©Ù Ø±Ø§Ú Ø¯Ø± Ø·Ø±Ø§Ø­ÛØ ØªÙØ³Ø¹Ù Ù Ø§Ø¬Ø±Ø§Û Ø±Ø§ÙÚ©Ø§Ø± Ø¢ÙâÙØ§ ÙÙØ´ Ù\u0085Ø³ØªÙÛÙ Ø¯Ø§Ø´ØªÙ Ø§Ø³Øª. Ø±ÙØªÛÙÚ¯ Ù¾Ø§Ø±Ø³Û Ø¨Ø§Ø²Ø·Ø±Ø§Ø­Û Ù ØªÙØ³Ø¹Ù ÙØ¨âØ³Ø§ÛØª Ù\u0085Ø¹Ø±ÙÛ Ù ÙÙ\u0085Ø§ÙÙÚ¯Û ØªÙØ±ÙØ§Û Ø±ÙØªÛÙÚ¯ Ù¾Ø³ Ø§Ø² Ø§Ø² Ø¯Ø³ØªØ±Ø³ Ø®Ø§Ø±Ø¬ Ø´Ø¯Ù Ø³Ø§ÛØª ÙØ¨ÙÛ. Ù\u0085Ø´Ø§ÙØ¯Ù Case Study Ù\u0085Ø´Ø§ÙØ¯Ù Ø³Ø§ÛØª Ù¾Ø±ÙÚÙ Ú©Ø§ÙÙ Ø±Ø§ÛÚ©Ø§ Ø·Ø±Ø§Ø­Û Ù Ø±Ø§ÙâØ§ÙØ¯Ø§Ø²Û Ù\u0085ÙÙÛ Ø¯ÛØ¬ÛØªØ§Ù Ù\u0085Ø¨ØªÙÛ Ø¨Ø± QR Ø¨Ø±Ø§Û Ú©Ø§ÙÙ Ø±Ø§ÛÚ©Ø§Ø Ø´Ø§Ù\u0085Ù Ø¹Ú©Ø§Ø³ÛØ Ø¢Ù\u0085Ø§Ø¯ÙâØ³Ø§Ø²Û Ù\u0085Ø­ØªÙØ§ Ù Ù¾Ø´ØªÛØ¨Ø§ÙÛ Ø§ÙÙÛÙ. Ù\u0085Ø´Ø§ÙØ¯Ù Case Study Ù\u0085Ø´Ø§ÙØ¯Ù Ù\u0085ÙÙÛ Ù¾Ø±ÙÚÙ Ø¨Ø§Øº Ø±Ø³ØªÙØ±Ø§Ù ÙÙ\u0085",
+                           "ParagraphSampleCount":  8,
+                           "MainLinkCount":  81,
+                           "MainLinks":  "[{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Case Study\",\"Href\":\"/case-studies/rafting-parsi.html\",\"AbsoluteUrl\":\"https://rajtm.ir/case-studies/rafting-parsi.html\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø³Ø§ÛØª Ù¾Ø±ÙÚÙ\",\"Href\":\"https://raftingparsi.ir\",\"AbsoluteUrl\":\"https://raftingparsi.ir/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Case Study\",\"Href\":\"/case-studies/raika.html\",\"AbsoluteUrl\":\"https://rajtm.ir/case-studies/raika.html\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ù\\u0085ÙÙÛ Ù¾Ø±ÙÚÙ\",\"Href\":\"https://raikamenu.ir/\",\"AbsoluteUrl\":\"https://raikamenu.ir/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Case Study\",\"Href\":\"/case-studies/hamisa.html\",\"AbsoluteUrl\":\"https://rajtm.ir/case-studies/hamisa.html\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø³Ø§ÛØª Ù¾Ø±ÙÚÙ\",\"Href\":\"https://hamisaesf.ir/\",\"AbsoluteUrl\":\"https://hamisaesf.ir/\"},{\"Label\":\"Ù\\u0085Ø·Ø§ÙØ¹Ù Ù\\u0085ÙÙÙÙ\\u0085Û\",\"Href\":\"/case-studies/nova-pet.html\",\"AbsoluteUrl\":\"https://rajtm.ir/case-studies/nova-pet.html\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù\",\"Href\":\"https://rajtm.ir/demos/nova-pet/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/nova-pet/\"},{\"Label\":\"Ù\\u0085Ø·Ø§ÙØ¹Ù Ù\\u0085ÙÙÙÙ\\u0085Û\",\"Href\":\"/case-studies/takapo.html\",\"AbsoluteUrl\":\"https://rajtm.ir/case-studies/takapo.html\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù\",\"Href\":\"https://rajtm.ir/demos/takapo/#/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/takapo/#/\"},{\"Label\":\"Ù\\u0085Ø·Ø§ÙØ¹Ù Ù\\u0085ÙÙÙÙ\\u0085Û\",\"Href\":\"/case-studies/pari-gold.html\",\"AbsoluteUrl\":\"https://rajtm.ir/case-studies/pari-gold.html\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù\",\"Href\":\"https://rajtm.ir/demos/pari-gold/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/pari-gold/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/roastkhaneh/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/roastkhaneh/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/aadin/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/aadin/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/marmar/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/marmar/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/shabzangar/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/shabzangar/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/eyvan/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/eyvan/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/eyvan-v2/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/eyvan-v2/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/ghandeyas/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/ghandeyas/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/ashpazkhaneh/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/ashpazkhaneh/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/arka-phone/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/arka-phone/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/navasaz/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/navasaz/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/termeh/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/termeh/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/voltage/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/voltage/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/classic/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/classic/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/lumea/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/lumea/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/risheh/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/risheh/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/ambra/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/ambra/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/watch-gallary/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/watch-gallary/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/aniline/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/aniline/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/volta/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/volta/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/nota/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/nota/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/ivan/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/ivan/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/pari-gold/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/pari-gold/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/tala-javaher/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/tala-javaher/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/shekofeh/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/shekofeh/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/niniland/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/niniland/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/ood/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/ood/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/darokhaneh/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/darokhaneh/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/nova-pet/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/nova-pet/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/vera-clinic/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/vera-clinic/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/aram-dental/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/aram-dental/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/elora-beauty/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/elora-beauty/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/nabz/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/nabz/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/vitalis/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/vitalis/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/ritmo/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/ritmo/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/takapo/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/takapo/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/poulad/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/poulad/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/kid-learning/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/kid-learning/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/hamzaban/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/hamzaban/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/pottery/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/pottery/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/khanehno/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/khanehno/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/rahgozar/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/rahgozar/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/chaapkhoneh/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/chaapkhoneh/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/print-studio/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/print-studio/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/shirt-print/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/shirt-print/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/fooladin/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/fooladin/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/hamara/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/hamara/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/mitra/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/mitra/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/24frame/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/24frame/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/mafia/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/mafia/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/tanorio/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/tanorio/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/chipu/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/chipu/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/paprika/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/paprika/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/banafsheh/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/banafsheh/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/shoko/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/shoko/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/emarat-mina/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/emarat-mina/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/peperonpaz/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/peperonpaz/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/men-barber/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/men-barber/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/naqshe-dars/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/naqshe-dars/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/khaneh-gard/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/khaneh-gard/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/producer-academy/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/producer-academy/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/dig-e-aval/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/dig-e-aval/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/saharkhiz/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/saharkhiz/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/verda/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/verda/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/mahrokh/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/mahrokh/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/cherie/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/cherie/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/raj-industrial/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/raj-industrial/\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\\u0085Ù â\",\"Href\":\"/demos/rajico/\",\"AbsoluteUrl\":\"https://rajtm.ir/demos/rajico/\"},{\"Label\":\"Ø¨Ø±Ø§Û Ø¨Ø±Ø±Ø³Û Ù¾Ø±ÙÚÙ Ù¾ÛØ§Ù Ø¨Ø¯ÙÛØ¯\",\"Href\":\"/contact.html\",\"AbsoluteUrl\":\"https://rajtm.ir/contact.html\"},{\"Label\":\"ÙØ±Ø¢ÛÙØ¯ Ú©Ø§Ø± Ø±Ø§ Ø¨Ø¨ÛÙÛØ¯\",\"Href\":\"/process.html\",\"AbsoluteUrl\":\"https://rajtm.ir/process.html\"}]",
+                           "BoilerplateSamples":  "[{\"Block\":\"nav\",\"Sample\":\"Ø®Ø§ÙÙ Ø®Ø¯Ù\\u0085Ø§Øª ÙÙ\\u0085Ú©Ø§Ø±Û / Ø¨Ø³ØªÙâÙØ§ ÙÙ\\u0085ÙÙÙâÚ©Ø§Ø±ÙØ§ ÙØ±Ø¢ÛÙØ¯ ÙØ¨ÙØ§Ú¯ Ø¨Ø§Ø²ÛâØ®Ø§ÙÙ Ø¯Ø±Ø¨Ø§Ø±Ù Ø±Ø§Ú ØªÙ\\u0085Ø§Ø³ Ø´Ø±ÙØ¹ Ú¯ÙØªâÙÚ¯Ù\"},{\"Block\":\"nav\",\"Sample\":\"ØµÙØ­ÙâÙØ§ Ø®Ø§ÙÙ Ø®Ø¯Ù\\u0085Ø§Øª ÙÙ\\u0085Ú©Ø§Ø±Û / Ø¨Ø³ØªÙâÙØ§ ÙÙ\\u0085ÙÙÙâÚ©Ø§Ø±ÙØ§ ÙØ±Ø¢ÛÙØ¯ ÙØ¨ÙØ§Ú¯ Ø¨Ø§Ø²ÛâØ®Ø§ÙÙ Ø¯Ø±Ø¨Ø§Ø±Ù Ø±Ø§Ú ØªÙ\\u0085Ø§Ø³\"},{\"Block\":\"header\",\"Sample\":\"Ø±Ø§Ú Ø®Ø§ÙÙ Ø®Ø¯Ù\\u0085Ø§Øª ÙÙ\\u0085Ú©Ø§Ø±Û / Ø¨Ø³ØªÙâÙØ§ ÙÙ\\u0085ÙÙÙâÚ©Ø§Ø±ÙØ§ ÙØ±Ø¢ÛÙØ¯ ÙØ¨ÙØ§Ú¯ Ø¨Ø§Ø²ÛâØ®Ø§ÙÙ Ø¯Ø±Ø¨Ø§Ø±Ù Ø±Ø§Ú ØªÙ\\u0085Ø§Ø³ Ø´Ø±ÙØ¹ Ú¯ÙØªâÙÚ¯Ù Ø´Ø±ÙØ¹ Ú¯ÙØªâÙÚ¯Ù\"},{\"Block\":\"footer\",\"Sample\":\"Ø±Ø§Ú (RAJ) â Ø§Ø² Ø´ÙØ§Ø®Øª Ù\\u0085Ø³Ø¦ÙÙ ØªØ§ Ø§Ø¬Ø±Ø§Û Ø±Ø§ÙÚ©Ø§Ø± Ø§Ø³ØªÙØ¯ÛÙÛ Ø±Ø§ÙÚ©Ø§Ø±ÙØ§Û Ú©Ø³Ø¨âÙÚ©Ø§Ø± ØµÙØ­ÙâÙØ§ Ø®Ø§ÙÙ Ø®Ø¯Ù\\u0085Ø§Øª ÙÙ\\u0085Ú©Ø§Ø±Û / Ø¨Ø³ØªÙâÙØ§ ÙÙ\\u0085ÙÙÙâÚ©Ø§Ø±ÙØ§ ÙØ±Ø¢ÛÙØ¯ ÙØ¨ÙØ§Ú¯ Ø¨Ø§Ø²ÛâØ®Ø§ÙÙ Ø¯Ø±Ø¨Ø§Ø±Ù Ø±Ø§Ú ØªÙ\\u0085Ø§Ø³ Ø§Ø±ØªØ¨Ø§Ø· rajteam.co@gmail.com Ø­Ø±ÛÙ Ø®ØµÙØµÛ ÙØ±Ù \"}]",
+                           "CtaSamples":  "Ù\u0085Ø´Ø§ÙØ¯Ù Case Study || Ù\u0085Ø´Ø§ÙØ¯Ù Ø³Ø§ÛØª Ù¾Ø±ÙÚÙ || Ù\u0085Ø´Ø§ÙØ¯Ù Case Study || Ù\u0085Ø´Ø§ÙØ¯Ù Ù\u0085ÙÙÛ Ù¾Ø±ÙÚÙ || Ù\u0085Ø´Ø§ÙØ¯Ù Case Study || Ù\u0085Ø´Ø§ÙØ¯Ù Ø³Ø§ÛØª Ù¾Ø±ÙÚÙ || Ù\u0085Ø·Ø§ÙØ¹Ù Ù\u0085ÙÙÙÙ\u0085Û || Ù\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\u0085Ù || Ù\u0085Ø·Ø§ÙØ¹Ù Ù\u0085ÙÙÙÙ\u0085Û || Ù\u0085Ø´Ø§ÙØ¯Ù Ø¯Ù\u0085Ù"
+                       },
+                       {
+                           "PageId":  "BLOG_HUB",
+                           "PageName":  "Blog Hub",
+                           "PageUrl":  "https://rajtm.ir/blog.html",
+                           "CaptureStatus":  200,
+                           "CaptureBytes":  41633,
+                           "Title":  "وبلاگ راژ | مقالات برندینگ و دیجیتال‌سازی کسب‌وکار",
+                           "H1Count":  1,
+                           "H1":  "مقالات و راهنماهای عملی برای رشد کسب‌وکارهای کوچک",
+                           "MainSource":  "main",
+                           "MainTextLength":  6068,
+                           "MainTextSample":  "وبلاگ راژ مقالات و راهنماهای عملی برای رشد کسب‌وکارهای کوچک اینجا درباره طراحی هویت بصری، طراحی سایت، برندینگ و سیستم‌سازی کسب‌وکارهای کوچک می‌نویسیم. 2026-12-09 چطور بفهمم هزینه توسعه دیجیتال برای کسب‌وکارم ارزش دارد؟ هزینه کل مالکیت، منافع واقعی، پذیرش کارکنان و آزمون مرحله‌ای را برای تصمیم درباره سرمایه‌گذاری دیجیتال بررسی کنید. ادامه مطلب ← 2026-12-09 تفاوت SEO و GEO چیست؟ بررسی تفاوت‌ها و کاربرد هرکدام برای کسب‌وکارها تفاوت اهداف، روش کشف محتوا و معیارهای SEO و GEO را بشناسید و اولویت مناسب کسب‌وکار خود را مشخص کنید. ادامه مطلب ← 2026-12-09 چطور از گوگل مشتری واقعی جذب کنم؟ راهنمای عملی برای کسب‌وکارها از انتخاب عبارت‌های هدفمند و صفحه مناسب تا سنجش سرنخ واجد شرایط و فروش واقعی از گوگل. ادامه مطلب ← 2026-12-09 چطور کاری کنیم هوش مصنوعی برندمان را معرفی کند؟ هویت دیجیتال، محتوای مستند، دسترسی خزنده‌ها و آزمایش حضور برند در پاسخ‌های هوش مصنوعی را مدیریت کنید. ادامه مطلب ← 2026-12-09 سیستم‌سازی کسب‌وکار چیست و از کجا شروع می‌شود؟ با شش گام عملی، گلوگاه را تشخیص دهید، فرایندها و مسئولیت‌ها را مشخص کنید و نتیجه را بسنجید. ادامه مطلب ← 2026-12-09 چطور مشتریان و پیگیری فروش را مدیریت کنیم؟ با ثبت منظم اطلاعات، تعیین مسئول و اقدام بعدی، مراحل فروش و فرصت‌های مشتری را مدیریت کنید. ادام",
+                           "ParagraphSampleCount":  8,
+                           "MainLinkCount":  58,
+                           "MainLinks":  "[{\"Label\":\"چطور بفهمم هزینه توسعه دیجیتال برای کسب‌وکارم ارزش دارد؟\",\"Href\":\"https://rajtm.ir/blog/digital-investment-roi.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/digital-investment-roi.html\"},{\"Label\":\"ادامه مطلب ←\",\"Href\":\"https://rajtm.ir/blog/digital-investment-roi.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/digital-investment-roi.html\"},{\"Label\":\"تفاوت SEO و GEO چیست؟ بررسی تفاوت‌ها و کاربرد هرکدام برای کسب‌وکارها\",\"Href\":\"https://rajtm.ir/blog/seo-vs-geo.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/seo-vs-geo.html\"},{\"Label\":\"ادامه مطلب ←\",\"Href\":\"https://rajtm.ir/blog/seo-vs-geo.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/seo-vs-geo.html\"},{\"Label\":\"چطور از گوگل مشتری واقعی جذب کنم؟ راهنمای عملی برای کسب‌وکارها\",\"Href\":\"https://rajtm.ir/blog/google-customer-acquisition.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/google-customer-acquisition.html\"},{\"Label\":\"ادامه مطلب ←\",\"Href\":\"https://rajtm.ir/blog/google-customer-acquisition.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/google-customer-acquisition.html\"},{\"Label\":\"چطور کاری کنیم هوش مصنوعی برندمان را معرفی کند؟\",\"Href\":\"https://rajtm.ir/blog/ai-brand-visibility.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/ai-brand-visibility.html\"},{\"Label\":\"ادامه مطلب ←\",\"Href\":\"https://rajtm.ir/blog/ai-brand-visibility.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/ai-brand-visibility.html\"},{\"Label\":\"سیستم‌سازی کسب‌وکار چیست و از کجا شروع می‌شود؟\",\"Href\":\"https://rajtm.ir/blog/business-systemization.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/business-systemization.html\"},{\"Label\":\"ادامه مطلب ←\",\"Href\":\"https://rajtm.ir/blog/business-systemization.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/business-systemization.html\"},{\"Label\":\"چطور مشتریان و پیگیری فروش را مدیریت کنیم؟\",\"Href\":\"https://rajtm.ir/blog/customer-management-sales-follow-up.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/customer-management-sales-follow-up.html\"},{\"Label\":\"ادامه مطلب ←\",\"Href\":\"https://rajtm.ir/blog/customer-management-sales-follow-up.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/customer-management-sales-follow-up.html\"},{\"Label\":\"کدام فرایندهای کسب‌وکار را می‌توان خودکار کرد؟\",\"Href\":\"https://rajtm.ir/blog/business-process-automation-selection.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/business-process-automation-selection.html\"},{\"Label\":\"ادامه مطلب ←\",\"Href\":\"https://rajtm.ir/blog/business-process-automation-selection.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/business-process-automation-selection.html\"},{\"Label\":\"چطور یک برنامه توسعه واقعی برای کسب‌وکار طراحی کنم؟\",\"Href\":\"https://rajtm.ir/blog/business-growth-plan.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/business-growth-plan.html\"},{\"Label\":\"ادامه مطلب ←\",\"Href\":\"https://rajtm.ir/blog/business-growth-plan.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/business-growth-plan.html\"},{\"Label\":\"چطور بفهمم کدام سرمایه‌گذاری برای کسب‌وکارم بازده بیشتری دارد؟\",\"Href\":\"https://rajtm.ir/blog/business-investment-roi-guide.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/business-investment-roi-guide.html\"},{\"Label\":\"ادامه مطلب ←\",\"Href\":\"https://rajtm.ir/blog/business-investment-roi-guide.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/business-investment-roi-guide.html\"},{\"Label\":\"چه شاخص‌هایی برای اندازه‌گیری پیشرفت کسب‌وکار مهم‌اند؟\",\"Href\":\"https://rajtm.ir/blog/business-progress-kpis.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/business-progress-kpis.html\"},{\"Label\":\"ادامه مطلب ←\",\"Href\":\"https://rajtm.ir/blog/business-progress-kpis.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/business-progress-kpis.html\"},{\"Label\":\"چرا بعضی شرکت‌ها با منابع کمتر عملکرد بهتری دارند؟\",\"Href\":\"https://rajtm.ir/blog/better-performance-with-fewer-resources.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/better-performance-with-fewer-resources.html\"},{\"Label\":\"ادامه مطلب ←\",\"Href\":\"https://rajtm.ir/blog/better-performance-with-fewer-resources.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/better-performance-with-fewer-resources.html\"},{\"Label\":\"برای توسعه کسب‌وکار، اول برندینگ، بازاریابی یا سیستم‌سازی؟\",\"Href\":\"https://rajtm.ir/blog/branding-marketing-systemization-priority.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/branding-marketing-systemization-priority.html\"},{\"Label\":\"ادامه مطلب ←\",\"Href\":\"https://rajtm.ir/blog/branding-marketing-systemization-priority.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/branding-marketing-systemization-priority.html\"},{\"Label\":\"تفاوت مشاوره کسب‌وکار با خدمات اجرایی چیست؟\",\"Href\":\"https://rajtm.ir/blog/business-consulting-vs-execution.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/business-consulting-vs-execution.html\"},{\"Label\":\"ادامه مطلب ←\",\"Href\":\"https://rajtm.ir/blog/business-consulting-vs-execution.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/business-consulting-vs-execution.html\"},{\"Label\":\"آیا باید همه خدمات موردنیاز کسب‌وکار را از یک مجموعه دریافت کنم؟\",\"Href\":\"https://rajtm.ir/blog/one-company-or-multiple-service-providers.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/one-company-or-multiple-service-providers.html\"},{\"Label\":\"ادامه مطلب ←\",\"Href\":\"https://rajtm.ir/blog/one-company-or-multiple-service-providers.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/one-company-or-multiple-service-providers.html\"},{\"Label\":\"چطور برای تحول دیجیتال کسب‌وکار برنامه‌ریزی کنم؟\",\"Href\":\"https://rajtm.ir/blog/digital-transformation-planning.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/digital-transformation-planning.html\"},{\"Label\":\"ادامه مطلب ←\",\"Href\":\"https://rajtm.ir/blog/digital-transformation-planning.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/digital-transformation-planning.html\"},{\"Label\":\"برای رشد کسب‌وکارم از کجا باید شروع کنم؟ برنامه عملی هفت‌روزه\",\"Href\":\"https://rajtm.ir/blog/where-to-start-business-growth.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/where-to-start-business-growth.html\"},{\"Label\":\"ادامه مطلب ←\",\"Href\":\"https://rajtm.ir/blog/where-to-start-business-growth.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/where-to-start-business-growth.html\"},{\"Label\":\"چطور برندم را از رقبا متمایز کنم؟ راهنمای عملی ساخت تمایز واقعی\",\"Href\":\"https://rajtm.ir/blog/differentiate-brand-from-competitors.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/differentiate-brand-from-competitors.html\"},{\"Label\":\"ادامه مطلب ←\",\"Href\":\"https://rajtm.ir/blog/differentiate-brand-from-competitors.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/differentiate-brand-from-competitors.html\"},{\"Label\":\"آیا کسب‌وکار من واقعاً به وب‌سایت نیاز دارد؟\",\"Href\":\"https://rajtm.ir/blog/does-my-business-need-a-website.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/does-my-business-need-a-website.html\"},{\"Label\":\"ادامه مطلب ←\",\"Href\":\"https://rajtm.ir/blog/does-my-business-need-a-website.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/does-my-business-need-a-website.html\"},{\"Label\":\"چرا رقبای کوچک‌تر از من مشتریان بیشتری جذب می‌کنند؟\",\"Href\":\"https://rajtm.ir/blog/why-smaller-competitors-get-more-customers.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/why-smaller-competitors-get-more-customers.html\"},{\"Label\":\"ادامه مطلب ←\",\"Href\":\"https://rajtm.ir/blog/why-smaller-competitors-get-more-customers.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/why-smaller-competitors-get-more-customers.html\"},{\"Label\":\"از کجا بفهمم کسب‌وکارم به توسعه و تحول نیاز دارد؟\",\"Href\":\"https://rajtm.ir/blog/business-development-transformation-signs.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/business-development-transformation-signs.html\"},{\"Label\":\"ادامه مطلب ←\",\"Href\":\"https://rajtm.ir/blog/business-development-transformation-signs.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/business-development-transformation-signs.html\"},{\"Label\":\"چرا بعضی کسب‌وکارها با وجود کیفیت خوب، رشد نمی‌کنند؟\",\"Href\":\"https://rajtm.ir/blog/business-growth-barriers.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/business-growth-barriers.html\"},{\"Label\":\"ادامه مطلب ←\",\"Href\":\"https://rajtm.ir/blog/business-growth-barriers.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/business-growth-barriers.html\"},{\"Label\":\"وب‌سایت چگونه به جذب و تبدیل مشتری کمک می‌کند؟\",\"Href\":\"https://rajtm.ir/blog/website-customer-acquisition-conversion-guide.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/website-customer-acquisition-conversion-guide.html\"},{\"Label\":\"ادامه مطلب ←\",\"Href\":\"https://rajtm.ir/blog/website-customer-acquisition-conversion-guide.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/website-customer-acquisition-conversion-guide.html\"},{\"Label\":\"اتوماسیون کسب‌وکار چیست و چه فرایندهایی را باید خودکار کرد؟\",\"Href\":\"https://rajtm.ir/blog/business-process-automation-guide.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/business-process-automation-guide.html\"},{\"Label\":\"ادامه مطلب ←\",\"Href\":\"https://rajtm.ir/blog/business-process-automation-guide.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/business-process-automation-guide.html\"},{\"Label\":\"CRM چیست و کسب‌وکار من چه زمانی به آن نیاز دارد؟\",\"Href\":\"https://rajtm.ir/blog/crm-what-is-when-business-needs-it.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/crm-what-is-when-business-needs-it.html\"},{\"Label\":\"ادامه مطلب ←\",\"Href\":\"https://rajtm.ir/blog/crm-what-is-when-business-needs-it.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/crm-what-is-when-business-needs-it.html\"},{\"Label\":\"تفاوت لوگو، هویت بصری و برندینگ چیست؟\",\"Href\":\"https://rajtm.ir/blog/logo-visual-identity-branding-difference.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/logo-visual-identity-branding-difference.html\"},{\"Label\":\"ادامه مطلب ←\",\"Href\":\"https://rajtm.ir/blog/logo-visual-identity-branding-difference.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/logo-visual-identity-branding-difference.html\"},{\"Label\":\"کسب‌وکار من به چه نوع وب‌سایتی نیاز دارد؟\",\"Href\":\"https://rajtm.ir/blog/business-website-type-guide.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/business-website-type-guide.html\"},{\"Label\":\"ادامه مطلب ←\",\"Href\":\"https://rajtm.ir/blog/business-website-type-guide.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/business-website-type-guide.html\"},{\"Label\":\"هزینه طراحی سایت برای کسب‌وکار کوچک در ۱۴۰۵: از کجا می‌آید و چطور پیشنهادها را مقایسه کنیم؟\",\"Href\":\"https://rajtm.ir/blog/hazine-tarahi-site.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/hazine-tarahi-site.html\"},{\"Label\":\"ادامه مطلب ←\",\"Href\":\"https://rajtm.ir/blog/hazine-tarahi-site.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/hazine-tarahi-site.html\"},{\"Label\":\"ثبت کسب‌وکار در گوگل مپ، نشان و بلد (راهنمای ۱۴۰۵)\",\"Href\":\"https://rajtm.ir/blog/sabt-kasbokar-google-map-neshan-balad.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/sabt-kasbokar-google-map-neshan-balad.html\"},{\"Label\":\"ادامه مطلب ←\",\"Href\":\"https://rajtm.ir/blog/sabt-kasbokar-google-map-neshan-balad.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/sabt-kasbokar-google-map-neshan-balad.html\"},{\"Label\":\"منوی آنلاین یا سایت کافه؟ راهنمای انتخاب\",\"Href\":\"https://rajtm.ir/blog/menu-online-ya-site-cafe.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/menu-online-ya-site-cafe.html\"},{\"Label\":\"ادامه مطلب ←\",\"Href\":\"https://rajtm.ir/blog/menu-online-ya-site-cafe.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/menu-online-ya-site-cafe.html\"}]",
+                           "BoilerplateSamples":  "[{\"Block\":\"nav\",\"Sample\":\"خانه خدمات همکاری / بسته‌ها نمونه‌کارها فرآیند وبلاگ بازی‌خانه درباره راژ تماس شروع گفت‌وگو\"},{\"Block\":\"nav\",\"Sample\":\"صفحه‌ها خانه خدمات همکاری / بسته‌ها نمونه‌کارها فرآیند وبلاگ بازی‌خانه درباره راژ تماس\"},{\"Block\":\"header\",\"Sample\":\"راژ خانه خدمات همکاری / بسته‌ها نمونه‌کارها فرآیند وبلاگ بازی‌خانه درباره راژ تماس شروع گفت‌وگو شروع گفت‌وگو\"},{\"Block\":\"footer\",\"Sample\":\"راژ (RAJ) — از شناخت مسئله تا اجرای راهکار استودیوی راهکارهای کسب‌وکار صفحه‌ها خانه خدمات همکاری / بسته‌ها نمونه‌کارها فرآیند وبلاگ بازی‌خانه درباره راژ تماس ارتباط rajteam.co@gmail.com حریم خصوصی فرم تماس © ۱۴۰۵ راژ — تمامی حقوق محفوظ است.\"}]",
+                           "CtaSamples":  "ادامه مطلب ← || ادامه مطلب ← || ادامه مطلب ← || ادامه مطلب ← || ادامه مطلب ← || ادامه مطلب ← || ادامه مطلب ← || ادامه مطلب ← || ادامه مطلب ← || ادامه مطلب ←"
+                       },
+                       {
+                           "PageId":  "BLOG_ARTICLE",
+                           "PageName":  "One Blog Article",
+                           "PageUrl":  "https://rajtm.ir/blog/ai-brand-visibility.html",
+                           "CaptureStatus":  200,
+                           "CaptureBytes":  83738,
+                           "Title":  "ÚØ·ÙØ± Ú©Ø§Ø±Û Ú©ÙÛÙ ÙÙØ´ Ù\u0085ØµÙÙØ¹Û Ø¨Ø±ÙØ¯Ù\u0085Ø§Ù Ø±Ø§ Ù\u0085Ø¹Ø±ÙÛ Ú©ÙØ¯Ø | Ø±Ø§Ú",
+                           "H1Count":  1,
+                           "H1":  "ÚØ·ÙØ± Ú©Ø§Ø±Û Ú©ÙÛÙ ÙÙØ´ Ù\u0085ØµÙÙØ¹Û Ø¨Ø±ÙØ¯Ù\u0085Ø§Ù Ø±Ø§ Ù\u0085Ø¹Ø±ÙÛ Ú©ÙØ¯Ø",
+                           "MainSource":  "main",
+                           "MainTextLength":  34844,
+                           "MainTextSample":  "Ø±Ø§ÙÙÙ\u0085Ø§Û Ø­Ø¶ÙØ± Ø¯Ø± ÙÙØ´ Ù\u0085ØµÙÙØ¹Û ÙÙÛØ³ÙØ¯Ù: Ø±Ø§Ú Â· ØªØ§Ø±ÛØ® Ø§ÙØªØ´Ø§Ø±: Û±Û¸ Ø¢Ø°Ø± Û±Û´Û°Ûµ ÚØ·ÙØ± Ú©Ø§Ø±Û Ú©ÙÛÙ ÙÙØ´ Ù\u0085ØµÙÙØ¹Û Ø¨Ø±ÙØ¯Ù\u0085Ø§Ù Ø±Ø§ Ù\u0085Ø¹Ø±ÙÛ Ú©ÙØ¯Ø ÙØ±Ø¶ Ú©ÙÛØ¯ ÛÚ© Ù\u0085Ø´ØªØ±Û Ø¨Ø§ÙÙÙÙ Ø¨ÙâØ¬Ø§Û Ø¬Ø³ØªâÙØ¬ÙÛ Ø¹Ø¨Ø§Ø±Øª Â«Ø´Ø±Ú©Øª Ø·Ø±Ø§Ø­Û Ø³Ø§ÛØª Ø¯Ø± ØªÙØ±Ø§ÙÂ» Ø§Ø² ChatGPT Ù\u0085ÛâÙ¾Ø±Ø³Ø¯: Â«Ø¨Ø±Ø§Û Ø·Ø±Ø§Ø­Û Ø³Ø§ÛØª ÛÚ© Ú©Ø³Ø¨âÙÚ©Ø§Ø± Ú©ÙÚÚ© ÚÙ Ø´Ø±Ú©ØªÛ Ø±Ø§ Ù¾ÛØ´ÙÙØ§Ø¯ Ù\u0085ÛâÚ©ÙÛØÂ» ÙÙØ´ Ù\u0085ØµÙÙØ¹Û ÚÙØ¯ Ú¯Ø²ÛÙÙ Ù\u0085Ø¹Ø±ÙÛ Ù\u0085ÛâÚ©ÙØ¯Ø Ø¯Ø±Ø¨Ø§Ø±Ù Ø®Ø¯Ù\u0085Ø§Øª Ø¢ÙâÙØ§ ØªÙØ¶ÛØ­ Ù\u0085ÛâØ¯ÙØ¯ Ù Ú¯Ø§ÙÛ ÙÛÙÚ© ÙØ¨âØ³Ø§ÛØªØ´Ø§Ù Ø±Ø§ ÙÙ Ø¯Ø± Ø§Ø®ØªÛØ§Ø± Ú©Ø§Ø±Ø¨Ø± ÙØ±Ø§Ø± Ù\u0085ÛâØ¯ÙØ¯. Ø§Ù\u0085Ø§ ÙØ§Ù Ú©Ø³Ø¨âÙÚ©Ø§Ø± Ø´Ù\u0085Ø§ Ø¯Ø± Ù\u0085ÛØ§Ù Ù¾ÛØ´ÙÙØ§Ø¯ÙØ§ ÙÛØ³Øª. Ø§ÛÙ Ø§ØªÙØ§Ù ÙØ²ÙÙ\u0085Ø§Ù Ø¨Ù Ø§ÛÙ Ù\u0085Ø¹ÙØ§ ÙÛØ³Øª Ú©Ù Ø®Ø¯Ù\u0085Ø§Øª Ø´Ù\u0085Ø§ Ú©ÛÙÛØª Ù¾Ø§ÛÛÙÛ Ø¯Ø§Ø±ÙØ¯ ÛØ§ ÙØ¨âØ³Ø§ÛØªØªØ§Ù Ø§Ø² ÙØ¸Ø± Ø³Ø¦Ù Ø¶Ø¹ÛÙ Ø§Ø³Øª. Ù\u0085Ù\u0085Ú©Ù Ø§Ø³Øª Ø§Ø·ÙØ§Ø¹Ø§Øª Ú©Ø§ÙÛ Ù ÙØ§Ø¨Ù Ø§ØªÚ©Ø§ÛÛ Ø¯Ø±Ø¨Ø§Ø±Ù Ø¨Ø±ÙØ¯ØªØ§Ù Ø¯Ø± Ù\u0085ÙØ§Ø¨Ø¹Û Ú©Ù ÙÙØ´ Ù\u0085ØµÙÙØ¹Û Ø¨Ø±Ø±Ø³Û Ù\u0085ÛâÚ©ÙØ¯ ÙØ¬ÙØ¯ ÙØ¯Ø§Ø´ØªÙ Ø¨Ø§Ø´Ø¯. Ø¨Ø±Ø§Û Ø§ÙØ²Ø§ÛØ´ ",
+                           "ParagraphSampleCount":  8,
+                           "MainLinkCount":  11,
+                           "MainLinks":  "[{\"Label\":\"Ù\\u0085ÙØ§ÛØ³Ù SEO Ù GEO\",\"Href\":\"https://rajtm.ir/blog/seo-vs-geo.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/seo-vs-geo.html\"},{\"Label\":\"ØªÙ\\u0085Ø§ÛØ² Ø¨Ø±ÙØ¯ Ø§Ø² Ø±ÙØ¨Ø§\",\"Href\":\"https://rajtm.ir/blog/differentiate-brand-from-competitors.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/differentiate-brand-from-competitors.html\"},{\"Label\":\"Ø¬Ø°Ø¨ Ù\\u0085Ø´ØªØ±Û ÙØ§ÙØ¹Û Ø§Ø² Ú¯ÙÚ¯Ù\",\"Href\":\"https://rajtm.ir/blog/google-customer-acquisition.html\",\"AbsoluteUrl\":\"https://rajtm.ir/blog/google-customer-acquisition.html\"},{\"Label\":\"Ù¾ÚÙÙØ´ GEOØ Aggarwal Ù ÙÙ\\u0085Ú©Ø§Ø±Ø§Ù (2024)\",\"Href\":\"https://doi.org/10.1145/3637528.3671900\",\"AbsoluteUrl\":\"https://doi.org/10.1145/3637528.3671900\"},{\"Label\":\"Ø±Ø§ÙÙÙ\\u0085Ø§Û ÙØ§Ø¨ÙÛØªâÙØ§Û Ù\\u0085ÙÙØ¯ Ú¯ÙÚ¯Ù\",\"Href\":\"https://developers.google.com/search/docs/fundamentals/ai-optimization-guide\",\"AbsoluteUrl\":\"https://developers.google.com/search/docs/fundamentals/ai-optimization-guide\"},{\"Label\":\"Ø®Ø²ÙØ¯ÙâÙØ§Û OpenAI\",\"Href\":\"https://developers.openai.com/api/docs/bots\",\"AbsoluteUrl\":\"https://developers.openai.com/api/docs/bots\"},{\"Label\":\"Ø¯Ø§Ø¯Ù Ø³Ø§Ø®ØªØ§Ø±ÛØ§ÙØªÙ Organization\",\"Href\":\"https://developers.google.com/search/docs/appearance/structured-data/organization\",\"AbsoluteUrl\":\"https://developers.google.com/search/docs/appearance/structured-data/organization\"},{\"Label\":\"Ø±Ø§ÙÙÙ\\u0085Ø§Û Ú¯Ø²Ø§Ø±Ø´ AI Ú¯ÙÚ¯Ù\",\"Href\":\"https://support.google.com/webmasters/answer/16984139\",\"AbsoluteUrl\":\"https://support.google.com/webmasters/answer/16984139\"},{\"Label\":\"Ú¯Ø²Ø§Ø±Ø´ AI Performance Ø¨ÛÙÚ¯\",\"Href\":\"https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/\",\"AbsoluteUrl\":\"https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/\"},{\"Label\":\"Ø´Ø±ÙØ¹ Ú¯ÙØªâÙÚ¯Ù Ø¨Ø§ Ø±Ø§Ú\",\"Href\":\"/contact.html\",\"AbsoluteUrl\":\"https://rajtm.ir/contact.html\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù Ø®Ø¯Ù\\u0085Ø§Øª\",\"Href\":\"/services.html\",\"AbsoluteUrl\":\"https://rajtm.ir/services.html\"}]",
+                           "BoilerplateSamples":  "[{\"Block\":\"nav\",\"Sample\":\"Ø®Ø§ÙÙ Ø®Ø¯Ù\\u0085Ø§Øª ÙÙ\\u0085Ú©Ø§Ø±Û / Ø¨Ø³ØªÙâÙØ§ ÙÙ\\u0085ÙÙÙâÚ©Ø§Ø±ÙØ§ ÙØ±Ø¢ÛÙØ¯ ÙØ¨ÙØ§Ú¯ Ø¨Ø§Ø²ÛâØ®Ø§ÙÙ Ø¯Ø±Ø¨Ø§Ø±Ù Ø±Ø§Ú ØªÙ\\u0085Ø§Ø³ Ø´Ø±ÙØ¹ Ú¯ÙØªâÙÚ¯Ù\"},{\"Block\":\"nav\",\"Sample\":\"ØµÙØ­ÙâÙØ§ Ø®Ø§ÙÙ Ø®Ø¯Ù\\u0085Ø§Øª ÙÙ\\u0085Ú©Ø§Ø±Û / Ø¨Ø³ØªÙâÙØ§ ÙÙ\\u0085ÙÙÙâÚ©Ø§Ø±ÙØ§ ÙØ±Ø¢ÛÙØ¯ ÙØ¨ÙØ§Ú¯ Ø¨Ø§Ø²ÛâØ®Ø§ÙÙ Ø¯Ø±Ø¨Ø§Ø±Ù Ø±Ø§Ú ØªÙ\\u0085Ø§Ø³\"},{\"Block\":\"header\",\"Sample\":\"Ø±Ø§Ú Ø®Ø§ÙÙ Ø®Ø¯Ù\\u0085Ø§Øª ÙÙ\\u0085Ú©Ø§Ø±Û / Ø¨Ø³ØªÙâÙØ§ ÙÙ\\u0085ÙÙÙâÚ©Ø§Ø±ÙØ§ ÙØ±Ø¢ÛÙØ¯ ÙØ¨ÙØ§Ú¯ Ø¨Ø§Ø²ÛâØ®Ø§ÙÙ Ø¯Ø±Ø¨Ø§Ø±Ù Ø±Ø§Ú ØªÙ\\u0085Ø§Ø³ Ø´Ø±ÙØ¹ Ú¯ÙØªâÙÚ¯Ù Ø´Ø±ÙØ¹ Ú¯ÙØªâÙÚ¯Ù\"},{\"Block\":\"footer\",\"Sample\":\"Ø±Ø§Ú (RAJ) â Ø§Ø² Ø´ÙØ§Ø®Øª Ù\\u0085Ø³Ø¦ÙÙ ØªØ§ Ø§Ø¬Ø±Ø§Û Ø±Ø§ÙÚ©Ø§Ø± Ø§Ø³ØªÙØ¯ÛÙÛ Ø±Ø§ÙÚ©Ø§Ø±ÙØ§Û Ú©Ø³Ø¨âÙÚ©Ø§Ø± ØµÙØ­ÙâÙØ§ Ø®Ø§ÙÙ Ø®Ø¯Ù\\u0085Ø§Øª ÙÙ\\u0085Ú©Ø§Ø±Û / Ø¨Ø³ØªÙâÙØ§ ÙÙ\\u0085ÙÙÙâÚ©Ø§Ø±ÙØ§ ÙØ±Ø¢ÛÙØ¯ ÙØ¨ÙØ§Ú¯ Ø¨Ø§Ø²ÛâØ®Ø§ÙÙ Ø¯Ø±Ø¨Ø§Ø±Ù Ø±Ø§Ú ØªÙ\\u0085Ø§Ø³ Ø§Ø±ØªØ¨Ø§Ø· rajteam.co@gmail.com Ø­Ø±ÛÙ Ø®ØµÙØµÛ ÙØ±Ù \"}]",
+                           "CtaSamples":  "Ø´Ø±ÙØ¹ Ú¯ÙØªâÙÚ¯Ù Ø¨Ø§ Ø±Ø§Ú || Ù\u0085Ø´Ø§ÙØ¯Ù Ø®Ø¯Ù\u0085Ø§Øª"
+                       },
+                       {
+                           "PageId":  "CASE_STUDY",
+                           "PageName":  "One Case Study",
+                           "PageUrl":  "https://rajtm.ir/case-studies/hamisa.html",
+                           "CaptureStatus":  200,
+                           "CaptureBytes":  42116,
+                           "Title":  "Ù\u0085Ø·Ø§ÙØ¹Ù Ù\u0085ÙØ±Ø¯Û Ø±Ø³ØªÙØ±Ø§Ù Ø¨Ø§Øº ÙÙ\u0085ÛØ³Ø§Ø Ø·Ø±Ø§Ø­Û ÙÙÛØª Ø¨ØµØ±Û Ù ØªÙØ³Ø¹Ù ÙØ¨âØ³Ø§ÛØª ÚÙØ¯Ø¨Ø®Ø´Û",
+                           "H1Count":  1,
+                           "H1":  "Ù\u0085Ø·Ø§ÙØ¹Ù Ù\u0085ÙØ±Ø¯Û Ø±Ø³ØªÙØ±Ø§Ù Ø¨Ø§Øº ÙÙ\u0085ÛØ³Ø§Ø Ø·Ø±Ø§Ø­Û ÙÙÛØª Ø¨ØµØ±Û Ù ØªÙØ³Ø¹Ù ÙØ¨âØ³Ø§ÛØª ÚÙØ¯Ø¨Ø®Ø´Û",
+                           "MainSource":  "main",
+                           "MainTextLength":  17335,
+                           "MainTextSample":  "Ù\u0085Ø·Ø§ÙØ¹Ù Ù\u0085ÙØ±Ø¯Û Ø±Ø³ØªÙØ±Ø§Ù Ø¨Ø§Øº ÙÙ\u0085ÛØ³Ø§Ø Ø·Ø±Ø§Ø­Û ÙÙÛØª Ø¨ØµØ±Û Ù ØªÙØ³Ø¹Ù ÙØ¨âØ³Ø§ÛØª ÚÙØ¯Ø¨Ø®Ø´Û ÙÙØªÛ ÛÚ© Ù\u0085Ø¬Ù\u0085ÙØ¹Ù ØºØ°Ø§ÛÛ ÚÙØ¯ Ø¨Ø®Ø´ Ù\u0085Ø®ØªÙÙ Ù\u0085Ø§ÙÙØ¯ Ø±Ø³ØªÙØ±Ø§ÙØ ÙØ³ØªâÙÙØ¯ Ù Ú©Ø§ÙÙ Ø¯Ø§Ø±Ø¯Ø Ù\u0085Ø¹Ø±ÙÛ Ø®Ø¯Ù\u0085Ø§Øª Ù Ù\u0085Ø¯ÛØ±ÛØª Ø§Ø·ÙØ§Ø¹Ø§Øª Ø¢Ù Ù\u0085ÛâØªÙØ§ÙØ¯ Ø§Ø² ÛÚ© ÙØ¨âØ³Ø§ÛØª Ø³Ø§Ø¯Ù ÙØ±Ø§ØªØ± Ø¨Ø±ÙØ¯. Ù\u0085Ø´Ø§ÙØ¯Ù ÙØ¨âØ³Ø§ÛØª Ù¾Ø±ÙÚÙ ÙÙ\u0085Ø§Û ÙØ¨âØ³Ø§ÛØª Ø¨Ø§Øº ÙÙ\u0085ÛØ³Ø§ Ù\u0085Ø´Ø®ØµØ§Øª Ù¾Ø±ÙÚÙ Ø¯Ø± ÛÚ© ÙÚ¯Ø§Ù ÙØ§Ù Ù¾Ø±ÙÚÙ Ø±Ø³ØªÙØ±Ø§Ù Ø¨Ø§Øº ÙÙ\u0085ÛØ³Ø§ Ø­ÙØ²Ù ÙØ¹Ø§ÙÛØª Ø¨Ø§Øº Ø±Ø³ØªÙØ±Ø§ÙØ Ø±Ø³ØªÙØ±Ø§ÙØ ÙØ³ØªâÙÙØ¯ Ù Ú©Ø§ÙÙ Ù\u0085ÙÙØ¹ÛØª Ø¨ÙØ§Ø±Ø³ØªØ§ÙØ Ø§Ø³ØªØ§Ù Ø§ØµÙÙØ§Ù Ø²Ù\u0085Ø§Ù Ø§Ø¬Ø±Ø§ Ø³Ø§Ù Û±Û´Û°Ûµ ÙÙØ¹ Ù¾Ø±ÙÚÙ ØªÙØ³Ø¹Ù ÙÙÛØª Ø¨ØµØ±Û Ù ÙØ¨âØ³Ø§ÛØª Ø¨Ø³ØªØ± ØªÙØ³Ø¹Ù WordPress Ø¨Ø§ Ø§ÙØ²ÙÙÙâÙØ§Û ØªØ®ØµØµÛ Ù Ø§Ù\u0085Ú©Ø§ÙØ§Øª Ø³ÙØ§Ø±Ø´Û Ø®Ø¯Ù\u0085Ø§Øª Ø±Ø§Ú Ø·Ø±Ø§Ø­Û ÙÙÚ¯Ù Ù ÙÙÛØª Ø¨ØµØ±ÛØ Ø¨ÙØ±ÙØ§Ø Ø·Ø±Ø§Ø­Û Ù ØªÙØ³Ø¹Ù Ø³Ø§ÛØªØ Ø³Ø§Ø®ØªØ§Ø± Ù\u0085ÙÙÙØ§Ø Ù\u0085Ø­ØªÙØ§Ø ØªØµØ§ÙÛØ±Ø Ø¯Ø§Ù\u0085ÙÙ Ù Ù\u0085ÛØ²Ø¨Ø§ÙÛØ Ø¨ÙÛÙÙâØ³Ø§Ø²Û Ù Ø¢Ù\u0085ÙØ²Ø´ Ù\u0085Ø¯ÛØ±ÛØª Ø³Ø§ÛØª ÙØ¨âØ³Ø§ÛØª Ù¾Ø±ÙÚÙ: ht",
+                           "ParagraphSampleCount":  8,
+                           "MainLinkCount":  8,
+                           "MainLinks":  "[{\"Label\":\"Ø®Ø§ÙÙ\",\"Href\":\"/\",\"AbsoluteUrl\":\"https://rajtm.ir/\"},{\"Label\":\"ÙÙ\\u0085ÙÙÙâÚ©Ø§Ø±ÙØ§\",\"Href\":\"/work.html\",\"AbsoluteUrl\":\"https://rajtm.ir/work.html\"},{\"Label\":\"Ù\\u0085Ø´Ø§ÙØ¯Ù ÙØ¨âØ³Ø§ÛØª Ù¾Ø±ÙÚÙ\",\"Href\":\"https://hamisaesf.ir/\",\"AbsoluteUrl\":\"https://hamisaesf.ir/\"},{\"Label\":\"https://hamisaesf.ir/\",\"Href\":\"https://hamisaesf.ir/\",\"AbsoluteUrl\":\"https://hamisaesf.ir/\"},{\"Label\":\"Ø¨Ø§Ø²Ú¯Ø´Øª Ø¨Ù ÙÙ\\u0085ÙÙÙâÚ©Ø§Ø±ÙØ§\",\"Href\":\"/work.html#executed-projects\",\"AbsoluteUrl\":\"https://rajtm.ir/work.html#executed-projects\"},{\"Label\":\"Ø®Ø¯Ù\\u0085Ø§Øª DIGITAL\",\"Href\":\"/services.html#digital\",\"AbsoluteUrl\":\"https://rajtm.ir/services.html#digital\"},{\"Label\":\"Ø®Ø¯Ù\\u0085Ø§Øª BRAND\",\"Href\":\"/services.html#brand\",\"AbsoluteUrl\":\"https://rajtm.ir/services.html#brand\"},{\"Label\":\"ØªÙ\\u0085Ø§Ø³ Ø¨Ø§ Ø±Ø§Ú\",\"Href\":\"/contact.html\",\"AbsoluteUrl\":\"https://rajtm.ir/contact.html\"}]",
+                           "BoilerplateSamples":  "[{\"Block\":\"nav\",\"Sample\":\"Ø®Ø§ÙÙ Ø®Ø¯Ù\\u0085Ø§Øª ÙÙ\\u0085Ú©Ø§Ø±Û / Ø¨Ø³ØªÙâÙØ§ ÙÙ\\u0085ÙÙÙâÚ©Ø§Ø±ÙØ§ ÙØ±Ø¢ÛÙØ¯ ÙØ¨ÙØ§Ú¯ Ø¨Ø§Ø²ÛâØ®Ø§ÙÙ Ø¯Ø±Ø¨Ø§Ø±Ù Ø±Ø§Ú ØªÙ\\u0085Ø§Ø³ Ø´Ø±ÙØ¹ Ú¯ÙØªâÙÚ¯Ù\"},{\"Block\":\"nav\",\"Sample\":\"Ø®Ø§ÙÙ / ÙÙ\\u0085ÙÙÙâÚ©Ø§Ø±ÙØ§ / Ø¨Ø§Øº ÙÙ\\u0085ÛØ³Ø§\"},{\"Block\":\"nav\",\"Sample\":\"ØµÙØ­ÙâÙØ§ Ø®Ø§ÙÙ Ø®Ø¯Ù\\u0085Ø§Øª ÙÙ\\u0085ÙÙÙâÚ©Ø§Ø±ÙØ§ Ø¯Ø±Ø¨Ø§Ø±Ù Ø±Ø§Ú ØªÙ\\u0085Ø§Ø³\"},{\"Block\":\"header\",\"Sample\":\"Ø±Ø§Ú Ø®Ø§ÙÙ Ø®Ø¯Ù\\u0085Ø§Øª ÙÙ\\u0085Ú©Ø§Ø±Û / Ø¨Ø³ØªÙâÙØ§ ÙÙ\\u0085ÙÙÙâÚ©Ø§Ø±ÙØ§ ÙØ±Ø¢ÛÙØ¯ ÙØ¨ÙØ§Ú¯ Ø¨Ø§Ø²ÛâØ®Ø§ÙÙ Ø¯Ø±Ø¨Ø§Ø±Ù Ø±Ø§Ú ØªÙ\\u0085Ø§Ø³ Ø´Ø±ÙØ¹ Ú¯ÙØªâÙÚ¯Ù Ø´Ø±ÙØ¹ Ú¯ÙØªâÙÚ¯Ù\"},{\"Block\":\"footer\",\"Sample\":\"ÙÙØ´Ù\\u0085ÙØ¯ÛÙ Ø¢Ø±Ø§Ù\\u0085Ø Ø§Ø«Ø±Ù Ø¯ÛØ¯ÙÛ. Ø±Ø§Ú (RAJ) â Ø§Ø² Ø´ÙØ§Ø®Øª Ù\\u0085Ø³Ø¦ÙÙ ØªØ§ Ø§Ø¬Ø±Ø§Û Ø±Ø§ÙÚ©Ø§Ø± ØµÙØ­ÙâÙØ§ Ø®Ø§ÙÙ Ø®Ø¯Ù\\u0085Ø§Øª ÙÙ\\u0085ÙÙÙâÚ©Ø§Ø±ÙØ§ Ø¯Ø±Ø¨Ø§Ø±Ù Ø±Ø§Ú ØªÙ\\u0085Ø§Ø³ Â© Û±Û´Û°Ûµ Ø±Ø§Ú â ØªÙ\\u0085Ø§Ù\\u0085Û Ø­ÙÙÙ Ù\\u0085Ø­ÙÙØ¸ Ø§Ø³Øª.\"}]",
+                           "CtaSamples":  "Ù\u0085Ø´Ø§ÙØ¯Ù ÙØ¨âØ³Ø§ÛØª Ù¾Ø±ÙÚÙ"
+                       }
+                   ],
+    "Security":  [
+                     {
+                         "PageId":  "HOME",
+                         "PageUrl":  "https://rajtm.ir/",
+                         "Control":  "Strict-Transport-Security",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "HOME",
+                         "PageUrl":  "https://rajtm.ir/",
+                         "Control":  "Content-Security-Policy",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "HOME",
+                         "PageUrl":  "https://rajtm.ir/",
+                         "Control":  "X-Content-Type-Options",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "HOME",
+                         "PageUrl":  "https://rajtm.ir/",
+                         "Control":  "Referrer-Policy",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "HOME",
+                         "PageUrl":  "https://rajtm.ir/",
+                         "Control":  "HTTPS",
+                         "Status":  "PASS",
+                         "ObservedValue":  "https://rajtm.ir/"
+                     },
+                     {
+                         "PageId":  "HOME",
+                         "PageUrl":  "https://rajtm.ir/",
+                         "Control":  "TLS certificate validation",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  "No TLS details captured"
+                     },
+                     {
+                         "PageId":  "HOME",
+                         "PageUrl":  "https://rajtm.ir/",
+                         "Control":  "Mixed content",
+                         "Status":  "PASS",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "HOME",
+                         "PageUrl":  "https://rajtm.ir/",
+                         "Control":  "Sensitive pattern scan",
+                         "Status":  "PASS",
+                         "ObservedValue":  {
+
+                                           }
+                     },
+                     {
+                         "PageId":  "SERVICES",
+                         "PageUrl":  "https://rajtm.ir/services.html",
+                         "Control":  "Strict-Transport-Security",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "SERVICES",
+                         "PageUrl":  "https://rajtm.ir/services.html",
+                         "Control":  "Content-Security-Policy",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "SERVICES",
+                         "PageUrl":  "https://rajtm.ir/services.html",
+                         "Control":  "X-Content-Type-Options",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "SERVICES",
+                         "PageUrl":  "https://rajtm.ir/services.html",
+                         "Control":  "Referrer-Policy",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "SERVICES",
+                         "PageUrl":  "https://rajtm.ir/services.html",
+                         "Control":  "HTTPS",
+                         "Status":  "PASS",
+                         "ObservedValue":  "https://rajtm.ir/services.html"
+                     },
+                     {
+                         "PageId":  "SERVICES",
+                         "PageUrl":  "https://rajtm.ir/services.html",
+                         "Control":  "TLS certificate validation",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  "No TLS details captured"
+                     },
+                     {
+                         "PageId":  "SERVICES",
+                         "PageUrl":  "https://rajtm.ir/services.html",
+                         "Control":  "Mixed content",
+                         "Status":  "PASS",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "SERVICES",
+                         "PageUrl":  "https://rajtm.ir/services.html",
+                         "Control":  "Sensitive pattern scan",
+                         "Status":  "PASS",
+                         "ObservedValue":  {
+
+                                           }
+                     },
+                     {
+                         "PageId":  "WORK",
+                         "PageUrl":  "https://rajtm.ir/work.html",
+                         "Control":  "Strict-Transport-Security",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "WORK",
+                         "PageUrl":  "https://rajtm.ir/work.html",
+                         "Control":  "Content-Security-Policy",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "WORK",
+                         "PageUrl":  "https://rajtm.ir/work.html",
+                         "Control":  "X-Content-Type-Options",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "WORK",
+                         "PageUrl":  "https://rajtm.ir/work.html",
+                         "Control":  "Referrer-Policy",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "WORK",
+                         "PageUrl":  "https://rajtm.ir/work.html",
+                         "Control":  "HTTPS",
+                         "Status":  "PASS",
+                         "ObservedValue":  "https://rajtm.ir/work.html"
+                     },
+                     {
+                         "PageId":  "WORK",
+                         "PageUrl":  "https://rajtm.ir/work.html",
+                         "Control":  "TLS certificate validation",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  "No TLS details captured"
+                     },
+                     {
+                         "PageId":  "WORK",
+                         "PageUrl":  "https://rajtm.ir/work.html",
+                         "Control":  "Mixed content",
+                         "Status":  "PASS",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "WORK",
+                         "PageUrl":  "https://rajtm.ir/work.html",
+                         "Control":  "Sensitive pattern scan",
+                         "Status":  "PASS",
+                         "ObservedValue":  {
+
+                                           }
+                     },
+                     {
+                         "PageId":  "BLOG_HUB",
+                         "PageUrl":  "https://rajtm.ir/blog.html",
+                         "Control":  "Strict-Transport-Security",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "BLOG_HUB",
+                         "PageUrl":  "https://rajtm.ir/blog.html",
+                         "Control":  "Content-Security-Policy",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "BLOG_HUB",
+                         "PageUrl":  "https://rajtm.ir/blog.html",
+                         "Control":  "X-Content-Type-Options",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "BLOG_HUB",
+                         "PageUrl":  "https://rajtm.ir/blog.html",
+                         "Control":  "Referrer-Policy",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "BLOG_HUB",
+                         "PageUrl":  "https://rajtm.ir/blog.html",
+                         "Control":  "HTTPS",
+                         "Status":  "PASS",
+                         "ObservedValue":  "https://rajtm.ir/blog.html"
+                     },
+                     {
+                         "PageId":  "BLOG_HUB",
+                         "PageUrl":  "https://rajtm.ir/blog.html",
+                         "Control":  "TLS certificate validation",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  "No TLS details captured"
+                     },
+                     {
+                         "PageId":  "BLOG_HUB",
+                         "PageUrl":  "https://rajtm.ir/blog.html",
+                         "Control":  "Mixed content",
+                         "Status":  "PASS",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "BLOG_HUB",
+                         "PageUrl":  "https://rajtm.ir/blog.html",
+                         "Control":  "Sensitive pattern scan",
+                         "Status":  "PASS",
+                         "ObservedValue":  {
+
+                                           }
+                     },
+                     {
+                         "PageId":  "BLOG_ARTICLE",
+                         "PageUrl":  "https://rajtm.ir/blog/ai-brand-visibility.html",
+                         "Control":  "Strict-Transport-Security",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "BLOG_ARTICLE",
+                         "PageUrl":  "https://rajtm.ir/blog/ai-brand-visibility.html",
+                         "Control":  "Content-Security-Policy",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "BLOG_ARTICLE",
+                         "PageUrl":  "https://rajtm.ir/blog/ai-brand-visibility.html",
+                         "Control":  "X-Content-Type-Options",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "BLOG_ARTICLE",
+                         "PageUrl":  "https://rajtm.ir/blog/ai-brand-visibility.html",
+                         "Control":  "Referrer-Policy",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "BLOG_ARTICLE",
+                         "PageUrl":  "https://rajtm.ir/blog/ai-brand-visibility.html",
+                         "Control":  "HTTPS",
+                         "Status":  "PASS",
+                         "ObservedValue":  "https://rajtm.ir/blog/ai-brand-visibility.html"
+                     },
+                     {
+                         "PageId":  "BLOG_ARTICLE",
+                         "PageUrl":  "https://rajtm.ir/blog/ai-brand-visibility.html",
+                         "Control":  "TLS certificate validation",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  "No TLS details captured"
+                     },
+                     {
+                         "PageId":  "BLOG_ARTICLE",
+                         "PageUrl":  "https://rajtm.ir/blog/ai-brand-visibility.html",
+                         "Control":  "Mixed content",
+                         "Status":  "PASS",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "BLOG_ARTICLE",
+                         "PageUrl":  "https://rajtm.ir/blog/ai-brand-visibility.html",
+                         "Control":  "Sensitive pattern scan",
+                         "Status":  "PASS",
+                         "ObservedValue":  {
+
+                                           }
+                     },
+                     {
+                         "PageId":  "CASE_STUDY",
+                         "PageUrl":  "https://rajtm.ir/case-studies/hamisa.html",
+                         "Control":  "Strict-Transport-Security",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "CASE_STUDY",
+                         "PageUrl":  "https://rajtm.ir/case-studies/hamisa.html",
+                         "Control":  "Content-Security-Policy",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "CASE_STUDY",
+                         "PageUrl":  "https://rajtm.ir/case-studies/hamisa.html",
+                         "Control":  "X-Content-Type-Options",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "CASE_STUDY",
+                         "PageUrl":  "https://rajtm.ir/case-studies/hamisa.html",
+                         "Control":  "Referrer-Policy",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "CASE_STUDY",
+                         "PageUrl":  "https://rajtm.ir/case-studies/hamisa.html",
+                         "Control":  "HTTPS",
+                         "Status":  "PASS",
+                         "ObservedValue":  "https://rajtm.ir/case-studies/hamisa.html"
+                     },
+                     {
+                         "PageId":  "CASE_STUDY",
+                         "PageUrl":  "https://rajtm.ir/case-studies/hamisa.html",
+                         "Control":  "TLS certificate validation",
+                         "Status":  "NOT OBSERVED",
+                         "ObservedValue":  "No TLS details captured"
+                     },
+                     {
+                         "PageId":  "CASE_STUDY",
+                         "PageUrl":  "https://rajtm.ir/case-studies/hamisa.html",
+                         "Control":  "Mixed content",
+                         "Status":  "PASS",
+                         "ObservedValue":  ""
+                     },
+                     {
+                         "PageId":  "CASE_STUDY",
+                         "PageUrl":  "https://rajtm.ir/case-studies/hamisa.html",
+                         "Control":  "Sensitive pattern scan",
+                         "Status":  "PASS",
+                         "ObservedValue":  {
+
+                                           }
+                     }
+                 ]
+}

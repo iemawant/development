@@ -1,0 +1,25 @@
+﻿2026-12-15 12:54:13 | Starting Task 15 B1 read-only capture.
+2026-12-15 12:54:13 | Output folder: C:\Users\Rayaneh Pardaz\Desktop\Task15-B1-Capture-20261215-125413
+2026-12-15 12:54:13 | Reading sitemap once to identify one blog article and one case study.
+2026-12-15 12:54:14 | ==================================================
+2026-12-15 12:54:14 | Testing HOME: https://rajtm.ir/
+2026-12-15 12:54:17 | HOME: first=200, repeat=200, bytes=36631, extraction=main
+2026-12-15 12:54:17 | ==================================================
+2026-12-15 12:54:17 | Testing SERVICES: https://rajtm.ir/services.html
+2026-12-15 12:54:19 | SERVICES: first=200, repeat=200, bytes=20347, extraction=main
+2026-12-15 12:54:20 | ==================================================
+2026-12-15 12:54:20 | Testing WORK: https://rajtm.ir/work.html
+2026-12-15 12:54:23 | WORK: first=200, repeat=200, bytes=91044, extraction=main
+2026-12-15 12:54:23 | ==================================================
+2026-12-15 12:54:23 | Testing BLOG_HUB: https://rajtm.ir/blog.html
+2026-12-15 12:54:25 | BLOG_HUB: first=200, repeat=200, bytes=41633, extraction=main
+2026-12-15 12:54:25 | ==================================================
+2026-12-15 12:54:25 | Testing BLOG_ARTICLE: https://rajtm.ir/blog/ai-brand-visibility.html
+2026-12-15 12:54:28 | BLOG_ARTICLE: first=200, repeat=200, bytes=83738, extraction=main
+2026-12-15 12:54:28 | ==================================================
+2026-12-15 12:54:28 | Testing CASE_STUDY: https://rajtm.ir/case-studies/hamisa.html
+2026-12-15 12:54:31 | CASE_STUDY: first=200, repeat=200, bytes=42116, extraction=main
+2026-12-15 12:54:31 | B1 capture finished.
+2026-12-15 12:54:31 | Summary: C:\Users\Rayaneh Pardaz\Desktop\Task15-B1-Capture-20261215-125413\SUMMARY.txt
+2026-12-15 12:54:31 | HTML report: C:\Users\Rayaneh Pardaz\Desktop\Task15-B1-Capture-20261215-125413\B1-REPORT.html
+2026-12-15 12:54:31 | ZIP: C:\Users\Rayaneh Pardaz\Desktop\Task15-B1-Capture-20261215-125413.zip

@@ -1,0 +1,6 @@
+Sitemap status: 200
+Allowed URL count: 53
+Article candidates: 29
+Case Study candidates: 6
+Selected article: https://rajtm.ir/blog/ai-brand-visibility.html
+Selected case study: https://rajtm.ir/case-studies/hamisa.html
