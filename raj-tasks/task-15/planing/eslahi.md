@@ -218,17 +218,17 @@
 
 **معیار پذیرش:** وضعیت صفحات مهم و صفحات یتیم/بدون شاهد روشن شود؛ ادعای graph کامل یا تستی که اجرا نشده مطرح نشود. گراف ۳۲ صفحه و ledger ۱۳۸ مقصد تکرار نشود.
 
-### B2 — Execution record (2026-12-15; reconciled 2026-12-15)
-- وضعیت مستندات: `ACCEPTED_WITH_LIMITATION`؛ سه خروجی Sitemap، Blog Hub و شش Case Study با شواهد موجود تطبیق داده شدند.
-- B2-a: ۵۳ URL یکتای Sitemap با live-audit و HTML capture تطبیق داده شدند؛ ۵۳/۵۳ HTTP 200، بدون Redirect و با Canonical منطبق. دو Capture مستقل هدر در ۱۵ دسامبر، ۶/۶ Case Study و ۵۳/۵۳ URL Sitemap را پوشش دادند؛ در مجموع X-Robots-Tag در ۵۹/۵۹ پاسخ نهایی غایب بود (`ABSENT_IN_FINAL_RESPONSE`). این نبود هدر به‌تنهایی noindex یا نقص SEO نیست.
-- B2-b: Raw HTML و DOM capture معتبر موجود است؛ ۲۹ مقاله، ۵۸ لینک عنوان/CTA و ۲۹ مقصد یکتا ثبت شده‌اند؛ هر ۲۹ مقصد در Sitemap هستند. شش کارت در هر صفحه و پنج صفحه محاسبه می‌شود. تست دستی مالک، تغییر شماره صفحه و مجموعه مقاله را تأیید کرده است. تست خودکار کلیک‌ها و حالت‌های مرزی هنوز اجرا/تأیید نشده؛ اسکریپت مستقل آن آماده تحویل به مالک است.
-- B2-c: هر شش Case Study از نظر HTTP، Redirect، Canonical، Meta Robots، Sitemap، Title، Description، Schema، X-Robots-Tag و لینک ورودی Work بررسی شدند. سابقه per-URL GSC برای Hamisa و Nova Pet در پیوست Item 13 پیدا شد؛ برای Rafting Parsi، Raika، Takapo و Pari Gold در شواهد مخزن پیدا نشد.
-- محدودیت GSC: پوشش سابقه per-URL برابر ۲/۶ است؛ چهار سابقه با برچسب `NOT_LOCATED_IN_REVIEWED_REPOSITORY_EVIDENCE` محدودیت شواهد محسوب می‌شوند، نه اثبات عدم بازرسی Google. هیچ URL Inspection، Live Test یا درخواست Indexing جدید مجاز یا اجرا نشده است.
-- اختلاف تاریخی ۵۲/۵۳: طبق قاعده همین سند، اختلاف parser قدیمی حفظ می‌شود؛ XML دانلودشده و گزارش Sitemap در Search Console هر دو ۵۳ را نشان می‌دهند. علت اختلاف قدیمی در شواهد موجود قابل تعیین نیست و این مورد به‌عنوان محدودیت تاریخی ثبت می‌شود، نه نقص اثبات‌شده Sitemap.
-- انحراف روش: Audit زنده ۵۳ URL مجدداً اجرا شد، با وجود اینکه روش سند بررسی هدفمند خلأها را ترجیح می‌داد؛ این تأیید اضافی به‌عنوان انحراف روش افشا شده است.
-- مستندات مرجع: `B2-ACTIVITY-RECONCILIATION-2026-12-15.md`، `B2-FINAL-EVIDENCE-RECONCILIATION-ADDENDUM-2026-12-15.md` و ماتریس Case Study در پوشه B-15-DEC.
-- هیچ تغییر Production، Search Console mutation، Issue comment، Board transition یا بستن Issue انجام نشد.
-
+### B2 — Final execution record (2026-12-15; closed with limitations)
+- وضعیت فعالیت: `CLOSED_WITH_LIMITATIONS`؛ پذیرش فنی: `ACCEPTED_WITH_LIMITATION`. این وضعیت فقط برای B2 است و به معنی بستن Issue #15 یا سایر فعالیت‌های Task 15 نیست.
+- B2-a Sitemap: ۵۳ URL یکتا؛ ۵۳/۵۳ HTTP 200، بدون Redirect، Duplicate یا Canonical mismatch. دو Capture اختصاصی هدر، ۶ Case Study و ۵۳ URL Sitemap را پوشش دادند؛ X-Robots-Tag در ۵۹/۵۹ پاسخ نهایی غایب بود (`ABSENT_IN_FINAL_RESPONSE`). نبود هدر به‌تنهایی noindex یا نقص indexability نیست.
+- B2-b Blog Hub: Raw HTML و DOM واقعی ثبت شد؛ ۲۹ کارت مقاله، ۲۹ مقصد یکتا، ۵۸ anchor عنوان/CTA و ۲۹/۲۹ مقصد حاضر در Sitemap. شش کارت در هر صفحه یعنی ۵ صفحه با توزیع ۶/۶/۶/۶/۵. مالک تغییر شماره صفحه و مجموعه مقالات با Next/Previous را دستی تأیید کرد (`OWNER_MANUAL_TEST = PASS`). تست خودکار مرزها و عدم تکرار/حذف هنوز PASS نشده و به دستیار AI ارشیا واگذار شد؛ هیچ PASS خودکاری ادعا نمی‌شود.
+- شمارش ۳۹ URL خام در اسکریپت اولیه شامل URLهای article-like غیرمقاله‌ای نیز بود؛ معیار نهایی تعداد مقاله بر اساس ۲۹ کارت DOM و manifest اختصاصی ۲۹ مقصد است. مقدار ۷ صفحه در Summary اولیه بر مبنای شمارش ۳۹ لینک خام معتبر نیست؛ محاسبه نهایی ۵ صفحه است.
+- B2-c شش Case Study: هر ۶ صفحه HTTP 200، بدون Redirect، self-canonical، دارای Title و Meta Description، حاضر در Sitemap و دارای لینک ورودی از Work بودند. Schema observation به‌صورت per-page در ماتریس ثبت شده است؛ JSON-LD در Capture شش صفحه شناسایی نشد.
+- GSC: سابقه ذخیره‌شده برای Hamisa و Nova Pet پیدا شد (۲/۶). سابقه چهار مورد Rafting Parsi، Raika، Takapo و Pari Gold در مخزن بررسی‌شده پیدا نشد و `NOT_LOCATED_IN_REVIEWED_REPOSITORY_EVIDENCE` ثبت شد؛ این برچسب اثبات عدم بازرسی Google نیست. هیچ URL Inspection، Live Test یا درخواست Indexing جدید انجام نشد.
+- اختلاف تاریخی parser برابر ۵۲/۵۳ طبق دستور سند حفظ شد؛ XML و Search Console ۵۳ URL را نشان می‌دهند و علت اختلاف تاریخی در شواهد موجود معلوم نیست.
+- انحراف روش: اجرای زنده مجدد ۵۳ URL انجام شد، با وجود اینکه روش سند بررسی هدفمند خلأها را ترجیح می‌داد؛ این اجرا به‌عنوان تأیید تکمیلی و انحراف روش افشا شده است.
+- تغییر Production، Search Console mutation، Issue #15 closure یا Board transition انجام نشد. تست خودکار Pagination به‌عنوان پیگیری مستقل به دستیار AI ارشیا واگذار شده است.
+- گزارش نهایی: `ALL-eslahi/A14-DEC/B-15-DEC/B2-FINAL-COMPLETION-REPORT-2026-12-15.md`.
 ---
 
 # بسته C — P1/P2: Change Control، اصلاح گزارش‌ها و تحویل نهایی
