@@ -33,7 +33,7 @@ The historical 2026-12-10 page audit is retained for its original page-level fie
 - Redirects: 53/53 returned zero redirects; final URL matched the requested URL.
 - Canonical: 53/53 had exactly one canonical; all 53 values matched the requested URL.
 - Meta robots: 44/53 explicitly declared `index, follow` (including one whitespace variant); nine had no meta robots tag.
-- X-Robots-Tag: blank in the available live-audit field for all 53 rows; classified as `NOT_CAPTURED / UNKNOWN`, not proof of header absence.
+- X-Robots-Tag: separately verified by owner-run HTTP header captures on 2026-12-15. All 53 final responses returned HTTP 200 with no X-Robots-Tag header (`ABSENT_IN_FINAL_RESPONSE`); zero request errors and zero redirects. See both XRobots capture folders linked below.
 - No explicit `noindex` signal was observed in the reviewed meta/header fields.
 - The captured `robots.txt` permits `/` and disallows only `/api/`, `/404.html`, `/blogmaker/posts.json`, and three `/demos/24frame/` resources. None of the 53 sitemap URLs falls under those disallowed paths.
 - Nine absent meta robots tags are not classified as noindex. Sitemap membership and crawlability are not equivalent to confirmed Google indexation.
@@ -70,7 +70,7 @@ Across the six pages:
 - Each has an inbound anchor from `work.html`: 6/6; the Work source distinguishes three delivered projects (Rafting Parsi, Raika, Hamisa) from three concept showcases (Nova Pet, Takapo, Pari Gold).
 - Title and meta description are present on all six.
 - JSON-LD was not detected in the six captured Case Study HTML files; management's Dec 10 schema QA review also records no JSON-LD on all six. This is an observation, not an automatic defect.
-- No per-URL Search Console URL Inspection record, date, or inspection type was located in the reviewed evidence. The sitemap-level GSC Success/53-discovered record is not a substitute. No new URL Inspection or indexing request was made.
+- Historical per-URL Search Console records were located for Hamisa and Nova Pet in the Item 13 appendix (both `Submitted and indexed`; last crawl 2026-12-07 16:11:41 UTC and 2026-11-23 09:46:12 UTC respectively). No per-URL record was located in the reviewed repository evidence for Rafting Parsi, Raika, Takapo, or Pari Gold. The sitemap-level GSC Success/53-discovered record is not a substitute. No new URL Inspection or indexing request was made.
 
 Full matrix: [B2-C-SIX-CASE-STUDY-MATRIX-2026-12-15.csv](B2-C-SIX-CASE-STUDY-MATRIX-2026-12-15.csv).
 
@@ -86,10 +86,44 @@ Full matrix: [B2-C-SIX-CASE-STUDY-MATRIX-2026-12-15.csv](B2-C-SIX-CASE-STUDY-MAT
 
 Limitations:
 1. Browser automation captured the rendered DOM but did not complete automated click assertions; the owner manually confirmed that Next/Previous changes page numbers and article sets. No additional boundary-state assertions are claimed.
-2. X-Robots-Tag response headers were not captured for the 53 general URLs or six Case Studies; values are unknown, not confirmed absent.
-3. Per-URL GSC Inspection evidence for the six Case Studies was not located. Existing 154 URL Inspection records were not re-run.
+2. X-Robots-Tag was subsequently captured for both the six Case Studies and all 53 sitemap URLs. All 59 responses returned HTTP 200 without that response header; this is a confirmed absence in the captured final responses, not an unknown value. See `Task15-B2-XRobots-Capture-20261215-171455/` and `Task15-B2-XRobots-Capture-20261215-171532/`.
+3. Historical per-URL GSC Inspection evidence is located for 2/6 Case Studies (Hamisa and Nova Pet); it was not located for the other four in the reviewed repository. Existing records were reused; no new URL Inspection was run.
 4. The 2026-12-10 page audit remains the provenance for historical Title/meta/robots fields; the B2 2026-12-15 live audit independently rechecked HTTP/canonical and saved HTML for all 53 sitemap URLs.
 5. The 52-vs-53 RAJ Intelligence parser discrepancy remains historical and unidentified.
 
 ## 6. Final disposition
-B2's three deliverables are prepared and reconciled with explicit provenance and limitations. The evidence addendum [B2-FINAL-EVIDENCE-RECONCILIATION-ADDENDUM-2026-12-15.md](B2-FINAL-EVIDENCE-RECONCILIATION-ADDENDUM-2026-12-15.md) records the final DOM/manual-pagination reconciliation, per-URL evidence links, and X-Robots-Tag provenance. The work is **`ACCEPTED_WITH_LIMITATION` / ready for management review**, not a claim that every optional browser or Search Console test was completed. No production changes, new URL Inspection, sitemap submission, Issue comment, Board transition, or Issue closure occurred.
+B2's three deliverables are prepared and reconciled with explicit provenance and limitations. The evidence addendum [B2-FINAL-EVIDENCE-RECONCILIATION-ADDENDUM-2026-12-15.md](B2-FINAL-EVIDENCE-RECONCILIATION-ADDENDUM-2026-12-15.md) records the final DOM/manual-pagination reconciliation, 59-response X-Robots-Tag captures, and per-URL historical GSC findings. The work is **`ACCEPTED_WITH_LIMITATION` / ready for management review**, not a claim that every optional browser or Search Console test was completed. No production changes, new URL Inspection, sitemap submission, Issue comment, Board transition, or Issue closure occurred.
+
+
+## 7. Final owner-run X-Robots-Tag HTTP captures — 2026-12-15
+
+Two owner-run, read-only PowerShell captures were reviewed in full (Summary, CSV and per-URL raw-header files):
+
+| Capture | URLs | HTTP 200 | X-Robots-Tag present | Absent in final response | Unknown/errors | Redirects |
+|---|---:|---:|---:|---:|---:|---:|
+| Six Case Studies — 17:14:56 +03:30 | 6 | 6 | 0 | 6 | 0 | 0 |
+| Full sitemap set — 17:15:37 +03:30 | 53 | 53 | 0 | 53 | 0 | 0 |
+| **Combined observations** | **59** | **59** | **0** | **59** | **0** | **0** |
+
+All requested URLs equal their final URLs. No request errors occurred. The CSVs report `ABSENT_IN_FINAL_RESPONSE` for every URL and leave the header value empty. This confirms that the X-Robots-Tag response header was absent from the final HTTP responses at capture time. It does **not** mean the pages are noindex: the existing HTML evidence independently records `index, follow` on all six Case Studies and no explicit noindex among the 53 sitemap pages. The absence of this optional HTTP header is not, by itself, an SEO defect.
+
+Evidence:
+- [Six Case Studies capture](Task15-B2-XRobots-Capture-20261215-171455/)
+- [All 53 sitemap URLs capture](Task15-B2-XRobots-Capture-20261215-171532/)
+
+## 8. Historical Google Search Console evidence — six Case Studies
+
+The Item 13 Search Indexation Verification appendix was searched by exact URL. It contains two matching per-URL historical records:
+
+| Case Study | Stored GSC state | Last crawl (UTC) | Evidence |
+|---|---|---|---|
+| Hamisa | Submitted and indexed | 2026-12-07 16:11:41 | Item 13 appendix |
+| Nova Pet | Submitted and indexed | 2026-11-23 09:46:12 | Item 13 appendix |
+| Rafting Parsi | Not located | — | No matching per-URL record in reviewed repository evidence |
+| Raika | Not located | — | No matching per-URL record in reviewed repository evidence |
+| Takapo | Not located | — | No matching per-URL record in reviewed repository evidence |
+| Pari Gold | Not located | — | No matching per-URL record in reviewed repository evidence |
+
+The Item 13 appendix is historical stored URL Inspection evidence. The last-crawl timestamp is not the inspection execution timestamp. Activity 6's ten follow-up calls on 2026-12-12 returned stored results but did not produce newer lastCrawlTime values; they are not described as new crawls. No new URL Inspection, Live Test, indexing request or Search Console mutation was performed for B2.
+
+**GSC evidence coverage: 2/6 found in repository; 4/6 not located.** The four missing records remain an evidence limitation, not proof that Google has never inspected those URLs.
