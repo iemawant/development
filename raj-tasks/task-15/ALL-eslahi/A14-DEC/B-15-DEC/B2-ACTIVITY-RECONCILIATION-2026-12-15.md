@@ -10,8 +10,8 @@ B2's three outputs were reconciled using the existing sitemap, the 2026-12-10 53
 
 | Workstream | Result | Status |
 |---|---|---|
-| B2-a — Sitemap 53 URLs | 53 unique sitemap entries joined to 53 page-audit rows; all 53 HTTP 200, zero redirects, one canonical; no explicit noindex signal observed | `ACCEPTED_WITH_LIMITATION` |
-| B2-b — Blog Hub | Raw HTML saved; 29 distinct article URLs / 58 anchors; source-level pagination reviewed; browser DOM not captured | `ACCEPTED_WITH_LIMITATION` |
+| B2-a — Sitemap 53 URLs | 53 unique sitemap entries joined to 53 live-audit rows and 53 saved HTML captures; all 53 HTTP 200, zero redirects, one matching canonical; no explicit noindex signal observed | `ACCEPTED_WITH_LIMITATION` |
+| B2-b — Blog Hub | Raw HTML and rendered DOM saved; 29 distinct article URLs / 58 article anchors; six visible cards initially; owner manually confirmed Next/Previous change page numbers and article sets | `ACCEPTED_WITH_LIMITATION` |
 | B2-c — Six Case Studies | Six-page HTTP/robots/canonical/sitemap/title/meta/schema matrix prepared; all six linked from Work; per-URL GSC Inspection evidence not located | `ACCEPTED_WITH_LIMITATION` |
 
 ## 2. B2-a — Sitemap / 53 URL matrix
@@ -25,20 +25,20 @@ Source: [owner-downloaded sitemap.xml](../../../ALL-left-evidence/sitemap.xml), 
 - Host: all 53 use `https://rajtm.ir/`.
 - Compared with the archived 50-URL pre-addition list: 50/50 retained, with exactly three approved Blog Hub additions (RI7-151 to RI7-153).
 - The owner-provided Search Console sitemap record reported Status=Success, Last read=2026-12-10, Discovered pages=53. This is sitemap-level discovery, not proof that each URL is indexed.
-- The 2026-12-15 B1 request log records a fresh `GET https://rajtm.ir/sitemap.xml` with HTTP 200 and 9,849 response bytes. The raw XML body was not retained in the B1 capture folder, so the 12/15 body was not independently parsed and its exact loc count is not claimed.
+- The 2026-12-15 B1 request log records a fresh `GET https://rajtm.ir/sitemap.xml` with HTTP 200 and 9,849 response bytes. The subsequent B2 validation also archived `Task15-B2-Full-Validation-20261215-143805/sitemap-depth-0-e9952d70.xml`; its parsed summary reports 53 loc entries, 53 unique and zero duplicates.
 
 ### Per-URL evidence join
-The 53 sitemap URLs were joined to all 53 rows in the owner-run 2026-12-10 `page-audit.csv`; there were zero missing and zero extra rows.
+The historical 2026-12-10 page audit is retained for its original page-level fields. Separately, the B2 live audit contains 53 rows and 53 matching saved HTML captures; the updated matrix joins by exact URL, not by assuming the 2026-12-10 row order.
 - HTTP: 53/53 returned 200.
 - Redirects: 53/53 returned zero redirects; final URL matched the requested URL.
 - Canonical: 53/53 had exactly one canonical; all 53 values matched the requested URL.
 - Meta robots: 44/53 explicitly declared `index, follow` (including one whitespace variant); nine had no meta robots tag.
-- X-Robots-Tag: no value was recorded for any of the 53 rows.
+- X-Robots-Tag: blank in the available live-audit field for all 53 rows; classified as `NOT_CAPTURED / UNKNOWN`, not proof of header absence.
 - No explicit `noindex` signal was observed in the reviewed meta/header fields.
 - The captured `robots.txt` permits `/` and disallows only `/api/`, `/404.html`, `/blogmaker/posts.json`, and three `/demos/24frame/` resources. None of the 53 sitemap URLs falls under those disallowed paths.
 - Nine absent meta robots tags are not classified as noindex. Sitemap membership and crawlability are not equivalent to confirmed Google indexation.
 
-The full per-URL join is [B2-A-53-URL-MATRIX-2026-12-15.csv](B2-A-53-URL-MATRIX-2026-12-15.csv).
+The full per-URL join is [B2-A-53-URL-MATRIX-2026-12-15.csv](B2-A-53-URL-MATRIX-2026-12-15.csv). Each row now points to its URL-keyed live-audit row and matching `html/url-NNN.html` capture. The audit's blank X-Robots-Tag values are classified as not captured/unknown, not as confirmed header absence.
 
 ### Historical 52-vs-53 parser discrepancy
 The Dec 12 RAJ Intelligence audit reports 52 discovered/checked URLs but does not preserve the exact 52 URL identities or raw parser response. The 53-entry downloaded XML and owner-provided Search Console count agree. The one-URL difference remains an unresolved historical parser/reporting discrepancy, not a confirmed sitemap defect. No parser root cause is invented.
@@ -46,7 +46,7 @@ The Dec 12 RAJ Intelligence audit reports 52 discovered/checked URLs but does no
 ## 3. B2-b — Blog Hub
 See [B2-b detailed reconciliation](B2-B-BLOG-HUB-RECONCILIATION-2026-12-15.md) and [29-article link manifest](B2-B-BLOG-HUB-LINK-MANIFEST-2026-12-15.csv).
 
-The 2026-12-15 B1 capture provides a non-empty raw HTML file for `https://rajtm.ir/blog.html` (HTTP 200; response body 41,633 bytes). It contains 29 article cards, 29 distinct article URLs and 58 article anchors. The 18-article expectation in the plan is stale relative to this capture. All 29 article destinations are present in the 53-URL sitemap and have at least one inbound link from Blog Hub.
+The 2026-12-15 B1 capture provides a non-empty raw HTML file for `https://rajtm.ir/blog.html` (HTTP 200; response body 41,633 bytes). It contains 29 article cards, 29 distinct article URLs and 58 article anchors. The B2 browser DOM capture completed with `document.readyState=complete`, identified 29 candidate cards and six visible cards on the initial page. The owner subsequently manually confirmed that Next/Previous changes both the page number and displayed article set. The 18-article expectation in the plan is stale relative to the live capture. All 29 article destinations are present in the 53-URL sitemap.
 
 The source implements six cards per page and calculates five pages. However, the browser-rendered DOM and actual page-turn interactions were not captured. The markup also contains stale inline `onclick` references to an undefined `goToPage` and an IIFE-scoped `currentPage`; separate event listeners are present. This is a confirmed source-level reference defect, while its runtime effect remains untested. A local-only cleanup is recommended; no production edit was made.
 
@@ -85,11 +85,11 @@ Full matrix: [B2-C-SIX-CASE-STUDY-MATRIX-2026-12-15.csv](B2-C-SIX-CASE-STUDY-MAT
 | Management Issue comment 7589548402 | 2026-12-10 | Schema QA: no JSON-LD in six Case Study pages |
 
 Limitations:
-1. Browser-rendered Blog Hub DOM and real pagination click behavior remain `NOT_TESTED`.
-2. Latest 2026-12-15 sitemap response body was not archived; 53-entry parsing is grounded in the 2026-12-12 downloaded XML, not a parse of the 12/15 response.
+1. Browser automation captured the rendered DOM but did not complete automated click assertions; the owner manually confirmed that Next/Previous changes page numbers and article sets. No additional boundary-state assertions are claimed.
+2. X-Robots-Tag response headers were not captured for the 53 general URLs or six Case Studies; values are unknown, not confirmed absent.
 3. Per-URL GSC Inspection evidence for the six Case Studies was not located. Existing 154 URL Inspection records were not re-run.
-4. Page-level HTTP/canonical/robots evidence is from 2026-12-10; it is joined to the 2026-12-12 sitemap inventory. No claim is made that these are new 2026-12-15 per-page checks.
+4. The 2026-12-10 page audit remains the provenance for historical Title/meta/robots fields; the B2 2026-12-15 live audit independently rechecked HTTP/canonical and saved HTML for all 53 sitemap URLs.
 5. The 52-vs-53 RAJ Intelligence parser discrepancy remains historical and unidentified.
 
 ## 6. Final disposition
-B2's three deliverables are prepared and reconciled with explicit provenance and limitations. The work is **`ACCEPTED_WITH_LIMITATION` / ready for management review**, not a claim that every optional browser or Search Console test was completed. No production changes, new URL Inspection, sitemap submission, Issue comment, Board transition, or Issue closure occurred.
+B2's three deliverables are prepared and reconciled with explicit provenance and limitations. The evidence addendum [B2-FINAL-EVIDENCE-RECONCILIATION-ADDENDUM-2026-12-15.md](B2-FINAL-EVIDENCE-RECONCILIATION-ADDENDUM-2026-12-15.md) records the final DOM/manual-pagination reconciliation, per-URL evidence links, and X-Robots-Tag provenance. The work is **`ACCEPTED_WITH_LIMITATION` / ready for management review**, not a claim that every optional browser or Search Console test was completed. No production changes, new URL Inspection, sitemap submission, Issue comment, Board transition, or Issue closure occurred.
