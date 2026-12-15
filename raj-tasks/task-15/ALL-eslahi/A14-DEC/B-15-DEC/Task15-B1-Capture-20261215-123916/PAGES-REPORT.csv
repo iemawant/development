@@ -1,7 +1,0 @@
-﻿"PageId","PageName","Url","SelectedFinalUrl","HTTPStatus","BodyBytes","CaptureStatus","RawHtmlFile","FirstDurationMs","RepeatDurationMs"
-"HOME","Home","https://rajtm.ir/","https://rajtm.ir/",,"0","INCOMPLETE","html\HOME.html","223.7","207.64"
-"SERVICES","Services","https://rajtm.ir/services.html","https://rajtm.ir/services.html",,"0","INCOMPLETE","html\SERVICES.html","228.23","225.01"
-"WORK","Work","https://rajtm.ir/work.html","https://rajtm.ir/work.html",,"0","INCOMPLETE","html\WORK.html","226.27","189.28"
-"BLOG_HUB","Blog Hub","https://rajtm.ir/blog.html","https://rajtm.ir/blog.html",,"0","INCOMPLETE","html\BLOG_HUB.html","198.68","212.95"
-"BLOG_ARTICLE","One Blog Article","https://rajtm.ir/blog/digital-investment-roi.html","https://rajtm.ir/blog/digital-investment-roi.html",,"0","INCOMPLETE","html\BLOG_ARTICLE.html","217.45","201.18"
-"CASE_STUDY","One Case Study","https://rajtm.ir/case-studies/rafting-parsi.html","https://rajtm.ir/case-studies/rafting-parsi.html",,"0","INCOMPLETE","html\CASE_STUDY.html","214.8","214.89"
