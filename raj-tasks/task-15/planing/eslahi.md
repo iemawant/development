@@ -218,6 +218,16 @@
 
 **معیار پذیرش:** وضعیت صفحات مهم و صفحات یتیم/بدون شاهد روشن شود؛ ادعای graph کامل یا تستی که اجرا نشده مطرح نشود. گراف ۳۲ صفحه و ledger ۱۳۸ مقصد تکرار نشود.
 
+### B2 — Execution record (2026-12-15)
+- وضعیت نهایی مستندات: `ACCEPTED_WITH_LIMITATION`؛ سه حوزه Sitemap، Blog Hub و شش Case Study بررسی و مستند شدند.
+- B2-a: ۵۳ URL با URL-keyed live-audit و HTML capture تطبیق داده شدند؛ ۵۳/۵۳ HTTP 200، بدون Redirect و با یک Canonical منطبق. X-Robots-Tag در شواهد موجود Capture نشده و `UNKNOWN` باقی می‌ماند.
+- B2-b: Raw HTML و DOM capture موجود است؛ ۲۹ مقاله واقعی و ۵۸ لینک عنوان/CTA شناسایی شدند؛ ۲۹ مقصد در Sitemap هستند. مالک سایت به‌صورت دستی تأیید کرد Next/Previous شماره صفحه و مجموعه مقالات را تغییر می‌دهد. نتیجه به‌عنوان `OWNER_MANUAL_TEST = PASS` ثبت شد.
+- B2-c: هر شش Case Study از نظر HTTP، Redirect، Canonical، Meta Robots، Sitemap، Title، Description، Schema و لینک ورودی Work بررسی شدند. X-Robots-Tag و per-URL GSC Inspection evidence در مدارک موجود قابل تأیید نیستند.
+- انحراف روش: Audit زنده ۵۳ URL مجدداً اجرا شد، با وجود اینکه روش سند بررسی هدفمند خلأها را ترجیح می‌داد؛ این موضوع به‌عنوان تأیید اضافی ثبت شد.
+- محدودیت‌ها: X-Robots-Tag برای ۵۳ URL و شش Case Study ثبت نشده؛ شواهد per-URL GSC Inspection برای شش Case Study پیدا نشد؛ اختلاف تاریخی ۵۲/۵۳ همچنان بدون علت قطعی است.
+- مستند تکمیلی: `B2-FINAL-EVIDENCE-RECONCILIATION-ADDENDUM-2026-12-15.md` در پوشه شواهد B-15-DEC.
+- هیچ تغییر Production، درخواست Indexing، URL Inspection جدید، Issue comment یا Board transition انجام نشد.
+
 ---
 
 # بسته C — P1/P2: Change Control، اصلاح گزارش‌ها و تحویل نهایی
