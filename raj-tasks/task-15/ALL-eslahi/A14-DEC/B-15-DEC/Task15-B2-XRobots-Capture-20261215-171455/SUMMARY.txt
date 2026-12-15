@@ -1,0 +1,12 @@
+﻿Task 15 - B2 - X-Robots-Tag Capture
+Capture time: 2026-12-15T17:14:56.6435492+03:30
+Total URLs: 6
+Header present: 0
+Header absent in final HTTP response: 6
+Unknown / request errors: 0
+
+No production changes were made.
+No Search Console actions were performed.
+
+Results: XROBOTS-RESULTS.csv
+Raw headers: headers/

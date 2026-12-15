@@ -1,0 +1,9 @@
+﻿Requested-URL: https://rajtm.ir/case-studies/nova-pet.html
+Final-URL: https://rajtm.ir/case-studies/nova-pet.html
+HTTP-Status: 200
+Redirected: False
+X-Robots-Tag-Status: ABSENT_IN_FINAL_RESPONSE
+X-Robots-Tag-Value: 
+Capture-Time: 2026-12-15T17:14:56.3681409+03:30
+
+----- RESPONSE HEADERS -----

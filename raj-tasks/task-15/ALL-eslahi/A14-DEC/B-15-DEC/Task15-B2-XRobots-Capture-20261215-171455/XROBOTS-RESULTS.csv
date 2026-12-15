@@ -1,0 +1,7 @@
+﻿"RequestedURL","FinalURL","HTTPStatus","Redirected","XRobotsTagStatus","XRobotsTagValue","Error","HeaderFile"
+"https://rajtm.ir/case-studies/hamisa.html","https://rajtm.ir/case-studies/hamisa.html","200","False","ABSENT_IN_FINAL_RESPONSE",,,"headers/rajtm.ir_case-studies_hamisa.html.txt"
+"https://rajtm.ir/case-studies/nova-pet.html","https://rajtm.ir/case-studies/nova-pet.html","200","False","ABSENT_IN_FINAL_RESPONSE",,,"headers/rajtm.ir_case-studies_nova-pet.html.txt"
+"https://rajtm.ir/case-studies/pari-gold.html","https://rajtm.ir/case-studies/pari-gold.html","200","False","ABSENT_IN_FINAL_RESPONSE",,,"headers/rajtm.ir_case-studies_pari-gold.html.txt"
+"https://rajtm.ir/case-studies/rafting-parsi.html","https://rajtm.ir/case-studies/rafting-parsi.html","200","False","ABSENT_IN_FINAL_RESPONSE",,,"headers/rajtm.ir_case-studies_rafting-parsi.html.txt"
+"https://rajtm.ir/case-studies/raika.html","https://rajtm.ir/case-studies/raika.html","200","False","ABSENT_IN_FINAL_RESPONSE",,,"headers/rajtm.ir_case-studies_raika.html.txt"
+"https://rajtm.ir/case-studies/takapo.html","https://rajtm.ir/case-studies/takapo.html","200","False","ABSENT_IN_FINAL_RESPONSE",,,"headers/rajtm.ir_case-studies_takapo.html.txt"
