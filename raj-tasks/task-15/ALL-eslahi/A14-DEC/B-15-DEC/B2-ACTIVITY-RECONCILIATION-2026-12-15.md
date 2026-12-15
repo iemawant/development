@@ -38,7 +38,7 @@ The historical 2026-12-10 page audit is retained for its original page-level fie
 - The captured `robots.txt` permits `/` and disallows only `/api/`, `/404.html`, `/blogmaker/posts.json`, and three `/demos/24frame/` resources. None of the 53 sitemap URLs falls under those disallowed paths.
 - Nine absent meta robots tags are not classified as noindex. Sitemap membership and crawlability are not equivalent to confirmed Google indexation.
 
-The full per-URL join is [B2-A-53-URL-MATRIX-2026-12-15.csv](B2-A-53-URL-MATRIX-2026-12-15.csv). Each row now points to its URL-keyed live-audit row and matching `html/url-NNN.html` capture. The audit's blank X-Robots-Tag values are classified as not captured/unknown, not as confirmed header absence.
+The full per-URL join is [B2-A-53-URL-MATRIX-2026-12-15.csv](B2-A-53-URL-MATRIX-2026-12-15.csv). Each row now points to its URL-keyed live-audit row and matching `html/url-NNN.html` capture. The live-audit CSV's blank X-Robots-Tag column is superseded for header status by the two later owner-run raw-header captures described in Section 7; those captures confirm absence in all 59 final responses.
 
 ### Historical 52-vs-53 parser discrepancy
 The Dec 12 RAJ Intelligence audit reports 52 discovered/checked URLs but does not preserve the exact 52 URL identities or raw parser response. The 53-entry downloaded XML and owner-provided Search Console count agree. The one-URL difference remains an unresolved historical parser/reporting discrepancy, not a confirmed sitemap defect. No parser root cause is invented.
@@ -48,7 +48,7 @@ See [B2-b detailed reconciliation](B2-B-BLOG-HUB-RECONCILIATION-2026-12-15.md) a
 
 The 2026-12-15 B1 capture provides a non-empty raw HTML file for `https://rajtm.ir/blog.html` (HTTP 200; response body 41,633 bytes). It contains 29 article cards, 29 distinct article URLs and 58 article anchors. The B2 browser DOM capture completed with `document.readyState=complete`, identified 29 candidate cards and six visible cards on the initial page. The owner subsequently manually confirmed that Next/Previous changes both the page number and displayed article set. The 18-article expectation in the plan is stale relative to the live capture. All 29 article destinations are present in the 53-URL sitemap.
 
-The source implements six cards per page and calculates five pages. The rendered DOM capture identifies 29 candidate article cards and six initially visible cards. The owner manually confirmed that Next/Previous changes both the page number and displayed article set. No Production change was made.
+The source implements six cards per page and calculates five pages (29 cards total: 6/6/6/6/5). The rendered DOM capture identifies 29 candidate article cards and six initially visible cards. The owner manually confirmed that Next/Previous changes both the page number and displayed article set. Automated click and boundary-state assertions remain pending; a separate read-only browser test script is being provided to the owner. No Production change was made.
 
 ## 4. B2-c — Six Case Studies
 Source: 2026-12-10 owner-run `page-audit.csv`, `same-host-links.csv`, 2026-12-12 sitemap XML, and management's schema QA review in [Issue #15 comment 7589548402](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/15#issuecomment-7589548402).
@@ -86,13 +86,13 @@ Full matrix: [B2-C-SIX-CASE-STUDY-MATRIX-2026-12-15.csv](B2-C-SIX-CASE-STUDY-MAT
 
 Limitations:
 1. Browser automation captured the rendered DOM but did not complete automated click assertions; the owner manually confirmed that Next/Previous changes page numbers and article sets. No additional boundary-state assertions are claimed.
-2. X-Robots-Tag was subsequently captured for both the six Case Studies and all 53 sitemap URLs. All 59 responses returned HTTP 200 without that response header; this is a confirmed absence in the captured final responses, not an unknown value. See `Task15-B2-XRobots-Capture-20261215-171455/` and `Task15-B2-XRobots-Capture-20261215-171532/`.
-3. Historical per-URL GSC Inspection evidence is located for 2/6 Case Studies (Hamisa and Nova Pet); it was not located for the other four in the reviewed repository. Existing records were reused; no new URL Inspection was run.
+2. X-Robots-Tag was captured for both the six Case Studies and all 53 sitemap URLs. All 59 responses returned HTTP 200 without that response header; this is a confirmed absence in the captured final responses, not an unknown value. See `Task15-B2-XRobots-Capture-20261215-171455/` and `Task15-B2-XRobots-Capture-20261215-171532/`.
+3. Historical per-URL GSC Inspection evidence is located for 2/6 Case Studies (Hamisa and Nova Pet); for Rafting Parsi, Raika, Takapo and Pari Gold it is `NOT_LOCATED_IN_REVIEWED_REPOSITORY_EVIDENCE`. This is a declared evidence limitation, not proof that Google never inspected those URLs. Existing records were reused; no new URL Inspection was run.
 4. The 2026-12-10 page audit remains the provenance for historical Title/meta/robots fields; the B2 2026-12-15 live audit independently rechecked HTTP/canonical and saved HTML for all 53 sitemap URLs.
 5. The 52-vs-53 RAJ Intelligence parser discrepancy remains historical and unidentified.
 
 ## 6. Final disposition
-B2's three deliverables are prepared and reconciled with explicit provenance and limitations. The evidence addendum [B2-FINAL-EVIDENCE-RECONCILIATION-ADDENDUM-2026-12-15.md](B2-FINAL-EVIDENCE-RECONCILIATION-ADDENDUM-2026-12-15.md) records the final DOM/manual-pagination reconciliation, 59-response X-Robots-Tag captures, and per-URL historical GSC findings. The work is **`ACCEPTED_WITH_LIMITATION` / ready for management review**, not a claim that every optional browser or Search Console test was completed. No production changes, new URL Inspection, sitemap submission, Issue comment, Board transition, or Issue closure occurred.
+B2's three deliverables are prepared and reconciled with explicit provenance and limitations. The evidence addendum [B2-FINAL-EVIDENCE-RECONCILIATION-ADDENDUM-2026-12-15.md](B2-FINAL-EVIDENCE-RECONCILIATION-ADDENDUM-2026-12-15.md) records the final DOM/manual-pagination reconciliation, 59-response X-Robots-Tag captures, and per-URL historical GSC findings. The work is **`ACCEPTED_WITH_LIMITATION` / ready for management review**. The only remaining B2 evidence limitation is the four historical per-URL GSC records not located in the reviewed repository and the pending automated pagination click/boundary test; neither is represented as a successful test. No production changes, new URL Inspection, sitemap submission, Issue comment, Board transition, or Issue closure occurred.
 
 
 ## 7. Final owner-run X-Robots-Tag HTTP captures — 2026-12-15
