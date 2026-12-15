@@ -1,14 +1,14 @@
 # B2-b — Blog Hub source, links and pagination reconciliation
 **Execution date:** 2026-12-15  
 **Primary source:** B1 owner-run capture generated 2026-12-15 12:54:31 +03:30  
-**Status:** `ACCEPTED_WITH_LIMITATION`  
+**Status:** `ACCEPTED_WITH_LIMITATION` (raw HTML + DOM captured; pagination manually verified by owner)  
 **Production changes:** None
 
 ## Evidence and capture provenance
 - Raw HTML: [BLOG_HUB.html](Task15-B1-Capture-20261215-125413/html/BLOG_HUB.html), Git blob SHA `1291b6e2779c03f1aa2adf12eaff705dfe5df0a2`.
 - B1 page report: [PAGES-REPORT.csv](Task15-B1-Capture-20261215-125413/PAGES-REPORT.csv), Blog Hub HTTP 200, 41,633 response bytes, final URL unchanged.
 - The HTML file is a real saved response, not an empty or zero-byte capture.
-- Browser-rendered DOM was not captured in this environment. Therefore the DOM-specific requirement remains `NOT_TESTED`; raw HTML evidence is delivered separately and is not represented as a DOM capture.
+- Rendered DOM: [B2-B-real-browser-results.json](Task15-B2-Full-Validation-20261215-143805/browser/B2-B-real-browser-results.json). The capture records `document.readyState=complete`, 29 candidate article cards, six visible cards on the initial page, and the rendered pagination indicator `صفحه 1 از 5`.
 
 ## Article link inventory
 The current raw HTML contains **29 article cards**, not 18:
@@ -42,6 +42,8 @@ The captured button markup also retains inline handlers `goToPage(currentPage - 
 - Raw HTML: `PASS` (non-empty, saved, hash-addressable).
 - 29 unique article hrefs and 58 title/CTA anchors: `PASS`.
 - Pagination implementation: source inspected; 5-page calculation and controls present.
-- Browser DOM after render / actual Previous-Next clicks: `NOT_TESTED`.
-- Stale inline event-handler references: `FINDING_CONFIRMED` at source level; runtime impact unverified.
-- Overall: `ACCEPTED_WITH_LIMITATION`.
+- Browser DOM after render: `PASS` (saved capture; 29 candidates, six initially visible).
+- Owner manual Next/Previous test: `PASS` (page number and article set change).
+- Automated click assertions / individual boundary-state checks: not claimed.
+- Raw-vs-DOM reconciliation: both identify the same 29 article cards/destinations; DOM additionally includes navigation/footer and other non-article anchors, which are excluded from the article manifest.
+- Overall: `ACCEPTED_WITH_LIMITATION`, with GSC and header-evidence limits tracked separately.
