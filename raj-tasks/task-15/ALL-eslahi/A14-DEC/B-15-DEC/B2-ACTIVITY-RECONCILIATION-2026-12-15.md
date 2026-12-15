@@ -55,12 +55,12 @@ Source: 2026-12-10 owner-run `page-audit.csv`, `same-host-links.csv`, 2026-12-12
 
 | Case Study | HTTP / Redirect | Canonical | Robots | Sitemap | Work inbound link | Schema observation |
 |---|---|---|---|---|---|---|
-| مطالعه موردی رفتینگ پارسی؛ بازطراحی و توسعه وب‌سایت گردشگری | 200 / 0 | 1 self | index, follow | YES | 1 | NO_JSONLD_DETECTED |
-| طراحی منوی دیجیتال کافه رایکا؛ تجربه اجرایی راژ | 200 / 0 | 1 self | index, follow | YES | 1 | NO_JSONLD_DETECTED |
-| مطالعه موردی رستوران باغ همیسا؛ طراحی هویت بصری و توسعه وب‌سایت چندبخشی | 200 / 0 | 1 self | index, follow | YES | 1 | NO_JSONLD_DETECTED |
-| نمونه طراحی سایت پت‌شاپ و خدمات حیوانات خانگی | نوا پت – راژ | 200 / 0 | 1 self | index, follow | YES | 1 | NO_JSONLD_DETECTED |
-| Takapo؛ طراحی مفهومی یک تجربه فروشگاهی تعاملی برای پوشاک ورزشی | 200 / 0 | 1 self | index, follow | YES | 1 | NO_JSONLD_DETECTED |
-| پروژه مفهومی Pari Gold؛ طراحی فروشگاه دیجیتال طلا و جواهر | 200 / 0 | 1 self | index, follow | YES | 1 | NO_JSONLD_DETECTED |
+| Rafting Parsi | 200 / 0 | 1 self | index, follow | YES | 1 | No JSON-LD detected |
+| Raika | 200 / 0 | 1 self | index, follow | YES | 1 | No JSON-LD detected |
+| Hamisa | 200 / 0 | 1 self | index, follow | YES | 1 | No JSON-LD detected |
+| Nova Pet | 200 / 0 | 1 self | index, follow | YES | 1 | No JSON-LD detected |
+| Takapo | 200 / 0 | 1 self | index, follow | YES | 1 | No JSON-LD detected |
+| Pari Gold | 200 / 0 | 1 self | index, follow | YES | 1 | No JSON-LD detected |
 
 Across the six pages:
 - HTTP 200 and zero redirects: 6/6.
