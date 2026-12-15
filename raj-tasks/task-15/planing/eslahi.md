@@ -218,15 +218,16 @@
 
 **معیار پذیرش:** وضعیت صفحات مهم و صفحات یتیم/بدون شاهد روشن شود؛ ادعای graph کامل یا تستی که اجرا نشده مطرح نشود. گراف ۳۲ صفحه و ledger ۱۳۸ مقصد تکرار نشود.
 
-### B2 — Execution record (2026-12-15)
-- وضعیت نهایی مستندات: `ACCEPTED_WITH_LIMITATION`؛ سه حوزه Sitemap، Blog Hub و شش Case Study بررسی و مستند شدند.
-- B2-a: ۵۳ URL با URL-keyed live-audit و HTML capture تطبیق داده شدند؛ ۵۳/۵۳ HTTP 200، بدون Redirect و با یک Canonical منطبق. X-Robots-Tag در شواهد موجود Capture نشده و `UNKNOWN` باقی می‌ماند.
-- B2-b: Raw HTML و DOM capture موجود است؛ ۲۹ مقاله واقعی و ۵۸ لینک عنوان/CTA شناسایی شدند؛ ۲۹ مقصد در Sitemap هستند. مالک سایت به‌صورت دستی تأیید کرد Next/Previous شماره صفحه و مجموعه مقالات را تغییر می‌دهد. نتیجه به‌عنوان `OWNER_MANUAL_TEST = PASS` ثبت شد.
-- B2-c: هر شش Case Study از نظر HTTP، Redirect، Canonical، Meta Robots، Sitemap، Title، Description، Schema و لینک ورودی Work بررسی شدند. X-Robots-Tag و per-URL GSC Inspection evidence در مدارک موجود قابل تأیید نیستند.
-- انحراف روش: Audit زنده ۵۳ URL مجدداً اجرا شد، با وجود اینکه روش سند بررسی هدفمند خلأها را ترجیح می‌داد؛ این موضوع به‌عنوان تأیید اضافی ثبت شد.
-- محدودیت‌ها: X-Robots-Tag برای ۵۳ URL و شش Case Study ثبت نشده؛ شواهد per-URL GSC Inspection برای شش Case Study پیدا نشد؛ اختلاف تاریخی ۵۲/۵۳ همچنان بدون علت قطعی است.
-- مستند تکمیلی: `B2-FINAL-EVIDENCE-RECONCILIATION-ADDENDUM-2026-12-15.md` در پوشه شواهد B-15-DEC.
-- هیچ تغییر Production، درخواست Indexing، URL Inspection جدید، Issue comment یا Board transition انجام نشد.
+### B2 — Execution record (2026-12-15; reconciled 2026-12-15)
+- وضعیت مستندات: `ACCEPTED_WITH_LIMITATION`؛ سه خروجی Sitemap، Blog Hub و شش Case Study با شواهد موجود تطبیق داده شدند.
+- B2-a: ۵۳ URL یکتای Sitemap با live-audit و HTML capture تطبیق داده شدند؛ ۵۳/۵۳ HTTP 200، بدون Redirect و با Canonical منطبق. دو Capture مستقل هدر در ۱۵ دسامبر، ۶/۶ Case Study و ۵۳/۵۳ URL Sitemap را پوشش دادند؛ در مجموع X-Robots-Tag در ۵۹/۵۹ پاسخ نهایی غایب بود (`ABSENT_IN_FINAL_RESPONSE`). این نبود هدر به‌تنهایی noindex یا نقص SEO نیست.
+- B2-b: Raw HTML و DOM capture معتبر موجود است؛ ۲۹ مقاله، ۵۸ لینک عنوان/CTA و ۲۹ مقصد یکتا ثبت شده‌اند؛ هر ۲۹ مقصد در Sitemap هستند. شش کارت در هر صفحه و پنج صفحه محاسبه می‌شود. تست دستی مالک، تغییر شماره صفحه و مجموعه مقاله را تأیید کرده است. تست خودکار کلیک‌ها و حالت‌های مرزی هنوز اجرا/تأیید نشده؛ اسکریپت مستقل آن آماده تحویل به مالک است.
+- B2-c: هر شش Case Study از نظر HTTP، Redirect، Canonical، Meta Robots، Sitemap، Title، Description، Schema، X-Robots-Tag و لینک ورودی Work بررسی شدند. سابقه per-URL GSC برای Hamisa و Nova Pet در پیوست Item 13 پیدا شد؛ برای Rafting Parsi، Raika، Takapo و Pari Gold در شواهد مخزن پیدا نشد.
+- محدودیت GSC: پوشش سابقه per-URL برابر ۲/۶ است؛ چهار سابقه با برچسب `NOT_LOCATED_IN_REVIEWED_REPOSITORY_EVIDENCE` محدودیت شواهد محسوب می‌شوند، نه اثبات عدم بازرسی Google. هیچ URL Inspection، Live Test یا درخواست Indexing جدید مجاز یا اجرا نشده است.
+- اختلاف تاریخی ۵۲/۵۳: طبق قاعده همین سند، اختلاف parser قدیمی حفظ می‌شود؛ XML دانلودشده و گزارش Sitemap در Search Console هر دو ۵۳ را نشان می‌دهند. علت اختلاف قدیمی در شواهد موجود قابل تعیین نیست و این مورد به‌عنوان محدودیت تاریخی ثبت می‌شود، نه نقص اثبات‌شده Sitemap.
+- انحراف روش: Audit زنده ۵۳ URL مجدداً اجرا شد، با وجود اینکه روش سند بررسی هدفمند خلأها را ترجیح می‌داد؛ این تأیید اضافی به‌عنوان انحراف روش افشا شده است.
+- مستندات مرجع: `B2-ACTIVITY-RECONCILIATION-2026-12-15.md`، `B2-FINAL-EVIDENCE-RECONCILIATION-ADDENDUM-2026-12-15.md` و ماتریس Case Study در پوشه B-15-DEC.
+- هیچ تغییر Production، Search Console mutation، Issue comment، Board transition یا بستن Issue انجام نشد.
 
 ---
 
