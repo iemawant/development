@@ -1,0 +1,16 @@
+TASK 15 - B1
+Independent Encoding and Persian Text Validation
+
+Run: 20261215-131707
+Pages tested: 6
+Basic technical passes: 1
+Pages requiring review: 5
+
+Important:
+- StrictUtf8Valid checks whether the captured response bytes are valid UTF-8.
+- MetaUtf8Count checks the number of UTF-8 charset declarations.
+- MojibakeHeuristicCount is a warning heuristic, not a standalone failure.
+- Text samples are extracted from MAIN when available, otherwise BODY.
+- This test does not prove semantic correctness or browser DOM rendering.
+- Compare TEXT-SAMPLES.txt with the actual visible page before final acceptance.
+- No production configuration or content was changed.
