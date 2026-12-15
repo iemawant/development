@@ -1,0 +1,202 @@
+﻿{
+    "Test":  "Task 15 B2 Blog Hub Pagination",
+    "URL":  "https://rajtm.ir/blog.html",
+    "ExecutedAt":  "2026-12-15T17:30:16.5060029+03:30",
+    "Browser":  "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "ExpectedArticleCards":  29,
+    "CardsPerPage":  6,
+    "ExpectedPages":  5,
+    "ExpectedPageCounts":  [
+                               6,
+                               6,
+                               6,
+                               6,
+                               5
+                           ],
+    "TotalAssertions":  20,
+    "PassedAssertions":  20,
+    "FailedAssertions":  0,
+    "Overall":  "PASS",
+    "PageSnapshots":  [
+                          {
+                              "Page":  1,
+                              "PageInfo":  "صفحه 1 از 5",
+                              "VisibleCount":  6,
+                              "ArticleUrls":  [
+                                                  "https://rajtm.ir/blog/digital-investment-roi.html",
+                                                  "https://rajtm.ir/blog/seo-vs-geo.html",
+                                                  "https://rajtm.ir/blog/google-customer-acquisition.html",
+                                                  "https://rajtm.ir/blog/ai-brand-visibility.html",
+                                                  "https://rajtm.ir/blog/business-systemization.html",
+                                                  "https://rajtm.ir/blog/customer-management-sales-follow-up.html"
+                                              ],
+                              "PreviousDisabled":  true,
+                              "NextDisabled":  false
+                          },
+                          {
+                              "Page":  2,
+                              "PageInfo":  "صفحه 2 از 5",
+                              "VisibleCount":  6,
+                              "ArticleUrls":  [
+                                                  "https://rajtm.ir/blog/business-process-automation-selection.html",
+                                                  "https://rajtm.ir/blog/business-growth-plan.html",
+                                                  "https://rajtm.ir/blog/business-investment-roi-guide.html",
+                                                  "https://rajtm.ir/blog/business-progress-kpis.html",
+                                                  "https://rajtm.ir/blog/better-performance-with-fewer-resources.html",
+                                                  "https://rajtm.ir/blog/branding-marketing-systemization-priority.html"
+                                              ],
+                              "PreviousDisabled":  false,
+                              "NextDisabled":  false
+                          },
+                          {
+                              "Page":  3,
+                              "PageInfo":  "صفحه 3 از 5",
+                              "VisibleCount":  6,
+                              "ArticleUrls":  [
+                                                  "https://rajtm.ir/blog/business-consulting-vs-execution.html",
+                                                  "https://rajtm.ir/blog/one-company-or-multiple-service-providers.html",
+                                                  "https://rajtm.ir/blog/digital-transformation-planning.html",
+                                                  "https://rajtm.ir/blog/where-to-start-business-growth.html",
+                                                  "https://rajtm.ir/blog/differentiate-brand-from-competitors.html",
+                                                  "https://rajtm.ir/blog/does-my-business-need-a-website.html"
+                                              ],
+                              "PreviousDisabled":  false,
+                              "NextDisabled":  false
+                          },
+                          {
+                              "Page":  4,
+                              "PageInfo":  "صفحه 4 از 5",
+                              "VisibleCount":  6,
+                              "ArticleUrls":  [
+                                                  "https://rajtm.ir/blog/why-smaller-competitors-get-more-customers.html",
+                                                  "https://rajtm.ir/blog/business-development-transformation-signs.html",
+                                                  "https://rajtm.ir/blog/business-growth-barriers.html",
+                                                  "https://rajtm.ir/blog/website-customer-acquisition-conversion-guide.html",
+                                                  "https://rajtm.ir/blog/business-process-automation-guide.html",
+                                                  "https://rajtm.ir/blog/crm-what-is-when-business-needs-it.html"
+                                              ],
+                              "PreviousDisabled":  false,
+                              "NextDisabled":  false
+                          },
+                          {
+                              "Page":  5,
+                              "PageInfo":  "صفحه 5 از 5",
+                              "VisibleCount":  5,
+                              "ArticleUrls":  [
+                                                  "https://rajtm.ir/blog/logo-visual-identity-branding-difference.html",
+                                                  "https://rajtm.ir/blog/business-website-type-guide.html",
+                                                  "https://rajtm.ir/blog/hazine-tarahi-site.html",
+                                                  "https://rajtm.ir/blog/sabt-kasbokar-google-map-neshan-balad.html",
+                                                  "https://rajtm.ir/blog/menu-online-ya-site-cafe.html"
+                                              ],
+                              "PreviousDisabled":  false,
+                              "NextDisabled":  true
+                          }
+                      ],
+    "Assertions":  [
+                       {
+                           "Check":  "Initial render and article count",
+                           "Result":  "PASS",
+                           "Details":  "29 cards; 5 pages; صفحه 1 از 5"
+                       },
+                       {
+                           "Check":  "Initial boundary state",
+                           "Result":  "PASS",
+                           "Details":  "Previous disabled=True; Next disabled=False"
+                       },
+                       {
+                           "Check":  "Page 1 visible-card count",
+                           "Result":  "PASS",
+                           "Details":  "Expected 6; observed 6"
+                       },
+                       {
+                           "Check":  "Page 1 article href extraction",
+                           "Result":  "PASS",
+                           "Details":  "Extracted 6/6 visible article URLs"
+                       },
+                       {
+                           "Check":  "Page 1 Next enabled",
+                           "Result":  "PASS",
+                           "Details":  "Next disabled=False"
+                       },
+                       {
+                           "Check":  "Page 2 visible-card count",
+                           "Result":  "PASS",
+                           "Details":  "Expected 6; observed 6"
+                       },
+                       {
+                           "Check":  "Page 2 article href extraction",
+                           "Result":  "PASS",
+                           "Details":  "Extracted 6/6 visible article URLs"
+                       },
+                       {
+                           "Check":  "Page 2 Next enabled",
+                           "Result":  "PASS",
+                           "Details":  "Next disabled=False"
+                       },
+                       {
+                           "Check":  "Page 3 visible-card count",
+                           "Result":  "PASS",
+                           "Details":  "Expected 6; observed 6"
+                       },
+                       {
+                           "Check":  "Page 3 article href extraction",
+                           "Result":  "PASS",
+                           "Details":  "Extracted 6/6 visible article URLs"
+                       },
+                       {
+                           "Check":  "Page 3 Next enabled",
+                           "Result":  "PASS",
+                           "Details":  "Next disabled=False"
+                       },
+                       {
+                           "Check":  "Page 4 visible-card count",
+                           "Result":  "PASS",
+                           "Details":  "Expected 6; observed 6"
+                       },
+                       {
+                           "Check":  "Page 4 article href extraction",
+                           "Result":  "PASS",
+                           "Details":  "Extracted 6/6 visible article URLs"
+                       },
+                       {
+                           "Check":  "Page 4 Next enabled",
+                           "Result":  "PASS",
+                           "Details":  "Next disabled=False"
+                       },
+                       {
+                           "Check":  "Page 5 visible-card count",
+                           "Result":  "PASS",
+                           "Details":  "Expected 5; observed 5"
+                       },
+                       {
+                           "Check":  "Page 5 article href extraction",
+                           "Result":  "PASS",
+                           "Details":  "Extracted 5/5 visible article URLs"
+                       },
+                       {
+                           "Check":  "Last-page boundary state",
+                           "Result":  "PASS",
+                           "Details":  "Previous disabled=False; Next disabled=True"
+                       },
+                       {
+                           "Check":  "No missing or duplicate article across pages",
+                           "Result":  "PASS",
+                           "Details":  "Collected 29 URLs; unique 29; expected 29"
+                       },
+                       {
+                           "Check":  "Disabled Next does not advance",
+                           "Result":  "PASS",
+                           "Details":  "Before=\u0027صفحه 5 از 5\u0027; after=\u0027صفحه 5 از 5\u0027"
+                       },
+                       {
+                           "Check":  "Return-to-first-page boundary",
+                           "Result":  "PASS",
+                           "Details":  "صفحه 1 از 5; Previous disabled=True; Next disabled=False"
+                       }
+                   ],
+    "EvidenceFiles":  [
+                          "page-1.png through page-5.png",
+                          "final-page-1-dom.html"
+                      ]
+}
