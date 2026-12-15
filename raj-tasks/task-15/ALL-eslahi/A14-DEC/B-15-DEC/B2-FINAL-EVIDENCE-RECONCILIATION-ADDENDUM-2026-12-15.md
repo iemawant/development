@@ -74,3 +74,11 @@ Exact URL lookup in `ITEM13-SEARCH-INDEXATION-VERIFICATION-2026-12-12.md` found:
 - Nova Pet: `Submitted and indexed`; last crawl 2026-11-23 09:46:12 UTC.
 
 No matching per-URL record was located for Rafting Parsi, Raika, Takapo or Pari Gold in the reviewed repository evidence. This means not located in this evidence set, not proof that Google never inspected them. No new URL Inspection, Live Test, indexing request or Search Console mutation was performed.
+
+
+## 8. Reconciliation of historical limitations and remaining test
+
+- **X-Robots-Tag:** The earlier statements in this addendum describing the header as unknown are superseded by Section 6. The dedicated captures establish `ABSENT_IN_FINAL_RESPONSE` for all 59 URLs (six Case Studies plus 53 sitemap URLs).
+- **GSC:** Historical per-URL evidence is located for 2/6 Case Studies only. The other four (Rafting Parsi, Raika, Takapo and Pari Gold) are explicitly classified as `NOT_LOCATED_IN_REVIEWED_REPOSITORY_EVIDENCE`. This remains a limitation; no new inspection or live test will be run to fill it.
+- **Pagination:** Owner manual verification remains PASS. Automated click and boundary-state assertions are still pending execution of the separate owner-run script; no automated PASS is claimed in this addendum.
+- **52/53 parser discrepancy:** Retained as an unresolved historical reporting/parser discrepancy, as directed by the execution plan. The current XML and Search Console sitemap record both support 53 discovered URLs; no current sitemap defect is established.
