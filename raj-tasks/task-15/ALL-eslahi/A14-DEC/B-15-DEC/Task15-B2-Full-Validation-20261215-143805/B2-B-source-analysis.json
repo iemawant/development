@@ -1,0 +1,13 @@
+﻿{
+    "BlogHttpStatus":  200,
+    "BlogFinalUrl":  "https://rajtm.ir/blog.html",
+    "RawArticleUniqueUrlCount":  39,
+    "ExpectedPagesAtSixPerPage":  7,
+    "InlineOnclickValues":  [
+                                "goToPage(currentPage - 1)",
+                                "goToPage(currentPage + 1)"
+                            ],
+    "GoToPageFunctionFoundInRawSource":  false,
+    "HasPaginationTerms":  true,
+    "HasPostsPerPageSix":  true
+}

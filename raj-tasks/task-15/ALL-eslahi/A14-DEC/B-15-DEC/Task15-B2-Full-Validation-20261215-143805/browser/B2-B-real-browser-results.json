@@ -1,0 +1,1895 @@
+﻿{
+    "BrowserFound":  true,
+    "BrowserPath":  "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "BlogNavigation":  {
+                           "frameId":  "C766B94EC2E1DADDAECF490C4238ABD6",
+                           "loaderId":  "461787D9AEA549029A91E456F4F547A3",
+                           "isDownload":  false
+                       },
+    "InitialDom":  {
+                       "url":  "https://rajtm.ir/blog.html",
+                       "title":  "وبلاگ راژ | مقالات برندینگ و دیجیتال‌سازی کسب‌وکار",
+                       "readyState":  "complete",
+                       "bodyTextLength":  1575,
+                       "articleAnchorCount":  79,
+                       "uniqueArticleUrls":  [
+                                                 "https://rajtm.ir/",
+                                                 "https://rajtm.ir/services.html",
+                                                 "https://rajtm.ir/packages.html",
+                                                 "https://rajtm.ir/work.html",
+                                                 "https://rajtm.ir/process.html",
+                                                 "https://rajtm.ir/playground.html",
+                                                 "https://rajtm.ir/about.html",
+                                                 "https://rajtm.ir/contact.html",
+                                                 "https://rajtm.ir/blog/digital-investment-roi.html",
+                                                 "https://rajtm.ir/blog/seo-vs-geo.html",
+                                                 "https://rajtm.ir/blog/google-customer-acquisition.html",
+                                                 "https://rajtm.ir/blog/ai-brand-visibility.html",
+                                                 "https://rajtm.ir/blog/business-systemization.html",
+                                                 "https://rajtm.ir/blog/customer-management-sales-follow-up.html",
+                                                 "https://rajtm.ir/blog/business-process-automation-selection.html",
+                                                 "https://rajtm.ir/blog/business-growth-plan.html",
+                                                 "https://rajtm.ir/blog/business-investment-roi-guide.html",
+                                                 "https://rajtm.ir/blog/business-progress-kpis.html",
+                                                 "https://rajtm.ir/blog/better-performance-with-fewer-resources.html",
+                                                 "https://rajtm.ir/blog/branding-marketing-systemization-priority.html",
+                                                 "https://rajtm.ir/blog/business-consulting-vs-execution.html",
+                                                 "https://rajtm.ir/blog/one-company-or-multiple-service-providers.html",
+                                                 "https://rajtm.ir/blog/digital-transformation-planning.html",
+                                                 "https://rajtm.ir/blog/where-to-start-business-growth.html",
+                                                 "https://rajtm.ir/blog/differentiate-brand-from-competitors.html",
+                                                 "https://rajtm.ir/blog/does-my-business-need-a-website.html",
+                                                 "https://rajtm.ir/blog/why-smaller-competitors-get-more-customers.html",
+                                                 "https://rajtm.ir/blog/business-development-transformation-signs.html",
+                                                 "https://rajtm.ir/blog/business-growth-barriers.html",
+                                                 "https://rajtm.ir/blog/website-customer-acquisition-conversion-guide.html",
+                                                 "https://rajtm.ir/blog/business-process-automation-guide.html",
+                                                 "https://rajtm.ir/blog/crm-what-is-when-business-needs-it.html",
+                                                 "https://rajtm.ir/blog/logo-visual-identity-branding-difference.html",
+                                                 "https://rajtm.ir/blog/business-website-type-guide.html",
+                                                 "https://rajtm.ir/blog/hazine-tarahi-site.html",
+                                                 "https://rajtm.ir/blog/sabt-kasbokar-google-map-neshan-balad.html",
+                                                 "https://rajtm.ir/blog/menu-online-ya-site-cafe.html",
+                                                 "https://rajtm.ir/privacy.html"
+                                             ],
+                       "candidateCardCount":  29,
+                       "visibleCandidateCards":  6,
+                       "paginationElements":  [
+                                                  {
+                                                      "tag":  "SECTION",
+                                                      "id":  "",
+                                                      "cls":  "section page-head",
+                                                      "text":  "وبلاگ راژ\n\nمقالات و راهنماهای عملی برای رشد کسب‌وکارهای کوچک\n\nاینجا درباره طراحی هویت بصری، طراحی سایت، برندینگ و سیستم‌سازی کسب‌وکارهای کوچک می‌نویسیم.",
+                                                      "display":  "block",
+                                                      "visibility":  "visible"
+                                                  },
+                                                  {
+                                                      "tag":  "DIV",
+                                                      "id":  "blog-pagination",
+                                                      "cls":  "blog-pagination",
+                                                      "text":  "→ قبلی\nصفحه 1 از 5\nبعدی ←",
+                                                      "display":  "flex",
+                                                      "visibility":  "visible"
+                                                  },
+                                                  {
+                                                      "tag":  "SPAN",
+                                                      "id":  "page-info",
+                                                      "cls":  "page-info",
+                                                      "text":  "صفحه 1 از 5",
+                                                      "display":  "block",
+                                                      "visibility":  "visible"
+                                                  }
+                                              ],
+                       "buttons":  [
+                                       {
+                                           "index":  0,
+                                           "tag":  "A",
+                                           "text":  "پرش به محتوا",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "skip-link",
+                                           "disabled":  false,
+                                           "href":  "#content",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  1,
+                                           "tag":  "A",
+                                           "text":  "راژ",
+                                           "aria":  "راژ — صفحهٔ خانه",
+                                           "id":  "",
+                                           "cls":  "brand",
+                                           "disabled":  false,
+                                           "href":  "/",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  2,
+                                           "tag":  "BUTTON",
+                                           "text":  "",
+                                           "aria":  "بازکردن منو",
+                                           "id":  "",
+                                           "cls":  "menu-toggle",
+                                           "disabled":  false,
+                                           "href":  null,
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  3,
+                                           "tag":  "A",
+                                           "text":  "خانه",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "/",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  4,
+                                           "tag":  "A",
+                                           "text":  "خدمات",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "/services.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  5,
+                                           "tag":  "A",
+                                           "text":  "همکاری / بسته‌ها",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "/packages.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  6,
+                                           "tag":  "A",
+                                           "text":  "نمونه‌کارها",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "/work.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  7,
+                                           "tag":  "A",
+                                           "text":  "فرآیند",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "/process.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  8,
+                                           "tag":  "A",
+                                           "text":  "وبلاگ",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "/blog.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  9,
+                                           "tag":  "A",
+                                           "text":  "بازی‌خانه",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "/playground.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  10,
+                                           "tag":  "A",
+                                           "text":  "درباره راژ",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "/about.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  11,
+                                           "tag":  "A",
+                                           "text":  "تماس",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "/contact.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  12,
+                                           "tag":  "A",
+                                           "text":  "شروع گفت‌وگو",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "btn btn--primary btn--sm nav-cta--panel",
+                                           "disabled":  false,
+                                           "href":  "/contact.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  13,
+                                           "tag":  "A",
+                                           "text":  "شروع گفت‌وگو",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "btn btn--primary btn--sm nav-cta--header",
+                                           "disabled":  false,
+                                           "href":  "/contact.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  14,
+                                           "tag":  "A",
+                                           "text":  "چطور بفهمم هزینه توسعه دیجیتال برای کسب‌وکارم ارزش دارد؟",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/digital-investment-roi.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  15,
+                                           "tag":  "A",
+                                           "text":  "ادامه مطلب ←",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "blog-btn",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/digital-investment-roi.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  16,
+                                           "tag":  "A",
+                                           "text":  "تفاوت SEO و GEO چیست؟ بررسی تفاوت‌ها و کاربرد هرکدام برای کسب‌وکارها",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/seo-vs-geo.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  17,
+                                           "tag":  "A",
+                                           "text":  "ادامه مطلب ←",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "blog-btn",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/seo-vs-geo.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  18,
+                                           "tag":  "A",
+                                           "text":  "چطور از گوگل مشتری واقعی جذب کنم؟ راهنمای عملی برای کسب‌وکارها",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/google-customer-acquisition.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  19,
+                                           "tag":  "A",
+                                           "text":  "ادامه مطلب ←",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "blog-btn",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/google-customer-acquisition.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  20,
+                                           "tag":  "A",
+                                           "text":  "چطور کاری کنیم هوش مصنوعی برندمان را معرفی کند؟",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/ai-brand-visibility.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  21,
+                                           "tag":  "A",
+                                           "text":  "ادامه مطلب ←",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "blog-btn",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/ai-brand-visibility.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  22,
+                                           "tag":  "A",
+                                           "text":  "سیستم‌سازی کسب‌وکار چیست و از کجا شروع می‌شود؟",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/business-systemization.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  23,
+                                           "tag":  "A",
+                                           "text":  "ادامه مطلب ←",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "blog-btn",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/business-systemization.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  24,
+                                           "tag":  "A",
+                                           "text":  "چطور مشتریان و پیگیری فروش را مدیریت کنیم؟",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/customer-management-sales-follow-up.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  25,
+                                           "tag":  "A",
+                                           "text":  "ادامه مطلب ←",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "blog-btn",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/customer-management-sales-follow-up.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  26,
+                                           "tag":  "A",
+                                           "text":  "کدام فرایندهای کسب‌وکار را می‌توان خودکار کرد؟",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/business-process-automation-selection.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  27,
+                                           "tag":  "A",
+                                           "text":  "ادامه مطلب ←",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "blog-btn",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/business-process-automation-selection.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  28,
+                                           "tag":  "A",
+                                           "text":  "چطور یک برنامه توسعه واقعی برای کسب‌وکار طراحی کنم؟",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/business-growth-plan.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  29,
+                                           "tag":  "A",
+                                           "text":  "ادامه مطلب ←",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "blog-btn",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/business-growth-plan.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  30,
+                                           "tag":  "A",
+                                           "text":  "چطور بفهمم کدام سرمایه‌گذاری برای کسب‌وکارم بازده بیشتری دارد؟",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/business-investment-roi-guide.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  31,
+                                           "tag":  "A",
+                                           "text":  "ادامه مطلب ←",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "blog-btn",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/business-investment-roi-guide.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  32,
+                                           "tag":  "A",
+                                           "text":  "چه شاخص‌هایی برای اندازه‌گیری پیشرفت کسب‌وکار مهم‌اند؟",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/business-progress-kpis.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  33,
+                                           "tag":  "A",
+                                           "text":  "ادامه مطلب ←",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "blog-btn",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/business-progress-kpis.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  34,
+                                           "tag":  "A",
+                                           "text":  "چرا بعضی شرکت‌ها با منابع کمتر عملکرد بهتری دارند؟",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/better-performance-with-fewer-resources.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  35,
+                                           "tag":  "A",
+                                           "text":  "ادامه مطلب ←",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "blog-btn",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/better-performance-with-fewer-resources.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  36,
+                                           "tag":  "A",
+                                           "text":  "برای توسعه کسب‌وکار، اول برندینگ، بازاریابی یا سیستم‌سازی؟",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/branding-marketing-systemization-priority.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  37,
+                                           "tag":  "A",
+                                           "text":  "ادامه مطلب ←",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "blog-btn",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/branding-marketing-systemization-priority.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  38,
+                                           "tag":  "A",
+                                           "text":  "تفاوت مشاوره کسب‌وکار با خدمات اجرایی چیست؟",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/business-consulting-vs-execution.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  39,
+                                           "tag":  "A",
+                                           "text":  "ادامه مطلب ←",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "blog-btn",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/business-consulting-vs-execution.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  40,
+                                           "tag":  "A",
+                                           "text":  "آیا باید همه خدمات موردنیاز کسب‌وکار را از یک مجموعه دریافت کنم؟",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/one-company-or-multiple-service-providers.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  41,
+                                           "tag":  "A",
+                                           "text":  "ادامه مطلب ←",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "blog-btn",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/one-company-or-multiple-service-providers.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  42,
+                                           "tag":  "A",
+                                           "text":  "چطور برای تحول دیجیتال کسب‌وکار برنامه‌ریزی کنم؟",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/digital-transformation-planning.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  43,
+                                           "tag":  "A",
+                                           "text":  "ادامه مطلب ←",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "blog-btn",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/digital-transformation-planning.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  44,
+                                           "tag":  "A",
+                                           "text":  "برای رشد کسب‌وکارم از کجا باید شروع کنم؟ برنامه عملی هفت‌روزه",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/where-to-start-business-growth.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  45,
+                                           "tag":  "A",
+                                           "text":  "ادامه مطلب ←",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "blog-btn",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/where-to-start-business-growth.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  46,
+                                           "tag":  "A",
+                                           "text":  "چطور برندم را از رقبا متمایز کنم؟ راهنمای عملی ساخت تمایز واقعی",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/differentiate-brand-from-competitors.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  47,
+                                           "tag":  "A",
+                                           "text":  "ادامه مطلب ←",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "blog-btn",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/differentiate-brand-from-competitors.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  48,
+                                           "tag":  "A",
+                                           "text":  "آیا کسب‌وکار من واقعاً به وب‌سایت نیاز دارد؟",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/does-my-business-need-a-website.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  49,
+                                           "tag":  "A",
+                                           "text":  "ادامه مطلب ←",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "blog-btn",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/does-my-business-need-a-website.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  50,
+                                           "tag":  "A",
+                                           "text":  "چرا رقبای کوچک‌تر از من مشتریان بیشتری جذب می‌کنند؟",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/why-smaller-competitors-get-more-customers.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  51,
+                                           "tag":  "A",
+                                           "text":  "ادامه مطلب ←",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "blog-btn",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/why-smaller-competitors-get-more-customers.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  52,
+                                           "tag":  "A",
+                                           "text":  "از کجا بفهمم کسب‌وکارم به توسعه و تحول نیاز دارد؟",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/business-development-transformation-signs.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  53,
+                                           "tag":  "A",
+                                           "text":  "ادامه مطلب ←",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "blog-btn",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/business-development-transformation-signs.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  54,
+                                           "tag":  "A",
+                                           "text":  "چرا بعضی کسب‌وکارها با وجود کیفیت خوب، رشد نمی‌کنند؟",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/business-growth-barriers.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  55,
+                                           "tag":  "A",
+                                           "text":  "ادامه مطلب ←",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "blog-btn",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/business-growth-barriers.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  56,
+                                           "tag":  "A",
+                                           "text":  "وب‌سایت چگونه به جذب و تبدیل مشتری کمک می‌کند؟",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/website-customer-acquisition-conversion-guide.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  57,
+                                           "tag":  "A",
+                                           "text":  "ادامه مطلب ←",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "blog-btn",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/website-customer-acquisition-conversion-guide.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  58,
+                                           "tag":  "A",
+                                           "text":  "اتوماسیون کسب‌وکار چیست و چه فرایندهایی را باید خودکار کرد؟",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/business-process-automation-guide.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  59,
+                                           "tag":  "A",
+                                           "text":  "ادامه مطلب ←",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "blog-btn",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/business-process-automation-guide.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  60,
+                                           "tag":  "A",
+                                           "text":  "CRM چیست و کسب‌وکار من چه زمانی به آن نیاز دارد؟",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/crm-what-is-when-business-needs-it.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  61,
+                                           "tag":  "A",
+                                           "text":  "ادامه مطلب ←",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "blog-btn",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/crm-what-is-when-business-needs-it.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  62,
+                                           "tag":  "A",
+                                           "text":  "تفاوت لوگو، هویت بصری و برندینگ چیست؟",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/logo-visual-identity-branding-difference.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  63,
+                                           "tag":  "A",
+                                           "text":  "ادامه مطلب ←",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "blog-btn",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/logo-visual-identity-branding-difference.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  64,
+                                           "tag":  "A",
+                                           "text":  "کسب‌وکار من به چه نوع وب‌سایتی نیاز دارد؟",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/business-website-type-guide.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  65,
+                                           "tag":  "A",
+                                           "text":  "ادامه مطلب ←",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "blog-btn",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/business-website-type-guide.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  66,
+                                           "tag":  "A",
+                                           "text":  "هزینه طراحی سایت برای کسب‌وکار کوچک در ۱۴۰۵: از کجا می‌آید و چطور پیشنهادها را مقایسه کنیم؟",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/hazine-tarahi-site.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  67,
+                                           "tag":  "A",
+                                           "text":  "ادامه مطلب ←",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "blog-btn",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/hazine-tarahi-site.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  68,
+                                           "tag":  "A",
+                                           "text":  "ثبت کسب‌وکار در گوگل مپ، نشان و بلد (راهنمای ۱۴۰۵)",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/sabt-kasbokar-google-map-neshan-balad.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  69,
+                                           "tag":  "A",
+                                           "text":  "ادامه مطلب ←",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "blog-btn",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/sabt-kasbokar-google-map-neshan-balad.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  70,
+                                           "tag":  "A",
+                                           "text":  "منوی آنلاین یا سایت کافه؟ راهنمای انتخاب",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/menu-online-ya-site-cafe.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  71,
+                                           "tag":  "A",
+                                           "text":  "ادامه مطلب ←",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "blog-btn",
+                                           "disabled":  false,
+                                           "href":  "https://rajtm.ir/blog/menu-online-ya-site-cafe.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  72,
+                                           "tag":  "BUTTON",
+                                           "text":  "→ قبلی",
+                                           "aria":  null,
+                                           "id":  "btn-prev",
+                                           "cls":  "",
+                                           "disabled":  true,
+                                           "href":  null,
+                                           "onclick":  "goToPage(currentPage - 1)"
+                                       },
+                                       {
+                                           "index":  73,
+                                           "tag":  "BUTTON",
+                                           "text":  "بعدی ←",
+                                           "aria":  null,
+                                           "id":  "btn-next",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  null,
+                                           "onclick":  "goToPage(currentPage + 1)"
+                                       },
+                                       {
+                                           "index":  74,
+                                           "tag":  "A",
+                                           "text":  "خانه",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "/",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  75,
+                                           "tag":  "A",
+                                           "text":  "خدمات",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "/services.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  76,
+                                           "tag":  "A",
+                                           "text":  "همکاری / بسته‌ها",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "/packages.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  77,
+                                           "tag":  "A",
+                                           "text":  "نمونه‌کارها",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "/work.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  78,
+                                           "tag":  "A",
+                                           "text":  "فرآیند",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "/process.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  79,
+                                           "tag":  "A",
+                                           "text":  "وبلاگ",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "/blog.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  80,
+                                           "tag":  "A",
+                                           "text":  "بازی‌خانه",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "/playground.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  81,
+                                           "tag":  "A",
+                                           "text":  "درباره راژ",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "/about.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  82,
+                                           "tag":  "A",
+                                           "text":  "تماس",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "/contact.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  83,
+                                           "tag":  "A",
+                                           "text":  "rajteam.co@gmail.com",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "ltr",
+                                           "disabled":  false,
+                                           "href":  "mailto:rajteam.co@gmail.com",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  84,
+                                           "tag":  "A",
+                                           "text":  "حریم خصوصی",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "/privacy.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  85,
+                                           "tag":  "A",
+                                           "text":  "فرم تماس",
+                                           "aria":  null,
+                                           "id":  "",
+                                           "cls":  "",
+                                           "disabled":  false,
+                                           "href":  "/contact.html",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  86,
+                                           "tag":  "BUTTON",
+                                           "text":  "",
+                                           "aria":  "نمایش راه‌های ارتباطی",
+                                           "id":  "",
+                                           "cls":  "raj-dock__handle",
+                                           "disabled":  false,
+                                           "href":  null,
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  87,
+                                           "tag":  "A",
+                                           "text":  "تماس\n09135850931",
+                                           "aria":  "تماس تلفنی با 09135850931",
+                                           "id":  "",
+                                           "cls":  "raj-dock__btn raj-dock__btn--call",
+                                           "disabled":  false,
+                                           "href":  "tel:+989135850931",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  88,
+                                           "tag":  "A",
+                                           "text":  "تلگرام\n@rajteamco",
+                                           "aria":  "گفتگو در تلگرام با rajteamco",
+                                           "id":  "",
+                                           "cls":  "raj-dock__btn raj-dock__btn--tg",
+                                           "disabled":  false,
+                                           "href":  "https://t.me/rajteamco",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  89,
+                                           "tag":  "A",
+                                           "text":  "اینستاگرام\n@rajteamco",
+                                           "aria":  "اینستاگرام rajteamco",
+                                           "id":  "",
+                                           "cls":  "raj-dock__btn raj-dock__btn--ig",
+                                           "disabled":  false,
+                                           "href":  "https://instagram.com/rajteamco",
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  90,
+                                           "tag":  "BUTTON",
+                                           "text":  "",
+                                           "aria":  "باز کردن دستیار راژ",
+                                           "id":  "",
+                                           "cls":  "rajcb-launcher",
+                                           "disabled":  false,
+                                           "href":  null,
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  91,
+                                           "tag":  "BUTTON",
+                                           "text":  "",
+                                           "aria":  "بستن دستیار راژ",
+                                           "id":  "rajcb-close",
+                                           "cls":  "rajcb-close",
+                                           "disabled":  false,
+                                           "href":  null,
+                                           "onclick":  null
+                                       },
+                                       {
+                                           "index":  92,
+                                           "tag":  "BUTTON",
+                                           "text":  "",
+                                           "aria":  "ارسال پیام",
+                                           "id":  "rajcb-send",
+                                           "cls":  "rajcb-send",
+                                           "disabled":  true,
+                                           "href":  null,
+                                           "onclick":  null
+                                       }
+                                   ]
+                   },
+    "PaginationTests":  {
+                            "initial":  {
+                                            "visibleCards":  6,
+                                            "totalCards":  29,
+                                            "pageIndicator":  "وبلاگ"
+                                        },
+                            "results":  [
+                                            {
+                                                "step":  "initial",
+                                                "visibleCards":  6,
+                                                "totalCards":  29,
+                                                "pageIndicator":  "وبلاگ"
+                                            },
+                                            {
+                                                "step":  "next-2",
+                                                "clickable":  false,
+                                                "reason":  "Next control not found or disabled"
+                                            },
+                                            {
+                                                "step":  "next-button",
+                                                "found":  false,
+                                                "reason":  "Next control not found"
+                                            },
+                                            {
+                                                "step":  "previous-button",
+                                                "clickable":  false,
+                                                "reason":  "Previous control not found or disabled"
+                                            }
+                                        ],
+                            "errors":  [
+
+                                       ],
+                            "finalVisibleCards":  6,
+                            "finalTotalCards":  29,
+                            "finalPageIndicator":  "وبلاگ",
+                            "controls":  [
+                                             {
+                                                 "text":  "پرش به محتوا",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  "skip-link"
+                                             },
+                                             {
+                                                 "text":  "راژ",
+                                                 "aria":  "راژ — صفحهٔ خانه",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  "brand"
+                                             },
+                                             {
+                                                 "text":  "",
+                                                 "aria":  "بازکردن منو",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  "menu-toggle"
+                                             },
+                                             {
+                                                 "text":  "خانه",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "خدمات",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "همکاری / بسته‌ها",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "نمونه‌کارها",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "فرآیند",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "وبلاگ",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "بازی‌خانه",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "درباره راژ",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "تماس",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "شروع گفت‌وگو",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  "btn btn--primary btn--sm nav-cta--panel"
+                                             },
+                                             {
+                                                 "text":  "شروع گفت‌وگو",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  "btn btn--primary btn--sm nav-cta--header"
+                                             },
+                                             {
+                                                 "text":  "چطور بفهمم هزینه توسعه دیجیتال برای کسب‌وکارم ارزش دارد؟",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "ادامه مطلب ←",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  "blog-btn"
+                                             },
+                                             {
+                                                 "text":  "تفاوت SEO و GEO چیست؟ بررسی تفاوت‌ها و کاربرد هرکدام برای کسب‌وکارها",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "ادامه مطلب ←",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  "blog-btn"
+                                             },
+                                             {
+                                                 "text":  "چطور از گوگل مشتری واقعی جذب کنم؟ راهنمای عملی برای کسب‌وکارها",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "ادامه مطلب ←",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  "blog-btn"
+                                             },
+                                             {
+                                                 "text":  "چطور کاری کنیم هوش مصنوعی برندمان را معرفی کند؟",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "ادامه مطلب ←",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  "blog-btn"
+                                             },
+                                             {
+                                                 "text":  "سیستم‌سازی کسب‌وکار چیست و از کجا شروع می‌شود؟",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "ادامه مطلب ←",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  "blog-btn"
+                                             },
+                                             {
+                                                 "text":  "چطور مشتریان و پیگیری فروش را مدیریت کنیم؟",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "ادامه مطلب ←",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  "blog-btn"
+                                             },
+                                             {
+                                                 "text":  "کدام فرایندهای کسب‌وکار را می‌توان خودکار کرد؟",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "ادامه مطلب ←",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  "blog-btn"
+                                             },
+                                             {
+                                                 "text":  "چطور یک برنامه توسعه واقعی برای کسب‌وکار طراحی کنم؟",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "ادامه مطلب ←",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  "blog-btn"
+                                             },
+                                             {
+                                                 "text":  "چطور بفهمم کدام سرمایه‌گذاری برای کسب‌وکارم بازده بیشتری دارد؟",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "ادامه مطلب ←",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  "blog-btn"
+                                             },
+                                             {
+                                                 "text":  "چه شاخص‌هایی برای اندازه‌گیری پیشرفت کسب‌وکار مهم‌اند؟",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "ادامه مطلب ←",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  "blog-btn"
+                                             },
+                                             {
+                                                 "text":  "چرا بعضی شرکت‌ها با منابع کمتر عملکرد بهتری دارند؟",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "ادامه مطلب ←",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  "blog-btn"
+                                             },
+                                             {
+                                                 "text":  "برای توسعه کسب‌وکار، اول برندینگ، بازاریابی یا سیستم‌سازی؟",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "ادامه مطلب ←",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  "blog-btn"
+                                             },
+                                             {
+                                                 "text":  "تفاوت مشاوره کسب‌وکار با خدمات اجرایی چیست؟",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "ادامه مطلب ←",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  "blog-btn"
+                                             },
+                                             {
+                                                 "text":  "آیا باید همه خدمات موردنیاز کسب‌وکار را از یک مجموعه دریافت کنم؟",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "ادامه مطلب ←",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  "blog-btn"
+                                             },
+                                             {
+                                                 "text":  "چطور برای تحول دیجیتال کسب‌وکار برنامه‌ریزی کنم؟",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "ادامه مطلب ←",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  "blog-btn"
+                                             },
+                                             {
+                                                 "text":  "برای رشد کسب‌وکارم از کجا باید شروع کنم؟ برنامه عملی هفت‌روزه",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "ادامه مطلب ←",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  "blog-btn"
+                                             },
+                                             {
+                                                 "text":  "چطور برندم را از رقبا متمایز کنم؟ راهنمای عملی ساخت تمایز واقعی",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "ادامه مطلب ←",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  "blog-btn"
+                                             },
+                                             {
+                                                 "text":  "آیا کسب‌وکار من واقعاً به وب‌سایت نیاز دارد؟",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "ادامه مطلب ←",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  "blog-btn"
+                                             },
+                                             {
+                                                 "text":  "چرا رقبای کوچک‌تر از من مشتریان بیشتری جذب می‌کنند؟",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "ادامه مطلب ←",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  "blog-btn"
+                                             },
+                                             {
+                                                 "text":  "از کجا بفهمم کسب‌وکارم به توسعه و تحول نیاز دارد؟",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "ادامه مطلب ←",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  "blog-btn"
+                                             },
+                                             {
+                                                 "text":  "چرا بعضی کسب‌وکارها با وجود کیفیت خوب، رشد نمی‌کنند؟",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "ادامه مطلب ←",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  "blog-btn"
+                                             },
+                                             {
+                                                 "text":  "وب‌سایت چگونه به جذب و تبدیل مشتری کمک می‌کند؟",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "ادامه مطلب ←",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  "blog-btn"
+                                             },
+                                             {
+                                                 "text":  "اتوماسیون کسب‌وکار چیست و چه فرایندهایی را باید خودکار کرد؟",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "ادامه مطلب ←",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  "blog-btn"
+                                             },
+                                             {
+                                                 "text":  "CRM چیست و کسب‌وکار من چه زمانی به آن نیاز دارد؟",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "ادامه مطلب ←",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  "blog-btn"
+                                             },
+                                             {
+                                                 "text":  "تفاوت لوگو، هویت بصری و برندینگ چیست؟",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "ادامه مطلب ←",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  "blog-btn"
+                                             },
+                                             {
+                                                 "text":  "کسب‌وکار من به چه نوع وب‌سایتی نیاز دارد؟",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "ادامه مطلب ←",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  "blog-btn"
+                                             },
+                                             {
+                                                 "text":  "هزینه طراحی سایت برای کسب‌وکار کوچک در ۱۴۰۵: از کجا می‌آید و چطور پیشنهادها را مقایسه کنیم؟",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "ادامه مطلب ←",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  "blog-btn"
+                                             },
+                                             {
+                                                 "text":  "ثبت کسب‌وکار در گوگل مپ، نشان و بلد (راهنمای ۱۴۰۵)",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "ادامه مطلب ←",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  "blog-btn"
+                                             },
+                                             {
+                                                 "text":  "منوی آنلاین یا سایت کافه؟ راهنمای انتخاب",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "ادامه مطلب ←",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  "blog-btn"
+                                             },
+                                             {
+                                                 "text":  "→ قبلی",
+                                                 "aria":  "",
+                                                 "disabled":  true,
+                                                 "onclick":  "goToPage(currentPage - 1)",
+                                                 "id":  "btn-prev",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "بعدی ←",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  "goToPage(currentPage + 1)",
+                                                 "id":  "btn-next",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "خانه",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "خدمات",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "همکاری / بسته‌ها",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "نمونه‌کارها",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "فرآیند",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "وبلاگ",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "بازی‌خانه",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "درباره راژ",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "تماس",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "rajteam.co@gmail.com",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  "ltr"
+                                             },
+                                             {
+                                                 "text":  "حریم خصوصی",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "فرم تماس",
+                                                 "aria":  "",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  ""
+                                             },
+                                             {
+                                                 "text":  "",
+                                                 "aria":  "نمایش راه‌های ارتباطی",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  "raj-dock__handle"
+                                             },
+                                             {
+                                                 "text":  "تماس\n09135850931",
+                                                 "aria":  "تماس تلفنی با 09135850931",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  "raj-dock__btn raj-dock__btn--call"
+                                             },
+                                             {
+                                                 "text":  "تلگرام\n@rajteamco",
+                                                 "aria":  "گفتگو در تلگرام با rajteamco",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  "raj-dock__btn raj-dock__btn--tg"
+                                             },
+                                             {
+                                                 "text":  "اینستاگرام\n@rajteamco",
+                                                 "aria":  "اینستاگرام rajteamco",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  "raj-dock__btn raj-dock__btn--ig"
+                                             },
+                                             {
+                                                 "text":  "",
+                                                 "aria":  "باز کردن دستیار راژ",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "",
+                                                 "cls":  "rajcb-launcher"
+                                             },
+                                             {
+                                                 "text":  "",
+                                                 "aria":  "بستن دستیار راژ",
+                                                 "disabled":  false,
+                                                 "onclick":  null,
+                                                 "id":  "rajcb-close",
+                                                 "cls":  "rajcb-close"
+                                             },
+                                             {
+                                                 "text":  "",
+                                                 "aria":  "ارسال پیام",
+                                                 "disabled":  true,
+                                                 "onclick":  null,
+                                                 "id":  "rajcb-send",
+                                                 "cls":  "rajcb-send"
+                                             }
+                                         ]
+                        },
+    "BrowserErrors":  [
+
+                      ],
+    "Limitation":  "System.ArgumentException: Argument types do not match\r\n   at System.Linq.Expressions.Expression.Condition(Expression test, Expression ifTrue, Expression ifFalse)\r\n   at System.Management.Automation.Language.PSEnumerableBinder.MaybeDebase(DynamicMetaObjectBinder binder, Func`2 generator, DynamicMetaObject target)\r\n   at System.Management.Automation.Language.PSToObjectArrayBinder.Bind(DynamicMetaObject target, DynamicMetaObject[] args)\r\n   at System.Dynamic.DynamicMetaObjectBinder.Bind(Object[] args, ReadOnlyCollection`1 parameters, LabelTarget returnLabel)\r\n   at System.Runtime.CompilerServices.CallSiteBinder.BindCore[T](CallSite`1 site, Object[] args)\r\n   at System.Dynamic.UpdateDelegates.UpdateAndExecute1[T0,TRet](CallSite site, T0 arg0)\r\n   at System.Management.Automation.Interpreter.DynamicInstruction`2.Run(InterpretedFrame frame)\r\n   at System.Management.Automation.Interpreter.EnterTryCatchFinallyInstruction.Run(InterpretedFrame frame)"
+}

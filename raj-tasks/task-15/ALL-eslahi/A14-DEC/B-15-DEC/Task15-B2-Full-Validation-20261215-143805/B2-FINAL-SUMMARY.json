@@ -1,0 +1,35 @@
+﻿{
+    "Task":  "RAJ Task 15 - B2",
+    "GeneratedAt":  "2026-12-15T14:38:21.1135005+03:30",
+    "BaseUrl":  "https://rajtm.ir",
+    "OutputDirectory":  "C:\\WINDOWS\\system32\\Task15-B2-Full-Validation-20261215-143805",
+    "Sitemap":  {
+                    "CanonicalMismatch":  0,
+                    "UrlCount":  53,
+                    "DuplicateCount":  0,
+                    "ExplicitNoindex":  0,
+                    "Redirects":  0,
+                    "Non200":  0,
+                    "Http200":  53
+                },
+    "BlogHub":  {
+                    "UniqueArticleUrlsInRawHtml":  39,
+                    "ArticleUrlsAlsoInSitemap":  37,
+                    "BrowserTestFile":  "browser/B2-B-real-browser-results.json",
+                    "HttpStatus":  200,
+                    "BrowserFound":  true,
+                    "ExpectedPagesAtSixArticlesPerPage":  7
+                },
+    "CaseStudies":  {
+                        "WithWorkIncomingLink":  6,
+                        "InSitemap":  6,
+                        "WithTitle":  6,
+                        "MatrixUniqueUrls":  6,
+                        "SelfCanonical":  6,
+                        "WithMetaDescription":  6,
+                        "Http200":  6
+                    },
+    "SearchConsole":  "URL Inspection queue generated. No authenticated URL Inspection API call was made.",
+    "ProductionChanges":  "NONE",
+    "GitHubIssueComment":  "NOT POSTED"
+}
