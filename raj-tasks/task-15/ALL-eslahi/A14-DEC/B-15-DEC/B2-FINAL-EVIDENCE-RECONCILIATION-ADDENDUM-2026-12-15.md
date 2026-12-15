@@ -43,7 +43,7 @@ The following remain evidenced for all six pages: HTTP 200, zero redirects, one 
 
 ## 4. Plan-method deviations and limitations
 - B2-a performed a fresh 53-URL live audit even though the plan preferred targeted rechecks only for stale or missing evidence. This was an additional verification, not a production change; it is disclosed as a method deviation.
-- X-Robots-Tag is not established for the 53 general URLs or the six Case Studies because the available evidence does not capture those response headers.
+- At the time of the initial reconciliation, X-Robots-Tag had not been captured. This gap was closed by the dedicated captures documented in Section 6; the final response-header result is confirmed absent for 59/59 URLs.
 - Per-URL Search Console Inspection evidence for the six Case Studies remains unavailable in the reviewed evidence.
 - The historical 52/53 parser discrepancy remains unresolved; no root cause is inferred.
 - No complete internal-link graph or 138-destination ledger was regenerated.
