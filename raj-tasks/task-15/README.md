@@ -239,4 +239,4 @@ The updated script has been checked in GitHub, but it has not yet been executed 
 - [Prioritized Execution Reconciliation](evidence/TASK15-EXECUTION-RECONCILIATION-2026-12-21.md)
 
 
-**Commit اجرای اولویت‌های ۲۱ دسامبر:** [c2a896a89bb76dafaa4df733e59fc9992637da5b](https://github.com/iemawant/development/commit/c2a896a89bb76dafaa4df733e59fc9992637da5b) — شامل وضعیت‌های به‌روزشده برنامه اجرایی و اسناد C1–C4 و گزارش تطبیق.
+**Commitهای اجرای اولویت‌های ۲۱ دسامبر:** [بسته اصلی مستندات و وضعیت‌ها — c2a896a89bb76dafaa4df733e59fc9992637da5b](https://github.com/iemawant/development/commit/c2a896a89bb76dafaa4df733e59fc9992637da5b)؛ [ثبت روزنگار اجرایی — 31d090fc3401d719c9acc331416cbbbe94629f79](https://github.com/iemawant/development/commit/31d090fc3401d719c9acc331416cbbbe94629f79).
