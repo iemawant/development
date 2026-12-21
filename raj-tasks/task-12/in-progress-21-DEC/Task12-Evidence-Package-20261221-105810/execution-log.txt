@@ -1,0 +1,21 @@
+﻿2026-12-21 10:50:00 | TASK 12 VERIFICATION STARTED
+2026-12-21 10:50:00 | Source: C:\xampp\htdocs\rajtm
+2026-12-21 10:50:00 | Output: C:\Users\Rayaneh Pardaz\Desktop\Task12-Full-Verification-20261221-105000
+2026-12-21 10:50:00 | PHASE 1: Creating source inventory
+2026-12-21 10:50:01 | Source files: 3956
+2026-12-21 10:50:01 | Files selected for copy: 3949
+2026-12-21 10:50:01 | Excluded files: 7
+2026-12-21 10:50:01 | PHASE 2: Capturing original localhost pages
+2026-12-21 10:50:13 | PHASE 3: Creating separate disposable restore copy
+2026-12-21 10:50:20 | Restore copy created: C:\Users\Rayaneh Pardaz\Desktop\Task12-Full-Verification-20261221-105000\RestoreCopy
+2026-12-21 10:50:20 | PHASE 4: SHA-256 comparison
+2026-12-21 10:50:34 | PHASE 5: Starting temporary PHP server
+2026-12-21 10:50:38 | Temporary PHP server running on port 18765
+2026-12-21 10:50:38 | PHASE 6: Restore copy smoke tests
+2026-12-21 10:50:38 | PHASE 7: Mobile screenshots
+2026-12-21 10:50:44 | PHASE 8: Admin authentication tests
+2026-12-21 10:50:44 | PHASE 9: Security test worksheet
+2026-12-21 10:50:44 | Temporary PHP server stopped.
+2026-12-21 10:50:44 | PHASE 10: Exporting reports
+2026-12-21 10:50:44 | TASK 12 VERIFICATION FINISHED
+2026-12-21 10:50:44 | Output folder: C:\Users\Rayaneh Pardaz\Desktop\Task12-Full-Verification-20261221-105000

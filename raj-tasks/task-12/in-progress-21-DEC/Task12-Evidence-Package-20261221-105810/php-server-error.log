@@ -1,0 +1,76 @@
+[Mon Dec 21 10:50:35 2026] PHP 8.2.12 Development Server (http://127.0.0.1:18765) started
+[Mon Dec 21 10:50:38 2026] 127.0.0.1:60724 Accepted
+[Mon Dec 21 10:50:38 2026] 127.0.0.1:60724 [200]: GET /
+[Mon Dec 21 10:50:38 2026] 127.0.0.1:60724 Closing
+[Mon Dec 21 10:50:38 2026] 127.0.0.1:60725 Accepted
+[Mon Dec 21 10:50:38 2026] 127.0.0.1:60725 [200]: GET /blog.php
+[Mon Dec 21 10:50:38 2026] 127.0.0.1:60725 Closing
+[Mon Dec 21 10:50:38 2026] 127.0.0.1:60726 Accepted
+[Mon Dec 21 10:50:38 2026] 127.0.0.1:60726 [200]: GET /blog.html
+[Mon Dec 21 10:50:38 2026] 127.0.0.1:60726 Closing
+[Mon Dec 21 10:50:38 2026] 127.0.0.1:60727 Accepted
+[Mon Dec 21 10:50:38 2026] 127.0.0.1:60727 [200]: GET /blog/business-development-transformation-signs.html
+[Mon Dec 21 10:50:38 2026] 127.0.0.1:60727 Closing
+[Mon Dec 21 10:50:39 2026] 127.0.0.1:60305 Accepted
+[Mon Dec 21 10:50:39 2026] 127.0.0.1:60305 [200]: GET /blog.php
+[Mon Dec 21 10:50:39 2026] 127.0.0.1:60305 Closing
+[Mon Dec 21 10:50:39 2026] 127.0.0.1:62631 Accepted
+[Mon Dec 21 10:50:39 2026] 127.0.0.1:61868 Accepted
+[Mon Dec 21 10:50:39 2026] 127.0.0.1:62631 [200]: GET /assets/fonts/vazirmatn-arabic.woff2
+[Mon Dec 21 10:50:39 2026] 127.0.0.1:61868 [200]: GET /assets/css/style.css
+[Mon Dec 21 10:50:39 2026] 127.0.0.1:62631 Closing
+[Mon Dec 21 10:50:39 2026] 127.0.0.1:61868 Closing
+[Mon Dec 21 10:50:39 2026] 127.0.0.1:51245 Accepted
+[Mon Dec 21 10:50:39 2026] 127.0.0.1:64907 Accepted
+[Mon Dec 21 10:50:39 2026] 127.0.0.1:51245 [200]: GET /assets/img/raj-mark.png
+[Mon Dec 21 10:50:39 2026] 127.0.0.1:64907 [200]: GET /assets/js/raj-contact-dock.js
+[Mon Dec 21 10:50:39 2026] 127.0.0.1:51245 Closing
+[Mon Dec 21 10:50:39 2026] 127.0.0.1:64907 Closing
+[Mon Dec 21 10:50:39 2026] 127.0.0.1:62392 Accepted
+[Mon Dec 21 10:50:39 2026] 127.0.0.1:53584 Accepted
+[Mon Dec 21 10:50:39 2026] 127.0.0.1:62392 [200]: GET /raj-chatbot/chatbot.js
+[Mon Dec 21 10:50:39 2026] 127.0.0.1:53584 [200]: GET /assets/js/main.js
+[Mon Dec 21 10:50:39 2026] 127.0.0.1:62392 Closing
+[Mon Dec 21 10:50:39 2026] 127.0.0.1:53584 Closing
+[Mon Dec 21 10:50:39 2026] 127.0.0.1:49670 Accepted
+[Mon Dec 21 10:50:39 2026] 127.0.0.1:49670 [200]: GET /assets/css/raj-contact-dock.css
+[Mon Dec 21 10:50:39 2026] 127.0.0.1:49670 Closing
+[Mon Dec 21 10:50:39 2026] 127.0.0.1:53666 Accepted
+[Mon Dec 21 10:50:39 2026] 127.0.0.1:53666 [200]: GET /raj-chatbot/chatbot.css
+[Mon Dec 21 10:50:39 2026] 127.0.0.1:53666 Closing
+[Mon Dec 21 10:50:39 2026] 127.0.0.1:63669 Accepted
+[Mon Dec 21 10:50:39 2026] 127.0.0.1:63669 [200]: GET /assets/fonts/vazirmatn-latin.woff2
+[Mon Dec 21 10:50:39 2026] 127.0.0.1:63669 Closing
+[Mon Dec 21 10:50:39 2026] 127.0.0.1:53916 Accepted
+[Mon Dec 21 10:50:39 2026] 127.0.0.1:53916 [200]: GET /raj-chatbot/api.php
+[Mon Dec 21 10:50:39 2026] 127.0.0.1:53916 Closing
+[Mon Dec 21 10:50:41 2026] 127.0.0.1:64596 Accepted
+[Mon Dec 21 10:50:41 2026] 127.0.0.1:64596 [200]: GET /assets/img/raj-mark.png
+[Mon Dec 21 10:50:41 2026] 127.0.0.1:64596 Closing
+[Mon Dec 21 10:50:42 2026] 127.0.0.1:63088 Accepted
+[Mon Dec 21 10:50:42 2026] 127.0.0.1:63088 [200]: GET /blog/business-development-transformation-signs.html
+[Mon Dec 21 10:50:42 2026] 127.0.0.1:63088 Closing
+[Mon Dec 21 10:50:42 2026] 127.0.0.1:63179 Accepted
+[Mon Dec 21 10:50:42 2026] 127.0.0.1:59360 Accepted
+[Mon Dec 21 10:50:42 2026] 127.0.0.1:59360 [200]: GET /assets/css/style.css
+[Mon Dec 21 10:50:42 2026] 127.0.0.1:62978 Accepted
+[Mon Dec 21 10:50:42 2026] 127.0.0.1:63179 [200]: GET /assets/fonts/vazirmatn-arabic.woff2
+[Mon Dec 21 10:50:42 2026] 127.0.0.1:62978 [200]: GET /assets/css/raj-contact-dock.css
+[Mon Dec 21 10:50:42 2026] 127.0.0.1:59360 Closing
+[Mon Dec 21 10:50:42 2026] 127.0.0.1:63179 Closing
+[Mon Dec 21 10:50:42 2026] 127.0.0.1:62978 Closing
+[Mon Dec 21 10:50:43 2026] 127.0.0.1:50691 Accepted
+[Mon Dec 21 10:50:43 2026] 127.0.0.1:61521 Accepted
+[Mon Dec 21 10:50:43 2026] 127.0.0.1:53114 Accepted
+[Mon Dec 21 10:50:43 2026] 127.0.0.1:50691 [200]: GET /assets/img/raj-mark.png
+[Mon Dec 21 10:50:43 2026] 127.0.0.1:61521 [200]: GET /assets/js/raj-contact-dock.js
+[Mon Dec 21 10:50:43 2026] 127.0.0.1:53114 [200]: GET /assets/js/main.js
+[Mon Dec 21 10:50:43 2026] 127.0.0.1:50691 Closing
+[Mon Dec 21 10:50:43 2026] 127.0.0.1:61521 Closing
+[Mon Dec 21 10:50:43 2026] 127.0.0.1:53114 Closing
+[Mon Dec 21 10:50:43 2026] 127.0.0.1:58576 Accepted
+[Mon Dec 21 10:50:43 2026] 127.0.0.1:58576 [200]: GET /assets/fonts/vazirmatn-latin.woff2
+[Mon Dec 21 10:50:43 2026] 127.0.0.1:58576 Closing
+[Mon Dec 21 10:50:43 2026] 127.0.0.1:50060 Accepted
+[Mon Dec 21 10:50:43 2026] 127.0.0.1:50060 [200]: GET /assets/img/raj-mark.png
+[Mon Dec 21 10:50:43 2026] 127.0.0.1:50060 Closing

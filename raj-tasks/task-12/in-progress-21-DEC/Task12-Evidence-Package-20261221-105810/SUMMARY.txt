@@ -1,0 +1,14 @@
+﻿Task 12 verification
+Date: 2026-12-21 10:50:44
+Source: C:\xampp\htdocs\rajtm
+Restore copy: C:\Users\Rayaneh Pardaz\Desktop\Task12-Full-Verification-20261221-105000\RestoreCopy
+Output: C:\Users\Rayaneh Pardaz\Desktop\Task12-Full-Verification-20261221-105000
+Source files: 3956
+Copied files: 3949
+Excluded files: 7
+Hash mismatches: 0
+
+IMPORTANT: Review excluded-files.csv before treating the restore as complete.
+PHP built-in server does not enforce Apache .htaccess rules.
+Therefore a passing PHP smoke test does NOT prove parent Basic Auth enforcement.
+ADM-03 to ADM-06 require the manual isolated tests in the worksheet.

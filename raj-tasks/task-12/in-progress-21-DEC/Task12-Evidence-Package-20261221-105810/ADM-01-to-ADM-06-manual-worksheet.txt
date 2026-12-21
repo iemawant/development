@@ -1,0 +1,58 @@
+﻿TASK 12 - SECURITY TEST WORKSHEET
+Environment: disposable restore copy only
+Date: 2026-12-21 10:50:44
+
+IMPORTANT:
+Do not run these tests against Production.
+Use a dedicated local test account and a synthetic article only.
+
+ADM-01 - Unauthenticated access
+Expected: 401/403 or Basic Auth challenge.
+Actual status and browser observation:
+[Fill in]
+
+ADM-02 - Authenticated test account
+Expected: authorized test account can access only permitted admin actions.
+Actual result:
+[Fill in]
+
+ADM-03 - CSRF invalid/missing
+1. Open a harmless test form in the disposable admin panel.
+2. Capture the valid request structure locally.
+3. Submit once with CSRF field omitted.
+4. Submit once with deliberately invalid CSRF value.
+Expected: both requests rejected; JSON and HTML remain unchanged.
+Actual HTTP responses:
+[Fill in]
+Before/after JSON SHA-256:
+[Fill in]
+Before/after HTML SHA-256:
+[Fill in]
+
+ADM-04 - GET/POST enforcement
+Use only a harmless action and synthetic test data.
+1. Try the state-changing action with GET.
+2. Try the intended action with POST but without CSRF.
+3. Try valid POST with valid CSRF.
+Expected: GET must not mutate state; invalid POST rejected.
+Actual results:
+[Fill in]
+
+ADM-05 - Delete/unlink failure
+1. Use a synthetic article with a unique test slug.
+2. Record JSON and HTML hashes.
+3. Lock the synthetic HTML file against deletion.
+4. Submit the delete operation from the disposable admin panel.
+5. Record HTTP response and application message.
+6. Verify whether JSON record and HTML file remain.
+Expected: failure is handled explicitly; no silent inconsistent state.
+Actual results:
+[Fill in]
+
+ADM-06 - Post-test integrity
+Compare file inventory and hashes before/after all security tests.
+Expected: only intended synthetic test data changed.
+Unexpected changed files:
+[Fill in]
+
+Do not paste credentials, passwords, cookies, session IDs or CSRF tokens into this report.

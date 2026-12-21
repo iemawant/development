@@ -1,0 +1,39 @@
+﻿TASK 12 - EVIDENCE COLLECTION
+Date: 2026-12-21 10:58:10
+Source: C:\Users\Rayaneh Pardaz\Desktop\Task12-Full-Verification-20261221-105000
+Destination: C:\Users\Rayaneh Pardaz\Desktop\Task12-Evidence-Package-20261221-105810
+
+COPIED FILES:
+OK: ADM-01-to-ADM-06-manual-worksheet.txt
+OK: article-mobile.png
+OK: blog-hub-mobile.png
+OK: excluded-files.csv
+OK: execution-log.txt
+OK: php-server.log
+OK: php-server-error.log
+OK: restore-blog-html-headers.txt
+OK: restore-blog-html-meta.txt
+OK: restore-blog-html-response.html
+OK: restore-blog-php-headers.txt
+OK: restore-blog-php-meta.txt
+OK: restore-blog-php-response.html
+OK: restore-first-article-headers.txt
+OK: restore-first-article-meta.txt
+OK: restore-first-article-response.html
+OK: sha256-comparison.csv
+OK: source-blog-html-meta.txt
+OK: source-blog-php-meta.txt
+OK: source-inventory.csv
+OK: source-sample-article-meta.txt
+OK: SUMMARY.txt
+OK: test-results.csv
+OK: test-results.txt
+
+MISSING FILES:
+
+COPY ERRORS:
+
+IMPORTANT:
+The authenticated admin HTML response was intentionally excluded.
+RestoreCopy was intentionally excluded.
+Review copied HTML and headers for credentials, cookies and tokens before sharing.
