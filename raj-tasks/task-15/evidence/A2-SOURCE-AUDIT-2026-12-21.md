@@ -66,7 +66,7 @@ Therefore the sitemap is not yet safe to regenerate or rewrite until the extra E
 
 1. [73-row source patch manifest](A2-SOURCE-PATCH-MANIFEST-2026-12-21.csv) — exact approved RI7 IDs, source URLs, and expected canonicals.
 2. [PowerShell 5.1 local patch script](../A2-APPLY-LOCAL-SOURCE-PATCH.ps1) — copies the complete source tree to a new output directory, then updates only the 73 mapped HTML files and the central deployment config. It verifies one canonical and one H1 per page, checks the exact expected canonical, and fails if a legacy domain reference remains in a mapped page.
-3. The script deliberately leaves `sitemap.xml`, `robots.txt`, the unregistered English insight page, and both 404 pages unchanged until scope/policy is decided.
+3. The script also creates `A2-LOCAL-LINK-AUDIT.csv` for href/src references across the copied HTML package, classifying local targets, missing local targets, root-relative host dependencies, legacy-host references, and external/non-HTTP references. The script deliberately leaves `sitemap.xml`, `robots.txt`, the unregistered English insight page, and both 404 pages unchanged until scope/policy is decided.
 4. Rollback is non-destructive: delete the generated output directory. The supplied source directory is never overwritten.
 
 **Execution status:** script and manifest are committed, but the script has not yet been run against a local copy. No result is represented as a completed before/after patch validation.
