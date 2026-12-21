@@ -128,4 +128,4 @@
 **وضعیت C5:** `PARTIAL / DEPENDENCIES_OPEN`.  
 **وضعیت کل Task #15:** `OPEN / REVIEW`؛ این گزارش به معنی Done یا مجوز بستن Issue نیست.
 
-**Commit و تغییرات:** این گزارش و اسناد وابسته در Commit همین نوبت ثبت شده‌اند؛ لینک Commit در README و Evidence Index پس از نهایی‌شدن تغییرات تکمیل می‌شود.
+**Commit اجرای مستندات:** [c2a896a89bb76dafaa4df733e59fc9992637da5b](https://github.com/iemawant/development/commit/c2a896a89bb76dafaa4df733e59fc9992637da5b) شامل فایل plan-21-DEC، eslahi.md، گزارش اجرا و اسناد C1–C4 است. README و Evidence Index نیز به همین Commit ارجاع می‌دهند. تغییرات لینک‌دهی بعدی صرفاً فراداده مستندات هستند.
