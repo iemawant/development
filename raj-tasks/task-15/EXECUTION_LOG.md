@@ -189,3 +189,13 @@ undefined
 - Final status remains **COMPLETE for the agreed Item 14 scope**: 2026-12-03 archive integrity and isolated extraction passed (4,319/4,319 regular files); the in-root symlink resolved; the four approved pre-change HTML files matched 4/4.
 - Explicit boundary retained: database/mail/DNS/cron/hosting-configuration runtime restore was not independently tested; provider-assisted recovery was owner-accepted. The 2026-12-09 archive is not an accepted rollback source (0/4 match).
 - Documentation only; no archive was reprocessed, no Production action, no Issue comment, and no Team Board update.
+
+
+## 2026-12-21 — C2 source mechanism and owner confirmations
+
+- Extracted the actual shared /assets/rajh-demo.js (7,865 chars) and /assets/rajh-demo.css from the owner-provided Tala Trace V8 source-rundown. Confirmed late DOMContentLoaded insertion of a fixed toolbar and normal-flow spacer; CSS default spacer variable is 0px and JS measures/sets its height. Trace layout stacks include syncBannerHeight and positionDemoHeaderBelowBanner.
+- Confirmed Blog Hub LCP is the dynamic featured image of the newest published article. Prepared a narrow first-card eager/fetchpriority candidate; later cards remain lazy.
+- Created C2-LOCAL-PATCH-CANDIDATES-2026-12-21.md. No patch, before/after retest or Production change performed.
+- Owner confirmations recorded: 10 Same-host pairs unchanged; CSS assets exist; root sitemap/robots open; PWA_NOT_REQUIRED; 404 nested missing routes return HTTP 404 with the same branded body. These are OWNER_RUN evidence.
+- Owner reports management accepted the direct H1 Production change and Source+hash evidence; recorded as OWNER_REPORTED, not independent manager comment. DOM PASS not claimed; Production rollback not ready without exact backup.
+- No Issue comment or Project Board transition made.
