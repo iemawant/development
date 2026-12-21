@@ -180,3 +180,12 @@ undefined
 - Evidence: [updated A2 audit](evidence/A2-SOURCE-AUDIT-2026-12-21-UPDATED.md), [inventory](evidence/A2-SOURCE-PACKAGE-INVENTORY-2026-12-21.csv).
 
 - Follow-up: generated and validated a local-only 74-URL / 222-hreflang sitemap candidate; all loc and alternate URLs map to HTML files in the current source tree. The extra English insight URL remains preserved pending owner scope confirmation. See `evidence/A2-SITEMAP-CANDIDATE-REVIEW-2026-12-21.md`. No deploy or Search Console submission.
+
+
+## 2026-12-21 — Item 14 final-status consistency correction
+
+- Reconciled the historical `PARTIAL / BLOCKED` wording in the README and Evidence Index against the final Item 14 report, especially Sections 13–14, and the controlling `plan-21-DEC.md` instruction.
+- Corrected both indexes with dated addenda while preserving the original interim entries.
+- Final status remains **COMPLETE for the agreed Item 14 scope**: 2026-12-03 archive integrity and isolated extraction passed (4,319/4,319 regular files); the in-root symlink resolved; the four approved pre-change HTML files matched 4/4.
+- Explicit boundary retained: database/mail/DNS/cron/hosting-configuration runtime restore was not independently tested; provider-assisted recovery was owner-accepted. The 2026-12-09 archive is not an accepted rollback source (0/4 match).
+- Documentation only; no archive was reprocessed, no Production action, no Issue comment, and no Team Board update.
