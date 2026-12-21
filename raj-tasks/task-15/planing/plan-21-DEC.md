@@ -11,21 +11,21 @@
 | بخش | وضعیت فعلی | آنچه واقعاً باقی مانده |
 |---|---|---|
 | A1 — Activity 3 | **COMPLETE** | مورد اجرایی باز گزارش نشده؛ فقط در صورت شاهد Regression جدید بازبینی شود. |
-| A2 — ۹۳ Canonical Mapping | **PARTIAL / CURRENT_SOURCE_CANONICALS_MATCHED / DEPLOYMENT_ARTIFACTS_OPEN** | سورس جدید در commit `450eb85c691f6490627cc87a8979e5a7225d7813` بررسی شد؛ ۷۳/۷۳ مسیر A2 موجود و Canonicalهای ۷۳ صفحه با سیاست self-canonical منطبق‌اند. گزارش قبلی مبتنی بر سورس قدیمی superseded شد. مقاله انگلیسی اضافه با تصمیم مالک در Sitemap حفظ می‌شود. مالک تأیید کرده CSSها در هاست وجود دارند و سایت درست نمایش داده می‌شود؛ این مورد Finding قطعی Production نیست. محل Sitemap و robots در ریشه هاست تأیید مالک شده؛ محتوای زنده هنوز مستقل HTTP-verify نشده است. Web manifest و 404 نیازمند تعیین تکلیف/تست‌اند؛ Production recapture انجام نشده. |
+| A2 — ۹۳ Canonical Mapping | **OWNER_CONFIRMED_WITH_EVIDENCE_LIMITATIONS / SOURCE_CANONICALS_MATCHED** | سورس جدید در commit `450eb85c691f6490627cc87a8979e5a7225d7813` بررسی شد؛ ۷۳/۷۳ مسیر A2 موجود و Canonicalهای ۷۳ صفحه با سیاست self-canonical منطبق‌اند. گزارش قبلی مبتنی بر سورس قدیمی superseded شد. مقاله انگلیسی اضافه با تصمیم مالک در Sitemap حفظ می‌شود. مالک تأیید کرده CSSها در هاست وجود دارند، sitemap.xml و robots.txt در ریشه هاست قرار دارند و باز می‌شوند؛ این موارد OWNER_RUN_CONFIRMATION هستند و پاسخ/هدر مستقل در این محیط Capture نشده است. PWA_NOT_REQUIRED و 404 owner-run test تعیین تکلیف شده‌اند. هیچ نقص Production از این موارد اثبات نشده؛ Source recapture/HTTP مستقل محدودیت شواهد باقی می‌ماند. |
 | A3 — Activity 6 | **COMPLETE_WITH_EVIDENCE_LIMITATIONS** | محدودیت indexability داروخانه مهرگان و تفاوت نوع شاهد تست دستی Arka Phone حفظ شود؛ تصمیم درباره نیاز به پیگیری بیشتر با مدیریت است. |
 | B1 — Activity 8 | **ACCEPTED_WITH_LIMITATION** | محدودیت‌های TLS metadata، DOM مرورگر و تأیید مرورگر دو URL اصلی ثبت‌شده باقی است؛ فقط در صورت درخواست مدیریت تکمیل شود. |
 | B2 — Sitemap / Blog Hub / Case Studies | **CLOSED_WITH_LIMITATIONS** | چهار سابقه GSC در مخزن پیدا نشده؛ تست خودکار Pagination هنوز PASS ندارد و طبق دستور قبلی مسئولیت مدیریت است. |
-| C1 — H1 Change Control | **CHANGE_CONTROL_RECORDED / DECISION_REQUIRED** | Change-Control Record برای ۱۸ مقاله ایجاد شد؛ Source capture 18/18 و non-H1 hash 18/18؛ DOM capture ناموفق و مجوز Production نیازمند تصمیم مدیریت است. |
-| C2 — Core Web Vitals | **TRACE_RECEIVED_SOURCE_REVIEWED_PARTIAL_ROOT_CAUSE_OPEN** | هر دو Trace دریافت و سورس Blog Hub/Tala بررسی شد؛ Blog LCP IMG با lazy و Tala impacted nodes مشخص‌اند؛ نگاشت دقیق تصویر Blog و علت ریشه‌ای Tala باز است. |
+| C1 — H1 Change Control | **OWNER_REPORTED_MANAGEMENT_ACCEPTANCE / SOURCE_EVIDENCE_ACCEPTED_WITH_DOM_LIMITATION** | Change-Control Record برای ۱۸ مقاله ایجاد شد؛ Source capture 18/18 و non-H1 hash 18/18؛ DOM capture ناموفق و مجوز Production نیازمند تصمیم مدیریت است. |
+| C2 — Core Web Vitals | **ROOT_CAUSE_MECHANISM_IDENTIFIED_PATCH_CANDIDATES_READY_RETEST_PENDING** | هر دو Trace و سورس مشترک rajh-demo.js/rajh-demo.css از V8 source-rundown بررسی شد؛ Blog LCP پویا و متعلق به تصویر شاخص جدیدترین مقاله است؛ مکانیزم late DOM insertion ابزار نوار دمو شناسایی و Patch محلی پیشنهادی ثبت شد؛ retest و پذیرش Patch باقی است. |
 | C3 — اصلاح اسناد و Findings Register | **COMPLETE** | Tala و ردیف ۷ Activity 8 اصلاح شدند؛ RI7-144 تا147 status استاندارد شد و متن قبلی در raw_evidence حفظ شد؛ RI7-155 تا157 و T-SEO-008 همسان‌سازی شدند. |
 | C4 — Crosswalk بک‌لاگ | **COMPLETE_WITH_SOURCE_ACCESS_LIMITATION** | Crosswalk بر اساس خلاصه رسمی مدیریت و شواهد Task 15 ایجاد شد؛ مخزن خصوصی مستقیماً خوانده نشد؛ T-SEO-008 DEFERRED است. |
-| C5 — بسته نهایی | **PARTIAL / DEPENDENCIES_OPEN** | README، Evidence Index و گزارش تطبیق به‌روز شدند؛ بسته نهایی Review تا تعیین تکلیف A2، تصمیم C1 و Trace C2 کامل نیست. |
+| C5 — بسته نهایی | **PARTIAL / DEPENDENCIES_OPEN** | README، Evidence Index و گزارش تطبیق به‌روز شدند؛ بسته نهایی Review پس از اجرای Patchهای C2 در Local/Preview، retest و تأیید نهایی مدیریت آماده می‌شود. محدودیت‌های owner-run و rollback C1 باید صریح بمانند. |
 
 ## ۲. کارهای باز واقعی
 
 ### ۲.۱ A2 — سورس جدید Raj Industrial و وابستگی‌های انتشار
 
-**وضعیت:** **PARTIAL / CURRENT_SOURCE_CANONICALS_MATCHED / DEPLOYMENT_ARTIFACTS_RECONCILIATION_OPEN**.
+**وضعیت:** **OWNER_CONFIRMED_WITH_EVIDENCE_LIMITATIONS / SOURCE_CANONICALS_MATCHED**.
 
 **شواهد جدید:**
 - سورس جاری در ریشه `21-DEC-in-progress/` و commit `450eb85c691f6490627cc87a8979e5a7225d7813` بررسی شد؛ دیگر از زیرپوشه قدیمی `raj-inustrial-source` استفاده نمی‌شود.
@@ -55,35 +55,36 @@
 - Browser DOM capture موفق نشده است؛ بنابراین DOM PASS ادعا نمی‌شود.
 - مالک صریحاً اعلام کرده مدیریت تغییر مستقیم Production گزارش‌شده را می‌پذیرد. Source evidence از نظر مالک برای پذیرش کافی است؛ اگر مدیریت DOM مرورگر بخواهد، Capture لایو باید توسط Agent ارشیا انجام شود. DOM PASS هنوز ادعا نمی‌شود.
 
-**فقط تصمیم مدیریت باقی است:**
-1. آیا Source HTML و fingerprint غیر-H1 برای پذیرش C1 کافی است یا DOM مرورگر باید دوباره توسط مالک گرفته شود؟
-2. آیا مدیریت تغییر مستقیم Production گزارش‌شده در کامنت [7651177259](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/15#issuecomment-7651177259) را با توجه به دستور Local/Preview در کامنت [7650727668](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/15#issuecomment-7650727668) می‌پذیرد؟
+**تعیین تکلیف مالک:** مالک گزارش کرده مدیریت تغییر مستقیم Production را پذیرفته و Source Capture + non-H1 hash را کافی می‌داند؛ DOM فقط در صورت درخواست مدیریت توسط Agent ارشیا بررسی شود. این یک OWNER_REPORTED_MANAGEMENT_ACCEPTANCE است، نه نقل‌قول مستقل از کامنت جدید مدیر. DOM PASS ادعا نمی‌شود و Rollback Production تا ارائه backup دقیق پیش از تغییر READY نیست. شمارش ۱۸ مقاله تکرار نشود.
 
-تا ثبت تصمیم صریح، هیچ تغییر یا rollback دیگری انجام نشود و ۱۸ مقاله مجدداً شمارش نشوند.
+**اقدام باقی‌مانده:** این disposition و محدودیت‌ها در Review نهایی مدیریت پذیرفته/ثبت شوند.
 
 ### ۲.۳ C2 — دو Finding مربوط به Core Web Vitals
 
 **شناسه:** RI7-154  
-**وضعیت:** `TRACE_RECEIVED_SOURCE_REVIEWED_PARTIAL_ROOT_CAUSE_OPEN`
+**وضعیت:** `ROOT_CAUSE_MECHANISM_IDENTIFIED_PATCH_CANDIDATES_READY_RETEST_PENDING`
 
-دو Trace در ۲۱ دسامبر از مالک دریافت و بررسی شدند؛ بنابراین وضعیت قبلی `BLOCKED_TRACE_REQUIRED` دیگر معتبر نیست. جزئیات کامل در [C2 Trace and Source Review](../evidence/C2-TRACE-AND-SOURCE-REVIEW-2026-12-21.md) و الحاقیه [CWV Trace Follow-up](../evidence/CWV-TRACE-FOLLOWUP-2026-12-21.md) ثبت شده است.
+دو Trace و سورس واقعی اجراشده از Trace بررسی شدند. گزارش‌ها:
+- [C2 Trace and Source Review](../evidence/C2-TRACE-AND-SOURCE-REVIEW-2026-12-21.md)
+- [C2 Local Patch Candidates](../evidence/C2-LOCAL-PATCH-CANDIDATES-2026-12-21.md)
 
 **Blog Hub — LCP**
-- Trace نهایی یک عنصر IMG با `loading="lazy"` را ثبت می‌کند؛ discovery=632.7ms، request start=647.9ms، load end=1400.5ms.
-- Route در `.htaccess` از `blog.html` به `blog.php` بازنویسی می‌شود؛ در سورس PHP همه تصاویر کارت‌های مقاله lazy هستند.
-- URL دقیق IMG در Trace export قابل استخراج نیست؛ nodeId 1410 هنوز به کارت/تصویر مشخص متصل نشده است.
-- اقدام باز: تطبیق nodeId با DOM/URL و سپس Patch محلی محدود برای همان تصویر؛ تصاویر پایین صفحه lazy بمانند. هیچ Patch یا Deploy انجام نشده است.
+- تصویر LCP پویاست: تصویر شاخص جدیدترین مقاله؛ نمونه فعلی `digital-investment-roi.webp`. با انتشار مقاله جدید، تصویر جدید کاندید LCP می‌شود.
+- در `blog.php` تمام تصاویر کارت‌ها `loading="lazy"` دارند؛ Trace نیز IMG نهایی را lazy ثبت کرده است.
+- Patch پیشنهادی: فقط تصویر شاخص اولین/جدیدترین کارت eager و `fetchpriority="high"` باشد؛ سایر کارت‌ها lazy بمانند. URL تصویر hardcode نشود.
+- قبل از Patch، ترتیب posts.json باید با ترتیب جدیدترین مقاله تطبیق داده شود. Patch محلی آماده مستندسازی است؛ هنوز اجرا نشده.
 
 **Tala Javaher — CLS**
-- بزرگ‌ترین Layout Shift برابر `0.2944653` است.
-- `.worlds` از 707px به 379px و یک `.world` از 409×182px به 0×0px تغییر کرده است.
-- HTML/CSS/app.js موجود بررسی شدند. CSS برای `.worlds` حداقل ارتفاع 520px و برای `.world` حداقل ارتفاع 420px تعریف می‌کند؛ app.js بررسی‌شده این عناصر را تغییر نمی‌دهد.
-- Trace به اسکریپت مشترک زنده `/assets/rajh-demo.js` ارجاع دارد، اما این فایل در بسته evidence موجود نیست. هندسه نهایی Trace با min-heightهای سورس ارسالی ناسازگار است.
-- اقدام باز: دریافت محتوای فعلی `/assets/rajh-demo.js` و Capture computed styles برای `.worlds` و هر دو `.world` قبل/بعد از Shift (display, grid-template-columns, min-height, height, visibility, position، class و inline style)، همراه viewport dimensions. تا آن زمان علت ریشه‌ای و Patch حدس زده نشود.
+- Trace بزرگ‌ترین shift را `0.2944653` ثبت کرده و impacted geometry شامل `.worlds` از 707px به 379px و یک `.world` از 409×182px به 0×0px است.
+- منبع واقعی `/assets/rajh-demo.js` (۷۸۶۵ کاراکتر) و `/assets/rajh-demo.css` از V8 source-rundown خود Trace استخراج شد.
+- مکانیزم تأییدشده: اسکریپت تا DOMContentLoaded صبر می‌کند، سپس Toolbar ثابت و Spacer عادی را به ابتدای body موجود اضافه می‌کند؛ CSS ارتفاع Spacer را ابتدا 0px می‌گذارد و JS ارتفاع را اندازه می‌گیرد و تنظیم می‌کند. تابع positionDemoHeaderBelowBanner نیز top هدرهای fixed/sticky را تغییر می‌دهد. Stackهای Layout/InvalidateLayout در Trace این توابع را نشان می‌دهند.
+- این مکانیزم منبع معتبر جابه‌جایی پس از Render است؛ بااین‌حال کل اختلاف هندسه .worlds/.world بدون Retest به Toolbar نسبت داده نمی‌شود.
+- Patch پیشنهادی: اجرای init در ابتدای body و پیش از parse محتوای اصلی، پس از بارگذاری CSS؛ یا server-render کردن placeholder/spacer قبل از محتوای اصلی. صرفاً تغییر default height به عدد دلخواه کافی نیست.
+- Patch و Retest هنوز انجام نشده‌اند.
 
-**خروجی فعلی:** Traceها و سورس موجود بررسی شده‌اند؛ یک نقص اولویت بارگذاری محتمل در Blog Hub مشخص شده، اما نگاشت دقیق تصویر لازم است؛ علت Tala هنوز اثبات نشده است. Retest و Patch انجام نشده‌اند.
+**گام بعدی محدود:** Patchهای محلی مطابق سند C2 Local Patch Candidates، یک Retest مشابه برای Blog Hub و Tala، ثبت Diff و Rollback. فقط پس از نتیجه، بسته برای Review مدیریت آماده شود.
 
-**محدودیت‌ها:** CrUX/Field Data دریافت نشده؛ این Traceها Lab هستند. GTM، Cache، Hosting و Production تغییر نمی‌کنند. هر Patch ابتدا Local و با Diff، آزمون قبل/بعد و Rollback انجام می‌شود. C2 هنوز PASS/COMPLETE نیست.
+**محدودیت:** Traceها Lab هستند؛ CrUX/Field Data موجود نیست. هیچ GTM، Cache، Hosting یا Production change مجاز/انجام نشده است. C2 هنوز PASS/COMPLETE نیست.
 
 ### ۲.۴ C3 — اصلاح ناسازگاری مستندات و Findings Register
 
