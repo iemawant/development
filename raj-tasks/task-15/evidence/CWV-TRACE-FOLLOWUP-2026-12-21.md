@@ -60,12 +60,12 @@
 
 ## 5. نتیجه و مسئول
 
-- Blog Hub: `NOT_TESTED_TRACE / OWNER_INPUT_REQUIRED`.
-- Tala: `NOT_TESTED_TRACE / OWNER_INPUT_REQUIRED`.
+- Blog Hub: `TRACE_RECEIVED / DYNAMIC_LCP_IMAGE_CONFIRMED / LOCAL_PATCH_RETEST_PENDING`.
+- Tala: `TRACE_RECEIVED / SHARED_TOOLBAR_LAYOUT_MECHANISM_IDENTIFIED / LOCAL_PATCH_RETEST_PENDING`.
 - Responsible input provider: مالک/اجراکننده‌ای که به Chrome DevTools و محیط مرورگر دسترسی دارد.
 - پس از دریافت Trace: تحلیل عنصر و پیشنهاد Local به اجراکننده Task 15؛ هر تصمیم Production جداگانه با مدیریت.
 
-**RI7-154 در این مرحله بسته نیست.** تنها تشخیص‌های آزمایشگاهی baseline reuse شدند؛ علت ریشه‌ای به‌صورت ساختگی تعیین نشد.
+**RI7-154 در این مرحله بسته نیست.** Traceها دریافت شده‌اند؛ منبع shared toolbar از Trace استخراج و مکانیزم late DOM insertion شناسایی شده است. Patch candidateها مستندند؛ Patch محلی و Retest هنوز انجام نشده‌اند.
 
 
 ## Addendum — owner traces and current source review (2026-12-21)
