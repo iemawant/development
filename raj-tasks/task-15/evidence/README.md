@@ -411,3 +411,16 @@ The report reconciles 68 prior-evidence targets and 70 live-checked targets. It 
 - [Local Patch Script](../A2-APPLY-LOCAL-SOURCE-PATCH.ps1)
 
 The 73 mapped source files are present. Source defects and the sitemap scope gap are documented. The local-copy patch is prepared but not executed; no Production change or Team Board comment was made.
+
+
+## Item 14 final disposition correction — 2026-12-21
+
+The interim `PARTIAL / BLOCKED` status recorded in the historical 12-Dec entry above is superseded by the final owner-accepted disposition in [the Item 14 report](../item14/ITEM14-BACKUP-INTEGRITY-AND-RESTORE-REHEARSAL-2026-12-12.md), Sections 13–14.
+
+- **Final status: COMPLETE for the agreed Item 14 scope.**
+- The 2026-12-03 archive passed full member-stream verification and isolated extraction: 4,319/4,319 regular files; the in-root `private_html -> ./public_html` symlink resolved safely; the four approved pre-change HTML files matched 4/4.
+- The 2026-12-09 archive is **not accepted** as the rollback source for this four-file batch (0/4 match).
+- Database/mail/DNS/cron/hosting-configuration runtime restoration was not independently rehearsed; provider-assisted recovery was accepted by the responsible technical owner as the operational boundary.
+- No Production restore or mutation was performed.
+
+This dated addendum corrects the stale interim status while preserving the historical entry.
