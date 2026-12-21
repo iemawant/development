@@ -24,5 +24,25 @@ JavaScript,assets/js/blog-pagination.js,1560 bytes, CANDIDATE,Hub pagination beh
 JavaScript,assets/js/main.js,5507 bytes, CANDIDATE,Shared site script; archive review identified dependency
 JavaScript,assets/js/raj-contact-dock.js,1858 bytes, CANDIDATE,Shared contact dock script; archive review identified dependency
 Font,assets/fonts/vazirmatn-arabic.woff2,46308 bytes, CANDIDATE,Shared font; verify CSS references
-Image,assets/img/blog-pic/,directory, CANDIDATE,Inventory contains blog thumbnail assets; exact subset depends on JSON and page references
-Image,assets/img/raj-mark.png,not in current inventory excerpt, CANDIDATE,Listed as dependency in prior archive review; verify existence in current source
+
+Image,assets/img/raj-mark.png,2764 bytes,CANDIDATE,Listed as shared logo dependency in prior archive review
+Image,assets/img/blog-pic/business-change-decision-map.webp,51256 bytes,CANDIDATE,Image under blog-pic; exact reference must be checked against JSON and HTML
+Image,assets/img/blog-pic/business-development-transformation-signs.webp,52136 bytes,CANDIDATE,Image under blog-pic; exact reference must be checked against JSON and HTML
+Image,assets/img/blog-pic/business-growth-barriers.webp,79998 bytes,CANDIDATE,Image under blog-pic; exact reference must be checked against JSON and HTML
+Image,assets/img/blog-pic/business-process-automation-guide.jpg,164189 bytes,CANDIDATE,Image under blog-pic; exact reference must be checked against JSON and HTML
+Image,assets/img/blog-pic/business-self-assessment.webp,50210 bytes,CANDIDATE,Image under blog-pic; exact reference must be checked against JSON and HTML
+Image,assets/img/blog-pic/business-website-type-guide.jpg,160485 bytes,CANDIDATE,Image under blog-pic; exact reference must be checked against JSON and HTML
+Image,assets/img/blog-pic/crm-what-is-when-business-needs-it.jpg,119657 bytes,CANDIDATE,Image under blog-pic; exact reference must be checked against JSON and HTML
+Image,assets/img/blog-pic/customer-acquisition-journey.webp,66070 bytes,CANDIDATE,Image under blog-pic; exact reference must be checked against JSON and HTML
+Image,assets/img/blog-pic/eight-reasons-customers-choose-competitors.webp,77672 bytes,CANDIDATE,Image under blog-pic; exact reference must be checked against JSON and HTML
+Image,assets/img/blog-pic/growth-bottleneck-map.webp,63558 bytes,CANDIDATE,Image under blog-pic; exact reference must be checked against JSON and HTML
+Image,assets/img/blog-pic/growth-development-transformation.webp,45116 bytes,CANDIDATE,Image under blog-pic; exact reference must be checked against JSON and HTML
+Image,assets/img/blog-pic/hazine-tarahi-site.png,204094 bytes,CANDIDATE,Image under blog-pic; exact reference must be checked against JSON and HTML
+Image,assets/img/blog-pic/logo-visual-identity-branding-difference.jpg,126647 bytes,CANDIDATE,Image under blog-pic; exact reference must be checked against JSON and HTML
+Image,assets/img/blog-pic/menu-online-ya-site-cafe.png,331712 bytes,CANDIDATE,Image under blog-pic; exact reference must be checked against JSON and HTML
+Image,assets/img/blog-pic/quality-vs-perceived-value.webp,70712 bytes,CANDIDATE,Image under blog-pic; exact reference must be checked against JSON and HTML
+Image,assets/img/blog-pic/sabt-kasbokar-google-map-neshan-balad.png,284685 bytes,CANDIDATE,Image under blog-pic; exact reference must be checked against JSON and HTML
+Image,assets/img/blog-pic/six-growth-barriers.webp,57384 bytes,CANDIDATE,Image under blog-pic; exact reference must be checked against JSON and HTML
+Image,assets/img/blog-pic/smaller-competitors-customer-acquisition.webp,79960 bytes,CANDIDATE,Image under blog-pic; exact reference must be checked against JSON and HTML
+Image,assets/img/blog-pic/website-customer-acquisition-conversion-guide.jpg,157309 bytes,CANDIDATE,Image under blog-pic; exact reference must be checked against JSON and HTML
+Image,assets/img/blog-pic/why-smaller-competitors-get-more-customers.webp,71760 bytes,CANDIDATE,Image under blog-pic; exact reference must be checked against JSON and HTML
