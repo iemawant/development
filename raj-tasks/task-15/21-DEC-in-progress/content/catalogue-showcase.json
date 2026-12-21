@@ -1,0 +1,157 @@
+{
+  "meta": {
+    "title": {
+      "fa": "قالب نمونه صفحه محصول و کاتالوگ فنی صنعتی | راج اینداستریال",
+      "en": "Industrial Product Page & Technical Catalogue Blueprint | RAJ INDUSTRIAL"
+    },
+    "description": {
+      "fa": "نمایش ساختار قابل استفاده مجدد صفحه محصول صنعتی در راج اینداستریال شامل مشخصات فنی، واریانت‌ها، کاربری‌ها، اسناد قابل دانلود و دکمه استعلام قیمت (نمونه آموزشی).",
+      "en": "Explore RAJ INDUSTRIAL's reusable B2B product page architecture supporting technical attributes, variants, applications, downloadable datasheets, and RFQ workflows."
+    }
+  },
+  "bannerNotice": {
+    "fa": "الگوی آموزشی و معماری (Illustrative Blueprint): اطلاعات نمایش‌داده‌شده در این صفحه صرفاً برای نمایش قابلیت‌های فنی «قالب کاتالوگ صنعتی راج اینداستریال» طراحی شده است و معرفی محصول واقعی هیچ کارخانه‌ای نیست. در پروژه‌های واقعی، تمامی فیلدها با داده‌های آزمایشگاهی رسمی تولیدکننده مقداردهی می‌شوند.",
+    "en": "Illustrative Structural Blueprint: This page demonstrates RAJ INDUSTRIAL's reusable B2B product template architecture. All specimen codes and placeholder parameters below are labeled structural examples — never fabricated manufacturer inventory. Real deployments bind strictly to verified factory laboratory data."
+  },
+  "architectureFeatures": {
+    "fa": [
+      "درخت دسته‌بندی چندسطحی و مسیر راهنما (Breadcrumb)",
+      "جدول ویژگی‌های فنی با تفکیک واحد سنجش و روش آزمون مرجع",
+      "انتخاب‌گر تعاملی واریانت‌های محصول (سایز، ضخامت، گرید یا بسته‌بندی)",
+      "برچسب‌های کاربری صنعتی و صنایع مصرف‌کننده",
+      "مرکز دانلود دیتاشیت فنی (TDS)، کاتالوگ و گواهی‌های کیفی نسخه‌دار",
+      "معرفی محصولات مکمل/هم‌خانواده و دکمه مستقیم ارسال به فرم استعلام قیمت (RFQ)"
+    ],
+    "en": [
+      "Multi-level category taxonomy & semantic breadcrumb trail",
+      "Engineering specification table with unit of measure & reference test method",
+      "Interactive variant matrix filter (dimensions, thickness, grade, packaging)",
+      "Industrial application mapping & target sector tags",
+      "Version-controlled downloadable Technical Datasheet (TDS) & QA document block",
+      "Related product cross-links & context-preserving 'Request Quotation (RFQ)' trigger"
+    ]
+  },
+  "sampleProduct": {
+    "skuFamily": "RAJ-SPECIMEN-SERIES-A",
+    "category": {
+      "fa": "الگوی نمونه // فرآورده‌های معدنی و اسلب صنعتی مهندسی‌شده",
+      "en": "Illustrative Specimen // Engineered Industrial Slab & Mineral Series"
+    },
+    "name": {
+      "fa": "نمونه قالب محصول صنعتی — سری سازه‌ای پرمقاومت (الگوی نمایشی کاتالوگ)",
+      "en": "Illustrative Industrial Product Template — High-Duty Structural Series"
+    },
+    "overview": {
+      "fa": "این صفحه نشان می‌دهد چگونه راج اینداستریال اطلاعات پیچیده یک محصول تولیدی را به‌گونه‌ای سازماندهی می‌کند که مهندس مشاور، مدیر تدارکات و بازرگان صادراتی بدون سردرگمی به ابعاد، واریانت‌ها، نحوه پالت‌بندی، مستندات فنی و دکمه استعلام قیمت دسترسی داشته باشند.",
+      "en": "This interactive template demonstrates how RAJ INDUSTRIAL structures complex manufacturer SKU data so project engineers, procurement managers, and export buyers can inspect variants, verify test methods, download controlled documentation, and submit item-specific RFQs."
+    },
+    "image": "sector-ceramics-materials",
+    "secondaryImage": "sector-steel-machinery",
+    "specs": [
+      {
+        "param": { "fa": "ردیف شناسایی در کاتالوگ", "en": "Catalogue Series Code" },
+        "unit": { "fa": "کد ساختاری", "en": "Schema ID" },
+        "method": { "fa": "کدینگ داخلی کارخانه", "en": "Internal Master SKU" },
+        "value": { "fa": "RAJ-SPECIMEN-A (نمونه آموزشی)", "en": "RAJ-SPECIMEN-A (Illustrative)" }
+      },
+      {
+        "param": { "fa": "گستره ابعاد قابل تعریف", "en": "Configurable Format Envelope" },
+        "unit": "mm",
+        "method": "ISO / ISIRI Dimensional Field",
+        "value": { "fa": "بر اساس جدول واریانت‌های خط تولید (انتخاب در پایین)", "en": "Defined per production line variant table below" }
+      },
+      {
+        "param": { "fa": "مدیریت بچ، شید یا گرید کیفی", "en": "Batch / Shade / Grade Governance" },
+        "unit": { "fa": "رده‌بندی کیفی", "en": "Classification" },
+        "method": { "fa": "ضوابط کنترل کیفیت کارخانه", "en": "Factory QA Protocol" },
+        "value": { "fa": "پشتیبانی از تفکیک درجه، کالیبر ابعادی و شماره بچ تولید", "en": "Supports grade tier, dimensional calibre & lot tracking" }
+      },
+      {
+        "param": { "fa": "واحد عرضه و منطق بسته‌بندی", "en": "Supply & Packaging Logic" },
+        "unit": { "fa": "پالت / جامبوبگ / فله", "en": "Pallet / Bulk / Bag" },
+        "method": { "fa": "استاندارد بارگیری داخلی و صادراتی", "en": "Domestic & Export Logistics" },
+        "value": { "fa": "نمایش وزن خالص، ناخالص، متراژ/تناژ پالت و ظرفیت کانتینر", "en": "Displays net/gross weight, pallet yield & container load" }
+      },
+      {
+        "param": { "fa": "شیوه قیمت‌گذاری تجاری", "en": "Commercial Pricing Mode" },
+        "unit": { "fa": "مبتنی بر RFQ", "en": "RFQ-Driven" },
+        "method": { "fa": "پیش‌فاکتور رسمی مدت‌دار", "en": "Validity-Bound Quotation" },
+        "value": { "fa": "استعلام بر اساس حجم سفارش، بسته‌بندی و مقصد تحویل", "en": "Quoted per order volume, packaging mode & destination" }
+      }
+    ],
+    "applications": {
+      "fa": [
+        "پروژه‌های عمرانی و صنعتی نیازمند تاییدیه مهندس مشاور",
+        "تامین عمده شبکه نمایندگان و مراکز توزیع استانی",
+        "سفارش‌های صادراتی با الزامات بسته‌بندی پالت چوبی/فومیگه‌شده یا جامبوبگ",
+        "مناقصات تدارکاتی کارخانجات و پیمانکاران EPC"
+      ],
+      "en": [
+        "Institutional & infrastructure projects requiring engineering submittal approval",
+        "Regional wholesale distribution and authorized provincial dealer replenishment",
+        "Containerized and overland export shipments with custom palletization",
+        "Industrial EPC contractor and plant maintenance procurement tenders"
+      ]
+    },
+    "variants": [
+      {
+        "code": "VAR-60120-M",
+        "type": "standard",
+        "format": { "fa": "۶۰۰ × ۱۲۰۰ میلی‌متر (نمونه سایز الف)", "en": "600 × 1200 mm (Specimen Format A)" },
+        "finishOrGrade": { "fa": "سطح مات صنعتی / گرید A", "en": "Industrial Matte / Grade A" },
+        "packaging": { "fa": "پالت صادراتی مستحکم (نمونه: ۴۳.۲ مترمربع)", "en": "Export Crate Pallet (e.g., 43.2 m²)" },
+        "leadTime": { "fa": "استعلام موجودی انبار / برنامه خط", "en": "Stock / Rolling Schedule Check" }
+      },
+      {
+        "code": "VAR-80160-P",
+        "type": "slab",
+        "format": { "fa": "۸۰۰ × ۱۶۰۰ میلی‌متر (نمونه اسلب ب)", "en": "800 × 1600 mm (Specimen Slab B)" },
+        "finishOrGrade": { "fa": "پرداخت ویژه / کالیبر دقیق", "en": "Precision Calibrated / Honed" },
+        "packaging": { "fa": "باکس چوبی A-Frame ویژه حمل اسلب", "en": "Reinforced A-Frame Export Rack" },
+        "leadTime": { "fa": "تولید سفارشی پروژه‌ای", "en": "Project Make-to-Order" }
+      },
+      {
+        "code": "VAR-BULK-IND",
+        "type": "heavy",
+        "format": { "fa": "بلوک / قطعه صنعتی ضخیم (نمونه ج)", "en": "Heavy Duty Industrial Unit (Specimen C)" },
+        "finishOrGrade": { "fa": "مقاومت فشاری/حرارتی ویژه", "en": "High-Duty Structural / Thermal" },
+        "packaging": { "fa": "پالت تسمه‌کشی و شیرینگ صنعتی", "en": "Strapped & Shrink-Wrapped Pallet" },
+        "leadTime": { "fa": "تحویل مرحله‌ای طبق برنامه کارگاه", "en": "Phased Site Delivery" }
+      }
+    ],
+    "documents": [
+      {
+        "title": { "fa": "نمونه دیتاشیت فنی محصول صنعتی (الگوی PDF قابل دانلود)", "en": "Sample Industrial Product Technical Datasheet Blueprint (PDF)" },
+        "code": "DOC-TDS-SAMPLE-R1",
+        "format": "PDF",
+        "href": "/downloads/illustrative-product-datasheet-sample.pdf"
+      },
+      {
+        "title": { "fa": "راهنمای معماری وب و سامانه‌های صنعتی راج اینداستریال (PDF)", "en": "RAJ INDUSTRIAL Platform & Enterprise Architecture Guide (PDF)" },
+        "code": "DOC-RAJ-ARCH-2026",
+        "format": "PDF",
+        "href": "/downloads/raj-industrial-architecture-guide.pdf"
+      }
+    ],
+    "relatedTemplates": [
+      {
+        "title": { "fa": "قالب کاتالوگ مقاطع، ورق و آلیاژهای فلزی", "en": "Metallurgical Profiles & Alloy Grade Template" },
+        "sector": { "fa": "ویژه فولاد و صنایع فلزی", "en": "For Steel & Metal Industries" },
+        "hrefFa": "/industries/steel-and-mining/",
+        "hrefEn": "/en/industries/steel-and-mining/"
+      },
+      {
+        "title": { "fa": "قالب معرفی ماشین‌آلات سفارشی و قطعات یدکی", "en": "Custom Machinery & Spare-Parts Specification Template" },
+        "sector": { "fa": "ویژه ماشین‌سازی صنعتی", "en": "For Industrial Machinery" },
+        "hrefFa": "/industries/industrial-machinery/",
+        "hrefEn": "/en/industries/industrial-machinery/"
+      },
+      {
+        "title": { "fa": "قالب تیپ‌های سیمان، کلینکر و عرضه فله/پاکتی", "en": "Cement Types, Clinker & Bulk/Bagged Supply Template" },
+        "sector": { "fa": "ویژه صنعت سیمان", "en": "For Cement & Clinker" },
+        "hrefFa": "/industries/cement-and-clinker/",
+        "hrefEn": "/en/industries/cement-and-clinker/"
+      }
+    ]
+  }
+}

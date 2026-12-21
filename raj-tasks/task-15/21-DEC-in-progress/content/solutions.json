@@ -1,0 +1,715 @@
+[
+  {
+    "slug": "industrial-website-development",
+    "code": "SOL-01",
+    "layer": "public",
+    "family": {
+      "id": "web-presence",
+      "fa": "حضور دیجیتال و بازرگانی صنعتی",
+      "en": "Industrial Web & Commercial Presence"
+    },
+    "name": {
+      "fa": "طراحی و توسعه وب‌سایت تخصصی صنعتی",
+      "en": "Industrial Website Development"
+    },
+    "shortSummary": {
+      "fa": "طراحی پلتفرم وب سریع، دو‌زبانه و مهندسی‌شده برای نمایش معتبر ظرفیت کارخانه، محصولات، پروژه‌ها و جذب مخاطبان B2B داخلی و صادراتی.",
+      "en": "Fast, bilingual, architecture-driven websites engineered to represent manufacturing capabilities, product portfolios, and B2B credibility."
+    },
+    "challengeTags": ["inconsistent-presence", "scattered-product-info", "unstructured-enquiries"],
+    "overview": {
+      "fa": [
+        "وب‌سایت یک کارخانه یا شرکت صنعتی ویترین تزئینی نیست؛ اولین نقطه ارزیابی اعتبار فنی و تجاری مجموعه توسط مدیران خرید، مشاوران پروژه، عاملین فروش و بازرگانان خارجی است. بسیاری از تولیدکنندگان با وجود خطوط تولید توانمند، در فضای وب دارای سایتی قدیمی، کند، وابسته به قالب‌های آماده یا فاقد ساختار فنی مناسب هستند.",
+        "راج اینداستریال وب‌سایت صنعتی را به‌عنوان زیربنای ارتباطی کسب‌وکار طراحی می‌کند: معماری اطلاعات دقیق برای محصولات و ظرفیت‌های ساخت، نگارش دو‌زبانه حرفه‌ای (فارسی راست‌به‌چپ و انگلیسی چپ‌به‌راست واقعی)، سرعت بارگذاری بالا روی اینترنت ایران و هاست‌های اشتراکی استاندارد، بدون وابستگی شکننده به سرویس‌های تحریمی یا سنگین خارجی."
+      ],
+      "en": [
+        "For an industrial producer, the corporate website is not a decorative brochure — it is the primary due-diligence touchpoint evaluated by procurement committees, project engineers, distributors, and international buyers.",
+        "RAJ INDUSTRIAL engineers static-first and lightweight industrial websites tailored to manufacturing realities: clear capability presentation, structured technical navigation, authentic Persian RTL and English LTR localization, fast performance under local network constraints, and clean deployability without fragile external dependencies."
+      ]
+    },
+    "capabilities": {
+      "fa": [
+        "معماری اختصاصی صفحات خطوط تولید، آزمایشگاه کنترل کیفیت، گواهینامه‌ها و توانمندی‌های مهندسی",
+        "پشتیبانی کامل و بومی از دو زبان فارسی (RTL) و انگلیسی صنعتی (LTR) برای بازارهای صادراتی",
+        "طراحی واکنش‌گرا (Mobile-First) برای مشاهده بی‌نقص جدول‌های فنی در موبایل، تبلت و دسکتاپ",
+        "ساختار ارتباطی هدفمند برای تفکیک درخواست خرید عمده، عاملیت فروش، صادرات و تدارکات",
+        "سبک، امن و قابل استقرار روی هاست‌های لینوکسی متداول بدون نیاز به زیرساخت پیچیده سرور",
+        "آمادگی فنی کامل برای سئو صنعتی، داده‌های ساختاریافته و اتصال مرحله‌ای به CRM یا فرم‌های RFQ"
+      ],
+      "en": [
+        "Dedicated templates for plant lines, QA laboratories, certifications, and project references",
+        "True bilingual architecture with native Persian RTL and industrial B2B English LTR layouts",
+        "Mobile-first engineering ensuring complex specification tables remain readable on every screen",
+        "Segmented enquiry routing for wholesale orders, dealer applications, export desks, and tenders",
+        "Lightweight, self-hosted asset architecture compatible with standard Linux shared hosting",
+        "Clean semantic markup ready for technical SEO and future CRM/RFQ integration"
+      ]
+    },
+    "outcomes": {
+      "fa": [
+        "هم‌ترازی تصویر دیجیتال برند با مقیاس و اعتبار واقعی کارخانه در جلسات تجاری",
+        "دسترسی آسان‌تر خریداران صنعتی و بازرگانان صادراتی به اطلاعات موثق فنی",
+        "کاهش تماس‌های مبهم از طریق هدایت بازدیدکنندگان به مسیرهای ارتباطی تفکیک‌شده"
+      ],
+      "en": [
+        "Digital brand authority aligned with actual plant scale and engineering capability",
+        "Faster technical qualification by domestic project buyers and international trade partners",
+        "More relevant inbound enquiries routed directly to the right commercial department"
+      ]
+    },
+    "industries": ["ceramics-and-tiles", "brick-and-block", "cement-and-clinker", "construction-materials", "steel-and-mining", "industrial-machinery", "refractory-and-process"]
+  },
+  {
+    "slug": "digital-product-catalogues",
+    "code": "SOL-02",
+    "layer": "public",
+    "family": {
+      "id": "web-presence",
+      "fa": "حضور دیجیتال و بازرگانی صنعتی",
+      "en": "Industrial Web & Commercial Presence"
+    },
+    "name": {
+      "fa": "کاتالوگ دیجیتال محصولات و مشخصات فنی",
+      "en": "Digital Product Catalogues"
+    },
+    "shortSummary": {
+      "fa": "تبدیل فایل‌های PDF پراکنده و جداول ناهماهنگ به کاتالوگ فنی قابل جست‌وجو با پشتیبانی از واریانت‌ها، دیتاشیت‌ها، استانداردها و استعلام مستقیم.",
+      "en": "Transforming static brochures into structured, filterable technical product catalogues supporting variants, datasheets, standards, and direct RFQ links."
+    },
+    "challengeTags": ["scattered-product-info", "difficult-technical-eval"],
+    "overview": {
+      "fa": [
+        "محصولات صنعتی را نمی‌توان با الگوی فروشگاه‌های اینترنتی مصرفی (شامل صرفاً قیمت و دکمه خرید آنلاین) نمایش داد. هر محصول صنعتی دارای درخت دسته‌بندی تخصصی، ویژگی‌های فنی چندبعدی، گریدها و ابعاد مختلف، استانداردهای آزمون، کاربری‌های مشخص، نحوه بسته‌بندی و مدارک فنی پیوست است.",
+        "راج اینداستریال کاتالوگ دیجیتال را بر پایه مدل داده صنعتی طراحی می‌کند تا مهندس مشاور یا مدیر خرید بتواند در چند ثانیه محصول منطبق با نیاز پروژه را بیابد، دیتاشیت رسمی را دانلود کند، واریانت‌های موجود را ببیند و مستقیماً برای همان کد محصول درخواست پیش‌فاکتور ثبت نماید."
+      ],
+      "en": [
+        "Industrial products cannot be shoehorned into consumer e-commerce templates built around retail shopping carts. Each industrial product family carries multi-attribute technical parameters, dimensional or alloy variants, compliance standards, packaging units, and engineering documentation.",
+        "RAJ INDUSTRIAL builds structured B2B product catalogues that let engineers, contractors, and wholesale buyers filter by real technical attributes, inspect variant tables, download controlled datasheets, compare comparable grades, and initiate item-specific quotation requests."
+      ]
+    },
+    "capabilities": {
+      "fa": [
+        "پشتیبانی از درخت دسته‌بندی چندسطحی بر اساس خانواده محصول، صنعت هدف و نوع کاربری",
+        "مدیریت جدول ویژگی‌های فنی، ابعاد، گریدها، تلرانس‌ها و واریانت‌های هر محصول",
+        "پیوست منظم دیتاشیت فنی (TDS)، برگه ایمنی، کاتالوگ PDF قابل دانلود و گواهینامه‌های کیفی",
+        "نمایش نحوه بسته‌بندی، پالت‌بندی و اطلاعات لجستیکی موثر در خرید عمده",
+        "پیشنهاد محصولات مکمل یا هم‌خانواده و مقایسه فنی معنادار بین گزینه‌های هم‌رده",
+        "دکمه ثبت استعلام قیمت (RFQ) متصل به مشخصات محصول انتخاب‌شده"
+      ],
+      "en": [
+        "Multi-faceted taxonomy organized by product class, industrial sector, and application",
+        "Structured specification matrices for dimensions, tolerances, grades, and SKU variants",
+        "Centralized attachments for technical datasheets (TDS), downloadable brochures, and QA certs",
+        "Packaging, palletization, and bulk/bagged logistics metadata per product line",
+        "Related product cross-linking and meaningful comparison across comparable grades",
+        "Direct 'Request Quotation' action carrying selected product context into the RFQ form"
+      ]
+    },
+    "outcomes": {
+      "fa": [
+        "ایجاد مرجع واحد و همیشه به‌روز اطلاعات محصول برای مشتریان، نمایندگان و کارشناسان فروش",
+        "تسهیل فرآیند بررسی و تایید فنی توسط مهندسان مشاور و دستگاه‌های نظارت پروژه",
+        "کاهش خطا در ثبت کد و مشخصات کالا هنگام ارسال درخواست پیش‌فاکتور"
+      ],
+      "en": [
+        "Single, up-to-date source of product truth shared by buyers, dealers, and internal sales teams",
+        "Smoother technical qualification by consulting engineers and procurement specialists",
+        "Fewer specification misunderstandings during quotation preparation"
+      ]
+    },
+    "blueprintLink": true,
+    "industries": ["ceramics-and-tiles", "brick-and-block", "construction-materials", "steel-and-mining", "industrial-machinery", "refractory-and-process"]
+  },
+  {
+    "slug": "b2b-lead-generation",
+    "code": "SOL-03",
+    "layer": "public",
+    "family": {
+      "id": "web-presence",
+      "fa": "حضور دیجیتال و بازرگانی صنعتی",
+      "en": "Industrial Web & Commercial Presence"
+    },
+    "name": {
+      "fa": "ساختار جذب سرنخ تجاری و توسعه بازار B2B",
+      "en": "B2B Lead Generation"
+    },
+    "shortSummary": {
+      "fa": "طراحی مسیرهای هدفمند تبدیل بازدیدکننده تخصصی به سرنخ تجاری واجد شرایط برای فروش پروژه‌ای، عمده‌فروشی، جذب نماینده و صادرات.",
+      "en": "Converting technical web visitors into qualified commercial enquiries across project supply, wholesale distribution, dealer recruitment, and exports."
+    },
+    "challengeTags": ["unstructured-enquiries", "inconsistent-presence", "difficult-technical-eval"],
+    "overview": {
+      "fa": [
+        "در بازار B2B صنعتی، تعداد بازدیدهای عمومی معیار موفقیت نیست؛ کیفیت و کامل‌بودن اطلاعات سرنخ‌های تجاری (Leads) اهمیت دارد. یک استعلام دقیق از سوی پیمانکار پروژه، کارخانه مصرف‌کننده یا بازرگان صادراتی ارزشی بسیار بالاتر از صدها پیام عمومی و نامرتبط دارد.",
+        "راج اینداستریال نقاط تماس و فرم‌های تعاملی سایت را متناسب با سفر تصمیم‌گیری خریدار صنعتی طراحی می‌کند تا بازدیدکننده در ازای دریافت اطلاعات فنی شفاف، راهنمای انتخاب محصول یا مشاوره مهندسی، درخواست خود را با جزئیات کامل تجاری ثبت کند."
+      ],
+      "en": [
+        "In industrial B2B markets, raw traffic volume matters far less than enquiry qualification. One complete, technically specified request from an EPC contractor, downstream manufacturer, or export distributor outweighs hundreds of vague contact messages.",
+        "RAJ INDUSTRIAL aligns landing architectures, application guides, and segmented intake workflows with actual industrial buying committees so serious buyers can engage frictionlessly while providing actionable commercial context."
+      ]
+    },
+    "capabilities": {
+      "fa": [
+        "طراحی صفحات فرود تخصصی به تفکیک صنعت هدف، کاربری مهندسی و بازار صادراتی",
+        "تفکیک مسیر جذب مشتریان پروژه‌ای، خریداران عمده، متقاضیان نمایندگی و مشتریان خارجی",
+        "استفاده از ابزارهای راهنمای انتخاب محصول و پرسشنامه‌های فنی برای غربالگری حرفه‌ای سرنخ‌ها",
+        "ثبت مبدا ورود هر سرنخ (صفحه محصول، مقاله فنی یا بخش صادرات) جهت تحلیل اثربخشی",
+        "هدایت ساختارمند اطلاعات سرنخ به واحد فروش مربوطه یا سامانه CRM بدون گم‌شدن پیام‌ها"
+      ],
+      "en": [
+        "Sector-specific and export-focused landing pages built around buyer technical intent",
+        "Dedicated intake tracks for project contractors, bulk buyers, prospective dealers, and importers",
+        "Interactive solution/product selectors that qualify operational requirements upfront",
+        "Source-context tagging showing which product family or technical guide originated each enquiry",
+        "Clean handoff into sales queues or industrial CRM workflows"
+      ]
+    },
+    "outcomes": {
+      "fa": [
+        "افزایش سهم استعلام‌های مرتبط و دارای مشخصات فنی روشن در ورودی واحد بازرگانی",
+        "تفکیک منظم خریداران خرد از مشتریان عمده، پروژه‌ای و صادراتی",
+        "امکان سنجش واقعی عملکرد کانال‌های دیجیتال در ایجاد فرصت‌های مذاکره تجاری"
+      ],
+      "en": [
+        "Higher proportion of complete, commercially relevant B2B enquiries",
+        "Clear separation between retail questions and wholesale, project, or export opportunities",
+        "Measurable visibility into which industrial topics and product lines attract serious buyers"
+      ]
+    },
+    "industries": ["ceramics-and-tiles", "brick-and-block", "cement-and-clinker", "construction-materials", "industrial-machinery"]
+  },
+  {
+    "slug": "crm-industrial-sales",
+    "code": "SOL-04",
+    "layer": "enterprise",
+    "family": {
+      "id": "enterprise-systems",
+      "fa": "سامانه‌های کسب‌وکار و فروش سازمانی",
+      "en": "Enterprise Commercial & Operational Systems"
+    },
+    "name": {
+      "fa": "مدیریت ارتباط با مشتریان و فروش صنعتی (CRM)",
+      "en": "CRM and Industrial Sales Management"
+    },
+    "shortSummary": {
+      "fa": "سازماندهی پروفایل مشتریان حقوقی، فرصت‌های فروش طولانی‌مدت، رهگیری استعلام‌ها، پیگیری پیش‌فاکتورها، شبکه نمایندگان و پرونده‌های پس از فروش.",
+      "en": "Structuring corporate accounts, multi-stakeholder opportunities, RFQ follow-ups, dealer relationships, communication history, and after-sales cases."
+    },
+    "challengeTags": ["disconnected-crm", "slow-quotation", "unstructured-enquiries"],
+    "overview": {
+      "fa": [
+        "فروش صنعتی تفاوت بنیادینی با فروش خرد دارد: در یک معامله صنعتی ممکن است چند نقش در سازمان خریدار (مدیر فنی، مدیر تدارکات، مدیر پروژه و مدیر مالی) درگیر باشند، فرآیند بررسی ماه‌ها زمان ببرد و چند بار پیش‌فاکتور بازنگری شود. وقتی این اطلاعات در دفترچه یادداشت یا واتس‌اپ شخصی کارشناسان بماند، سازمان حافظه تجاری خود را از دست می‌دهد.",
+        "راهکار CRM صنعتی راج برای ثبت دقیق ساختار مشتریان حقوقی، مدیریت قیف فروش (Sales Pipeline)، اتصال مستقیم به استعلام‌ها (RFQ)، زمان‌بندی وظایف پیگیری، ثبت تاریخچه مذاکرات و مدیریت درخواست‌های خدمات پس از فروش طراحی و پیاده‌سازی می‌شود."
+      ],
+      "en": [
+        "Industrial B2B sales involve multiple buyer stakeholders — engineering, procurement, site management, and finance — along extended evaluation cycles with multiple technical and commercial revisions. Leaving these interactions in personal chat apps or isolated spreadsheets exposes the manufacturer to lost follow-ups and institutional amnesia.",
+        "RAJ INDUSTRIAL designs and implements industrial CRM workflows centered on corporate account hierarchies, multi-stage sales pipelines, RFQ-to-quotation tracking, disciplined follow-up reminders, complete communication logs, and post-delivery support cases."
+      ]
+    },
+    "capabilities": {
+      "fa": [
+        "پرونده جامع مشتریان حقوقی، کارخانه‌ها، پیمانکاران، نمایندگان و اشخاص مرتبط در هر سازمان",
+        "مدیریت سرنخ‌های ورودی (Leads) و تبدیل ساختارمند آن‌ها به فرصت‌های فروش (Opportunities)",
+        "طراحی قیف فروش متناسب با ماهیت صنعت (فروش تناژی سریع، فروش پروژه‌ای یا ساخت سفارشی)",
+        "رهگیری وضعیت استعلام‌ها و پیش‌فاکتورهای صادرشده همراه با ثبت دلایل موفقیت یا عدم خرید",
+        "سیستم وظایف، یادآورهای پیگیری و ثبت تاریخچه تماس‌ها، جلسات و مکاتبات فنی-مالی",
+        "مدیریت پرونده‌های خدمات پس از فروش، رسیدگی به شکایات کیفی و درخواست قطعات یدکی"
+      ],
+      "en": [
+        "Corporate customer, contractor, and dealer profiles with multi-contact stakeholder mapping",
+        "Structured lead qualification and conversion into tracked commercial opportunities",
+        "Configurable sales pipelines tailored to spot tonnage, project supply, or custom machinery",
+        "Linked RFQ and quotation revision history with win/loss reason analysis",
+        "Task scheduling, follow-up alerts, and centralized communication timelines",
+        "After-sales service ticketing, warranty/quality claims, and spare-part follow-up records"
+      ]
+    },
+    "outcomes": {
+      "fa": [
+        "حفظ حافظه تجاری سازمان و استقلال سوابق مشتریان از جابه‌جایی پرسنل فروش",
+        "نظم‌بخشی به پیگیری پیش‌فاکتورهای باز و کاهش فراموشی فرصت‌های فروش پروژه‌ای",
+        "شفافیت عملکرد تیم فروش و وضعیت کانال‌های نمایندگی برای مدیر بازرگانی"
+      ],
+      "en": [
+        "Protected institutional customer memory independent of individual staff turnover",
+        "Consistent follow-up discipline across open quotations and long-cycle projects",
+        "Clear pipeline visibility across direct sales, export desks, and dealer networks"
+      ]
+    },
+    "industries": ["ceramics-and-tiles", "brick-and-block", "cement-and-clinker", "construction-materials", "steel-and-mining", "industrial-machinery", "refractory-and-process"]
+  },
+  {
+    "slug": "rfq-quotation-management",
+    "code": "SOL-05",
+    "layer": "bridge",
+    "family": {
+      "id": "enterprise-systems",
+      "fa": "سامانه‌های کسب‌وکار و فروش سازمانی",
+      "en": "Enterprise Commercial & Operational Systems"
+    },
+    "name": {
+      "fa": "سامانه مدیریت استعلام قیمت و پیش‌فاکتور (RFQ)",
+      "en": "RFQ and Quotation Management"
+    },
+    "shortSummary": {
+      "fa": "استانداردسازی چرخه دریافت استعلام خرید، بررسی فنی و موجودی، صدور پیش‌فاکتور مدت‌دار و رهگیری تبدیل به سفارش در بازارهای پرنوسان.",
+      "en": "Standardizing B2B enquiry intake, technical/stock verification, validity-bound quotation issuance, and order conversion tracking."
+    },
+    "challengeTags": ["unstructured-enquiries", "slow-quotation"],
+    "overview": {
+      "fa": [
+        "در شرایط اقتصادی ایران که نوسان بهای مواد اولیه، ارز و هزینه حمل، اعتبار پیش‌فاکتورها را گاه به چند روز یا حتی چند ساعت محدود می‌کند، کندی یا بی‌نظمی در چرخه استعلام قیمت (RFQ) مستقیماً به از دست رفتن معامله یا بروز ریسک مالی منجر می‌شود.",
+        "راج اینداستریال حلقه اتصال میان کاتالوگ وب‌سایت و واحد بازرگانی را از طریق جریان کاری مدیریت RFQ ساماندهی می‌کند: دریافت ساختارمند اقلام، مشخصات فنی، تناژ و مقصد؛ بررسی داخلی موجودی و شرایط تولید؛ ثبت پیش‌فاکتور با مهلت اعتبار دقیق و پیگیری منظم تا تعیین تکلیف نهایی."
+      ],
+      "en": [
+        "Under volatile raw material, currency, and freight conditions, quotations often carry strict validity windows. Manual, unrecorded RFQ handling over phone calls and messaging apps slows response times and introduces pricing or specification errors.",
+        "RAJ INDUSTRIAL bridges public product catalogues and internal sales operations with structured RFQ workflows: capturing line-item specs, quantities, packaging, and destinations cleanly, coordinating internal feasibility checks, enforcing quotation validity timestamps, and tracking buyer decisions."
+      ]
+    },
+    "capabilities": {
+      "fa": [
+        "فرم‌های استعلام تک‌قلمی و چندقلمی متصل به کدها و ویژگی‌های کاتالوگ محصولات",
+        "دریافت اجباری پارامترهای کلیدی (حجم/تناژ، بسته‌بندی، شهر یا مرز تحویل، نوع خریدار)",
+        "تخصیص کد رهگیری یکتا و ارجاع به میز فروش مربوطه (داخلی، پروژه‌ای، صادرات)",
+        "چرخه بررسی داخلی (تایید مشخصات فنی، استعلام برنامه تولید/انبار، تعیین شرایط پرداخت)",
+        "مدیریت نسخه‌های بازنگری‌شده پیشنهاد قیمت و کنترل تاریخ و ساعت انقضای پیش‌فاکتور",
+        "گزارش نرخ تبدیل استعلام به فروش و میانگین زمان پاسخ‌گویی واحد بازرگانی"
+      ],
+      "en": [
+        "Single- and multi-item RFQ intake linked directly to product catalogue attributes",
+        "Mandatory capture of commercial essentials (volume, packaging, delivery point, buyer profile)",
+        "Unique reference numbering and rule-based routing to domestic, project, or export teams",
+        "Internal review checkpoints covering technical feasibility, stock/production slot, and terms",
+        "Versioned quotation history with explicit expiry date/time governance",
+        "Turnaround-time and RFQ-to-order conversion analytics"
+      ]
+    },
+    "outcomes": {
+      "fa": [
+        "کاهش رفت‌وبرگشت‌های تلفنی برای تکمیل اطلاعات ناقص درخواست‌های خرید",
+        "سرعت بیشتر در پاسخ‌گویی رسمی به استعلام‌های حساس پروژه‌ای و صادراتی",
+        "کاهش ریسک تعهدات قیمتی منقضی‌شده در شرایط نوسان بازار"
+      ],
+      "en": [
+        "Elimination of repetitive clarification calls caused by incomplete enquiries",
+        "Faster, auditable turnaround on time-sensitive industrial and export quotations",
+        "Reduced commercial exposure from untracked or expired informal price quotes"
+      ]
+    },
+    "industries": ["ceramics-and-tiles", "brick-and-block", "cement-and-clinker", "steel-and-mining", "industrial-machinery", "refractory-and-process"]
+  },
+  {
+    "slug": "srm-supplier-management",
+    "code": "SOL-06",
+    "layer": "enterprise",
+    "family": {
+      "id": "enterprise-systems",
+      "fa": "سامانه‌های کسب‌وکار و فروش سازمانی",
+      "en": "Enterprise Commercial & Operational Systems"
+    },
+    "name": {
+      "fa": "مدیریت ارتباط با تامین‌کنندگان و تدارکات صنعتی (SRM)",
+      "en": "SRM and Supplier Relationship Management"
+    },
+    "shortSummary": {
+      "fa": "ایجاد بانک اطلاعاتی متمرکز تامین‌کنندگان، مدارک ارزیابی صلاحیت (AVL)، گواهی‌های کیفی، استعلام‌های خرید و سوابق عملکرد تحویل.",
+      "en": "Centralizing vendor registries, qualification records, quality certificates, procurement RFQs, supplier scoring, and approval workflows."
+    },
+    "challengeTags": ["supplier-fragmentation", "weak-visibility"],
+    "overview": {
+      "fa": [
+        "پایداری خط تولید یک کارخانه به اندازه فروش آن، به سلامت زنجیره تامین مواد اولیه، قطعات یدکی، بسته‌بندی، خدمات پیمانکاری و لجستیک وابسته است. با توجه به محدودیت‌های واردات، تغییر تامین‌کنندگان داخلی و حساسیت کیفی مواد مصرفی، نگهداری اطلاعات فروشندگان در زونکن‌های کاغذی یا فایل‌های پراکنده ریسک توقف تولید و خرید نامطلوب را بالا می‌برد.",
+        "راهکار SRM راج اینداستریال به واحدهای تدارکات و بازرگانی خرید کمک می‌کند ثبت‌نام و دسته‌بندی تامین‌کنندگان، فهرست تامین‌کنندگان مورد تایید (AVL)، گواهینامه‌ها، استعلام‌های خرید، مقایسه پیشنهادها و امتیازدهی دوره‌ای عملکرد تحویل و کیفیت را نظام‌مند کنند."
+      ],
+      "en": [
+        "Manufacturing continuity depends heavily on reliable raw materials, spare parts, consumables, packaging, and specialized subcontractors. Navigating domestic supplier networks, import constraints, and strict quality tolerances is difficult when vendor data sits fragmented across paper folders and email threads.",
+        "RAJ INDUSTRIAL's SRM architecture structures vendor onboarding, category taxonomies, Approved Vendor Lists (AVL), certificate expiry tracking, comparative procurement RFQs, multi-step approval workflows, and historical delivery/quality evaluations."
+      ]
+    },
+    "capabilities": {
+      "fa": [
+        "پورتال پذیرش اولیه و تشکیل پرونده ساختاریافته تامین‌کنندگان و پیمانکاران صنعتی",
+        "دسته‌بندی تامین‌کنندگان بر اساس گروه کالایی/خدماتی، ظرفیت تامین و موقعیت جغرافیایی",
+        "نگهداری مدارک احراز صلاحیت، پروانه‌ها، گواهی‌های آزمایشگاهی و هشدار انقضای گواهینامه‌ها",
+        "مدیریت فرآیند استعلام خرید (Procurement RFQ) و جدول مقایسه فنی-مالی پیشنهادها",
+        "گردش‌کار تاییدیه‌های خرید منطبق با آیین‌نامه معاملات و سطوح اختیارات شرکت",
+        "امتیازدهی دوره‌ای به تامین‌کنندگان بر پایه کیفیت محموله، زمان تحویل و تعهدات پس از فروش"
+      ],
+      "en": [
+        "Structured supplier registration and corporate/technical profile management",
+        "Vendor categorization by material group, engineering capability, and regional reach",
+        "Qualification records, lab analysis certificates, and compliance document expiry tracking",
+        "Procurement RFQ issuance and side-by-side commercial/technical bid comparison tables",
+        "Configurable approval workflows aligned with internal purchasing authority matrices",
+        "Periodic vendor evaluation scoring across lot quality, lead-time adherence, and terms"
+      ]
+    },
+    "outcomes": {
+      "fa": [
+        "شفافیت و قابلیت حسابرسی بالاتر در فرآیند انتخاب تامین‌کننده و استعلام‌های خرید",
+        "کاهش وابستگی به اشخاص در دسترسی به منابع جایگزین تامین قطعات و مواد اولیه",
+        "تصمیم‌گیری مستند بر اساس سابقه واقعی کیفیت و خوش‌قولی هر تامین‌کننده"
+      ],
+      "en": [
+        "Greater transparency and auditability across industrial purchasing decisions",
+        "Resilient institutional access to qualified backup suppliers for critical inputs",
+        "Evidence-based vendor renewals grounded in documented quality and delivery history"
+      ]
+    },
+    "industries": ["cement-and-clinker", "steel-and-mining", "industrial-machinery", "refractory-and-process"]
+  },
+  {
+    "slug": "hrms-workforce-management",
+    "code": "SOL-07",
+    "layer": "enterprise",
+    "family": {
+      "id": "enterprise-systems",
+      "fa": "سامانه‌های کسب‌وکار و فروش سازمانی",
+      "en": "Enterprise Commercial & Operational Systems"
+    },
+    "name": {
+      "fa": "مدیریت منابع انسانی و سازمان صنعتی (HRMS)",
+      "en": "HRMS and Workforce Management"
+    },
+    "shortSummary": {
+      "fa": "ساماندهی پرونده پرسنلی، چارت سازمانی کارخانه و دفتر مرکزی، شرح وظایف، فرآیندهای تردد و مرخصی، سوابق آموزش ایمنی و ماتریس مهارت‌های فنی.",
+      "en": "Organizing employee records, plant/HQ org charts, role definitions, attendance workflows, safety/technical training logs, and skill matrices."
+    },
+    "challengeTags": ["weak-visibility"],
+    "overview": {
+      "fa": [
+        "واحدهای تولیدی و صنعتی دارای ساختار نیروی انسانی چندلایه‌ای شامل پرسنل خطوط تولید و شیفتی، تکنسین‌های نگهداری و تعمیرات، مهندسان کنترل کیفیت، تیم بازرگانی دفتر مرکزی و نیروهای کارگاهی هستند. مدیریت مهارت‌های فنی، گواهی‌های ایمنی (HSE)، گردش‌کارهای اداری و ساختار سازمانی نیازمند ابزاری شفاف و مکمل سیستم حقوق و دستمزد است.",
+        "راج اینداستریال ماژول‌های HRMS را با تمرکز بر نیازهای سازمانی صنعت — از پرونده دیجیتال کارکنان و چارت سازمانی تا ماتریس شایستگی و سوابق آموزشی — و با رویکرد هم‌زیستی با نرم‌افزارهای حقوق و دستمزد و دستگاه‌های حضوروغیاب موجود طراحی می‌کند."
+      ],
+      "en": [
+        "Industrial enterprises coordinate diverse workforces spanning shift-based plant operators, maintenance technicians, QA engineers, project site crews, and headquarters commercial staff. Managing role clarity, technical certifications, safety training, and administrative requests requires structured HR workflows alongside existing payroll software.",
+        "RAJ INDUSTRIAL designs practical HRMS modules covering personnel records, multi-site organizational charts, role responsibilities, attendance-related request workflows, training histories, and technical competency matrices."
+      ]
+    },
+    "capabilities": {
+      "fa": [
+        "پرونده جامع دیجیتال کارکنان برای سایت کارخانه، معدن، پروژه‌ها و دفتر مرکزی",
+        "طراحی چارت سازمانی پویا، رده‌های شغلی و شرح وظایف و مسئولیت‌های هر پست",
+        "گردش‌کارهای مرتبط با درخواست مرخصی، ماموریت، جابه‌جایی شیفت و تایید مدیران واحدها",
+        "ثبت سوابق آموزش‌های فنی، ایمنی و بهداشت حرفه‌ای (HSE) و گواهینامه‌های مهارتی اپراتورها",
+        "ماتریس مهارت‌ها و شایستگی‌ها برای شناسایی نیازهای آموزشی و جانشین‌پروری در پست‌های کلیدی تولید",
+        "گزارش‌های تحلیلی منابع انسانی برای مدیریت کارخانه و واحد اداری (بدون تداخل مخرب با حقوق و دستمزد)"
+      ],
+      "en": [
+        "Unified employee master profiles across factory, quarry/site, and corporate offices",
+        "Organizational structure modeling with clear reporting lines and role responsibilities",
+        "Digital workflows for leave, mission requests, shift handovers, and supervisor approvals",
+        "Training logs tracking technical qualifications and mandatory HSE safety courses",
+        "Skills and competency matrices supporting critical plant operator coverage planning",
+        "Departmental HR reporting designed to complement existing local payroll systems"
+      ]
+    },
+    "outcomes": {
+      "fa": [
+        "کاهش کاغذبازی اداری میان کارخانه و دفتر مرکزی در درخواست‌های روزمره پرسنلی",
+        "دید روشن نسبت به توزیع مهارت‌های فنی، سوابق آموزش ایمنی و ساختار سازمانی",
+        "حفظ یکپارچگی داده‌های پرسنلی در کنار نرم‌افزار حقوق و دستمزد فعلی شرکت"
+      ],
+      "en": [
+        "Reduced paper-based administrative friction between plant floors and headquarters",
+        "Clear visibility into workforce skills, HSE training compliance, and org structure",
+        "Structured personnel governance working harmoniously alongside existing payroll tools"
+      ]
+    },
+    "industries": ["ceramics-and-tiles", "cement-and-clinker", "steel-and-mining", "industrial-machinery"]
+  },
+  {
+    "slug": "mis-management-dashboards",
+    "code": "SOL-08",
+    "layer": "intelligence",
+    "family": {
+      "id": "data-intelligence",
+      "fa": "داده‌ها، مستندات و دید مدیریتی",
+      "en": "Management Information, Knowledge & Search"
+    },
+    "name": {
+      "fa": "سیستم اطلاعات مدیریت و داشبوردهای اجرایی (MIS)",
+      "en": "MIS and Management Dashboards"
+    },
+    "shortSummary": {
+      "fa": "تجمیع شاخص‌های کلیدی عملکرد عملیات، فروش، وضعیت استعلام‌ها، تامین‌کنندگان و پروژه‌ها در قالب گزارش‌های خلاصه، خوانا و قابل اتکا برای مدیران.",
+      "en": "Consolidating operational KPIs, sales pipelines, RFQ status, supplier performance, and departmental summaries into clear executive views."
+    },
+    "challengeTags": ["weak-visibility", "slow-quotation", "supplier-fragmentation"],
+    "overview": {
+      "fa": [
+        "یکی از گلایه‌های همیشگی مدیران عامل و اعضای هیئت‌مدیره شرکت‌های صنعتی این است که داده‌ها در واحدهای مختلف وجود دارد، اما هنگام نیاز به تصمیم‌گیری، تصویر واحد، منسجم و قابل مقایسه‌ای در دسترس نیست و تهیه هر گزارش نیازمند روزها جمع‌آوری دستی فایل‌های اکسل است.",
+        "راج اینداستریال داشبوردهای MIS را به دور از نمودارهای شلوغ و نمایشی، بر اساس پرسش‌های واقعی مدیریت طراحی می‌کند: وضعیت استعلام‌های باز و نرخ تبدیل فروش چیست؟ کدام منطقه یا محصول تقاضای بیشتری دارد؟ وضعیت تعهدات تامین‌کنندگان و پیشرفت پروژه‌ها در چه نقطه‌ای است؟"
+      ],
+      "en": [
+        "Industrial executives rarely suffer from a complete absence of data — they suffer from fragmented reporting that takes days of manual spreadsheet reconciliation before board or operational meetings.",
+        "Avoiding overcrowded, decorative dashboards, RAJ INDUSTRIAL designs focused Management Information Systems (MIS) built around executive decision questions: RFQ conversion velocity, regional and product-line sales performance, supplier fulfillment reliability, project milestones, and departmental summaries."
+      ]
+    },
+    "capabilities": {
+      "fa": [
+        "تعریف دقیق شاخص‌های کلیدی عملکرد (KPI) به تفکیک مدیرعامل، بازرگانی فروش، تدارکات و پروژه",
+        "پایش مستمر وضعیت استعلام‌های قیمت (RFQ)، پیش‌فاکتورهای باز و روند تحقق اهداف فروش",
+        "خلاصه عملکرد تامین‌کنندگان، سفارش‌های خرید باز و گلوگاه‌های تدارکاتی",
+        "گزارش وضعیت پیشرفت پروژه‌های صنعتی، قراردادهای تحویل مرحله‌ای و خدمات پس از فروش",
+        "گزارش‌های مقایسه‌ای دوره‌ای (ماهانه، فصلی و سالانه با تقویم شمسی/میلادی)",
+        "سطح دسترسی مبتنی بر نقش برای حفظ محرمانگی اطلاعات مدیریتی هر واحد"
+      ],
+      "en": [
+        "Executive KPI frameworks scoped for CEOs, commercial directors, procurement, and operations",
+        "Live or scheduled visibility into RFQ volume, open quotations, and sales pipeline health",
+        "Supplier delivery performance and open procurement bottleneck summaries",
+        "Project status tracking across custom manufacturing or phased supply contracts",
+        "Period-over-period departmental comparisons with Jalali and Gregorian calendar support",
+        "Role-based access boundaries ensuring sensitive figures stay restricted to authorized leaders"
+      ]
+    },
+    "outcomes": {
+      "fa": [
+        "کاهش وابستگی جلسات مدیریتی به گزارش‌های دستی زمان‌بر و مستعد خطای انسانی",
+        "شناسایی سریع‌تر گلوگاه‌های پاسخ‌گویی فروش یا تاخیرهای زنجیره تامین",
+        "ایجاد زبان مشترک داده‌ای میان مدیران واحدهای بازرگانی، برنامه‌ریزی و مدیریت ارشد"
+      ],
+      "en": [
+        "Less manual spreadsheet assembly ahead of weekly operations and board reviews",
+        "Earlier detection of stalled quotations, regional demand shifts, or vendor delays",
+        "Shared, consistent KPI definitions across commercial, procurement, and executive teams"
+      ]
+    },
+    "industries": ["ceramics-and-tiles", "cement-and-clinker", "steel-and-mining", "industrial-machinery", "refractory-and-process"]
+  },
+  {
+    "slug": "business-intelligence",
+    "code": "SOL-09",
+    "layer": "intelligence",
+    "family": {
+      "id": "data-intelligence",
+      "fa": "داده‌ها، مستندات و دید مدیریتی",
+      "en": "Management Information, Knowledge & Search"
+    },
+    "name": {
+      "fa": "هوش تجاری و تحلیل داده‌های صنعتی (BI)",
+      "en": "Business Intelligence"
+    },
+    "shortSummary": {
+      "fa": "استانداردسازی داده‌های پراکنده سازمانی و ایجاد مدل‌های تحلیلی عمیق برای بررسی روند تقاضا، سبد محصولات، کانال‌های توزیع و بهره‌وری فرآیندها.",
+      "en": "Structuring historical cross-system data into analytical models exploring product mix, regional demand trends, dealer performance, and margin drivers."
+    },
+    "challengeTags": ["weak-visibility", "disconnected-crm"],
+    "overview": {
+      "fa": [
+        "در حالی که MIS وضعیت جاری و عملیاتی سازمان را نمایش می‌دهد، هوش تجاری (BI) به تحلیل روندها، الگوهای فصلی تقاضا، ترکیب سودآوری سبد محصولات، عملکرد نمایندگان در استان‌ها و ارتباط میان داده‌های فروش، انبار و تدارکات می‌پردازد.",
+        "راج اینداستریال پیش از ساخت هرگونه داشبورد تحلیلی، بر «پاک‌سازی و استانداردسازی کدینگ داده‌ها» (کد کالا، کد مشتری، واحدهای سنجش) تمرکز می‌کند؛ زیرا بدون داده تمیز، هیچ ابزار هوش تجاری خروجی قابل اتکایی نخواهد داشت."
+      ],
+      "en": [
+        "Where MIS monitors day-to-day operational status, Business Intelligence (BI) enables deeper longitudinal analysis across product-mix trends, seasonal demand cycles, regional distributor effectiveness, quotation win/loss drivers, and procurement cost structures.",
+        "RAJ INDUSTRIAL approaches BI pragmatically — starting with master data hygiene (standardizing SKU codes, units of measure, and account identifiers across systems) before layering analytical views so leadership can trust every chart."
+      ]
+    },
+    "capabilities": {
+      "fa": [
+        "ممیزی و یکسان‌سازی کدینگ پایه کالاها، مشتریان، مناطق جغرافیایی و تامین‌کنندگان",
+        "طراحی فرآیندهای استخراج، پالایش و تجمیع داده (ETL) از منابع نرم‌افزاری موجود شرکت",
+        "تحلیل روند تقاضای محصولات، سایزها یا گریدها در بازه‌های فصلی و منطقه‌ای",
+        "تحلیل عملکرد شبکه نمایندگان، مشتریان کلیدی (B2B) و دلایل عدم تبدیل پیش‌فاکتورها",
+        "مدل‌سازی تحلیلی نوسان بهای خرید مواد اولیه و تاثیر آن بر سبد محصولات"
+      ],
+      "en": [
+        "Master data standardization across product SKUs, customer accounts, and regional territories",
+        "Structured data extraction and transformation pipelines from existing spreadsheets and databases",
+        "Product-family, grade, and seasonal demand trend analysis",
+        "Channel analytics evaluating distributor tiers, key accounts, and quotation loss patterns",
+        "Procurement price-variance tracking across critical raw materials and consumables"
+      ]
+    },
+    "outcomes": {
+      "fa": [
+        "پشتوانه تحلیلی دقیق‌تر برای برنامه‌ریزی تولید فصلی و توسعه سبد محصولات",
+        "شناسایی محصولات کم‌گردش یا مناطق جغرافیایی دارای ظرفیت رشد",
+        "ارتقای کیفیت داده‌های پایه سازمان برای تمامی پروژه‌های آتی تحول دیجیتال"
+      ],
+      "en": [
+        "Stronger analytical grounding for production mix planning and commercial territory focus",
+        "Clear visibility into slow-moving SKUs and high-potential customer segments",
+        "Cleaner master data foundations across the enterprise"
+      ]
+    },
+    "industries": ["ceramics-and-tiles", "cement-and-clinker", "construction-materials", "steel-and-mining"]
+  },
+  {
+    "slug": "system-integration",
+    "code": "SOL-10",
+    "layer": "integration",
+    "family": {
+      "id": "enterprise-systems",
+      "fa": "سامانه‌های کسب‌وکار و فروش سازمانی",
+      "en": "Enterprise Commercial & Operational Systems"
+    },
+    "name": {
+      "fa": "یکپارچه‌سازی تدریجی سیستم‌ها و ارتباط با ERP",
+      "en": "System Integration"
+    },
+    "shortSummary": {
+      "fa": "طراحی معماری تبادل داده امن و مرحله‌ای میان وب‌سایت، کاتالوگ، CRM، SRM و نرم‌افزارهای مالی، انبار و ERP موجود کارخانه بدون اختلال عملیاتی.",
+      "en": "Designing responsible, phased data exchange between web catalogues, CRM/SRM modules, and existing factory ERP, inventory, and accounting systems."
+    },
+    "challengeTags": ["disconnected-crm", "scattered-product-info", "weak-visibility"],
+    "overview": {
+      "fa": [
+        "بسیاری از کارخانجات ایران سال‌هاست روی نرم‌افزارهای مالی، حسابداری، انبار، باسکول و ERP سرمایه‌گذاری کرده‌اند و فرآیندهای قانونی و مالیاتی آن‌ها به این سیستم‌ها وابسته است. پیشنهاد کنارگذاشتن ناگهانی این سیستم‌ها بدون ارزیابی فنی و کسب‌وکاری، پرریسک و غیرمسئولانه است.",
+        "رویکرد راج اینداستریال «یکپارچه‌سازی مسئولانه به‌جای جایگزینی شتاب‌زده» است: ابتدا مرز وظایف هر سیستم مشخص می‌شود (چه داده‌ای کجا متولد می‌شود؟)، سپس بر اساس قابلیت‌های فنی نرم‌افزار موجود (وب‌سرویس/API، تبادل زمان‌بندی‌شده ساختارمند یا همگام‌سازی کنترل‌شده)، ارتباط مرحله‌ای برقرار می‌گردد."
+      ],
+      "en": [
+        "Established manufacturers rely on existing accounting, inventory, weighbridge, and ERP software tied to statutory financial reporting and plant operations. Recommending wholesale ERP replacement without rigorous business and technical assessment introduces severe operational risk.",
+        "RAJ INDUSTRIAL prioritizes responsible integration over premature replacement. We map authoritative data ownership boundaries first, assess technical interfaces actually supported by the client's existing software, and implement phased, testable synchronization patterns."
+      ]
+    },
+    "capabilities": {
+      "fa": [
+        "امکان‌سنجی فنی نرم‌افزارهای مالی، انبار و ERP فعلی کارخانه پیش از هرگونه تصمیم معماری",
+        "تعریف «منبع مرجع داده» (System of Record) برای کالاها، طرف‌حساب‌ها، موجودی و سفارش‌ها",
+        "طراحی رابط‌های تبادل داده امن (REST API، وب‌هوک یا همگام‌سازی زمان‌بندی‌شده با اعتبارسنجی)",
+        "اتصال کنترل‌شده استعلام‌های تاییدشده در CRM به پیش‌نویس سفارش در سیستم مالی/فروش",
+        "جلوگیری از دوباره‌کاری ورود اطلاعات با حفظ استقلال و پایداری سیستم هسته مالی",
+        "شفاف‌سازی دقیق مرز میان معماری پیشنهادی و یکپارچه‌سازی پیاده‌سازی‌شده و تست‌شده"
+      ],
+      "en": [
+        "Technical assessment of existing ERP, accounting, and inventory software interfaces",
+        "Clear System-of-Record governance for SKU master data, accounts, stock levels, and orders",
+        "Secure API, webhook, or validated batch synchronization architecture",
+        "Controlled handoff from approved CRM quotations into ERP sales-order drafts",
+        "Elimination of duplicate manual data entry while insulating core financial ledgers",
+        "Strict distinction between conceptual integration blueprints and live tested interfaces"
+      ]
+    },
+    "outcomes": {
+      "fa": [
+        "حفظ سرمایه‌گذاری قبلی کارخانه روی نرم‌افزارهای مالی و ERP موجود",
+        "کاهش خطای تایپی و دوباره‌کاری میان واحد فروش، انبار و حسابداری",
+        "حرکت تدریجی و کم‌ریسک به سوی معماری یکپارچه اطلاعاتی"
+      ],
+      "en": [
+        "Preservation of existing ERP and accounting software investments",
+        "Fewer transcription errors between commercial, warehouse, and finance departments",
+        "Low-risk, step-by-step progression toward connected enterprise data"
+      ]
+    },
+    "industries": ["ceramics-and-tiles", "cement-and-clinker", "steel-and-mining", "industrial-machinery", "refractory-and-process"]
+  },
+  {
+    "slug": "digital-documentation",
+    "code": "SOL-11",
+    "layer": "intelligence",
+    "family": {
+      "id": "data-intelligence",
+      "fa": "داده‌ها، مستندات و دید مدیریتی",
+      "en": "Management Information, Knowledge & Search"
+    },
+    "name": {
+      "fa": "مدیریت مستندات فنی و دانش سازمانی",
+      "en": "Digital Documentation and Knowledge Management"
+    },
+    "shortSummary": {
+      "fa": "سازماندهی نسخه‌بندی‌شده دیتاشیت‌ها، دفترچه‌های راهنما، دستورالعمل‌های اجرایی، گواهینامه‌های استاندارد و دانش فنی داخلی و عمومی.",
+      "en": "Version-controlled organization of technical datasheets, operating manuals, installation guides, quality certificates, and engineering knowledge."
+    },
+    "challengeTags": ["scattered-product-info", "difficult-technical-eval"],
+    "overview": {
+      "fa": [
+        "در شرکت‌های صنعتی، اسناد فنی — از دیتاشیت محصولات، برگه‌های آزمایشگاه و گواهینامه‌های استاندارد تا دفترچه‌های نصب و نگهداری ماشین‌آلات و دستورالعمل‌های اجرایی کارگاهی — دارایی‌های حیاتی هستند. ارسال نسخه منسوخ یک دیتاشیت یا دستورالعمل نصب به مشتری می‌تواند تبعات فنی و حقوقی جدی داشته باشد.",
+        "راج اینداستریال ساختار مدیریت مستندات دیجیتال را با تفکیک دقیق اسناد عمومی (مختص مشتریان و مهندسان مشاور) و اسناد سازمانی، نسخه‌گذاری شفاف و جست‌وجوی سریع طراحی می‌کند."
+      ],
+      "en": [
+        "Technical datasheets, laboratory test reports, compliance certificates, installation manuals, and maintenance procedures are critical industrial assets. Sending a customer or site engineer an obsolete specification sheet creates serious operational and commercial liability.",
+        "RAJ INDUSTRIAL structures digital document repositories with clear revision numbering, public-versus-internal classification rules, fast attribute search, and direct linkage to product catalogue pages."
+      ]
+    },
+    "capabilities": {
+      "fa": [
+        "مخزن متمرکز دیتاشیت‌ها (TDS)، برگه‌های ایمنی (MSDS)، گواهینامه‌ها و کاتالوگ‌های فنی",
+        "کنترل نسخه (Revision Control) و تاریخ صدور برای جلوگیری از توزیع فایل‌های قدیمی",
+        "اتصال مستقیم هر سند فنی به محصولات، صنایع هدف و کاربری‌های مرتبط در وب‌سایت",
+        "ساختاردهی به دفترچه‌های بهره‌برداری، نگهداری و فهرست قطعات برای سازندگان تجهیزات",
+        "ایجاد پایگاه دانش پرسش‌های فنی پرتکرار برای کاهش بار تماس‌های واحد مهندسی فروش"
+      ],
+      "en": [
+        "Centralized library for TDS, MSDS, compliance certificates, and engineering brochures",
+        "Explicit revision codes and publication dates preventing outdated file circulation",
+        "Direct relational mapping between technical documents, SKU pages, and industry applications",
+        "Structured equipment manuals and troubleshooting guides for machinery manufacturers",
+        "Searchable technical knowledge center reducing repetitive pre-sales support queries"
+      ]
+    },
+    "outcomes": {
+      "fa": [
+        "اطمینان از دسترسی مشتریان و کارشناسان فروش به آخرین نسخه تاییدشده اسناد فنی",
+        "افزایش سرعت پاسخ‌گویی به استعلام‌های فنی مشاوران و دستگاه‌های نظارت",
+        "حفظ و انباشت منظم دانش مهندسی و اجرایی در داخل سازمان"
+      ],
+      "en": [
+        "Confidence that buyers and sales reps always reference current approved specifications",
+        "Faster responses to engineering submittal and compliance document requests",
+        "Structured retention of operational and product application knowledge"
+      ]
+    },
+    "industries": ["ceramics-and-tiles", "brick-and-block", "construction-materials", "industrial-machinery", "refractory-and-process"]
+  },
+  {
+    "slug": "industrial-seo-geo-aeo",
+    "code": "SOL-12",
+    "layer": "public",
+    "family": {
+      "id": "data-intelligence",
+      "fa": "داده‌ها، مستندات و دید مدیریتی",
+      "en": "Management Information, Knowledge & Search"
+    },
+    "name": {
+      "fa": "سئو صنعتی، GEO و AEO برای کسب‌وکارهای تولیدی",
+      "en": "SEO, GEO and AEO for Industrial Businesses"
+    },
+    "shortSummary": {
+      "fa": "معماری جست‌وجومحور فنی به زبان فارسی و انگلیسی برای دیده‌شدن اصولی در موتورهای جست‌وجو، سیستم‌های هوش مصنوعی (GEO) و موتورهای پاسخ‌گو (AEO).",
+      "en": "Technical search architecture in Persian and English helping search engines and AI answer systems accurately understand industrial capabilities."
+    },
+    "challengeTags": ["inconsistent-presence", "difficult-technical-eval"],
+    "overview": {
+      "fa": [
+        "خریدار صنعتی امروز پیش از تماس با کارخانه، استاندارد محصول، کاربری فنی، مقایسه گریدها و تولیدکنندگان معتبر را هم در موتورهای جست‌وجوی سنتی و هم در دستیارها و موتورهای پاسخ‌گوی مبتنی بر هوش مصنوعی جست‌وجو می‌کند.",
+        "راج اینداستریال بدون دادن وعده‌های غیرحرفه‌ای درباره تضمین رتبه اول گوگل یا تضمین نمایش در یک هوش مصنوعی خاص، زیرساخت فنی سئو (Technical SEO)، بهینه‌سازی برای موتورهای مولد (GEO) و بهینه‌سازی برای موتورهای پاسخ (AEO) را بر پایه محتوای مهندسی دقیق، داده‌های ساختاریافته (Schema) و معماری URL تمیز دو‌زبانه پیاده‌سازی می‌کند."
+      ],
+      "en": [
+        "Modern B2B procurement teams and consulting engineers research standards, material grades, process capabilities, and qualified manufacturers across both traditional search engines and AI-assisted answer platforms.",
+        "Without making unrealistic guarantees of specific rankings or AI citations, RAJ INDUSTRIAL implements rigorous Technical SEO, Generative Engine Optimization (GEO), and Answer Engine Optimization (AEO) — combining semantic HTML, structured schema markup, clean bilingual hreflang architecture, and authoritative technical answers."
+      ]
+    },
+    "capabilities": {
+      "fa": [
+        "معماری فنی سئو شامل ساختار عناوین، URLهای استاندارد، نقشه سایت، hreflang دو‌زبانه و سرعت بارگذاری",
+        "پیاده‌سازی داده‌های ساختاریافته (JSON-LD Schema) برای سازمان، خدمات، محصولات نمونه و پرسش‌های متداول",
+        "بهینه‌سازی GEO با تعریف شفاف هویت شرکت، واژگان فنی یکپارچه و تشریح مستند توانمندی‌های صنعتی",
+        "بهینه‌سازی AEO از طریق پاسخ‌های دقیق، خلاصه و کاربردی به پرسش‌های واقعی خریداران و مهندسان",
+        "تحقیق عبارات تخصصی صنعتی به فارسی و انگلیسی (بر اساس گرید، استاندارد، کاربری و تامین عمده)"
+      ],
+      "en": [
+        "Technical SEO foundations: semantic HTML, clean URLs, canonicals, sitemaps, and bilingual hreflang",
+        "JSON-LD structured data describing organization identity, industrial services, articles, and FAQs",
+        "GEO structuring using unambiguous entity definitions, consistent terminology, and factual capability copy",
+        "AEO content blocks delivering direct, authoritative answers to engineering and procurement questions",
+        "Industrial keyword mapping targeting standards, grades, applications, and wholesale/export intent"
+      ]
+    },
+    "outcomes": {
+      "fa": [
+        "درک دقیق‌تر حوزه فعالیت، محصولات و تخصص فنی کارخانه توسط موتورهای جست‌وجو و سیستم‌های هوشمند",
+        "جذب ورودی هدفمند از سوی مهندسان، پیمانکاران و مدیران خرید در حال تحقیق فنی",
+        "ایجاد دارایی محتوایی ماندگار و معتبر به دو زبان فارسی و انگلیسی"
+      ],
+      "en": [
+        "Clearer machine comprehension of your manufacturing scope by search crawlers and AI systems",
+        "Qualified organic discovery by engineers and buyers researching specific industrial solutions",
+        "Durable bilingual technical content authority free of thin or spammy pages"
+      ]
+    },
+    "industries": ["ceramics-and-tiles", "brick-and-block", "cement-and-clinker", "construction-materials", "steel-and-mining", "industrial-machinery", "refractory-and-process"]
+  }
+]
