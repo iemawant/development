@@ -291,3 +291,17 @@ Task #15 فقط زمانی برای Review نهایی آماده است که:
 - معیار HTTP: مسیر ناموجود باید صفحه دوستانه 404 را نمایش دهد ولی status واقعی `404` برگرداند. پاسخ `200` برای URL ناموجود Soft 404 است و نباید پیاده‌سازی شود.
 - C2 همچنان منتظر Traceهای Blog Hub و Tala است.
 - جزئیات: [Owner Disposition and Open Items](../evidence/OWNER-DISPOSITION-AND-OPEN-ITEMS-2026-12-21.md).
+
+
+## ۱۱. نتیجه کامل Pre-Patch Local Audit — ۲۱ دسامبر ۲۰۲۶
+
+گزارش کامل Transcript مالک (۶۱۰ خط) خوانده و تحلیل شد: [C2 Local Pre-Patch Audit Result](../evidence/C2-LOCAL-PREPATCH-AUDIT-RESULT-2026-12-21.md).
+
+- Blog Hub: در نسخه Local مشخص‌شده، همه تصاویر کارت‌های مقاله `loading="lazy"` دارند؛ تصویر کارت اول فاقد `fetchpriority="high"` است. ترتیب `posts.json` در نمونه فعلی با جدیدترین مقاله در ابتدای آرایه سازگار است. راهکار محدود: فقط تصویر کارت اول `loading="eager"` و `fetchpriority="high"`؛ URL تصویر همچنان از رکورد مقاله خوانده شود.
+- Tala: `rajh-demo.js` نوار ثابت و Spacer را پس از `DOMContentLoaded` به ابتدای body اضافه می‌کند؛ Spacer ابتدا صفر است و بعد از اندازه‌گیری تغییر می‌کند. این مکانیزم علت محتمل و مستند CLS است، اما پذیرش نهایی نیازمند Retest و بررسی bounding box عناصر است.
+- Local HTTP: درخواست‌های `localhost` و `rajtm.local` به‌علت شرط عمومی `%{HTTPS} !=on` در ریشه `.htaccess` به Production redirect می‌شوند. VirtualHost محلی وجود دارد؛ بنابراین تست قبلی واقعاً Local نبوده است. HTTPS محلی نیز به‌دلیل عدم اعتماد به certificate تست معتبر نیست.
+- Hash و تاریخ فایل‌های Local در گزارش جدید ثبت شده‌اند؛ این نسخه‌ها با Production به‌صورت مستقل تطبیق داده نشده‌اند.
+
+**وضعیت C2:** source audit کامل شد؛ Patch و browser retest هنوز انجام نشده‌اند. قدم مهندسی بعدی، ایجاد Preview محلی ایزوله با rewrite بدون canonical redirect عمومی، سپس اعمال Patch محدود Blog و Tala و اجرای PHP/DOM/Performance regression است. هیچ Production change یا Deploy انجام نشده است.
+
+**وضعیت کل Task #15: OPEN / NOT READY FOR FINAL ACCEPTANCE.** C5 تا بسته‌شدن C2 با شواهد retest و تعیین تکلیف تصمیم‌های مدیریتی نباید PASS یا Done اعلام شود.
