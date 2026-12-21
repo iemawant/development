@@ -1,5 +1,10 @@
 # Task 15 — ممیزی فنی سایت با گزارش RAJ Intelligence 7.0
 
+## A2 updated source audit — 2026-12-21
+
+سورس جاری Raj Industrial در commit `450eb85c691f6490627cc87a8979e5a7225d7813` بررسی شد. ۷۳/۷۳ Canonical صفحه A2 با self-canonical مصوب منطبق‌اند؛ گزارش قبلی بر مبنای سورس قدیمی superseded است. موارد باز انتشار در [گزارش A2 جدید](evidence/A2-SOURCE-AUDIT-2026-12-21-UPDATED.md) و [موجودی سورس](evidence/A2-SOURCE-PACKAGE-INVENTORY-2026-12-21.csv) ثبت شده‌اند. هیچ Production change یا Team Board comment انجام نشده است.
+
+
 **Issue:** [#15](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/15)  
 **وابستگی زیرساخت:** [#12](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/12)  
 **تصمیم/پذیرش زیرساخت:** [#13](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/13)  
