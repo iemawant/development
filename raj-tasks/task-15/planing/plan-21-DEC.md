@@ -11,7 +11,7 @@
 | بخش | وضعیت فعلی | آنچه واقعاً باقی مانده |
 |---|---|---|
 | A1 — Activity 3 | **COMPLETE** | مورد اجرایی باز گزارش نشده؛ فقط در صورت شاهد Regression جدید بازبینی شود. |
-| A2 — ۹۳ Canonical Mapping | **PARTIAL / CURRENT_SOURCE_CANONICALS_MATCHED / DEPLOYMENT_ARTIFACTS_OPEN** | سورس جدید در commit `450eb85c691f6490627cc87a8979e5a7225d7813` بررسی شد؛ ۷۳/۷۳ مسیر A2 موجود و Canonicalهای ۷۳ صفحه با سیاست self-canonical منطبق‌اند. گزارش قبلی مبتنی بر سورس قدیمی superseded شد. Sitemap/robots، CSS ریشه، webmanifest و دو صفحه 404 نیازمند تعیین تکلیف مستقل‌اند؛ Production recapture انجام نشده. |
+| A2 — ۹۳ Canonical Mapping | **PARTIAL / CURRENT_SOURCE_CANONICALS_MATCHED / DEPLOYMENT_ARTIFACTS_OPEN** | سورس جدید در commit `450eb85c691f6490627cc87a8979e5a7225d7813` بررسی شد؛ ۷۳/۷۳ مسیر A2 موجود و Canonicalهای ۷۳ صفحه با سیاست self-canonical منطبق‌اند. گزارش قبلی مبتنی بر سورس قدیمی superseded شد. مقاله انگلیسی اضافه با تصمیم مالک در Sitemap حفظ می‌شود. مالک تأیید کرده CSSها در هاست وجود دارند و سایت درست نمایش داده می‌شود؛ این مورد Finding قطعی Production نیست. محل Sitemap و robots در ریشه هاست تأیید مالک شده؛ محتوای زنده هنوز مستقل HTTP-verify نشده است. Web manifest و 404 نیازمند تعیین تکلیف/تست‌اند؛ Production recapture انجام نشده. |
 | A3 — Activity 6 | **COMPLETE_WITH_EVIDENCE_LIMITATIONS** | محدودیت indexability داروخانه مهرگان و تفاوت نوع شاهد تست دستی Arka Phone حفظ شود؛ تصمیم درباره نیاز به پیگیری بیشتر با مدیریت است. |
 | B1 — Activity 8 | **ACCEPTED_WITH_LIMITATION** | محدودیت‌های TLS metadata، DOM مرورگر و تأیید مرورگر دو URL اصلی ثبت‌شده باقی است؛ فقط در صورت درخواست مدیریت تکمیل شود. |
 | B2 — Sitemap / Blog Hub / Case Studies | **CLOSED_WITH_LIMITATIONS** | چهار سابقه GSC در مخزن پیدا نشده؛ تست خودکار Pagination هنوز PASS ندارد و طبق دستور قبلی مسئولیت مدیریت است. |
@@ -53,7 +53,7 @@
 - [H1 Change-Control Record](../evidence/H1-CHANGE-CONTROL-RECORD-2026-12-21.md) ایجاد شده و ۱۸ فایل هدف، Capture موجود، مقایسه non-H1 hash، محدودیت DOM و وضعیت مجوز/rollback را ثبت می‌کند.
 - Source Capture مالک: ۱۸/۱۸ صفحه دقیقاً یک H1؛ non-H1 comparable hash برابر در ۱۸/۱۸.
 - Browser DOM capture موفق نشده است؛ بنابراین DOM PASS ادعا نمی‌شود.
-- مجوز مستقل Production در شواهد پیدا نشده و Rollback Production آماده/مجاز نیست.
+- مالک صریحاً اعلام کرده مدیریت تغییر مستقیم Production گزارش‌شده را می‌پذیرد. Source evidence از نظر مالک برای پذیرش کافی است؛ اگر مدیریت DOM مرورگر بخواهد، Capture لایو باید توسط Agent ارشیا انجام شود. DOM PASS هنوز ادعا نمی‌شود.
 
 **فقط تصمیم مدیریت باقی است:**
 1. آیا Source HTML و fingerprint غیر-H1 برای پذیرش C1 کافی است یا DOM مرورگر باید دوباره توسط مالک گرفته شود؟
@@ -258,3 +258,19 @@ Task #15 فقط زمانی برای Review نهایی آماده است که:
 | 6 | C5 | جزئیات README و Evidence Index ثبت شد؛ بسته نهایی به A2/C1/C2 وابسته است |
 
 **وضعیت فعلی Task #15: OPEN / Review.** هیچ Issue comment، تغییر Project Board، Deploy، Rollback، Production change یا درخواست Indexing انجام نشده است.
+
+
+## ۹. پاسخ مالک و وضعیت پیگیری — ۲۱ دسامبر ۲۰۲۶
+
+جزئیات کامل در [Owner Disposition and Open Items](../evidence/OWNER-DISPOSITION-AND-OPEN-ITEMS-2026-12-21.md).
+
+- مقاله انگلیسی اضافه در Sitemap حفظ می‌شود؛ موضوع دیگر blocker نیست.
+- مالک تأیید کرد CSSها روی هاست وجود دارند و سایت به‌درستی نمایش داده می‌شود؛ CSS نقص Production محسوب نمی‌شود.
+- مالک تأیید کرد Sitemap و robots در ریشه document root هاست قرار دارند. محتوای زنده و status code آن‌ها هنوز از محیط مستقل قابل دریافت نبود.
+- C1: مالک کفایت Source Capture و Hash را می‌پذیرد و تأیید مدیریت درباره تغییر مستقیم Production را اعلام کرده است. اگر مدیریت DOM بخواهد، Agent ارشیا باید Capture لایو بگیرد؛ DOM PASS فعلاً ثبت نمی‌شود.
+- C2: منتظر دو Chrome Performance Trace از Blog Hub و Tala.
+- RI7-014/015/017/024/031/043/119/120/121/133: منتظر تصمیم مالک برای هر جفت صفحه و Canonical href دقیق؛ تا آن زمان هیچ Canonical یا Redirect تغییر نکند.
+- Web manifest: منتظر انتخاب PWA_REQUIRED یا PWA_NOT_REQUIRED.
+- 404: دو فایل 404 سورس وجود دارند، اما HTTP 404 زنده تأیید نشده است. طراحی یک صفحه 404 امن و بهینه و اتصال آن به همه مسیرهای ناموجود، پس از تست رفتار واقعی هاست انجام شود.
+
+**تست زنده ۲۱ دسامبر:** تلاش برای دریافت `/404.html`، `/demos/404.html`، `/sitemap.xml` و `/robots.txt` از محیط اجرا به‌علت DNS resolution failure برای `rajtm.ir` ناموفق بود. این نتیجه نه PASS است و نه FAIL سایت؛ فقط محدودیت محیط تست است.
