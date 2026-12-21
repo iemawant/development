@@ -391,3 +391,6 @@ The report reconciles 68 prior-evidence targets and 70 live-checked targets. It 
 - [Activity 8 Crosswalk](ACTIVITY8-ORIGINAL-SCOPE-EVIDENCE-CROSSWALK-2026-12-12.md): ردیف ۶ با Item 3 و ردیف ۷ با Item 4 به‌روزرسانی شد.
 
 **وضعیت:** مستندات و Crosswalk این نوبت ثبت شده‌اند؛ A2 Source dependency و C2 Trace و تصمیم C1 همچنان بازند. هیچ Production/Issue/Board action انجام نشده است.
+
+
+**Commit مرجع اجرای ۲۱ دسامبر:** [c2a896a89bb76dafaa4df733e59fc9992637da5b](https://github.com/iemawant/development/commit/c2a896a89bb76dafaa4df733e59fc9992637da5b).
