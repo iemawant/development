@@ -1,0 +1,28 @@
+Category,RelativePath,InventoryEvidence,Status,Notes
+Entry point,blog.html,12018 bytes, CANDIDATE,Static hub page; verify live source dependencies
+Entry point,blog.php,14714 bytes, CANDIDATE,PHP-rendered hub; archive review identifies posts.json dependency
+Data,blogmaker/posts.json,8847 bytes, CANDIDATE,Inventory size differs from prior archive snapshot; verify current JSON and backup
+Admin,blogmaker/index.php,14046 bytes, CANDIDATE,Admin UI identified in dedicated archive review
+Admin,blogmaker/save-post.php,19212 bytes, CANDIDATE,Write handler; runtime security tests remain open
+Admin,blogmaker/delete-post.php,7190 bytes, CANDIDATE,Delete handler; failure-mode test remains open
+Access control,blogmaker/.htaccess,53 bytes, CANDIDATE,Blocks direct access to posts.json per static archive review
+Access control,.htaccess,2377 bytes, CANDIDATE,Root/server rules; content and Basic Auth enforcement not inspected
+Article,blog/business-development-transformation-signs.html,39071 bytes, CANDIDATE,One of 11 article records
+Article,blog/business-growth-barriers.html,53546 bytes, CANDIDATE,One of 11 article records
+Article,blog/business-process-automation-guide.html,19038 bytes, CANDIDATE,One of 11 article records
+Article,blog/business-website-type-guide.html,24442 bytes, CANDIDATE,One of 11 article records
+Article,blog/crm-what-is-when-business-needs-it.html,19298 bytes, CANDIDATE,One of 11 article records
+Article,blog/hazine-tarahi-site.html,27509 bytes, CANDIDATE,One of 11 article records
+Article,blog/logo-visual-identity-branding-difference.html,21213 bytes, CANDIDATE,One of 11 article records
+Article,blog/menu-online-ya-site-cafe.html,18139 bytes, CANDIDATE,One of 11 article records
+Article,blog/sabt-kasbokar-google-map-neshan-balad.html,25623 bytes, CANDIDATE,One of 11 article records
+Article,blog/website-customer-acquisition-conversion-guide.html,20183 bytes, CANDIDATE,One of 11 article records
+Article,blog/why-smaller-competitors-get-more-customers.html,51133 bytes, CANDIDATE,One of 11 article records
+CSS,assets/css/style.css,35759 bytes, CANDIDATE,Shared site stylesheet; verify selectors/imports
+CSS,assets/css/raj-contact-dock.css,6036 bytes, CANDIDATE,Shared contact dock stylesheet; archive review identified dependency
+JavaScript,assets/js/blog-pagination.js,1560 bytes, CANDIDATE,Hub pagination behavior; verify script src in current blog.html
+JavaScript,assets/js/main.js,5507 bytes, CANDIDATE,Shared site script; archive review identified dependency
+JavaScript,assets/js/raj-contact-dock.js,1858 bytes, CANDIDATE,Shared contact dock script; archive review identified dependency
+Font,assets/fonts/vazirmatn-arabic.woff2,46308 bytes, CANDIDATE,Shared font; verify CSS references
+Image,assets/img/blog-pic/,directory, CANDIDATE,Inventory contains blog thumbnail assets; exact subset depends on JSON and page references
+Image,assets/img/raj-mark.png,not in current inventory excerpt, CANDIDATE,Listed as dependency in prior archive review; verify existence in current source
