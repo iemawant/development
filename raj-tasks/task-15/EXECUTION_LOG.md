@@ -178,3 +178,5 @@ undefined
 - Root CSS references, manifest absolute paths, and 404 indexability are recorded as source-only follow-ups. Contact mail is disabled by explicit config; forms provide offline fallback.
 - Updated A2 report, source inventory, matrix, Findings Register and execution plan. Old local canonical patch script is marked DO NOT RUN. No Production action, Issue/Board comment or status change.
 - Evidence: [updated A2 audit](evidence/A2-SOURCE-AUDIT-2026-12-21-UPDATED.md), [inventory](evidence/A2-SOURCE-PACKAGE-INVENTORY-2026-12-21.csv).
+
+- Follow-up: generated and validated a local-only 74-URL / 222-hreflang sitemap candidate; all loc and alternate URLs map to HTML files in the current source tree. The extra English insight URL remains preserved pending owner scope confirmation. See `evidence/A2-SITEMAP-CANDIDATE-REVIEW-2026-12-21.md`. No deploy or Search Console submission.
