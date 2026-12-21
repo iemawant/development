@@ -389,11 +389,11 @@ Task #15 زمانی برای Review نهایی آماده است که:
 | A3 | Activity 6 — Redirect/Canonical/Schema captures | COMPLETE_WITH_EVIDENCE_LIMITATIONS | 2026-12-14 | ALL-eslahi/A3-ACTIVITY6-POSTCHANGE-RECONCILIATION-2026-12-14.md; ALL-eslahi/A14-DEC/A3/Task15-A3-Live-Capture-20261214-142322/; ALL-eslahi/scripts/Task15-A3-PostChange-Live-Capture.ps1; activity5/patches/ (RI7-155/156/157) | گزارش مدیریتی تکمیل شد. Capture مستقل: Marmar، Work hrefها، سه JSON-LD و Nabz PASS؛ تست دستی مالک: دو Redirect یک‌مرحله‌ای و دو مقصد HTTP 200. محدودیت‌ها: تست دستی raw trace ندارد؛ robots/indexability داروخانه نامشخص؛ RI7 patches فقط Local و بدون Deploy. برای پذیرش مدیریتی؛ بدون تغییر Board/Issue status |
 | B1 | Activity 8 — Cache/Extraction/Security | ACCEPTED_WITH_LIMITATION | 2026-12-15 | ALL-eslahi/A14-DEC/B-15-DEC/B1-ACTIVITY8-RECONCILIATION-2026-12-15.md; Task15-B1-Capture-20261215-125413/; Task15-B1-Encoding-Validation-20261215-131707/ | Cache 6/6 completed; main extraction reviewed for 6/6; passive security observations recorded for 6/6. Encoding test's 1/6 summary was a decoder false negative: raw bytes valid UTF-8 6/6 and one UTF-8 meta per page. Original article/case-study browser confirmation URLs differ from the original capture URLs; TLS certificate metadata and browser DOM remain unobserved. No production changes, Issue comment, Board transition, or closure. |
 | B2 | Sitemap/Blog Hub/۶ Case Studies | ACCEPTED_WITH_LIMITATION | 2026-12-15 | ALL-eslahi/A14-DEC/B-15-DEC/B2-ACTIVITY-RECONCILIATION-2026-12-15.md; B2-FINAL-EVIDENCE-RECONCILIATION-ADDENDUM-2026-12-15.md; B2-A-53-URL-MATRIX-2026-12-15.csv; B2-B-BLOG-HUB-RECONCILIATION-2026-12-15.md; B2-C-SIX-CASE-STUDY-MATRIX-2026-12-15.csv; Task15-B2-XRobots-Capture-20261215-171455/; Task15-B2-XRobots-Capture-20261215-171532/ | X-Robots-Tag independently captured: absent in 6/6 Case Study and 53/53 sitemap final HTTP responses (59/59 HTTP 200, 0 redirects/errors). Historical GSC per-URL records found for Hamisa and Nova Pet (2/6); four not located in reviewed repo. Blog pagination owner manual test PASS; browser automation click sequence not completed. 12/15 sitemap raw body not archived; historical 52/53 parser identity unresolved. No new GSC Inspection or indexing request. |
-| C1 | H1 Change Control | NOT_STARTED | — | — | — |
-| C2 | CWV Blog Hub و Tala | NOT_STARTED | — | — | — |
-| C3 | اصلاح اسناد و Findings Register | NOT_STARTED | — | — | — |
-| C4 | Crosswalk بک‌لاگ مدیریت | NOT_STARTED | — | — | — |
-| C5 | بسته نهایی و Commit | NOT_STARTED | — | — | — |
+| C1 | H1 Change Control | CHANGE_CONTROL_RECORDED / DECISION_REQUIRED | 2026-12-21 | evidence/H1-CHANGE-CONTROL-RECORD-2026-12-21.md | Source H1 18/18 و non-H1 hash 18/18؛ DOM capture ناموفق؛ Production authorization NOT LOCATED؛ تصمیم مدیریت لازم |
+| C2 | CWV Blog Hub و Tala | BLOCKED_TRACE_REQUIRED | 2026-12-21 | evidence/CWV-TRACE-FOLLOWUP-2026-12-21.md | Baseline Lighthouse reuse شد؛ LCP element و Layout Shift Regions موجود نیست؛ Trace مالک لازم است |
+| C3 | اصلاح اسناد و Findings Register | COMPLETE | 2026-12-21 | evidence/ACTIVITY8-ORIGINAL-SCOPE-EVIDENCE-CROSSWALK-2026-12-12.md; FINDINGS_REGISTER.csv; evidence/TASK15-EXECUTION-RECONCILIATION-2026-12-21.md | Tala و ردیف ۷ Activity 8 اصلاح؛ RI7-144 تا147 status استاندارد و متن قبلی در raw_evidence حفظ شد؛ RI7-155 تا157 و T-SEO-008 همسان‌سازی شد |
+| C4 | Crosswalk بک‌لاگ مدیریت | COMPLETE_WITH_SOURCE_ACCESS_LIMITATION | 2026-12-21 | evidence/T-SEO-BACKLOG-CROSSWALK-2026-12-21.md | بر اساس خلاصه رسمی مدیریت در Issue؛ مخزن خصوصی raj-ops-hub مستقیماً خوانده نشده؛ T-SEO-008 DEFERRED و 021/022 regression-only |
+| C5 | بسته نهایی و Commit | PARTIAL / DEPENDENCIES_OPEN | 2026-12-21 | README.md; evidence/README.md; evidence/TASK15-EXECUTION-RECONCILIATION-2026-12-21.md | فهرست و گزارش نهایی اولیه ثبت شد؛ بسته Review نهایی تا تصمیم C1، Trace C2 و تعیین تکلیف سورس A2 کامل نیست |
 
 **اصل نهایی:** فقط کار خواسته‌شده در Review مورخ ۱۲ دسامبر اجرا شود؛ موارد پذیرفته‌شده را دوباره باز نکن، شواهد را به نتیجه تبدیل کن، و تصمیم‌های مالک را از یافته‌های فنی جدا نگه دار.
 
@@ -486,3 +486,17 @@ B2 / T-SEO-002 / T-SEO-003 / T-SEO-004 is recorded as `ACCEPTED_WITH_LIMITATION`
 - No production edit, Sitemap/robots change, Search Console submission/inspection, Issue comment, Board transition, or Issue closure occurred.
 
 **B2 disposition:** three deliverables prepared and reconciled; accepted with explicit limitations and ready for management review. This does not claim browser-rendered DOM verification or per-URL GSC Inspection.
+
+
+## اجرای اولویت‌های برنامه ۲۱ دسامبر — 2026-12-21
+
+- اولویت ۱: ماتریس ID/شاهد/تصمیم از شواهد A2، A3، B1 و B2 در [گزارش تطبیق اجرای ۲۱ دسامبر](../evidence/TASK15-EXECUTION-RECONCILIATION-2026-12-21.md) ثبت شد. OWNER_RUN_TEST، OWNER_REPORTED، LOCAL_PATCH_VALIDATED، UNKNOWN و NOT_TESTED از هم تفکیک شدند.
+- اولویت ۲: بسته‌های تصمیم RI7-155/156/157 تکمیل شدند. مقایسه منبع با Capture ۱۰ دسامبر نشان داد محتوای خارج از JSON-LD در هر سه فایل برابر است؛ فقط بلوک Schema تغییر کرده. هیچ Deploy انجام نشد.
+- اولویت ۳: ارجاع‌های مشترک RAJ-A08/A09 به #18 و خط پایه HTTP/Headers/Backup به #12 در گزارش اجرا ثبت شدند؛ هیچ Issue comment ایجاد نشد.
+- C1: Change-Control Record برای ۱۸ مقاله ایجاد شد؛ مجوز Production و DOM capture همچنان محدودیت/تصمیم باز است.
+- C2: CWV baseline ذخیره‌شده reuse شد؛ Trace Blog Hub و Tala از مالک لازم است.
+- C3: Activity 8 crosswalk و RI7-144 تا147 اصلاح شدند؛ متن شاهد قبلی حذف نشد.
+- C4: Crosswalk بک‌لاگ مدیریت ثبت شد؛ T-SEO-008 برابر DEFERRED و 021/022 فقط Regression هستند.
+- C5: README و Evidence Index به‌روز شدند؛ تکمیل نهایی به وابستگی‌های A2/C1/C2 بستگی دارد.
+
+**عدم اقدام:** هیچ Production change، Deploy، Rollback، درخواست URL Inspection/Indexing، Issue comment، Board transition یا Issue closure انجام نشد.
