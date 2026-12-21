@@ -140,3 +140,10 @@
 **وضعیت کل Task #15:** `OPEN / REVIEW`؛ این گزارش به معنی Done یا مجوز بستن Issue نیست.
 
 **Commitهای اجرای مستندات:** [بسته اصلی مستندات و وضعیت‌ها — c2a896a89bb76dafaa4df733e59fc9992637da5b](https://github.com/iemawant/development/commit/c2a896a89bb76dafaa4df733e59fc9992637da5b) شامل plan-21-DEC، eslahi.md، گزارش اجرا و اسناد C1–C4 است؛ [ثبت روزنگار اجرا — 31d090fc3401d719c9acc331416cbbbe94629f79](https://github.com/iemawant/development/commit/31d090fc3401d719c9acc331416cbbbe94629f79) جزئیات اجرای همین نوبت را به Execution Log اضافه می‌کند. README و Evidence Index به هر دو ارجاع می‌دهند.
+
+
+## Addendum — Item 14 status consistency (2026-12-21)
+
+A documentation inconsistency was found: the final Item 14 report (Sections 13–14) and the controlling 21-Dec plan classify Item 14 as **COMPLETE for the agreed scope**, while older README/Evidence Index entries still displayed an interim `PARTIAL / BLOCKED` status. Dated correction addenda were appended to both indexes; the historical entries were not deleted.
+
+The accepted boundary is unchanged: 4,319/4,319 regular files passed archive read/extraction verification, the in-root symlink resolved, and the four approved pre-change files matched 4/4. Database/mail/DNS/cron/hosting-configuration runtime restore was not independently tested; provider-assisted recovery was accepted by the responsible technical owner. The 9-Dec archive is not an accepted rollback source (0/4 match). No Production restore or mutation was performed.
