@@ -1,0 +1,244 @@
+{
+  "meta": {
+    "title": {
+      "fa": "راج اینداستریال | تحول دیجیتال و سامانههای تجاری ویژه صنایع و کارخانجات",
+      "en": "RAJ INDUSTRIAL | Digital Solutions & Enterprise Architecture for Industrial Businesses"
+    },
+    "description": {
+      "fa": "راج اینداستریال محصول و پلتفرم خدمات تحول دیجیتال صنعتی از تیم راج است؛ همراه تولیدکنندگان و شرکت‌های B2B در طراحی وب‌سایت صنعتی، کاتالوگ فنی، مدیریت استعلام قیمت (RFQ)، CRM، SRM و گزارش‌های مدیریتی.",
+      "en": "RAJ INDUSTRIAL by Team RAJ helps Iranian manufacturers, industrial groups, and B2B suppliers connect industrial web visibility, technical product catalogues, RFQ workflows, CRM, SRM, and management reporting."
+    }
+  },
+  "hero": {
+    "eyebrow": {
+      "fa": "RAJ INDUSTRIAL // پلتفرم راهکارهای دیجیتال صنعتی از تیم راج",
+      "en": "RAJ INDUSTRIAL // AN INDEPENDENT INDUSTRIAL PLATFORM BY TEAM RAJ"
+    },
+    "headline": {
+      "fa": "تحول دیجیتال برای کسب‌وکارهایی که صنعت را می‌سازند.",
+      "en": "Digital Transformation for the Businesses That Build Industry."
+    },
+    "subheadline": {
+      "fa": "تیم راج به کارخانجات، گروه‌های صنعتی و تامین‌کنندگان B2B کمک می‌کند حضور دیجیتال پراکنده و فرآیندهای جزیره‌ای فروش، تامین و مستندات فنی را به یک محیط کاری ساختارمند، قابل اندازه‌گیری و بههم‌پیوسته تبدیل کنند.",
+      "en": "RAJ INDUSTRIAL connects industrial web visibility, structured technical product data, B2B quotation workflows, customer and supplier management, and executive reporting into a coherent, maintainable operational environment."
+    },
+    "primaryCta": {
+      "label": { "fa": "بررسی راهکارهای راج", "en": "Explore RAJ Solutions" },
+      "hrefFa": "/solutions/",
+      "hrefEn": "/en/solutions/"
+    },
+    "secondaryCta": {
+      "label": { "fa": "درخواست جلسه مشاوره", "en": "Request a Consultation" },
+      "hrefFa": "/contact/",
+      "hrefEn": "/en/contact/"
+    },
+    "pillars": [
+      {
+        "code": "01",
+        "title": { "fa": "ارائه دقیق توانمندی و محصول", "en": "Structured Technical Visibility" },
+        "desc": {
+          "fa": "ساختاردهی به مشخصات فنی، دیتاشیت‌ها، گواهینامه‌ها و ظرفیت‌های تولیدی برای خریداران صنعتی و صادراتی.",
+          "en": "Clear presentation of technical specifications, datasheets, compliance records, and manufacturing capabilities."
+        }
+      },
+      {
+        "code": "02",
+        "title": { "fa": "انضباط در استعلام و فروش B2B", "en": "Disciplined B2B Sales & RFQ" },
+        "desc": {
+          "fa": "تبدیل پیام‌های پراکنده تلفنی و پیام‌رسانی به فرآیند استاندارد ثبت استعلام (RFQ)، پیش‌فاکتور و پیگیری فروش.",
+          "en": "Replacing fragmented phone and messenger enquiries with structured RFQ capture, quotation tracking, and CRM pipelines."
+        }
+      },
+      {
+        "code": "03",
+        "title": { "fa": "دید مدیریتی و یکپارچگی تدریجی", "en": "Operational Visibility & Phased Integration" },
+        "desc": {
+          "fa": "ایجاد گزارش‌های تصمیم‌ساز مدیریتی (MIS) و اتصال مرحله‌ای به نرم‌افزارهای مالی و ERP موجود بدون اختلال در کارخانه.",
+          "en": "Executive MIS visibility and careful integration with existing accounting and ERP landscapes without operational disruption."
+        }
+      }
+    ]
+  },
+  "challengesSection": {
+    "code": "SEC-03 // CHALLENGES",
+    "title": {
+      "fa": "چالش‌های رایج در فضای تجاری و اطلاعاتی صنایع",
+      "en": "Common Commercial and Information Bottlenecks Across Industrial Sectors"
+    },
+    "subtitle": {
+      "fa": "موارد زیر مسائل پرتکرار در زیست‌بوم تولید و تامین صنعتی هستند (نه ادعای مربوط به شرکت یا مشتری خاص) که مانع بهره‌برداری کامل از ظرفیت تجاری کارخانه‌ها می‌شوند:",
+      "en": "Presented as recurring sector-wide patterns across manufacturing and B2B supply — not claims regarding any specific company — these friction points slow commercial responsiveness and obscure executive oversight:"
+    },
+    "items": [
+      {
+        "id": "scattered-product-info",
+        "code": "CH-01",
+        "title": { "fa": "پراکندگی اطلاعات فنی محصول", "en": "Scattered Product Information" },
+        "desc": {
+          "fa": "نگهداری ابعاد، گریدها، استانداردها و فایل‌های PDF قدیمی در پوشه‌های شخصی کارشناسان فروش به‌جای یک مرجع واحد و به‌روز.",
+          "en": "Product grades, dimensional tolerances, and outdated PDF brochures scattered across individual sales staff folders instead of one governed source."
+        }
+      },
+      {
+        "id": "difficult-technical-eval",
+        "code": "CH-02",
+        "title": { "fa": "دشواری ارزیابی فنی برای خریدار", "en": "Difficult Technical Evaluation" },
+        "desc": {
+          "fa": "نبود فیلترهای مهندسی، جدول مقایسه استانداردها و دسترسی سریع به برگه‌های آنالیز برای مشاوران پروژه و مدیران خرید.",
+          "en": "Project engineers and institutional buyers struggle to verify specifications, standards compliance, and application suitability quickly."
+        }
+      },
+      {
+        "id": "unstructured-enquiries",
+        "code": "CH-03",
+        "title": { "fa": "ورود استعلام‌های ناقص و بدون ساختار", "en": "Unstructured B2B Enquiries" },
+        "desc": {
+          "fa": "دریافت درخواست‌های خرید بدون ذکر تناژ، محل تحویل، شرایط بسته‌بندی یا مشخصات فنی که زمان واحد بازرگانی را مستهلک می‌کند.",
+          "en": "Inbound requests arrive via phone or chat missing quantity, delivery destination, grade, or packaging terms, requiring repetitive back-and-forth."
+        }
+      },
+      {
+        "id": "slow-quotation",
+        "code": "CH-04",
+        "title": { "fa": "کندی صدور پیش‌فاکتور در شرایط نوسان قیمت", "en": "Slow Quotation Turnaround" },
+        "desc": {
+          "fa": "تاخیر در استعلام موجودی، محاسبه بهای تمام‌شده روز و تعیین اعتبار زمانی پیش‌فاکتور در بازارهای پرنوسان مواد اولیه.",
+          "en": "Delays coordinating stock availability, volatile input costs, and quotation validity windows cost manufacturers time-sensitive project orders."
+        }
+      },
+      {
+        "id": "disconnected-crm",
+        "code": "CH-05",
+        "title": { "fa": "جزیره‌ای بودن سوابق مشتریان و نمایندگان", "en": "Disconnected Customer Records" },
+        "desc": {
+          "fa": "وابستگی تاریخچه مذاکرات، توافق‌های قیمتی و وضعیت عاملین فروش به حافظه افراد و از دست رفتن اطلاعات با جابه‌جایی پرسنل.",
+          "en": "Negotiation histories, dealer performance, and project follow-ups remain locked in personal notebooks or spreadsheets, vulnerable to staff turnover."
+        }
+      },
+      {
+        "id": "supplier-fragmentation",
+        "code": "CH-06",
+        "title": { "fa": "پراکندگی سوابق ارزیابی تامین‌کنندگان", "en": "Supplier Information Fragmentation" },
+        "desc": {
+          "fa": "عدم ثبت منسجم مدارک صلاحیت، کیفیت محموله‌های ورودی، گواهی‌های فنی و خوش‌قولی تامین‌کنندگان مواد اولیه و قطعات.",
+          "en": "Vendor qualification files, material certificates, delivery reliability, and comparative RFQ bids lack a structured procurement repository."
+        }
+      },
+      {
+        "id": "weak-visibility",
+        "code": "CH-07",
+        "title": { "fa": "ضعف گزارش‌های یکپارچه برای مدیریت ارشد", "en": "Weak Management Visibility" },
+        "desc": {
+          "fa": "فاصله زمانی زیاد میان رویدادهای واقعی فروش و تدارکات تا تهیه گزارش‌های دستی اکسل برای جلسات هیئت‌مدیره و مدیرعامل.",
+          "en": "Leadership waits days for manually compiled spreadsheets to understand RFQ conversion rates, regional demand, or procurement bottlenecks."
+        }
+      },
+      {
+        "id": "inconsistent-presence",
+        "code": "CH-08",
+        "title": { "fa": "ناهمخوانی چهره دیجیتال با مقیاس واقعی کارخانه", "en": "Inconsistent Digital Presence" },
+        "desc": {
+          "fa": "کارخانه‌هایی با خطوط تولید پیشرفته و ظرفیت بالا که در فضای وب، وب‌سایتی قدیمی، کند یا فاقد نسخه انگلیسی معتبر صادراتی دارند.",
+          "en": "Capable industrial producers with substantial plant investments represented online by outdated, slow, or poorly translated websites."
+        }
+      }
+    ]
+  },
+  "scenariosSection": {
+    "code": "SEC-07 // ILLUSTRATIVE WORKFLOWS",
+    "disclaimer": {
+      "fa": "توجه شفافیت: سناریوهای زیر الگوهای نمونه مهندسی فرآیند برای نمایش نحوه عملکرد راهکارهای راج اینداستریال هستند و به‌هیچ‌وجه به‌عنوان پروژه انجام‌شده برای مشتری خاص معرفی نمی‌شوند.",
+      "en": "Transparency Notice: The workflows below are illustrative engineering blueprints demonstrating how RAJ INDUSTRIAL structures industrial processes. They are not presented as completed client case studies."
+    },
+    "items": [
+      {
+        "id": "scenario-export-rfq",
+        "tag": { "fa": "سناریوی نمونه ۰۱ // فروش صادراتی و پروژه‌ای", "en": "Illustrative Blueprint 01 // Export & Project RFQ" },
+        "title": {
+          "fa": "از انتخاب مشخصات فنی در کاتالوگ دو‌زبانه تا ثبت استعلام ساختارمند (RFQ)",
+          "en": "From Bilingual Technical Catalogue Filtering to Structured B2B RFQ Assignment"
+        },
+        "context": {
+          "fa": "مناسب تولیدکنندگان کاشی و سرامیک، سیمان، مصالح ساختمانی و فرآورده‌های معدنی",
+          "en": "Applicable to Ceramics, Cement, Construction Materials, and Mineral Producers"
+        },
+        "steps": [
+          {
+            "fa": "خریدار خارجی یا پیمانکار پروژه، محصول را بر اساس ابعاد، استاندارد، کاربری و نوع بسته‌بندی (پالت/فله/جامبوبگ) فیلتر و دیتاشیت فنی را دریافت می‌کند.",
+            "en": "An export buyer or project contractor filters products by dimension, standard, application, and packaging mode, downloading the technical datasheet."
+          },
+          {
+            "fa": "به‌جای ارسال ایمیل مبهم، فرم استعلام چندقلمی شامل تناژ/متراژ، مرز یا شهر تحویل و برنامه زمانی حمل تکمیل و کد رهگیری صادر می‌شود.",
+            "en": "Instead of an unstructured email, the buyer submits a multi-item RFQ specifying volume, destination border/port, and delivery schedule."
+          },
+          {
+            "fa": "درخواست در محیط CRM صنعتی به کارشناس مربوطه (فروش داخلی یا صادرات) ارجاع شده و پیش‌فاکتور با مهلت اعتبار مشخص ثبت و پیگیری می‌گردد.",
+            "en": "The enquiry routes to the appropriate domestic or export sales specialist in CRM with quotation validity tracking and structured follow-up reminders."
+          }
+        ]
+      },
+      {
+        "id": "scenario-machinery-lifecycle",
+        "tag": { "fa": "سناریوی نمونه ۰۲ // ماشین‌سازی و تجهیزات سفارشی", "en": "Illustrative Blueprint 02 // Custom Machinery & After-Sales" },
+        "title": {
+          "fa": "مدیریت چرخه فروش فنی، مستندات مهندسی و خدمات قطعات یدکی",
+          "en": "Managing Engineered-to-Order Proposals, Technical Drawings, and Spare Parts"
+        },
+        "context": {
+          "fa": "مناسب سازندگان ماشین‌آلات خطوط تولید، تجهیزات سنگین و شرکت‌های مهندسی صنعتی",
+          "en": "Applicable to Industrial Machinery Builders, Heavy Equipment, and Engineering Firms"
+        },
+        "steps": [
+          {
+            "fa": "فرآیند جذب سرنخ با دریافت پارامترهای خط تولید مشتری (ظرفیت اسمی، نوع خوراک، محدودیت برق و فضای سالن) آغاز می‌شود.",
+            "en": "Lead capture collects plant operating parameters (target capacity, feedstock profile, utility limits, and hall footprint)."
+          },
+          {
+            "fa": "واحد مهندسی و فروش روی یک پرونده مشترک در CRM، بازنگری‌های فنی، نقشه‌های کلی و پیش‌فاکتور مرحله‌ای پروژه را مستند می‌کنند.",
+            "en": "Engineering and commercial teams collaborate on a single opportunity record tracking technical revisions and milestone proposals."
+          },
+          {
+            "fa": "پس از تحویل و نصب، شناسنامه دستگاه و فهرست قطعات مصرفی مبنای ثبت درخواست سرویس دوره‌ای و تامین قطعات یدکی قرار می‌گیرد.",
+            "en": "Post-commissioning equipment records organize maintenance schedules, technical manuals, and spare-part quotation requests."
+          }
+        ]
+      },
+      {
+        "id": "scenario-procurement-mis",
+        "tag": { "fa": "سناریوی نمونه ۰۳ // تامین صنعتی و گزارش مدیریتی", "en": "Illustrative Blueprint 03 // Supplier Qualification & MIS" },
+        "title": {
+          "fa": "ساماندهی پرونده تامین‌کنندگان (SRM) و دید لحظه‌ای شاخص‌های مدیریتی (MIS)",
+          "en": "Structuring Vendor Qualification (SRM) with Consolidated Executive KPIs (MIS)"
+        },
+        "context": {
+          "fa": "مناسب صنایع فولاد، فلزات، نسوز، شیشه و واحدهای فرآیندی با زنجیره تامین گسترده",
+          "en": "Applicable to Steel, Refractory, Glass, and Process Manufacturers with Multi-Tier Supply"
+        },
+        "steps": [
+          {
+            "fa": "مدارک ارزیابی فنی تامین‌کنندگان، گواهینامه‌های آنالیز مواد و سوابق تحویل در ماژول SRM دسته‌بندی و اعتبارسنجی می‌شوند.",
+            "en": "Supplier qualification records, lab analysis certificates, and historical delivery performance are indexed in SRM."
+          },
+          {
+            "fa": "مقایسه استعلام‌های خرید و تاییدیه‌های داخلی بر اساس سطوح اختیارات تعریف‌شده مستند می‌گردد.",
+            "en": "Vendor RFQ comparisons and internal procurement approvals follow auditable, role-based workflows."
+          },
+          {
+            "fa": "مدیریت ارشد خلاصه وضعیت استعلام‌های فروش، تعهدات تامین و شاخص‌های کلیدی عملکرد واحدها را در داشبورد MIS مشاهده می‌کند.",
+            "en": "Executive leadership reviews open sales pipelines, supplier performance summaries, and departmental KPIs in unified MIS views."
+          }
+        ]
+      }
+    ]
+  },
+  "finalCta": {
+    "title": {
+      "fa": "آماده بررسی دقیق وضعیت دیجیتال و فرآیندهای صنعتی مجموعه خود هستید؟",
+      "en": "Ready to Map Practical Digital Improvements for Your Industrial Business?"
+    },
+    "desc": {
+      "fa": "بدون وعده‌های تبلیغاتی غیرواقعی؛ از یک جلسه شناخت ساختارمند یا خودارزیابی اولیه دیجیتال شروع کنید تا اولویت‌های واقعی وب‌سایت، فروش B2B و سامانه‌های مدیریتی مجموعه شما مشخص شود.",
+      "en": "No inflated promises or one-size-fits-all software pitches. Start with a structured consultation or our preliminary self-assessment to identify realistic priorities across your web presence, B2B workflows, and management systems."
+    }
+  }
+}
