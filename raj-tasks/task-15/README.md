@@ -176,7 +176,7 @@ A complete review of the Issue #15 body and all 14 top-level comments was record
 - Both Q-003 image assets referenced by JSON-LD and OG/lead image independently returned HTTP 200/image-webp. The URL difference alone is not a confirmed defect; no patch is indicated. See [asset check](evidence/Q003-SCHEMA-IMAGE-ASSET-CHECK-2026-12-09.md).
 
 ### Current direction
-Arshia's latest 9-Dec summary is the current backlog instruction because the private raj-ops-hub backlog is not accessible to the assignee. T-SEO-014/015/016/017/018 are complete or decision-ready (016 has a depth limitation); T-SEO-020 is superseded; T-SEO-021/022 are regression-only. Current focus: six case-study robots/inspection reconciliation, sitemap/indexability, raw HTML/DOM + orphan/depth, real link errors, Bingbot 403 cause, priority canonical, contextual internal-link map, lab/field CWV, and broader Schema QA. Preserve Tala noindex pending owner decision. Do not repeat RI7-148 modal tests absent regression. Add authorization and rollback references to RI7-144–RI7-147.
+Arshia's latest 9-Dec summary is the current backlog instruction because the private raj-ops-hub backlog is not accessible to the assignee. T-SEO-014/015/016/017/018 are complete or decision-ready (016 has a depth limitation); T-SEO-020 is superseded; T-SEO-021/022 are regression-only. Current focus at that date: six case-study robots/inspection reconciliation, sitemap/indexability, raw HTML/DOM + orphan/depth, real link errors, Bingbot 403 cause, priority canonical, contextual internal-link map, lab/field CWV, and broader Schema QA. The Tala noindex hold was superseded by management's explicit Item 3 decision on 2026-12-10: all four designated subpages are index,follow (owner-verified); the 19 other intentional noindex cases remain unchanged. Do not repeat RI7-148 modal tests absent regression. Add authorization and rollback references to RI7-144–RI7-147.
 
 **Task #15 remains Open / In Progress.** No Production change, indexing request, or issue-state change is authorized by this documentation update.
 
@@ -217,3 +217,23 @@ The updated script has been checked in GitHub, but it has not yet been executed 
 - File manifest: [ISOLATED-RESTORE-MANIFEST.csv](item14/ISOLATED-RESTORE-MANIFEST.csv); staged files: [isolated restore-set](item14/isolated-restore/restore-set/).
 - The actual 2026-12-03 full-account backup archive and authoritative provider metadata were not available for inspection. Archive integrity/membership, full extraction, database/mail restoration and runtime behavior remain unverified.
 - **Item 14 status: PARTIAL / BLOCKED — not complete.** No Production restore or change was performed, and no Issue #15 / Team Board comment was posted. The item remains open until the actual archive is supplied and isolated archive-level verification is completed.
+
+
+## وضعیت و خروجی اجرایی به‌روزشده — ۲۱ دسامبر ۲۰۲۶
+
+بر اساس [برنامه اولویت‌دار ۲۱ دسامبر](planing/plan-21-DEC.md) و [گزارش تطبیق اجرای این نوبت](evidence/TASK15-EXECUTION-RECONCILIATION-2026-12-21.md):
+
+- اولویت‌های ۱ تا ۳ انجام و مستند شدند: ماتریس نوع شواهد، سه بسته تصمیم RI7-155/156/157 و ارجاع‌های مشترک به #18 و #12.
+- A2 همچنان به سورس قابل‌ویرایش/Template فعلی ۷۳ صفحه صنعتی و ۱۰ هدف same-host یا Waiver صریح مالک وابسته است.
+- C1 Change-Control مربوط به ۱۸ H1 ثبت شد؛ Source capture برابر 18/18 و non-H1 hash برابر است، اما DOM capture مرورگر ناموفق و مجوز انتشار Production در شواهد موجود نیست؛ تصمیم مدیریت لازم است.
+- C2 برای Blog Hub LCP و Tala CLS به Trace واقعی و Layout Shift Regions نیاز دارد؛ [CWV Trace Follow-up](evidence/CWV-TRACE-FOLLOWUP-2026-12-21.md) ورودی لازم را مشخص می‌کند.
+- C3 مستندات Activity 8 و چهار ردیف RI7-144 تا RI7-147 اصلاح شدند؛ متن شاهد حفظ شده و statusها استاندارد شدند.
+- C4 Crosswalk شناسه‌های T-SEO ثبت شد؛ T-SEO-008 برابر DEFERRED و 021/022 فقط Regression هستند.
+- C5 هنوز وابسته به تعیین تکلیف A2، C1 و C2 است؛ Task #15 همچنان OPEN / Review باقی می‌ماند.
+
+**هیچ Production change، Deploy، Rollback، درخواست Indexing، Issue comment، Board transition یا بستن Issue انجام نشد.**
+
+- [H1 Change-Control Record](evidence/H1-CHANGE-CONTROL-RECORD-2026-12-21.md)
+- [CWV Trace Follow-up](evidence/CWV-TRACE-FOLLOWUP-2026-12-21.md)
+- [T-SEO Backlog Crosswalk](evidence/T-SEO-BACKLOG-CROSSWALK-2026-12-21.md)
+- [Prioritized Execution Reconciliation](evidence/TASK15-EXECUTION-RECONCILIATION-2026-12-21.md)
