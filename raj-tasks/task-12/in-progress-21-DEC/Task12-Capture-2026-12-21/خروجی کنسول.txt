@@ -1,0 +1,9 @@
+({
+  viewportWidth: document.documentElement.clientWidth,
+  documentWidth: document.documentElement.scrollWidth,
+  bodyWidth: document.body.scrollWidth,
+  hasHorizontalOverflow:
+    document.documentElement.scrollWidth >
+    document.documentElement.clientWidth
+})
+{viewportWidth: 412, documentWidth: 412, bodyWidth: 412, hasHorizontalOverflow: false}
