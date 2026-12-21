@@ -168,3 +168,13 @@ undefined
 - Updated the 73 A2 rows in the decision matrix and Findings Register with the source audit result and pending local patch status.
 - A2 is now `SOURCE_AUDIT_COMPLETE / LOCAL_PATCH_PENDING / SITEMAP_SCOPE_DECISION_REQUIRED`; 10 Same-host source diffs remain separate. The script has not been executed; no before/after patch PASS is claimed.
 - No production change, deploy, redirect, robots/sitemap mutation, Issue comment, Board transition, URL Inspection or indexing request was made.
+
+
+## 2026-12-21 — Raj Industrial updated source package audit
+
+- Reviewed current main commit `450eb85c691f6490627cc87a8979e5a7225d7813`; source package is now at `21-DEC-in-progress/` root. The earlier nested `raj-inustrial-source` audit is superseded.
+- 212 tree entries: 130 files and 82 directories. 76/76 HTML files have one canonical and one H1; all 73 A2 mapped routes exist and use the owner-approved self-canonical URL. No `rajindustrial.ir` reference was found in the 76 HTML files. All 13 JSON files parse.
+- Sitemap remains 74 unique old-host locs and 222 old-host hreflang alternates; robots Sitemap directive remains old host. Extra English insight is outside the 73-row matrix.
+- Root CSS references, manifest absolute paths, and 404 indexability are recorded as source-only follow-ups. Contact mail is disabled by explicit config; forms provide offline fallback.
+- Updated A2 report, source inventory, matrix, Findings Register and execution plan. Old local canonical patch script is marked DO NOT RUN. No Production action, Issue/Board comment or status change.
+- Evidence: [updated A2 audit](evidence/A2-SOURCE-AUDIT-2026-12-21-UPDATED.md), [inventory](evidence/A2-SOURCE-PACKAGE-INVENTORY-2026-12-21.csv).
