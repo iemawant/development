@@ -1,4 +1,7 @@
 # Task 15 — سند اجرایی اصلاحات نهایی طبق Review مدیریت
+
+> **A2 update — 2026-12-21:** سورس قدیمی nested superseded شد. مبنای جاری commit `450eb85c691f6490627cc87a8979e5a7225d7813` در `21-DEC-in-progress/` root است؛ ۷۳/۷۳ Canonical در سورس منطبق‌اند. گزارش تازه: [A2 updated audit](../evidence/A2-SOURCE-AUDIT-2026-12-21-UPDATED.md). اسکریپت Patch قبلی DO NOT RUN است. Sitemap/robots/manifest/CSS و 404 همچنان بررسی جداگانه می‌خواهند؛ Production recapture انجام نشده.
+
 **تاریخ مبنا:** ۱۲ دسامبر ۲۰۲۶  
 **Issue:** [raj-web-ops #15](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/15)  
 **Review مرجع:** [کامنت نهایی مدیریت در ۱۲ دسامبر](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/15#issuecomment-7654529777)  
