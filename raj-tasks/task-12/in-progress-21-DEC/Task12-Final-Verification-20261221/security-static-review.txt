@@ -1,0 +1,36 @@
+﻿FILE: C:\xampp\htdocs\rajtm-local\blogmaker\index.php
+  csrf : 10
+  hash_equals : 0
+  REQUEST_METHOD : 0
+  POST : 40
+  session_start : 1
+  password_verify : 0
+  Authorization : 0
+  HTTP_AUTHORIZATION : 0
+  unlink : 0
+  file_put_contents : 0
+  rename : 0
+FILE: C:\xampp\htdocs\rajtm-local\blogmaker\save-post.php
+  csrf : 8
+  hash_equals : 1
+  REQUEST_METHOD : 1
+  POST : 30
+  session_start : 1
+  password_verify : 0
+  Authorization : 1
+  HTTP_AUTHORIZATION : 0
+  unlink : 0
+  file_put_contents : 2
+  rename : 0
+FILE: C:\xampp\htdocs\rajtm-local\blogmaker\delete-post.php
+  csrf : 13
+  hash_equals : 1
+  REQUEST_METHOD : 1
+  POST : 23
+  session_start : 1
+  password_verify : 0
+  Authorization : 0
+  HTTP_AUTHORIZATION : 0
+  unlink : 1
+  file_put_contents : 1
+  rename : 0

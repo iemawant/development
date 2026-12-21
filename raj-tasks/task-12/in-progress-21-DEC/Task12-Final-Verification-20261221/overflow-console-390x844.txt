@@ -1,0 +1,32 @@
+article:
+({
+  viewportWidth: document.documentElement.clientWidth,
+  documentWidth: document.documentElement.scrollWidth,
+  bodyWidth: document.body.scrollWidth,
+  hasHorizontalOverflow:
+    document.documentElement.scrollWidth >
+    document.documentElement.clientWidth
+})
+{viewportWidth: 390, documentWidth: 390, bodyWidth: 390, hasHorizontalOverflow: false}
+
+blog page 1 :
+({
+  viewportWidth: document.documentElement.clientWidth,
+  documentWidth: document.documentElement.scrollWidth,
+  bodyWidth: document.body.scrollWidth,
+  hasHorizontalOverflow:
+    document.documentElement.scrollWidth >
+    document.documentElement.clientWidth
+})
+{viewportWidth: 390, documentWidth: 390, bodyWidth: 390, hasHorizontalOverflow: false}bodyWidth: 390documentWidth: 390hasHorizontalOverflow: falseviewportWidth: 390[[Prototype]]: Object
+
+blog page 2:
+({
+  viewportWidth: document.documentElement.clientWidth,
+  documentWidth: document.documentElement.scrollWidth,
+  bodyWidth: document.body.scrollWidth,
+  hasHorizontalOverflow:
+    document.documentElement.scrollWidth >
+    document.documentElement.clientWidth
+})
+{viewportWidth: 390, documentWidth: 390, bodyWidth: 390, hasHorizontalOverflow: false}bodyWidth: 390documentWidth: 390hasHorizontalOverflow: falseviewportWidth: 390[[Prototype]]: Object

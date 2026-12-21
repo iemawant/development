@@ -1,0 +1,4 @@
+﻿"Name","URL","HTTP","EffectiveURL","Redirects","CurlExit","SHA256"
+"local-blog-html","http://localhost/rajtm-local/blog.html","404","https://rajtm.ir/rajtm-local/blog.html","1","0","9448F8A1159C9B14E3E1B9D8EAB1A6DDF88D26E1F888A34CEF430C756E4E6E1E"
+"local-blog-php","http://localhost/rajtm-local/blog.php","404","https://rajtm.ir/rajtm-local/blog.php","1","0","9448F8A1159C9B14E3E1B9D8EAB1A6DDF88D26E1F888A34CEF430C756E4E6E1E"
+"local-sample-article","http://localhost/rajtm-local/blog/why-smaller-competitors-get-more-customers.html","404","https://rajtm.ir/rajtm-local/blog/why-smaller-competitors-get-more-customers.html","1","0","9448F8A1159C9B14E3E1B9D8EAB1A6DDF88D26E1F888A34CEF430C756E4E6E1E"

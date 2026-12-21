@@ -1,0 +1,16 @@
+﻿[PASS] PRE-01 - Source and destination checks : Source exists; destination is unused; required entry files exist.
+[PASS] T12-08 - Candidate inventory : Found=45; Missing=0. Dependency completeness still requires source review.
+[PASS] T12-09 - Independent restore copy : Copied 45 candidate files to C:\xampp\htdocs\rajtm-local; root .htaccess excluded.
+[PASS] T12-10 - SHA256 source vs restore : Compared=45; Mismatch=0.
+[FAIL] T12-06 - local-blog-html : HTTP=404; URL=https://rajtm.ir/rajtm-local/blog.html; Redirects=1; CurlExit=0
+[FAIL] T12-06 - local-blog-php : HTTP=404; URL=https://rajtm.ir/rajtm-local/blog.php; Redirects=1; CurlExit=0
+[FAIL] T12-06 - local-sample-article : HTTP=404; URL=https://rajtm.ir/rajtm-local/blog/why-smaller-competitors-get-more-customers.html; Redirects=1; CurlExit=0
+[BLOCKED] T12-11 - Restore copy smoke test : Three URLs tested. All must return 200 on localhost with zero redirects.
+[MANUAL_REQUIRED] T12-12 - Auth static review : Static markers recorded. Real Basic Auth and valid/invalid account tests require approved test credentials.
+[MANUAL_REQUIRED] T12-13 - CSRF static review : Markers recorded only. Missing/invalid token POST tests not submitted.
+[MANUAL_REQUIRED] T12-14 - GET/POST enforcement : No write endpoint was invoked. Must be tested with synthetic slug and inspected request contract.
+[MANUAL_REQUIRED] T12-15 - Delete HTML failure mode : No destructive operation was invoked. Requires controlled fault injection on disposable copy.
+[INFO] ENV-01 - PHP CLI version : PHP 8.2.12 (cli) (built: Oct 24 2023 21:15:15) (ZTS Visual C++ 2019 x64)
+[MANUAL_REQUIRED] T12-07 - Mobile screenshot : Browser screenshots at 390x844 are not captured by this PowerShell script.
+[MANUAL_REQUIRED] T12-08B - Runtime dependency completeness : Candidate list copied; inspect PHP includes, CSS URLs, JS imports and Network dependencies before calling manifest final.
+[PENDING] T12-17 - Arshia final review : Requires human review in issue #13 after evidence package is complete.

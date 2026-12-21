@@ -1,0 +1,34 @@
+﻿BROWSER MANUAL EVIDENCE REQUIRED
+================================
+
+1. Open Chrome:
+   http://localhost/rajtm-local/blog.html
+
+2. Press F12, then Ctrl+Shift+M.
+3. Set viewport width=390 and height=844.
+4. Capture visible viewport screenshot:
+   blog-hub-mobile-390x844.png
+
+5. Click the actual page 2 pagination control.
+   Capture:
+   blog-hub-page-2-mobile-390x844.png
+
+6. Open a sample article and capture:
+   article-mobile-390x844.png
+
+7. In Console run:
+
+({
+  viewportWidth: document.documentElement.clientWidth,
+  documentWidth: document.documentElement.scrollWidth,
+  bodyWidth: document.body.scrollWidth,
+  hasHorizontalOverflow:
+    document.documentElement.scrollWidth >
+    document.documentElement.clientWidth
+})
+
+8. Save the result as:
+   overflow-console-390x844.txt
+
+Do not use full-page screenshot mode. The requested evidence is the
+390x844 viewport. Ensure no credentials, cookies or private data appear.
