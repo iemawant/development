@@ -1,3 +1,5 @@
+> **SUPERSEDED — HISTORICAL ONLY (2026-12-21).** The source snapshot audited in this file was later identified by the owner as outdated. The current package is at `21-DEC-in-progress/` root and is audited in [A2-SOURCE-AUDIT-2026-12-21-UPDATED.md](A2-SOURCE-AUDIT-2026-12-21-UPDATED.md). Do not use this report or its patch artifacts as current source truth.
+
 # Task 15 — A2 Editable Source Audit
 Date: 2026-12-21
 Source package: [raj-inustrial-source](../21-DEC-in-progress/raj-inustrial-source)
