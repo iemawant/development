@@ -54,15 +54,19 @@
 
 ## 2. اولویت ۴ — A2 Source-level dependency
 
-**وضعیت:** `SOURCE_DEPENDENCY_OPEN`.
+**وضعیت به‌روزشده 2026-12-21:** `SOURCE_AUDIT_COMPLETE / LOCAL_PATCH_PENDING / SITEMAP_SCOPE_DECISION_REQUIRED`.
 
-- Decision Matrix هر ۹۳ رابطه با تصمیم/مسیر تعیین تکلیف شده است.
-- برای ۷۳ صفحه Raj Industrial، Capture زنده HTML و self-canonicalهای مورد انتظار در گزارش A2 ثبت شده‌اند؛ این Capture جایگزین سورس فعلی/Generator قابل ویرایش نمی‌شود.
-- ده مورد Same-host canonical-only candidate عبارت‌اند از RI7-014، RI7-015، RI7-017، RI7-024، RI7-031، RI7-043، RI7-119، RI7-120، RI7-121 و RI7-133؛ هرکدام نیازمند source inspection فعلی هستند.
-- در tree فعلی مخزن، فقط گزارش‌های A2 و Captureهای تاریخی مربوط به Raj Industrial دیده شدند؛ فایل‌های editable/Template/Generator برای ۷۳ صفحه و سورس فعلی ۱۰ هدف Same-host در مخزن قابل دسترسی این اجرا پیدا نشدند.
-- هیچ Patch از HTML Capture تاریخی ساخته نشد.
+- بسته قابل‌ویرایش [Raj Industrial source](../21-DEC-in-progress/raj-inustrial-source) دریافت و تحلیل شد؛ درخت شامل ۱۳۰ فایل و ۷۶ HTML است.
+- هر ۷۳ مسیر RI7-044–RI7-116 در ماتریس مصوب، فایل HTML متناظر دارد.
+- در Source فعلی، ۷۲/۷۳ صفحه Canonical روی `rajindustrial.ir` دارند؛ صفحه ریشه Canonical را روی دامنه demo قرار داده اما slash پایانی مصوب را ندارد.
+- الگوهای Hreflang، OG و JSON-LD نیز هنوز ارجاع‌های دامنه قدیمی دارند؛ ۱۳ فایل JSON معتبرند.
+- [گزارش Source Audit](A2-SOURCE-AUDIT-2026-12-21.md)، [Manifest ۷۳ صفحه](A2-SOURCE-PATCH-MANIFEST-2026-12-21.csv) و [اسکریپت Patch محلی](../A2-APPLY-LOCAL-SOURCE-PATCH.ps1) ثبت شدند. اسکریپت فقط روی کپی خروجی کار می‌کند و هنوز اجرا نشده است.
+- Sitemap فعلی ۷۴ URL یکتا و ۲۲۲ hreflang دارد؛ تمام URLها روی دامنه قدیمی‌اند. یک URL انگلیسی `/en/insights/structuring-technical-product-catalogues-b2b/` در Source و Sitemap وجود دارد اما در ماتریس ۷۳ ردیفی نیست؛ قبل از تغییر Sitemap باید تصمیم مالک ثبت شود.
+- `robots.txt` نیز Sitemap را روی دامنه قدیمی معرفی می‌کند. فایل‌های 404 در ماتریس ۷۳تایی نیستند و دست‌نخورده باقی ماندند.
+- ۱۰ Same-host candidate RI7-014/015/017/024/031/043/119/120/121/133 هنوز به Source جاری، Diff و rollback مستقل نیاز دارند؛ این بسته آن‌ها را پوشش نمی‌دهد.
+- نمونه‌های بررسی‌شده از لینک‌های داخلی عمدتاً مسیر نسبی دارند؛ یک CSS ریشه‌ای `/assets/rajh-demo.css` در بسته موجود نیست و به‌عنوان وابستگی میزبان ثبت شد.
 
-**برای ادامه لازم است:** مالک کپی فعلی سورس/Template/Generator و مسیر Build را ارائه کند، یا Waiver صریح بدهد که Source-level preparation برای ۷۳ صفحه انجام نشود. تا آن زمان A2 کامل اعلام نمی‌شود.
+**A2 next actions:** اجرای Patch محلی و اعتبارسنجی ۷۳ صفحه؛ تصمیم مالک درباره URL انگلیسی اضافه؛ تطبیق نهایی Sitemap و robots در محل صحیح میزبان؛ و دریافت Source/Diff ده مورد Same-host. هیچ Patch زنده، Redirect یا Deploy انجام نشده است.
 
 ## 3. C1 — H1 Change Control
 
