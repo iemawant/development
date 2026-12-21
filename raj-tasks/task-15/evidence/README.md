@@ -393,4 +393,4 @@ The report reconciles 68 prior-evidence targets and 70 live-checked targets. It 
 **وضعیت:** مستندات و Crosswalk این نوبت ثبت شده‌اند؛ A2 Source dependency و C2 Trace و تصمیم C1 همچنان بازند. هیچ Production/Issue/Board action انجام نشده است.
 
 
-**Commit مرجع اجرای ۲۱ دسامبر:** [c2a896a89bb76dafaa4df733e59fc9992637da5b](https://github.com/iemawant/development/commit/c2a896a89bb76dafaa4df733e59fc9992637da5b).
+**Commitهای مرجع اجرای ۲۱ دسامبر:** [بسته اصلی — c2a896a89bb76dafaa4df733e59fc9992637da5b](https://github.com/iemawant/development/commit/c2a896a89bb76dafaa4df733e59fc9992637da5b)؛ [روزنگار اجرا — 31d090fc3401d719c9acc331416cbbbe94629f79](https://github.com/iemawant/development/commit/31d090fc3401d719c9acc331416cbbbe94629f79).
