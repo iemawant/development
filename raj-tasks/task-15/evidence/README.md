@@ -5,6 +5,7 @@
 | ID | موضوع | منبع | وضعیت | محدودیت |
 |---|---|---|---|---|
 | A2-SOURCE-REV2 | سورس جاری Raj Industrial، commit `450eb85c691f6490627cc87a8979e5a7225d7813` | [گزارش بازبینی جدید](A2-SOURCE-AUDIT-2026-12-21-UPDATED.md) و [Inventory](A2-SOURCE-PACKAGE-INVENTORY-2026-12-21.csv) | 73/73 Canonical source match | فقط Git source؛ Production recapture نشده؛ Sitemap/robots/manifest/CSS/404 باز هستند |
+| A2-SITEMAP-CANDIDATE | Candidate محلی Sitemap | [فایل XML پیشنهادی](A2-SITEMAP-CANDIDATE-LOCAL-2026-12-21.xml) و [گزارش اعتبارسنجی](A2-SITEMAP-CANDIDATE-REVIEW-2026-12-21.md) | 74 loc + 222 hreflang؛ همه مقصدها در سورس موجودند | URL انگلیسی اضافه خارج از ماتریس ۷۳ ردیفی است؛ فقط Local، Deploy/Submit نشده |
 
 
 **آخرین بررسی:** 2026-12-21
