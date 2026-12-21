@@ -43,7 +43,7 @@
 5. دو 404 دارای `index,follow` و self-canonical هستند؛ HTTP status واقعی و سیاست indexability بررسی نشده‌اند.
 6. ده Same-host candidate (RI7-014/015/017/024/031/043/119/120/121/133) همچنان به source/diff/rollback مستقل نیاز دارند.
 
-**اقدام بعدی:** پس از تصمیم درباره URL انگلیسی، یک sitemap candidate محلی برای ۷۴ مسیر تهیه و تطبیق robots/manifest/CSS را فقط در Preview/Local انجام بده. هیچ Production change، Deploy، Redirect، URL Inspection یا Indexing Request انجام نشود. Production recapture برای Canonicalهای جدید نیز جدا از Source audit است.
+**اقدام بعدی:** candidate محلی Sitemap برای ۷۴ URL و ۲۲۲ hreflang آماده و اعتبارسنجی شده است؛ URL انگلیسی اضافه نیازمند تأیید scope مالک است. پس از تصمیم، robots/manifest/CSS را فقط در Preview/Local تطبیق بده. هیچ Production change، Deploy، Redirect، URL Inspection یا Indexing Request انجام نشود. Production recapture برای Canonicalهای جدید نیز جدا از Source audit است.
 
 ### ۲.۲ C1 — Change Control اصلاح H1 در ۱۸ مقاله
 
