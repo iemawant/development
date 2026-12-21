@@ -101,7 +101,7 @@ Do **not** run `A2-APPLY-LOCAL-SOURCE-PATCH.ps1` or use `A2-SOURCE-PATCH-MANIFES
 | Work item | Current status | Next action |
 |---|---|---|
 | A2 — RI7-044–RI7-116 canonical source | `SOURCE_MATCH_73_OF_73` | No canonical patch to these 73 source files. Production recapture remains separate. |
-| Sitemap / robots | `SOURCE_MISMATCH_OPEN` | Decide the extra English URL; prepare a local-only 74-URL sitemap candidate and resolve host-root robots placement. |
+| Sitemap / robots | `SOURCE_MISMATCH_OPEN` | Decide the extra English URL; review the prepared local-only 74-URL sitemap candidate, confirm the extra English URL's scope, and resolve host-root robots placement. |
 | Homepage CSS | `DEPENDENCY_REVIEW_REQUIRED` | Confirm whether missing root CSS references are intentional host dependencies; do not assume live 404. |
 | Web manifest | `SUBDIRECTORY_PATH_REVIEW_REQUIRED` | Confirm desired PWA start URL and icon path for demo deployment. |
 | Contact configuration | `DISABLED_BY_CONFIG` | Official mail recipient/sender and verified contact channels are needed only if live form delivery is required. |
