@@ -240,3 +240,11 @@ The updated script has been checked in GitHub, but it has not yet been executed 
 
 
 **Commitهای اجرای اولویت‌های ۲۱ دسامبر:** [بسته اصلی مستندات و وضعیت‌ها — c2a896a89bb76dafaa4df733e59fc9992637da5b](https://github.com/iemawant/development/commit/c2a896a89bb76dafaa4df733e59fc9992637da5b)؛ [ثبت روزنگار اجرایی — 31d090fc3401d719c9acc331416cbbbe94629f79](https://github.com/iemawant/development/commit/31d090fc3401d719c9acc331416cbbbe94629f79).
+
+
+## A2 Source audit — 21 December 2026
+
+- [Editable source audit and findings](evidence/A2-SOURCE-AUDIT-2026-12-21.md)
+- [73-row approved source patch manifest](evidence/A2-SOURCE-PATCH-MANIFEST-2026-12-21.csv)
+- [PowerShell 5.1 local-copy patch script](A2-APPLY-LOCAL-SOURCE-PATCH.ps1)
+- Current status: source audit complete; local patch not yet executed; one extra English sitemap URL requires scope decision; ten Same-host source diffs remain separate.
