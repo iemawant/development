@@ -237,3 +237,6 @@ The updated script has been checked in GitHub, but it has not yet been executed 
 - [CWV Trace Follow-up](evidence/CWV-TRACE-FOLLOWUP-2026-12-21.md)
 - [T-SEO Backlog Crosswalk](evidence/T-SEO-BACKLOG-CROSSWALK-2026-12-21.md)
 - [Prioritized Execution Reconciliation](evidence/TASK15-EXECUTION-RECONCILIATION-2026-12-21.md)
+
+
+**Commit اجرای اولویت‌های ۲۱ دسامبر:** [c2a896a89bb76dafaa4df733e59fc9992637da5b](https://github.com/iemawant/development/commit/c2a896a89bb76dafaa4df733e59fc9992637da5b) — شامل وضعیت‌های به‌روزشده برنامه اجرایی و اسناد C1–C4 و گزارش تطبیق.
