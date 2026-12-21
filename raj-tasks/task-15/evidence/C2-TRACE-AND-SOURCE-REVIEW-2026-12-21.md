@@ -93,3 +93,25 @@ When a newer article is published, its featured image becomes the LCP candidate.
 This resolves the need to identify a permanent image URL. The appropriate implementation target is the dynamic first article/card output in `blog.php`: render the first card's featured image with eager loading and high fetch priority (e.g. `loading="eager" fetchpriority="high"`), while preserving lazy loading for subsequent cards. The first card must be determined by the same ordering logic that selects the newest published article; do not hardcode the current image URL. Preserve intrinsic width/height or aspect ratio to avoid introducing CLS.
 
 **Status:** exact dynamic asset-selection behavior clarified; code patch and same-condition retest are still pending. No source or Production code has been changed by this clarification.
+
+
+## Addendum — shared toolbar source extracted from live Trace (2026-12-21)
+
+The previously missing shared script source was found embedded in the owner-supplied Tala Performance Trace under the V8 source-rundown entry for `https://rajtm.ir/assets/rajh-demo.js` (source length 7,865 characters). The same Trace also embeds the stylesheet content for `https://rajtm.ir/assets/rajh-demo.css`. The source is therefore available for analysis; the earlier statement that the script was absent from the evidence package is superseded.
+
+### Confirmed source mechanism
+- `rajh-demo.js` waits for `DOMContentLoaded` when the document is still loading.
+- At that point, `initRajhDemo()` adds the body class, creates the fixed toolbar and a normal-flow spacer, and inserts both at the beginning of the already-parsed body.
+- `rajh-demo.css` initializes `--rajh-demo-banner-height: 0px`; `.rajh-demo-spacer` uses this variable for its height.
+- `syncBannerHeight()` measures the fixed toolbar and writes the measured height to the CSS variable and spacer.
+- `positionDemoHeaderBelowBanner()` changes inline `top` on matching fixed/sticky headers. The Trace's Layout/InvalidateLayout stacks include these functions.
+
+This is a confirmed late-DOM-injection/layout mechanism and a credible source of post-render displacement. It is stronger than the prior generic hypothesis. However, the full 707px→379px `.worlds` geometry change and 409×182px→0×0px `.world` geometry are not automatically attributed entirely to the toolbar; they must be checked in a comparable retest after the local correction.
+
+### Local correction prepared
+A narrow implementation direction is documented in [C2 Local Patch Candidates](C2-LOCAL-PATCH-CANDIDATES-2026-12-21.md): initialize the toolbar at the start of body parsing (after its CSS is available), before page content enters normal flow, or server-render the toolbar/spacer before the main content. Do not simply set an arbitrary default spacer height or insert it late at DOMContentLoaded. Preserve fixed toolbar behavior and header positioning without changing normal-flow headers.
+
+### Blog Hub owner clarification
+Owner confirms the LCP image is always the featured image of the newest article and changes as new articles are published. Current example: `digital-investment-roi.webp`. The PHP template's first/newest card should be eager and have `fetchpriority="high"`; later cards remain lazy. A proposed dynamic first-card PHP diff is included in the patch-candidate document; no fixed URL is hardcoded.
+
+**Current C2 status:** `ROOT_CAUSE_MECHANISM_IDENTIFIED_PATCH_CANDIDATES_READY_RETEST_PENDING`. The source mechanisms and narrowly scoped changes are documented. Neither patch has been applied; no same-condition before/after retest or Production change has occurred. Lab traces only; CrUX/Field Data is not available in this evidence set.
