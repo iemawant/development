@@ -266,3 +266,11 @@ The interim `PARTIAL / BLOCKED` wording above is superseded by the final owner-a
 - No Production restore or mutation was performed.
 
 This dated addendum corrects the stale interim status without deleting the historical record.
+
+
+## C2 Trace and source review — 21 December 2026
+
+- [C2 Trace and Source Review](evidence/C2-TRACE-AND-SOURCE-REVIEW-2026-12-21.md)
+- [CWV Trace Follow-up](evidence/CWV-TRACE-FOLLOWUP-2026-12-21.md)
+- Owner-supplied traces received. Blog PHP source confirms all dynamic article-card images use lazy loading; exact LCP image mapping remains open. Tala's impacted nodes are identified, but source CSS and final Trace geometry conflict; the referenced shared `/assets/rajh-demo.js` is missing from the evidence snapshot.
+- C2 remains partial; no patch, retest or Production change has been made.
