@@ -97,7 +97,7 @@
 - Search Console project connection در Context جاری Connected است، اما Field CWV p75 یا Trace در ابزارهای موجود این اجرا ارائه نشد.
 - ورودی لازم از مالک: Performance trace Blog Hub با LCP marker/element؛ Performance trace Tala با Layout Shift Regions و impacted nodes.
 
-**C2 status:** `BLOCKED_TRACE_REQUIRED`; هیچ علت ریشه‌ای یا Patch حدس زده نشد.
+**C2 historical status (superseded 2026-12-21):** `BLOCKED_TRACE_REQUIRED`. Owner traces were later received; see the dated C2 addendum for the current source-level findings and patch candidates.
 
 ## 5. C3 — اصلاح ناسازگاری مستندات و Register
 
