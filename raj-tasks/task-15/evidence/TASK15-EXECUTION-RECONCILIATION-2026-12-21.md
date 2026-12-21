@@ -134,7 +134,7 @@
 
 ## 8. C5 و وضعیت کل Task 15
 
-بخش‌های C1 تا C4 اکنون خروجی مستند دارند، اما C1 هنوز تصمیم مدیریت می‌خواهد، C2 Trace لازم دارد و A2 سورس فعلی/waiver ندارد. بنابراین C5 فقط پس از دریافت این ورودی‌ها می‌تواند بسته نهایی بدون ابهام تولید کند.
+بخش‌های C1 تا C4 اکنون خروجی مستند دارند، اما C1 هنوز تصمیم مدیریت می‌خواهد، C2 Trace دریافت شده و source review انجام شده؛ علت ریشه‌ای دو مورد هنوز باز است و A2 سورس فعلی/waiver ندارد. بنابراین C5 فقط پس از دریافت این ورودی‌ها می‌تواند بسته نهایی بدون ابهام تولید کند.
 
 **وضعیت C5:** `PARTIAL / DEPENDENCIES_OPEN`.  
 **وضعیت کل Task #15:** `OPEN / REVIEW`؛ این گزارش به معنی Done یا مجوز بستن Issue نیست.
@@ -147,3 +147,15 @@
 A documentation inconsistency was found: the final Item 14 report (Sections 13–14) and the controlling 21-Dec plan classify Item 14 as **COMPLETE for the agreed scope**, while older README/Evidence Index entries still displayed an interim `PARTIAL / BLOCKED` status. Dated correction addenda were appended to both indexes; the historical entries were not deleted.
 
 The accepted boundary is unchanged: 4,319/4,319 regular files passed archive read/extraction verification, the in-root symlink resolved, and the four approved pre-change files matched 4/4. Database/mail/DNS/cron/hosting-configuration runtime restore was not independently tested; provider-assisted recovery was accepted by the responsible technical owner. The 9-Dec archive is not an accepted rollback source (0/4 match). No Production restore or mutation was performed.
+
+
+## Addendum — C2 owner Trace and source review (2026-12-21)
+
+The two owner-supplied DevTools traces have now been received and reviewed against the current evidence snapshot. The former `BLOCKED_TRACE_REQUIRED` status is superseded by `TRACE_RECEIVED_SOURCE_REVIEWED_PARTIAL_ROOT_CAUSE_OPEN`.
+
+- Blog Hub: final LCP candidate IMG is lazy (nodeId 1410); current `blog.php` marks every dynamic article-card image lazy. The exact image URL is not mapped yet, so a targeted patch is not applied.
+- Tala: CLS contribution 0.2944653; `.worlds` height 707px→379px and one `.world` anchor 409×182px→0×0px. Supplied CSS min-heights conflict with final geometry; reviewed app.js does not mutate those nodes. Live `/assets/rajh-demo.js` is referenced but absent from the evidence package.
+- No patch, before/after retest, production change, deploy, hosting change, issue comment or board transition occurred.
+- C5 remains dependent on C2 root-cause resolution and other outstanding A2/C1 decisions.
+
+Detailed report: [C2 Trace and Source Review](C2-TRACE-AND-SOURCE-REVIEW-2026-12-21.md).
