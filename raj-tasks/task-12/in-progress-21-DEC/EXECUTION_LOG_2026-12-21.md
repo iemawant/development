@@ -47,3 +47,33 @@
 
 ### گام بعد
 اجرای Runbook روی سیستم محلی و ارائه artifactهای غیرحساس برای تکمیل تست‌ها. هیچ آزمون NOT RUN به PASS تبدیل نشده و Task #12 هنوز برای پذیرش نهایی آماده نیست.
+
+
+## 2026-12-21 — تحلیل بسته Evidence Package
+
+### فایل‌های بررسی‌شده
+- COLLECTION-REPORT، SUMMARY، test-results.csv/txt، execution-log، source-inventory، excluded-files، sha256-comparison.
+- Source meta، Restore response/header/meta برای Blog Hub و مقاله نمونه.
+- Screenshotهای موبایل، PHP server logs و worksheet امنیتی.
+
+### نتایج
+- کپی مستقل ایجاد شده؛ 3,949 فایل کپی‌شده از 3,956 فایل Source.
+- SHA-256 تمام 3,949 فایل مقایسه‌شده برابر؛ 0 mismatch.
+- Restore Copy: سه URL اصلی تست‌شده HTTP 200؛ PHP 8.2.12.
+- Source localhost capture: هر سه درخواست با Unable to connect شکست خوردند.
+- Mobile screenshot: دو فایل موجود؛ صفحه دوم ثبت نشده؛ احتمال clipping افقی برای بررسی بیشتر علامت‌گذاری شد.
+- ADM-01/02: BLOCKED به‌دلیل عدم تنظیم AdminRelativePath؛ ADM-03 تا ADM-06: MANUAL_REQUIRED و worksheet خالی.
+- Raw HTML `blog.html` دو canonical یکسان دارد؛ `blog.php` یک canonical دارد. Source باید بررسی شود و Patch بدون تأیید Source اعمال نشود.
+
+### محدودیت‌ها
+- Inventory کل پروژه است و هنوز Runtime Manifest محدود Blog Hub نیست.
+- PHP Development Server قواعد Apache/.htaccess را اعمال نمی‌کند.
+- RestoreCopy و پاسخ احراز هویت‌شده پنل عمداً در Evidence Package قرار نگرفته‌اند.
+- Source response/header و capture-summary.csv در بسته نیستند.
+
+### وضعیت
+نتایج T12-09/T12-10/T12-11 فقط با scope و محدودیت‌های گزارش‌شده PASS محدود هستند. T12-06/T12-07/T12-08 PARTIAL؛ T12-12 تا T12-15 باز؛ T12-16 پیشنهاد بررسی duplicate canonical بدون Patch؛ T12-17 منتظر Review نهایی.
+
+گزارش تفصیلی: [EVIDENCE_REVIEW_2026-12-21.md](EVIDENCE_REVIEW_2026-12-21.md).
+
+هیچ Production change، Restore مجدد، Patch، comment، merge، deploy یا تغییر وضعیت Issue/برد انجام نشد.
