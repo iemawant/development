@@ -131,6 +131,80 @@ if ($configAfter.Contains('siteUrl: "https://rajindustrial.ir"')) {
 }
 [System.IO.File]::WriteAllText($configPath, $configAfter, $utf8NoBom)
 
+# Reconcile local href/src targets across the copied HTML package.
+$linkResults = New-Object System.Collections.Generic.List[object]
+$htmlFiles = @(Get-ChildItem -LiteralPath $outputFull -Recurse -File -Filter "*.html")
+foreach ($htmlFile in $htmlFiles) {
+    $pageRelative = $htmlFile.FullName.Substring($outputFull.Length).TrimStart('\')
+    $pageText = [System.IO.File]::ReadAllText($htmlFile.FullName, [System.Text.Encoding]::UTF8)
+    $pageUri = [System.Uri]::new("https://local.invalid/" + $pageRelative.Replace('\', '/'))
+    $references = [System.Text.RegularExpressions.Regex]::Matches($pageText, '(?is)\b(?:href|src)\s*=\s*(["''])(.*?)\1')
+
+    foreach ($reference in $references) {
+        $rawValue = [System.Net.WebUtility]::HtmlDecode($reference.Groups[2].Value).Trim()
+        if ([string]::IsNullOrWhiteSpace($rawValue)) { continue }
+
+        $attribute = if ($reference.Value -match '^(?i)\s*src') { "src" } else { "href" }
+        $status = ""
+        $resolvedPath = ""
+
+        if ($rawValue -match '^(?i)(https?:)?//') {
+            if ($rawValue -match '^https?://rajindustrial\.ir(?:/|$)') {
+                $status = "LEGACY_HOST_REFERENCE"
+            } else {
+                $status = "EXTERNAL_URL"
+            }
+        }
+        elseif ($rawValue -match '^(?i)(mailto:|tel:|javascript:|data:)') {
+            $status = "NON_HTTP_REFERENCE"
+        }
+        elseif ($rawValue.StartsWith("#") -or $rawValue.StartsWith("?")) {
+            $status = "SAME_PAGE_REFERENCE"
+        }
+        elseif ($rawValue.StartsWith("/")) {
+            $status = "ROOT_RELATIVE_HOST_DEPENDENCY"
+            $resolvedPath = $rawValue
+        }
+        else {
+            $pathPart = ($rawValue -split '[?#]', 2)[0]
+            if ([string]::IsNullOrWhiteSpace($pathPart)) {
+                $status = "SAME_PAGE_REFERENCE"
+            } else {
+                try {
+                    $targetUri = [System.Uri]::new($pageUri, $pathPart)
+                    $relativeTarget = [System.Uri]::UnescapeDataString($targetUri.AbsolutePath).TrimStart('/').Replace('/', '\')
+                    if ([string]::IsNullOrWhiteSpace($relativeTarget) -or $relativeTarget.EndsWith('\')) {
+                        $relativeTarget = Join-Path $relativeTarget "index.html"
+                    } elseif ([string]::IsNullOrEmpty([System.IO.Path]::GetExtension($relativeTarget))) {
+                        $relativeTarget = Join-Path $relativeTarget "index.html"
+                    }
+                    $resolvedPath = $relativeTarget
+                    $targetFile = Join-Path $outputFull $relativeTarget
+                    if (Test-Path -LiteralPath $targetFile -PathType Leaf) {
+                        $status = "LOCAL_TARGET_EXISTS"
+                    } else {
+                        $status = "LOCAL_TARGET_MISSING"
+                    }
+                } catch {
+                    $status = "URL_RESOLUTION_ERROR"
+                }
+            }
+        }
+
+        $linkResults.Add([pscustomobject]@{
+            source_html = $pageRelative
+            attribute = $attribute
+            reference = $rawValue
+            resolved_path = $resolvedPath
+            status = $status
+        })
+    }
+}
+
+$linkAuditPath = Join-Path $outputFull "A2-LOCAL-LINK-AUDIT.csv"
+$linkResults | Export-Csv -LiteralPath $linkAuditPath -NoTypeInformation -Encoding UTF8
+$linkCounts = $linkResults | Group-Object -Property status | ForEach-Object { "$($_.Name)=$($_.Count)" }
+
 $resultsPath = Join-Path $outputFull "A2-LOCAL-PATCH-RESULTS.csv"
 $results | Export-Csv -LiteralPath $resultsPath -NoTypeInformation -Encoding UTF8
 
@@ -139,6 +213,9 @@ A2 local source patch output
 
 Approved mapped HTML pages processed: $($results.Count)
 Central config updated: config/site-config.js
+Local HTML link audit rows: $($linkResults.Count)
+Local link audit: A2-LOCAL-LINK-AUDIT.csv
+Link status counts: $($linkCounts -join "; ")
 
 This script copied the source tree and modified only the output copy.
 Original source files were not edited.
@@ -158,4 +235,5 @@ Write-Host "Local patch copy created successfully."
 Write-Host "Mapped HTML files processed: $($results.Count)"
 Write-Host "Output: $outputFull"
 Write-Host "Results manifest: $resultsPath"
+Write-Host "Local link audit: $linkAuditPath"
 Write-Host "The source directory was not modified."
