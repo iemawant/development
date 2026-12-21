@@ -253,3 +253,16 @@ The updated script has been checked in GitHub, but it has not yet been executed 
 - [73-row approved source patch manifest](evidence/A2-SOURCE-PATCH-MANIFEST-2026-12-21.csv)
 - [PowerShell 5.1 local-copy patch script](A2-APPLY-LOCAL-SOURCE-PATCH.ps1)
 - Current status: source audit complete; local patch not yet executed; one extra English sitemap URL requires scope decision; ten Same-host source diffs remain separate.
+
+
+## Item 14 final disposition correction — 2026-12-21
+
+The interim `PARTIAL / BLOCKED` wording above is superseded by the final owner-accepted disposition in [ITEM14-BACKUP-INTEGRITY-AND-RESTORE-REHEARSAL-2026-12-12.md](item14/ITEM14-BACKUP-INTEGRITY-AND-RESTORE-REHEARSAL-2026-12-12.md), especially Sections 13–14.
+
+- **Final status: COMPLETE for the agreed Item 14 scope**, not an unrestricted full-account/service-level restore certification.
+- The 2026-12-03 archive passed full member-stream verification and isolated extraction: 4,319/4,319 regular files; the in-root `private_html -> ./public_html` symlink resolved safely; the four approved pre-change HTML files matched 4/4.
+- The 2026-12-09 archive is **not accepted** as the rollback source for this four-file batch (0/4 match).
+- Database/mail/DNS/cron/hosting-configuration runtime restoration was not independently rehearsed; the responsible technical owner accepted provider-assisted recovery as the operational boundary.
+- No Production restore or mutation was performed.
+
+This dated addendum corrects the stale interim status without deleting the historical record.
