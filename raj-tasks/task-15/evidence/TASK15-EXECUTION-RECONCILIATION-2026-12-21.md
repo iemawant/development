@@ -71,6 +71,7 @@
 4. Webmanifest: start_url و icon مسیر ریشه‌ای دارند؛ PWA scope باید تعیین شود.
 5. دو 404: `index,follow` و self-canonical؛ status HTTP واقعی/سیاست indexability نامعلوم.
 6. ده Same-host candidate مستقل باقی‌اند.
+7. Candidate محلی Sitemap با ۷۴ URL یکتا و ۲۲۲ alternate ساخته شد؛ تمام ۷۴ loc و ۲۲۲ hreflang به فایل HTML متناظر در سورس اشاره می‌کنند. URL انگلیسی اضافه حفظ شده و تصمیم scope مالک هنوز لازم است. گزارش: [A2 Sitemap Candidate Review](A2-SITEMAP-CANDIDATE-REVIEW-2026-12-21.md).
 
 هیچ Production change، Deploy، URL Inspection، Indexing Request یا Team Board comment انجام نشد.
 
