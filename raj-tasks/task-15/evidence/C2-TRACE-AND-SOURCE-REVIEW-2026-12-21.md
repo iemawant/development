@@ -82,3 +82,14 @@ C2 remains `PARTIAL / ROOT_CAUSE_OPEN`:
 **Owner input needed next:** provide the current `/assets/rajh-demo.js` source (or exact repository path) and computed-style before/after capture for the Tala `.worlds` region. For Blog Hub, provide the LCP element screenshot/selector or DOM node details that map trace nodeId 1410 to its image URL.
 
 No issue comment, Project Board transition, deployment, Production edit, rollback, GTM change, cache change, URL Inspection or indexing request was performed.
+
+
+## Owner clarification — dynamic Blog Hub LCP image (2026-12-21)
+
+The owner clarified that the Blog Hub LCP image is not a fixed asset: it is the featured image of the newest published article. Current example:
+`https://rajtm.ir/assets/img/blog-pic/digital-investment-roi.webp`
+When a newer article is published, its featured image becomes the LCP candidate.
+
+This resolves the need to identify a permanent image URL. The appropriate implementation target is the dynamic first article/card output in `blog.php`: render the first card's featured image with eager loading and high fetch priority (e.g. `loading="eager" fetchpriority="high"`), while preserving lazy loading for subsequent cards. The first card must be determined by the same ordering logic that selects the newest published article; do not hardcode the current image URL. Preserve intrinsic width/height or aspect ratio to avoid introducing CLS.
+
+**Status:** exact dynamic asset-selection behavior clarified; code patch and same-condition retest are still pending. No source or Production code has been changed by this clarification.
