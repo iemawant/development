@@ -394,3 +394,12 @@ The report reconciles 68 prior-evidence targets and 70 live-checked targets. It 
 
 
 **Commitهای مرجع اجرای ۲۱ دسامبر:** [بسته اصلی — c2a896a89bb76dafaa4df733e59fc9992637da5b](https://github.com/iemawant/development/commit/c2a896a89bb76dafaa4df733e59fc9992637da5b)؛ [روزنگار اجرا — 31d090fc3401d719c9acc331416cbbbe94629f79](https://github.com/iemawant/development/commit/31d090fc3401d719c9acc331416cbbbe94629f79).
+
+
+## A2 Editable Source Audit — 2026-12-21
+
+- [A2 Source Audit](A2-SOURCE-AUDIT-2026-12-21.md)
+- [73-row Source Patch Manifest](A2-SOURCE-PATCH-MANIFEST-2026-12-21.csv)
+- [Local Patch Script](../A2-APPLY-LOCAL-SOURCE-PATCH.ps1)
+
+The 73 mapped source files are present. Source defects and the sitemap scope gap are documented. The local-copy patch is prepared but not executed; no Production change or Team Board comment was made.
