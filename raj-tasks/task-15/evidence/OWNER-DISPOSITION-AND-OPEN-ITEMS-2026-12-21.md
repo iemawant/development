@@ -114,3 +114,27 @@ No 404 design, routing, server config or Production change has been made yet. Ne
 6. C5: final package waits on C2 and 404 routing verification.
 
 No production file, sitemap, robots, manifest, canonical, redirect or server configuration was modified. No Task 15 issue comment or Project Board update was made by this record.
+
+
+## Addendum — owner confirmations and final evidence received (2026-12-21)
+
+### A2 owner confirmations
+- Owner opened all 10 Same-host URL pairs and confirmed both URLs in each pair belong to the same demo, displayed content matches the URL, and each canonical points to its own URL. Keep all 10 unchanged; no redirect/canonical patch is required. This is recorded as OWNER_RUN_CONFIRMATION, not independent recapture.
+- Owner confirmed both referenced CSS files exist on the live host and the site renders correctly. The archived source package is incomplete for those assets; this is not a confirmed Production defect.
+- Owner confirmed the live root sitemap and robots files are present at the document root and open successfully. The English article is intentionally retained in the sitemap. Their full response bodies/headers were not captured independently in this execution environment; preserve the evidence type as OWNER_RUN_CONFIRMATION.
+- Owner decision: Raj Industrial does not need standalone PWA installation; no manifest change.
+
+### 404 owner-run acceptance evidence
+Owner supplied a corrected PowerShell foreach run with these outcomes:
+- `/404.html`: HTTP 200 (expected for the direct 404 document URL).
+- `/demos/not-found-test-20261221/`: HTTP 404.
+- `/blog/not-found-test-20261221/`: HTTP 404.
+- The three downloaded bodies have identical SHA-256: `E66EF4FDF5F9C81843A2FD7ACDC3173C4437DA0DE872F3EE7C980246DBF216A8`.
+
+This demonstrates that the existing friendly 404 body is served for the tested nonexistent nested demo/blog routes while retaining a real 404 status. The direct `/404.html` resource correctly returns 200. This is OWNER_RUN_TEST evidence; no server configuration or Production file was changed in this execution.
+
+### C1 owner-reported disposition
+Owner explicitly reports that management accepted the direct Production change and that the owner considers Source Capture plus non-H1 hash comparison sufficient. Owner also stated that a live DOM capture should only be requested if management requires it, in which case Arshia's agent can perform it. Record this as OWNER_REPORTED_MANAGEMENT_ACCEPTANCE / SOURCE_EVIDENCE_ACCEPTED; do not claim independent confirmation from a new manager comment. DOM browser PASS remains unclaimed. Rollback Production remains not ready unless the exact pre-change backup is available.
+
+### Remaining review boundary
+These confirmations close the corresponding owner-input questions but do not independently validate the live sitemap/robots response bodies, Production rollback readiness, or browser DOM. Management review is still required before Issue #15 is closed.
