@@ -140,3 +140,19 @@ undefined
 - Nabz slash: HTTP 200, one self-canonical, index/follow. Nabz no-slash: 301 to slash version; target separately returns 200.
 - Local RI7-155/156/157 validation remains as previously recorded; no Production deploy.
 - Updated A3 report, README and plan. A3 is near-complete but the final Arka Phone target status/canonical/robots capture remains outstanding. No Issue comment or Board change; no Production mutation.
+
+
+## 2026-12-21 — اجرای اولویت‌های plan-21-DEC و مستندسازی C1–C4
+
+- سند [plan-21-DEC.md](planing/plan-21-DEC.md)، سند اجرایی [eslahi.md](planing/eslahi.md)، Issue #15 و آخرین دستور مدیریت مورخ ۲۰ دسامبر دوباره خوانده شدند. تست‌های پذیرفته‌شده A1/A3/B1/B2، ۱۸ مقاله H1، ۵۳ URL Sitemap، ۱۳۸ مقصد لینک و ۱۵۴ URL Inspection دوباره اجرا نشدند.
+- اولویت ۱: ماتریس ID/شاهد/تصمیم در [TASK15-EXECUTION-RECONCILIATION-2026-12-21.md](evidence/TASK15-EXECUTION-RECONCILIATION-2026-12-21.md) تکمیل شد. OWNER_RUN_TEST، OWNER_REPORTED، LOCAL_PATCH_VALIDATED، UNKNOWN و NOT_TESTED جدا باقی ماندند.
+- اولویت ۲: سه فایل محلی RI7-155/156/157 با Captureهای ۱۰ دسامبر مقایسه شدند. پس از حذف بلوک JSON-LD و نرمال‌سازی فاصله‌ها، محتوای غیر Schema در هر سه مورد برابر بود؛ بنابراین Regression کامل runtime تکرار نشد. SHA فایل‌های Patch و Capture، اثر Schema، تست قبلی و rollback صرفاً محلی در گزارش اجرا ثبت شدند. Takapo hash-search/runtime همچنان unverified است. هیچ Deploy انجام نشد.
+- اولویت ۳: شواهد مشترک RAJ-A08/A09 در #18 و خط پایه HTTP/Headers/Backup در #12 به گزارش اجرا cross-reference شدند؛ Issue comment یا Board update ثبت نشد.
+- A2: ۹۳/۹۳ mapping موجود دوباره تطبیق داده نشد؛ Source-level work برای ۷۳ صفحه صنعتی و ۱۰ هدف same-host همچنان به سورس قابل‌ویرایش/Template فعلی یا Waiver صریح مالک وابسته است. از Capture قدیمی Patch ساخته نشد.
+- C1: [H1 Change-Control Record](evidence/H1-CHANGE-CONTROL-RECORD-2026-12-21.md) ایجاد شد. Capture مالک 18/18 Source H1=1 و non-H1 comparable SHA match ثبت می‌کند؛ DOM capture شکست خورده و به‌عنوان PASS گزارش نشد. کامنت 7650727668 فقط Local/Preview را مجاز می‌کرد؛ کامنت مالک 7651177259 تغییر مستقیم هاست را گزارش کرده و عدم ثبت تأیید جداگانه را تصریح می‌کند. تصمیم مدیریت لازم است.
+- C2: [CWV Trace Follow-up](evidence/CWV-TRACE-FOLLOWUP-2026-12-21.md) ایجاد شد؛ فقط Lighthouse auditهای ذخیره‌شده بازخوانی شدند. عنصر LCP Blog Hub و Layout Shift Regions تالا در داده موجود نیست؛ Trace مالک لازم است.
+- C3: Activity 8 crosswalk با Item 3 Tala (RI7-124/126/128/131، index/follow با تأیید مالک) و Item 4 (۱۳۸ مقصد/۵۰ مبدأ) اصلاح شد. RI7-144 تا147 از نظر فیلد CSV اصلاح شدند: متن قبلی validation_status بدون حذف به raw_evidence منتقل و status به OWNER_REPORTED کوتاه شد. CSV پس از بازخوانی ۱۵۹ ردیف × ۱۶ ستون معتبر است. RI7-155/156/157 statusهای Local خود را حفظ کردند.
+- C4: [T-SEO Backlog Crosswalk](evidence/T-SEO-BACKLOG-CROSSWALK-2026-12-21.md) بر اساس خلاصه رسمی مدیریت در Issue #15 ساخته شد؛ مخزن خصوصی raj-ops-hub مستقیماً خوانده نشد. T-SEO-008=DEFERRED؛ T-SEO-021/022 regression-only؛ T-SEO-015 با دستور جزئی‌تر شش Case Study تطبیق یافت.
+- README و Evidence Index به‌روز شدند؛ وضعیت C1/C2/C3/C4/C5 در plan-21-DEC و eslahi ثبت شد.
+- وضعیت جاری: A2 SOURCE_DEPENDENCY_OPEN؛ C1 MANAGEMENT_DISPOSITION_REQUIRED؛ C2 BLOCKED_TRACE_REQUIRED؛ C3 COMPLETE؛ C4 COMPLETE_WITH_SOURCE_ACCESS_LIMITATION؛ C5 PARTIAL / DEPENDENCIES_OPEN.
+- هیچ Production change، Deploy، Rollback، تغییر robots/canonical/redirect/cache/GTM/WAF، URL Inspection/Indexing، Issue comment، Board transition یا Issue closure انجام نشد.
