@@ -58,8 +58,8 @@
 
 - Decision Matrix هر ۹۳ رابطه با تصمیم/مسیر تعیین تکلیف شده است.
 - برای ۷۳ صفحه Raj Industrial، Capture زنده HTML و self-canonicalهای مورد انتظار در گزارش A2 ثبت شده‌اند؛ این Capture جایگزین سورس فعلی/Generator قابل ویرایش نمی‌شود.
-- ده مورد Same-host canonical-only candidate نیز نیازمند source inspection فعلی هستند.
-- در tree فعلی مخزن، سورس editable/Template/Generator مربوط به این صفحات در بسته قابل دسترسی این اجرا پیدا نشد.
+- ده مورد Same-host canonical-only candidate عبارت‌اند از RI7-014، RI7-015، RI7-017، RI7-024، RI7-031، RI7-043، RI7-119، RI7-120، RI7-121 و RI7-133؛ هرکدام نیازمند source inspection فعلی هستند.
+- در tree فعلی مخزن، فقط گزارش‌های A2 و Captureهای تاریخی مربوط به Raj Industrial دیده شدند؛ فایل‌های editable/Template/Generator برای ۷۳ صفحه و سورس فعلی ۱۰ هدف Same-host در مخزن قابل دسترسی این اجرا پیدا نشدند.
 - هیچ Patch از HTML Capture تاریخی ساخته نشد.
 
 **برای ادامه لازم است:** مالک کپی فعلی سورس/Template/Generator و مسیر Build را ارائه کند، یا Waiver صریح بدهد که Source-level preparation برای ۷۳ صفحه انجام نشود. تا آن زمان A2 کامل اعلام نمی‌شود.
