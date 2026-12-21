@@ -1,3 +1,8 @@
+# SUPERSEDED — DO NOT RUN (2026-12-21)
+# This patch script was generated from the outdated nested source snapshot `21-DEC-in-progress/raj-inustrial-source/`.
+# The current source package has already been updated; see `evidence/A2-SOURCE-AUDIT-2026-12-21-UPDATED.md`.
+# Running this script would apply obsolete canonical changes. It is retained for historical audit only.
+
 [CmdletBinding()]
 param(
     [Parameter(Mandatory = $true)]
