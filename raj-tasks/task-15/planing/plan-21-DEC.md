@@ -11,7 +11,7 @@
 | بخش | وضعیت فعلی | آنچه واقعاً باقی مانده |
 |---|---|---|
 | A1 — Activity 3 | **COMPLETE** | مورد اجرایی باز گزارش نشده؛ فقط در صورت شاهد Regression جدید بازبینی شود. |
-| A2 — ۹۳ Canonical Mapping | **PARTIAL / SOURCE-DEPENDENT** | تکمیل کار Source-level برای ۷۳ صفحه Raj Industrial؛ نیازمند سورس قابل‌ویرایش/Template فعلی یا Waiver صریح مالک. |
+| A2 — ۹۳ Canonical Mapping | **PARTIAL / SOURCE_AUDIT_COMPLETE / LOCAL_PATCH_PENDING** | سورس ۷۳ صفحه دریافت و ۷۳/۷۳ مسیر تطبیق داده شد؛ ۷۲ Canonical قدیمی و Canonical صفحه اصلی بدون slash است؛ Patch محلی آماده ولی اجرا/اعتبارسنجی نشده؛ یک URL انگلیسی خارج از ماتریس و ۱۰ منبع Same-host هنوز بازند. |
 | A3 — Activity 6 | **COMPLETE_WITH_EVIDENCE_LIMITATIONS** | محدودیت indexability داروخانه مهرگان و تفاوت نوع شاهد تست دستی Arka Phone حفظ شود؛ تصمیم درباره نیاز به پیگیری بیشتر با مدیریت است. |
 | B1 — Activity 8 | **ACCEPTED_WITH_LIMITATION** | محدودیت‌های TLS metadata، DOM مرورگر و تأیید مرورگر دو URL اصلی ثبت‌شده باقی است؛ فقط در صورت درخواست مدیریت تکمیل شود. |
 | B2 — Sitemap / Blog Hub / Case Studies | **CLOSED_WITH_LIMITATIONS** | چهار سابقه GSC در مخزن پیدا نشده؛ تست خودکار Pagination هنوز PASS ندارد و طبق دستور قبلی مسئولیت مدیریت است. |
@@ -25,24 +25,27 @@
 
 ### ۲.۱ A2 — تکمیل وابستگی Source-level برای ۷۳ صفحه Raj Industrial
 
-**وضعیت:** **PARTIAL / SOURCE-DEPENDENT**؛ تطبیق تصمیم و شواهد ۹۳ ردیف کامل است، اما کل A2 هنوز بسته نیست.
+**وضعیت:** **PARTIAL / SOURCE_AUDIT_COMPLETE / LOCAL_PATCH_PENDING**.
 
-**انجام‌شده و نباید تکرار شود:**
-- هر ۹۳ رابطه در Decision Matrix تعیین تکلیف شده است.
-- ممیزی زنده متادیتای ۷۳ صفحه Raj Industrial، شامل HTTP 200 و self-canonical دقیق هر صفحه، PASS ثبت شده است.
-- ده مورد Same-host recapture و RI7-025 بررسی شده‌اند؛ هشت مورد بدون Patch و RI7-132 نیز تصمیم KEEP دارند.
-- هیچ‌یک از این موارد مجوز تغییر Production یا ایجاد Redirect نیست.
+**انجام‌شده:**
+- بسته سورس قابل‌ویرایش در `21-DEC-in-progress/raj-inustrial-source` دریافت شد؛ ۱۳۰ فایل و ۷۶ HTML دارد.
+- هر ۷۳ مسیر RI7-044 تا RI7-116 با فایل HTML متناظر تطبیق داده شد؛ فایل مفقود در این cohort وجود ندارد.
+- در ۷۲ صفحه Canonical هنوز روی `rajindustrial.ir` است؛ صفحه اصلی روی دامنه مقصد قرار گرفته اما slash پایانی مصوب را ندارد.
+- Hreflang، OG و URLهای JSON-LD نیز در الگوهای منبع به دامنه قدیمی اشاره می‌کنند.
+- ۱۳ فایل JSON از نظر syntax معتبرند.
+- [گزارش Source Audit](../evidence/A2-SOURCE-AUDIT-2026-12-21.md)، [Manifest ۷۳ ردیفی](../evidence/A2-SOURCE-PATCH-MANIFEST-2026-12-21.csv) و [اسکریپت Patch محلی PowerShell 5.1](../A2-APPLY-LOCAL-SOURCE-PATCH.ps1) ایجاد شدند.
+- Findings Register و A2 Decision Matrix برای ۷۳ ردیف با وضعیت واقعی Source Audit همسان شدند.
 
 **کار باقی‌مانده:**
-1. دریافت نسخه فعلی و قابل‌ویرایش سورس/Template/Generator مربوط به ۷۳ صفحه Raj Industrial؛ یا دریافت Waiver صریح مالک برای صرف‌نظر از بخش Source-level.
-2. بررسی Template و نگاشت هر صفحه به Final URL خودش؛ مسیر زبان و زیرصفحه باید حفظ شود.
-3. تهیه Diff محلی قبل/بعد و روش Rollback برای تغییرات لازم، بدون ساخت Patch از HTMLهای Capture قدیمی.
-4. تکمیل تطبیق Sitemap و لینک‌های داخلی در سطح سورس برای همین مجموعه، فقط در حد خلأهایی که هنوز شاهد ندارند.
-5. ثبت دقیق نتیجه و محدودیت در A2 و Findings Register.
+1. اجرای اسکریپت فقط روی یک کپی خروجی از سورس؛ بررسی ۷۳ Canonical، H1، Hreflang، OG و JSON-LD و ثبت Hash قبل/بعد. اسکریپت هنوز اجرا نشده است.
+2. تصمیم مالک درباره URL اضافه `/en/insights/structuring-technical-product-catalogues-b2b/` که در Sitemap و Source وجود دارد اما در ۷۳ ردیف ماتریس نیست.
+3. پس از تعیین تکلیف URL اضافه، تطبیق نهایی ۷۴ URL و ۲۲۲ Hreflang در Sitemap و تعیین تکلیف Sitemap directive در robots.
+4. دریافت Source فعلی/قابل‌ویرایش و Diff/rollback ده مورد Same-host RI7-014/015/017/024/031/043/119/120/121/133؛ بسته Raj Industrial جایگزین Source آن ۱۰ پروژه نیست.
+5. تکمیل internal-link reconciliation فقط برای مواردی که هنوز شاهد ندارند؛ لینک‌های نسبی در نمونه‌های بررسی‌شده ساختار زیرشاخه را حفظ می‌کنند.
 
-**مانع دقیق:** در شواهد فعلی، بسته سورس قابل‌ویرایش/Generator فعلی برای این ۷۳ صفحه در ریپو موجود نیست. Capture زنده HTML جایگزین سورس قابل‌ویرایش و Diff منبع نمی‌شود.
+**موارد خارج از Patch فعلی:** دو فایل 404 و URL انگلیسی خارج از ماتریس دست‌نخورده می‌مانند. فایل `robots.txt` و `sitemap.xml` نیز تا تصمیم درباره URL اضافه تغییر نمی‌کنند. هیچ Deploy یا Production change مجاز/انجام‌شده نیست.
 
-**شاهد:** [A2 Final 93-row Evidence Reconciliation](../ALL-eslahi/A2-93-ROW-FINAL-EVIDENCE-RECONCILIATION-2026-12-14.md) — بخش ۷، «Exact remaining dependency».
+**شاهد:** [A2 Source Audit 2026-12-21](../evidence/A2-SOURCE-AUDIT-2026-12-21.md) و [A2 Final 93-row Reconciliation](../ALL-eslahi/A2-93-ROW-FINAL-EVIDENCE-RECONCILIATION-2026-12-14.md).
 
 ### ۲.۲ C1 — Change Control اصلاح H1 در ۱۸ مقاله
 
@@ -247,7 +250,7 @@ Task #15 فقط زمانی برای Review نهایی آماده است که:
 | 1 | ماتریس ID/شاهد/تصمیم از شواهد A2/A3/B1/B2؛ تفکیک OWNER_RUN_TEST، PASS خودکار، UNKNOWN و NOT_TESTED | انجام شد؛ [گزارش اجرا](../evidence/TASK15-EXECUTION-RECONCILIATION-2026-12-21.md) |
 | 2 | سه بسته تصمیم RI7-155/156/157؛ source-diff با baseline آرشیوی نشان داد محتوای غیر JSON-LD برابر است؛ rollback فقط محلی مستند شد | انجام شد؛ هیچ Deploy انجام نشد |
 | 3 | ارجاع شواهد مشترک به #18 و #12 | انجام شد؛ بدون کامنت |
-| 4 | A2 Source-level | باز؛ سورس فعلی/Template ۷۳ صفحه و ۱۰ هدف same-host یا Waiver مالک لازم است |
+| 4 | A2 Source-level | سورس ۷۳ صفحه دریافت و تحلیل شد؛ Patch محلی آماده ولی اجرا نشده؛ URL انگلیسی اضافه، Sitemap و Source/Diff ده مورد Same-host بازند |
 | 5 | C1–C4 | C1 ثبت شد و تصمیم می‌خواهد؛ C2 به Trace نیاز دارد؛ C3 و C4 انجام شدند |
 | 6 | C5 | جزئیات README و Evidence Index ثبت شد؛ بسته نهایی به A2/C1/C2 وابسته است |
 
