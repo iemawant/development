@@ -35,19 +35,19 @@
 - گزارش تازه: [A2 Source Audit — Updated](../evidence/A2-SOURCE-AUDIT-2026-12-21-UPDATED.md)؛ موجودی دقیق: [A2 Source Inventory](../evidence/A2-SOURCE-PACKAGE-INVENTORY-2026-12-21.csv).
 - گزارش قدیمی و اسکریپت Patch قبلی به‌عنوان superseded علامت‌گذاری شدند؛ اسکریپت قبلی نباید اجرا شود. برای ۷۳ Canonical فعلی Patch لازم نیست.
 
-**موارد باز مستقل:**
-1. `sitemap.xml`: ۷۴ URL یکتا و ۲۲۲ hreflang هنوز روی `rajindustrial.ir` هستند؛ ۷۳ مسیر A2 به‌علاوه یک English insight اضافی. تصمیم scope برای URL اضافه لازم است.
-2. `robots.txt`: Sitemap directive هنوز دامنه قدیمی را دارد؛ فایل زیرپوشه‌ای جایگزین robots سطح ریشه هاست نیست.
-3. `index.html`: دو stylesheet (`styles.css` و `/assets/rajh-demo.css`) در بسته موجود نیستند؛ وجودشان روی هاست تست نشده است.
-4. `site.webmanifest`: `start_url=/` و `/favicon.svg` به ریشه هاست اشاره می‌کنند؛ scope نصب PWA باید مشخص شود.
-5. دو 404 دارای `index,follow` و self-canonical هستند؛ HTTP status واقعی و سیاست indexability بررسی نشده‌اند.
-6. ده Same-host candidate (RI7-014/015/017/024/031/043/119/120/121/133) همچنان به source/diff/rollback مستقل نیاز دارند.
+**تعیین تکلیف‌های مالک و محدودیت شواهد:**
+1. Sitemap/robots داخل بسته Raj Industrial هنوز به دامنه قدیمی اشاره دارند؛ این فایل‌های زیرپوشه‌ای با فایل‌های ریشه هاست یکی نیستند. مالک تأیید کرده نسخه‌های ریشه `https://rajtm.ir/sitemap.xml` و `https://rajtm.ir/robots.txt` در document root قرار دارند، باز می‌شوند و مشکلی در آن‌ها ندیده است. مقاله انگلیسی اضافه حفظ می‌شود. نوع شاهد OWNER_RUN_CONFIRMATION است؛ محتوای کامل/هدرها در این اجرا مستقل Capture نشده‌اند.
+2. دو CSS غایب از بسته سورس (styles.css و /assets/rajh-demo.css) طبق تأیید مالک روی هاست وجود دارند و سایت درست نمایش داده می‌شود؛ این مورد نقص Production محسوب نمی‌شود. سورس مشترک rajh-demo.css نیز از Trace تالا استخراج شده و در C2 تحلیل شده است.
+3. Web Manifest: مالک PWA_NOT_REQUIRED را تأیید کرده؛ هیچ تغییر manifest لازم نیست.
+4. ده مورد Same-host RI7-014/015/017/024/031/043/119/120/121/133 با بررسی زنده مالک تأیید شدند: هر دو URL متعلق به همان دمو، محتوا متناسب و canonical خودارجاع. KEEP_AS_IS؛ Redirect/Canonical patch لازم نیست.
+5. 404: طراحی فعلی /404.html مورد قبول مالک است. در تست OWNER_RUN، مسیرهای ناموجود ریشه/زیرمسیر Demo و Blog HTTP 404 و بدنه همسان داشته‌اند؛ /404.html مستقیم HTTP 200 برمی‌گرداند که درست است. ErrorDocument روی مسیرهای تست‌شده رفتار مورد انتظار را دارد؛ تغییر هاست لازم/انجام‌شده نیست.
+6. Source-level 73 canonical mapping کامل و منطبق است. Production recapture مستقل برای Canonicalها در این نوبت انجام نشده؛ شواهد مالک و Source capture باید با نوع شاهدشان در Review نگه داشته شوند.
 
-**اقدام بعدی:** candidate محلی Sitemap برای ۷۴ URL و ۲۲۲ hreflang آماده و اعتبارسنجی شده است؛ URL انگلیسی اضافه نیازمند تأیید scope مالک است. پس از تصمیم، robots/manifest/CSS را فقط در Preview/Local تطبیق بده. هیچ Production change، Deploy، Redirect، URL Inspection یا Indexing Request انجام نشود. Production recapture برای Canonicalهای جدید نیز جدا از Source audit است.
+**اقدام بعدی A2:** اقدام اجرایی جدیدی از مالک لازم نیست. بسته A2 برای Review مدیریت با محدودیت OWNER_RUN_CONFIRMATION آماده است؛ اگر مدیریت HTTP recapture مستقل بخواهد، Agent ارشیا یا مالک آن را انجام دهد. هیچ Deploy، Redirect، URL Inspection یا Indexing Request انجام نشود.
 
 ### ۲.۲ C1 — Change Control اصلاح H1 در ۱۸ مقاله
 
-**وضعیت:** CHANGE_CONTROL_RECORDED / DECISION_REQUIRED؛ مستندسازی فنی انجام شده و فقط تعیین تکلیف مدیریت باز است.
+**وضعیت:** OWNER_REPORTED_MANAGEMENT_ACCEPTANCE / SOURCE_EVIDENCE_ACCEPTED_WITH_DOM_LIMITATION؛ مستندسازی فنی و گزارش مالک موجود است؛ Review نهایی مدیریت باقی است.
 
 **کارهای انجام‌شده:**
 - [H1 Change-Control Record](../evidence/H1-CHANGE-CONTROL-RECORD-2026-12-21.md) ایجاد شده و ۱۸ فایل هدف، Capture موجود، مقایسه non-H1 hash، محدودیت DOM و وضعیت مجوز/rollback را ثبت می‌کند.
@@ -264,7 +264,7 @@ Task #15 فقط زمانی برای Review نهایی آماده است که:
 | 5 | C1–C4 | C1 ثبت شد و تصمیم می‌خواهد؛ C2 به Trace نیاز دارد؛ C3 و C4 انجام شدند |
 | 6 | C5 | جزئیات README و Evidence Index ثبت شد؛ بسته نهایی به A2/C1/C2 وابسته است |
 
-**وضعیت فعلی Task #15: OPEN / Review.** هیچ Issue comment، تغییر Project Board، Deploy، Rollback، Production change یا درخواست Indexing انجام نشده است.
+**وضعیت فعلی Task #15: OPEN / Review.** A2 owner-inputها تعیین تکلیف شده‌اند؛ C1 با پذیرش گزارش‌شده مالک و محدودیت DOM/rollback ثبت شده؛ C2 فقط منتظر اجرای Patch محلی و Retest است؛ C5 پس از آن برای Review مدیریت آماده می‌شود. هیچ Issue comment، تغییر Project Board، Deploy، Rollback، Production change یا درخواست Indexing انجام نشده است.
 
 
 ## ۹. پاسخ مالک و وضعیت پیگیری — ۲۱ دسامبر ۲۰۲۶
