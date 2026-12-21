@@ -16,7 +16,7 @@
 | B1 — Activity 8 | **ACCEPTED_WITH_LIMITATION** | محدودیت‌های TLS metadata، DOM مرورگر و تأیید مرورگر دو URL اصلی ثبت‌شده باقی است؛ فقط در صورت درخواست مدیریت تکمیل شود. |
 | B2 — Sitemap / Blog Hub / Case Studies | **CLOSED_WITH_LIMITATIONS** | چهار سابقه GSC در مخزن پیدا نشده؛ تست خودکار Pagination هنوز PASS ندارد و طبق دستور قبلی مسئولیت مدیریت است. |
 | C1 — H1 Change Control | **CHANGE_CONTROL_RECORDED / DECISION_REQUIRED** | Change-Control Record برای ۱۸ مقاله ایجاد شد؛ Source capture 18/18 و non-H1 hash 18/18؛ DOM capture ناموفق و مجوز Production نیازمند تصمیم مدیریت است. |
-| C2 — Core Web Vitals | **BLOCKED_TRACE_REQUIRED** | baseline ذخیره‌شده reuse شد؛ LCP element و Layout Shift Regions در داده موجود نیست؛ Trace مالک لازم است. |
+| C2 — Core Web Vitals | **TRACE_RECEIVED_SOURCE_REVIEWED_PARTIAL_ROOT_CAUSE_OPEN** | هر دو Trace دریافت و سورس Blog Hub/Tala بررسی شد؛ Blog LCP IMG با lazy و Tala impacted nodes مشخص‌اند؛ نگاشت دقیق تصویر Blog و علت ریشه‌ای Tala باز است. |
 | C3 — اصلاح اسناد و Findings Register | **COMPLETE** | Tala و ردیف ۷ Activity 8 اصلاح شدند؛ RI7-144 تا147 status استاندارد شد و متن قبلی در raw_evidence حفظ شد؛ RI7-155 تا157 و T-SEO-008 همسان‌سازی شدند. |
 | C4 — Crosswalk بک‌لاگ | **COMPLETE_WITH_SOURCE_ACCESS_LIMITATION** | Crosswalk بر اساس خلاصه رسمی مدیریت و شواهد Task 15 ایجاد شد؛ مخزن خصوصی مستقیماً خوانده نشد؛ T-SEO-008 DEFERRED است. |
 | C5 — بسته نهایی | **PARTIAL / DEPENDENCIES_OPEN** | README، Evidence Index و گزارش تطبیق به‌روز شدند؛ بسته نهایی Review تا تعیین تکلیف A2، تصمیم C1 و Trace C2 کامل نیست. |
@@ -64,20 +64,26 @@
 ### ۲.۳ C2 — دو Finding مربوط به Core Web Vitals
 
 **شناسه:** RI7-154  
-**صفحات/مسائل:**
-- Blog Hub: LCP موبایل بالا؛ اندازه‌گیری‌های Lighthouse آزمایشگاهی حدود ۵٫۷۲۵ تا ۵٫۸۱۷ ثانیه.
-- Tala Javaher: CLS موبایل حدود ۰٫۲۸۹ تا ۰٫۳۴۹.
+**وضعیت:** `TRACE_RECEIVED_SOURCE_REVIEWED_PARTIAL_ROOT_CAUSE_OPEN`
 
-**کار باقی‌مانده:**
-1. برای Blog Hub، عنصر LCP واقعی و منبع/دارایی مؤثر را با Performance Trace یا داده‌ای که عنصر را مشخص کند تعیین کن.
-2. برای Tala، Layout Shift Regions و عنصر/عناصر عامل جابه‌جایی را با Trace ثبت کن.
-3. اگر Trace یا دسترسی لازم موجود نیست، دقیقاً نوع داده، ابزار و دسترسی موردنیاز و مسئول تأمین آن را ثبت کن.
-4. پس از شناسایی عامل، فقط پیشنهاد اصلاح کم‌ریسک Local و طرح آزمون مقایسه‌ای قبل/بعد ارائه شود؛ Patch و Deploy در این مرحله انجام نشود.
-5. بهینه‌سازی‌های دیگر را خارج از دو Finding فعلی و در اولویت آینده نگه دار.
+دو Trace در ۲۱ دسامبر از مالک دریافت و بررسی شدند؛ بنابراین وضعیت قبلی `BLOCKED_TRACE_REQUIRED` دیگر معتبر نیست. جزئیات کامل در [C2 Trace and Source Review](../evidence/C2-TRACE-AND-SOURCE-REVIEW-2026-12-21.md) و الحاقیه [CWV Trace Follow-up](../evidence/CWV-TRACE-FOLLOWUP-2026-12-21.md) ثبت شده است.
 
-**محدودیت داده:** CrUX/Field Data در شواهد موجود دریافت نشده است؛ علت ریشه‌ای را صرفاً از عدد Lighthouse نتیجه‌گیری نکن. تغییر GTM، Cache یا Production مجاز نیست.
+**Blog Hub — LCP**
+- Trace نهایی یک عنصر IMG با `loading="lazy"` را ثبت می‌کند؛ discovery=632.7ms، request start=647.9ms، load end=1400.5ms.
+- Route در `.htaccess` از `blog.html` به `blog.php` بازنویسی می‌شود؛ در سورس PHP همه تصاویر کارت‌های مقاله lazy هستند.
+- URL دقیق IMG در Trace export قابل استخراج نیست؛ nodeId 1410 هنوز به کارت/تصویر مشخص متصل نشده است.
+- اقدام باز: تطبیق nodeId با DOM/URL و سپس Patch محلی محدود برای همان تصویر؛ تصاویر پایین صفحه lazy بمانند. هیچ Patch یا Deploy انجام نشده است.
 
-**شاهد:** [CORE-WEB-VITALS-2026-12-10.md](../evidence/CORE-WEB-VITALS-2026-12-10.md) و ردیف RI7-154 در [Findings Register](../FINDINGS_REGISTER.csv).
+**Tala Javaher — CLS**
+- بزرگ‌ترین Layout Shift برابر `0.2944653` است.
+- `.worlds` از 707px به 379px و یک `.world` از 409×182px به 0×0px تغییر کرده است.
+- HTML/CSS/app.js موجود بررسی شدند. CSS برای `.worlds` حداقل ارتفاع 520px و برای `.world` حداقل ارتفاع 420px تعریف می‌کند؛ app.js بررسی‌شده این عناصر را تغییر نمی‌دهد.
+- Trace به اسکریپت مشترک زنده `/assets/rajh-demo.js` ارجاع دارد، اما این فایل در بسته evidence موجود نیست. هندسه نهایی Trace با min-heightهای سورس ارسالی ناسازگار است.
+- اقدام باز: دریافت محتوای فعلی `/assets/rajh-demo.js` و Capture computed styles برای `.worlds` و هر دو `.world` قبل/بعد از Shift (display, grid-template-columns, min-height, height, visibility, position، class و inline style)، همراه viewport dimensions. تا آن زمان علت ریشه‌ای و Patch حدس زده نشود.
+
+**خروجی فعلی:** Traceها و سورس موجود بررسی شده‌اند؛ یک نقص اولویت بارگذاری محتمل در Blog Hub مشخص شده، اما نگاشت دقیق تصویر لازم است؛ علت Tala هنوز اثبات نشده است. Retest و Patch انجام نشده‌اند.
+
+**محدودیت‌ها:** CrUX/Field Data دریافت نشده؛ این Traceها Lab هستند. GTM، Cache، Hosting و Production تغییر نمی‌کنند. هر Patch ابتدا Local و با Diff، آزمون قبل/بعد و Rollback انجام می‌شود. C2 هنوز PASS/COMPLETE نیست.
 
 ### ۲.۴ C3 — اصلاح ناسازگاری مستندات و Findings Register
 
