@@ -66,3 +66,12 @@
 - پس از دریافت Trace: تحلیل عنصر و پیشنهاد Local به اجراکننده Task 15؛ هر تصمیم Production جداگانه با مدیریت.
 
 **RI7-154 در این مرحله بسته نیست.** تنها تشخیص‌های آزمایشگاهی baseline reuse شدند؛ علت ریشه‌ای به‌صورت ساختگی تعیین نشد.
+
+
+## Addendum — owner traces and current source review (2026-12-21)
+
+Both requested Chrome Performance traces were received and parsed. Detailed evidence: [C2 Trace and Source Review](C2-TRACE-AND-SOURCE-REVIEW-2026-12-21.md).
+
+- **Blog Hub:** final LCP candidate is an IMG with `loading="lazy"` (nodeId 1410; discovery 632.7ms, request start 647.9ms, load end 1400.5ms). Current route rewrites `/blog.html` to `blog.php`; the PHP template marks every dynamic article-card image lazy. This confirms a source-level priority issue candidate, but the trace export does not map nodeId 1410 to an exact image URL. A targeted patch must wait for that mapping; do not make all cards eager/high-priority.
+- **Tala:** largest Layout Shift contribution is 0.2944653. `.worlds` changes from 707px to 379px high; one `.world` anchor changes from 409×182px to 0×0px. Supplied HTML/CSS/app.js do not explain this: CSS declares min-height 520px on `.worlds` and 420px on `.world`, and reviewed app.js does not mutate those nodes. The live HTML references external `/assets/rajh-demo.js`, which is absent from the evidence package. The final measured geometry conflicts with the supplied CSS; root cause remains open pending that script and computed-style before/after capture.
+- **Disposition:** `TRACE_RECEIVED_SOURCE_REVIEWED_PARTIAL_ROOT_CAUSE_OPEN`. No local patch or retest was performed because the Tala cause and Blog LCP image identity are not sufficiently isolated. No Production change, Deploy, hosting edit, GTM/cache change or board/comment update occurred.
