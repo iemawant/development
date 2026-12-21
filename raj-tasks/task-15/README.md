@@ -274,3 +274,11 @@ This dated addendum corrects the stale interim status without deleting the histo
 - [CWV Trace Follow-up](evidence/CWV-TRACE-FOLLOWUP-2026-12-21.md)
 - Owner-supplied traces received. Blog PHP source confirms all dynamic article-card images use lazy loading; exact LCP image mapping remains open. Tala's impacted nodes are identified, but source CSS and final Trace geometry conflict; the referenced shared `/assets/rajh-demo.js` is missing from the evidence snapshot.
 - C2 remains partial; no patch, retest or Production change has been made.
+
+
+## Current Task 15 disposition — 2026-12-21
+
+- A2 owner confirmations are recorded; source canonical mapping matches, with owner-run verification limitations retained.
+- C1 is owner-reported as accepted by management; Source+hash evidence retained, DOM PASS not claimed, Production rollback remains unavailable without exact backup.
+- C2 traces have been reviewed, the dynamic newest-article LCP behavior is confirmed, and the shared demo toolbar's late DOM insertion mechanism is identified. [Local patch candidates](evidence/C2-LOCAL-PATCH-CANDIDATES-2026-12-21.md) are ready for local implementation; retest is pending.
+- Task #15 remains OPEN / REVIEW. Do not mark Done or deploy without management review and the required local patch/retest evidence.
