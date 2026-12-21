@@ -7,7 +7,7 @@
 | A2-SOURCE-REV2 | سورس جاری Raj Industrial، commit `450eb85c691f6490627cc87a8979e5a7225d7813` | [گزارش بازبینی جدید](A2-SOURCE-AUDIT-2026-12-21-UPDATED.md) و [Inventory](A2-SOURCE-PACKAGE-INVENTORY-2026-12-21.csv) | 73/73 Canonical source match | فقط Git source؛ Production recapture نشده؛ Sitemap/robots/manifest/CSS/404 باز هستند |
 
 
-**آخرین بررسی:** 2026-12-10
+**آخرین بررسی:** 2026-12-21
 
 ## شواهد موجود
 
