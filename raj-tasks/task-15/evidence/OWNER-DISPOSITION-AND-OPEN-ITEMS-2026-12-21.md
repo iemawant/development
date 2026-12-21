@@ -21,7 +21,7 @@ Do not remove it or reopen the 73-row canonical matrix. It remains a separately 
 
 ## 3. Ten same-host canonical candidates — owner review required
 
-These findings are in the legacy RAJ site demo collection, not the Raj Industrial 73-page cohort. Existing Item 4 evidence records source HTTP 200 and a canonical target but does not prove page equivalence or owner intent.
+These findings are in the legacy RAJ site demo collection, not the Raj Industrial 73-page cohort. On 2026-12-21 the owner opened all ten pairs and confirmed both URLs in each pair belong to the same demo, the displayed content is appropriate to the URL, and the canonical tags point to each page's own URL. Owner disposition: KEEP_AS_IS / SELF_CANONICAL_CONFIRMED. No canonical or redirect changes are requested. The older Item 4 cross-demo target records are superseded by this owner live review; update the register status while preserving the historical raw_evidence.
 
 | Finding | Source URL | Recorded canonical target | Required owner check |
 |---|---|---|---|
@@ -36,7 +36,11 @@ These findings are in the legacy RAJ site demo collection, not the Raj Industria
 | RI7-121 | https://rajtm.ir/demos/shoko/ | https://rajtm.ir/demos/shoko-cafe/ | Compare business identity, page purpose and content; confirm intentional alias or independent page. |
 | RI7-133 | https://rajtm.ir/demos/voltage/ | https://rajtm.ir/demos/gaming-shop | Compare business identity, page purpose and content; confirm intentional alias or independent page. |
 
-### Owner procedure for each row
+### Owner verification result — 2026-12-21
+
+All ten rows: `OWNER_CONFIRMED_SELF_CANONICAL / KEEP_AS_IS`. The owner reports both URLs in each pair are valid pages of the same demo and each page's canonical is self-referential. No source/target equivalence or consolidation change is required. The exact live canonical hrefs were visually checked by the owner but not separately copied into this record; this remains owner-confirmed evidence rather than an independent assistant capture.
+
+### Owner procedure for each row (closed; retained for audit trail)
 
 1. Open both source and target URLs.
 2. On the source page, use View Source (Ctrl+U), search for `rel="canonical"`, and copy the exact canonical href.
@@ -64,7 +68,7 @@ The `site.webmanifest` file tells browsers how a site should behave if a visitor
 - If Raj Industrial is **not** intended to be installable as a standalone home-screen app, no PWA work is needed for this task; remove/omit its manifest link only if the owner approves that change.
 - If it **is** intended to be installable, set the start URL and icon to paths inside `/demos/raj-industrial/`, and set the manifest scope to that demo directory. Test install/launch locally or in Preview before any deployment.
 
-No manifest edit has been made. Owner decision required: `PWA_NOT_REQUIRED` or `PWA_REQUIRED`.
+Owner decision (2026-12-21): `PWA_NOT_REQUIRED`. Do not modify the manifest or add standalone install support for the Raj Industrial demo. No production edit is needed.
 
 ## 5. Sitemap and robots
 
@@ -86,9 +90,11 @@ The assistant attempted to retrieve:
 - `https://rajtm.ir/sitemap.xml`
 - `https://rajtm.ir/robots.txt`
 
-The live requests could not be completed because the assistant execution environment could not resolve the domain. Therefore, status-code and redirect behavior remain UNVERIFIED; do not mark PASS or FAIL.
+Owner confirms `https://rajtm.ir/404.html` opens and its existing design is acceptable. The nested URL `https://rajtm.ir/demos/404.html` did not open and did not display the shared 404 page. The assistant could not independently fetch live HTTP responses due DNS resolution failure in its execution environment. Therefore, exact server status codes remain UNVERIFIED.
 
-Owner requirement recorded: design one secure, optimized 404 experience and ensure missing routes across site sections display it. Proposed acceptance criteria:
+Owner decision: do not redesign the existing 404 page. Reuse `/404.html` as the shared error document for missing URLs across the site. Important HTTP/SEO distinction: a missing URL should display the friendly 404 page but return HTTP status `404`, not `200`. Returning `200` for nonexistent pages creates a Soft 404 and misrepresents the resource to search engines. The friendly visual experience does not require a 200 response.
+
+Acceptance criteria:
 - The server returns a genuine HTTP `404` status for a nonexistent URL (not HTTP 200 and not a redirect to the homepage).
 - Existing pages and assets continue returning their normal status and are not rewritten to 404.
 - A branded Persian/English experience provides safe navigation to Home, Work/Demos, Blog and Contact; no stack traces, filesystem paths, server details or user-supplied HTML are reflected.
@@ -96,15 +102,15 @@ Owner requirement recorded: design one secure, optimized 404 experience and ensu
 - Server routing is tested for root pages, nested demos, blog URLs, assets and arbitrary nonexistent paths.
 - If using Apache `.htaccess`, test the existing Nginx+Apache/DirectAdmin behavior before adopting `ErrorDocument 404`; do not overwrite existing rewrite rules.
 
-No 404 design, routing, server config or Production change has been made yet.
+No 404 design, routing, server config or Production change has been made yet. Next implementation step: inspect existing DirectAdmin Nginx+Apache routing and `.htaccess`, then configure the existing `/404.html` as the shared custom error document without replacing existing rewrite rules. Verify a nonexistent root URL and a nonexistent nested `/demos/...` URL both render the same page and return HTTP 404; verify valid pages/assets remain unaffected.
 
 ## 7. Current blockers after these owner responses
 
-1. Ten same-host candidates: owner dispositions and exact canonical hrefs required using Section 3.
-2. Web manifest: owner to choose PWA_REQUIRED or PWA_NOT_REQUIRED.
-3. 404: independent live HTTP verification is still needed from an environment that can resolve the domain; then design/build the shared 404 page and test true 404 routing.
+1. Ten Same-host rows: owner-confirmed self-canonical; update of Findings Register completed without production changes.
+2. Web manifest: PWA_NOT_REQUIRED; no work needed.
+3. 404 routing: reuse existing `/404.html`; configure shared custom error response and preserve genuine HTTP 404. Requires server configuration review and live status-code tests.
 4. C2: Blog Hub and Tala Chrome Performance traces awaited from owner.
-5. C1: manager/owner acceptance of source-only evidence should be added to the Change-Control Record; if manager requires DOM, Arshia's agent performs a live check.
-6. C5: final package waits on A2 and C1/C2 disposition.
+5. C1: owner confirms source-only evidence is sufficient and manager accepts the reported Production change; only if formal DOM confirmation is requested, Arshia's agent performs a live check.
+6. C5: final package waits on C2 and 404 routing verification.
 
 No production file, sitemap, robots, manifest, canonical, redirect or server configuration was modified. No Task 15 issue comment or Project Board update was made by this record.
