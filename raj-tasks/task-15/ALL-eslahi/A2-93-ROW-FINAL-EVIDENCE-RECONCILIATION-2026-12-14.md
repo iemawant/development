@@ -85,3 +85,16 @@ Not complete: owner-required source-level work for RI7-044–RI7-116: current ed
 To close A2 without overstating evidence, supply the current editable Raj Industrial source tree/template package, or obtain an explicit owner waiver of the source-level portion. Until then, A2 remains **PARTIAL / SOURCE-DEPENDENT**, while the 93-row evidence reconciliation is COMPLETE.
 
 No Issue comment, Board transition, production change, or Issue closure was made.
+
+
+## 8. 2026-12-21 addendum — editable source package received
+
+The previous statement that the 73-page editable source was absent is superseded by the source package now supplied at `raj-tasks/task-15/21-DEC-in-progress/raj-inustrial-source`.
+
+- All 73 matrix routes RI7-044–RI7-116 map to source HTML files; the package also contains two 404 pages and one extra English insight URL outside the matrix.
+- Source review found 72/73 mapped pages with legacy-host canonical values; the root page canonical is on the demo host but misses the approved trailing slash. Hreflang, OG and JSON-LD references retain legacy host values in the source patterns.
+- The 73-row patch manifest and safe local-copy PowerShell script are available. They are prepared but not executed; no before/after patch PASS is claimed.
+- Sitemap has 74 URLs / 222 hreflang entries, all on the old host. The extra English insight URL must receive an explicit scope decision before sitemap reconciliation.
+- The 10 Same-host candidate source diffs remain separate and are not supplied by this Raj Industrial package.
+
+See [A2 Source Audit 2026-12-21](../evidence/A2-SOURCE-AUDIT-2026-12-21.md). A2 remains partial until the local patch is executed and validated, the extra sitemap URL is dispositioned, and the 10 Same-host source dependencies are addressed. No Production change or deploy was made.
