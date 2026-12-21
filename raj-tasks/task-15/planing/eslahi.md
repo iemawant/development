@@ -500,3 +500,8 @@ B2 / T-SEO-002 / T-SEO-003 / T-SEO-004 is recorded as `ACCEPTED_WITH_LIMITATION`
 - C5: README و Evidence Index به‌روز شدند؛ تکمیل نهایی به وابستگی‌های A2/C1/C2 بستگی دارد.
 
 **عدم اقدام:** هیچ Production change، Deploy، Rollback، درخواست URL Inspection/Indexing، Issue comment، Board transition یا Issue closure انجام نشد.
+
+
+## A2 Source package received — addendum 2026-12-21
+
+The editable source package is now available at `21-DEC-in-progress/raj-inustrial-source`. See [A2-SOURCE-AUDIT-2026-12-21.md](../evidence/A2-SOURCE-AUDIT-2026-12-21.md). All 73 matrix routes RI7-044–RI7-116 map to source HTML files. Source audit confirms 72 legacy-host canonicals and one root canonical missing the approved trailing slash. Hreflang/OG/JSON-LD URL references and central deployment config also retain legacy-host values. A 73-row manifest and safe PowerShell 5.1 local-copy patch script are prepared; they have not been executed. Sitemap contains 74 URLs and 222 hreflang entries, with one English insight URL outside the 73-row matrix. The 10 same-host source diffs remain a separate dependency. No sitemap/robots/404/Production change is made pending scope and deployment decisions.
