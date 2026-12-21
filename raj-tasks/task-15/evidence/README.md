@@ -380,3 +380,14 @@ The report reconciles 68 prior-evidence targets and 70 live-checked targets. It 
 - [Activity 7 — Core Web Vitals field and lab review](ACTIVITY7-CORE-WEB-VITALS-FIELD-AND-LAB-REVIEW-2026-12-12.md)
 - [Activity 8 — Original Task #15 scope evidence crosswalk](ACTIVITY8-ORIGINAL-SCOPE-EVIDENCE-CROSSWALK-2026-12-12.md)
 - [Activity 9 — Final evidence reconciliation and management decision package](ACTIVITY9-FINAL-EVIDENCE-RECONCILIATION-2026-12-12.md)
+
+
+## تکمیل اولویت‌های ۲۱ دسامبر ۲۰۲۶
+
+- [Task 15 Prioritized Execution Reconciliation](TASK15-EXECUTION-RECONCILIATION-2026-12-21.md): ماتریس شواهد، سه بسته RI7-155/156/157، ارجاع #18/#12 و وضعیت A2/C1-C5.
+- [H1 Change-Control Record](H1-CHANGE-CONTROL-RECORD-2026-12-21.md): ۱۸ فایل، Source capture، non-H1 hash، محدودیت DOM و خلأ مجوز Production.
+- [CWV Trace Follow-up](CWV-TRACE-FOLLOWUP-2026-12-21.md): baseline موجود Blog Hub/Tala و ورودی دقیق Trace لازم.
+- [T-SEO Backlog Crosswalk](T-SEO-BACKLOG-CROSSWALK-2026-12-21.md): ارجاع شناسه‌های بک‌لاگ بر اساس خلاصه رسمی مدیریت؛ مخزن خصوصی مستقیماً خوانده نشده.
+- [Activity 8 Crosswalk](ACTIVITY8-ORIGINAL-SCOPE-EVIDENCE-CROSSWALK-2026-12-12.md): ردیف ۶ با Item 3 و ردیف ۷ با Item 4 به‌روزرسانی شد.
+
+**وضعیت:** مستندات و Crosswalk این نوبت ثبت شده‌اند؛ A2 Source dependency و C2 Trace و تصمیم C1 همچنان بازند. هیچ Production/Issue/Board action انجام نشده است.
