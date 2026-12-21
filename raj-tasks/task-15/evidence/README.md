@@ -432,3 +432,12 @@ This dated addendum corrects the stale interim status while preserving the histo
 - [Updated CWV Trace Follow-up](CWV-TRACE-FOLLOWUP-2026-12-21.md)
 - Owner traces received for Blog Hub LCP and Tala CLS. Blog PHP confirms all dynamic card images are lazy; exact LCP node-to-image mapping remains open. Tala impacted nodes are identified, but supplied CSS geometry conflicts with the Trace and the shared `/assets/rajh-demo.js` source is missing.
 - C2 is `TRACE_RECEIVED_SOURCE_REVIEWED_PARTIAL_ROOT_CAUSE_OPEN`; no patch, retest or Production change has been performed.
+
+
+## C2 source findings and patch candidates — 2026-12-21
+
+- [C2 Trace and Source Review](C2-TRACE-AND-SOURCE-REVIEW-2026-12-21.md)
+- [C2 Local Patch Candidates](C2-LOCAL-PATCH-CANDIDATES-2026-12-21.md)
+- The live Tala Trace embeds the executed shared toolbar JS and CSS. Late DOMContentLoaded insertion of a normal-flow spacer is identified as a source-level layout-shift mechanism; local patch and retest remain pending.
+- Blog Hub LCP is the dynamic featured image of the newest post; the first card alone should be eager/high-priority. No fixed image URL should be hardcoded.
+- Owner-run A2/404 confirmations and C1 reported acceptance are recorded in Owner Disposition; these are not independently re-captured by this execution.
