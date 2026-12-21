@@ -15,11 +15,11 @@
 | A3 — Activity 6 | **COMPLETE_WITH_EVIDENCE_LIMITATIONS** | محدودیت indexability داروخانه مهرگان و تفاوت نوع شاهد تست دستی Arka Phone حفظ شود؛ تصمیم درباره نیاز به پیگیری بیشتر با مدیریت است. |
 | B1 — Activity 8 | **ACCEPTED_WITH_LIMITATION** | محدودیت‌های TLS metadata، DOM مرورگر و تأیید مرورگر دو URL اصلی ثبت‌شده باقی است؛ فقط در صورت درخواست مدیریت تکمیل شود. |
 | B2 — Sitemap / Blog Hub / Case Studies | **CLOSED_WITH_LIMITATIONS** | چهار سابقه GSC در مخزن پیدا نشده؛ تست خودکار Pagination هنوز PASS ندارد و طبق دستور قبلی مسئولیت مدیریت است. |
-| C1 — H1 Change Control | **NOT_STARTED** در جدول اجرایی | تهیه Change-Control Record برای ۱۸ مقاله؛ خود آزمون H1 پذیرفته شده و نباید تکرار شود. |
-| C2 — Core Web Vitals | **NOT_STARTED** در جدول اجرایی | تعیین عامل واقعی LCP بلاگ و CLS تالا با Trace/داده مناسب یا ثبت دقیق ورودی موردنیاز. |
-| C3 — اصلاح اسناد و Findings Register | **NOT_STARTED** در جدول اجرایی | شش اصلاح مستنداتی/CSV با حفظ تاریخچه و Diff. |
-| C4 — Crosswalk بک‌لاگ | **NOT_STARTED** در جدول اجرایی | جدول ارجاع T-SEOها به شواهد و فعالیت‌های موجود، بدون اجرای موازی. |
-| C5 — بسته نهایی | **NOT_STARTED** در جدول اجرایی | README، Evidence Index، Findings Register و ماتریس نهایی A/B/C و Commit قابل Review. |
+| C1 — H1 Change Control | **CHANGE_CONTROL_RECORDED / DECISION_REQUIRED** | Change-Control Record برای ۱۸ مقاله ایجاد شد؛ Source capture 18/18 و non-H1 hash 18/18؛ DOM capture ناموفق و مجوز Production نیازمند تصمیم مدیریت است. |
+| C2 — Core Web Vitals | **BLOCKED_TRACE_REQUIRED** | baseline ذخیره‌شده reuse شد؛ LCP element و Layout Shift Regions در داده موجود نیست؛ Trace مالک لازم است. |
+| C3 — اصلاح اسناد و Findings Register | **COMPLETE** | Tala و ردیف ۷ Activity 8 اصلاح شدند؛ RI7-144 تا147 status استاندارد شد و متن قبلی در raw_evidence حفظ شد؛ RI7-155 تا157 و T-SEO-008 همسان‌سازی شدند. |
+| C4 — Crosswalk بک‌لاگ | **COMPLETE_WITH_SOURCE_ACCESS_LIMITATION** | Crosswalk بر اساس خلاصه رسمی مدیریت و شواهد Task 15 ایجاد شد؛ مخزن خصوصی مستقیماً خوانده نشد؛ T-SEO-008 DEFERRED است. |
+| C5 — بسته نهایی | **PARTIAL / DEPENDENCIES_OPEN** | README، Evidence Index و گزارش تطبیق به‌روز شدند؛ بسته نهایی Review تا تعیین تکلیف A2، تصمیم C1 و Trace C2 کامل نیست. |
 
 ## ۲. کارهای باز واقعی
 
@@ -238,3 +238,17 @@ Task #15 فقط زمانی برای Review نهایی آماده است که:
 - هیچ OWNER_RUN_TEST به‌عنوان Capture مستقل، هیچ UNKNOWN به‌عنوان PASS و هیچ Local Patch به‌عنوان Production deployed گزارش نشده باشد.
 
 **Review-ready به معنی Done شدن خودکار نیست.** Issue #15 تا بررسی و تصمیم صریح مدیریت باز می‌ماند. هیچ Issue comment، Board transition، Deploy، Rollback یا تغییر Production در اجرای این برنامه به‌صورت خودکار انجام نمی‌شود.
+
+
+## ثبت اجرای واقعی — ۲۱ دسامبر ۲۰۲۶
+
+| اولویت | خروجی واقعی | وضعیت |
+|---:|---|---|
+| 1 | ماتریس ID/شاهد/تصمیم از شواهد A2/A3/B1/B2؛ تفکیک OWNER_RUN_TEST، PASS خودکار، UNKNOWN و NOT_TESTED | انجام شد؛ [گزارش اجرا](../evidence/TASK15-EXECUTION-RECONCILIATION-2026-12-21.md) |
+| 2 | سه بسته تصمیم RI7-155/156/157؛ source-diff با baseline آرشیوی نشان داد محتوای غیر JSON-LD برابر است؛ rollback فقط محلی مستند شد | انجام شد؛ هیچ Deploy انجام نشد |
+| 3 | ارجاع شواهد مشترک به #18 و #12 | انجام شد؛ بدون کامنت |
+| 4 | A2 Source-level | باز؛ سورس فعلی/Template ۷۳ صفحه و ۱۰ هدف same-host یا Waiver مالک لازم است |
+| 5 | C1–C4 | C1 ثبت شد و تصمیم می‌خواهد؛ C2 به Trace نیاز دارد؛ C3 و C4 انجام شدند |
+| 6 | C5 | جزئیات README و Evidence Index ثبت شد؛ بسته نهایی به A2/C1/C2 وابسته است |
+
+**وضعیت فعلی Task #15: OPEN / Review.** هیچ Issue comment، تغییر Project Board، Deploy، Rollback، Production change یا درخواست Indexing انجام نشده است.
