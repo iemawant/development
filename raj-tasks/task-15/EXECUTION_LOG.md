@@ -156,3 +156,15 @@ undefined
 - README و Evidence Index به‌روز شدند؛ وضعیت C1/C2/C3/C4/C5 در plan-21-DEC و eslahi ثبت شد.
 - وضعیت جاری: A2 SOURCE_DEPENDENCY_OPEN؛ C1 MANAGEMENT_DISPOSITION_REQUIRED؛ C2 BLOCKED_TRACE_REQUIRED؛ C3 COMPLETE؛ C4 COMPLETE_WITH_SOURCE_ACCESS_LIMITATION؛ C5 PARTIAL / DEPENDENCIES_OPEN.
 - هیچ Production change، Deploy، Rollback، تغییر robots/canonical/redirect/cache/GTM/WAF، URL Inspection/Indexing، Issue comment، Board transition یا Issue closure انجام نشد.
+
+
+## 2026-12-21 — A2 editable source package audit
+
+- Received and inspected `21-DEC-in-progress/raj-inustrial-source`: 130 files, 76 HTML, 13 JSON and supporting CSS/JS/config/API/assets/sitemap/robots files.
+- Reconciled RI7-044–RI7-116 against the source tree: 73/73 matrix routes have an editable HTML file. The source also contains two 404 files and one extra English insight URL outside the 73-row matrix.
+- Source metadata audit: 72/73 mapped pages retain legacy-host canonical values; the root page canonical uses the demo host but omits the required trailing slash. Legacy host references also remain in Hreflang, OG and JSON-LD. 13/13 JSON files parse successfully.
+- Sitemap contains 74 unique URLs and 222 hreflang entries, all on the legacy host; one English insight URL is absent from the controlling 73-row matrix. The robots sitemap directive also points to the legacy host.
+- Created `evidence/A2-SOURCE-AUDIT-2026-12-21.md`, the 73-row patch manifest, and `A2-APPLY-LOCAL-SOURCE-PATCH.ps1`. The script copies the source tree and changes only the output copy; it does not touch sitemap/robots/404 or the extra English URL.
+- Updated the 73 A2 rows in the decision matrix and Findings Register with the source audit result and pending local patch status.
+- A2 is now `SOURCE_AUDIT_COMPLETE / LOCAL_PATCH_PENDING / SITEMAP_SCOPE_DECISION_REQUIRED`; 10 Same-host source diffs remain separate. The script has not been executed; no before/after patch PASS is claimed.
+- No production change, deploy, redirect, robots/sitemap mutation, Issue comment, Board transition, URL Inspection or indexing request was made.
