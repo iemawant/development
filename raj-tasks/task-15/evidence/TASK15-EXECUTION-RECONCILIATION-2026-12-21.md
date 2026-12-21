@@ -159,3 +159,12 @@ The two owner-supplied DevTools traces have now been received and reviewed again
 - C5 remains dependent on C2 root-cause resolution and other outstanding A2/C1 decisions.
 
 Detailed report: [C2 Trace and Source Review](C2-TRACE-AND-SOURCE-REVIEW-2026-12-21.md).
+
+
+## Addendum — C2 source mechanism and owner-run confirmations (2026-12-21)
+
+- Blog Hub LCP is the featured image of the newest article, dynamically replaced as new posts are published. Proposed first-card eager + fetchpriority=high patch; all later cards stay lazy. See [C2 Local Patch Candidates](C2-LOCAL-PATCH-CANDIDATES-2026-12-21.md).
+- The live Tala Trace contains sourceText for shared /assets/rajh-demo.js and full CSS content for /assets/rajh-demo.css. The script waits for DOMContentLoaded, then inserts a fixed toolbar and normal-flow spacer at the start of body; CSS starts the spacer variable at 0px and JS measures/sets it. The trace's layout stacks name syncBannerHeight and positionDemoHeaderBelowBanner. Late insertion is a confirmed source-level layout-shift mechanism; the exact full .worlds geometry delta still requires same-condition retest.
+- Owner confirmed all 10 Same-host pairs, CSS asset existence, root sitemap/robots availability, PWA_NOT_REQUIRED and the 404 owner-run results. Evidence types remain OWNER_RUN_CONFIRMATION / OWNER_RUN_TEST, not independent recapture.
+- Owner reports management accepted the direct H1 Production change and Source+hash evidence; this remains OWNER_REPORTED, DOM PASS is not claimed and Production rollback is not ready without exact pre-change backup.
+- Current C2 status: ROOT_CAUSE_MECHANISM_IDENTIFIED_PATCH_CANDIDATES_READY_RETEST_PENDING. No patch, deploy, hosting change, board transition or issue comment was performed.
