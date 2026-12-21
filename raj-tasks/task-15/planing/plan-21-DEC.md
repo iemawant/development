@@ -11,7 +11,7 @@
 | بخش | وضعیت فعلی | آنچه واقعاً باقی مانده |
 |---|---|---|
 | A1 — Activity 3 | **COMPLETE** | مورد اجرایی باز گزارش نشده؛ فقط در صورت شاهد Regression جدید بازبینی شود. |
-| A2 — ۹۳ Canonical Mapping | **PARTIAL / SOURCE_AUDIT_COMPLETE / LOCAL_PATCH_PENDING** | سورس ۷۳ صفحه دریافت و ۷۳/۷۳ مسیر تطبیق داده شد؛ ۷۲ Canonical قدیمی و Canonical صفحه اصلی بدون slash است؛ Patch محلی آماده ولی اجرا/اعتبارسنجی نشده؛ یک URL انگلیسی خارج از ماتریس و ۱۰ منبع Same-host هنوز بازند. |
+| A2 — ۹۳ Canonical Mapping | **PARTIAL / CURRENT_SOURCE_CANONICALS_MATCHED / DEPLOYMENT_ARTIFACTS_OPEN** | سورس جدید در commit `450eb85c691f6490627cc87a8979e5a7225d7813` بررسی شد؛ ۷۳/۷۳ مسیر A2 موجود و Canonicalهای ۷۳ صفحه با سیاست self-canonical منطبق‌اند. گزارش قبلی مبتنی بر سورس قدیمی superseded شد. Sitemap/robots، CSS ریشه، webmanifest و دو صفحه 404 نیازمند تعیین تکلیف مستقل‌اند؛ Production recapture انجام نشده. |
 | A3 — Activity 6 | **COMPLETE_WITH_EVIDENCE_LIMITATIONS** | محدودیت indexability داروخانه مهرگان و تفاوت نوع شاهد تست دستی Arka Phone حفظ شود؛ تصمیم درباره نیاز به پیگیری بیشتر با مدیریت است. |
 | B1 — Activity 8 | **ACCEPTED_WITH_LIMITATION** | محدودیت‌های TLS metadata، DOM مرورگر و تأیید مرورگر دو URL اصلی ثبت‌شده باقی است؛ فقط در صورت درخواست مدیریت تکمیل شود. |
 | B2 — Sitemap / Blog Hub / Case Studies | **CLOSED_WITH_LIMITATIONS** | چهار سابقه GSC در مخزن پیدا نشده؛ تست خودکار Pagination هنوز PASS ندارد و طبق دستور قبلی مسئولیت مدیریت است. |
@@ -23,29 +23,27 @@
 
 ## ۲. کارهای باز واقعی
 
-### ۲.۱ A2 — تکمیل وابستگی Source-level برای ۷۳ صفحه Raj Industrial
+### ۲.۱ A2 — سورس جدید Raj Industrial و وابستگی‌های انتشار
 
-**وضعیت:** **PARTIAL / SOURCE_AUDIT_COMPLETE / LOCAL_PATCH_PENDING**.
+**وضعیت:** **PARTIAL / CURRENT_SOURCE_CANONICALS_MATCHED / DEPLOYMENT_ARTIFACTS_RECONCILIATION_OPEN**.
 
-**انجام‌شده:**
-- بسته سورس قابل‌ویرایش در `21-DEC-in-progress/raj-inustrial-source` دریافت شد؛ ۱۳۰ فایل و ۷۶ HTML دارد.
-- هر ۷۳ مسیر RI7-044 تا RI7-116 با فایل HTML متناظر تطبیق داده شد؛ فایل مفقود در این cohort وجود ندارد.
-- در ۷۲ صفحه Canonical هنوز روی `rajindustrial.ir` است؛ صفحه اصلی روی دامنه مقصد قرار گرفته اما slash پایانی مصوب را ندارد.
-- Hreflang، OG و URLهای JSON-LD نیز در الگوهای منبع به دامنه قدیمی اشاره می‌کنند.
-- ۱۳ فایل JSON از نظر syntax معتبرند.
-- [گزارش Source Audit](../evidence/A2-SOURCE-AUDIT-2026-12-21.md)، [Manifest ۷۳ ردیفی](../evidence/A2-SOURCE-PATCH-MANIFEST-2026-12-21.csv) و [اسکریپت Patch محلی PowerShell 5.1](../A2-APPLY-LOCAL-SOURCE-PATCH.ps1) ایجاد شدند.
-- Findings Register و A2 Decision Matrix برای ۷۳ ردیف با وضعیت واقعی Source Audit همسان شدند.
+**شواهد جدید:**
+- سورس جاری در ریشه `21-DEC-in-progress/` و commit `450eb85c691f6490627cc87a8979e5a7225d7813` بررسی شد؛ دیگر از زیرپوشه قدیمی `raj-inustrial-source` استفاده نمی‌شود.
+- ۷۳/۷۳ مسیر RI7-044 تا RI7-116 در سورس وجود دارند و هر ۷۳ Canonical با self-canonical دقیقاً مطابق مسیر مصوب است.
+- در کل ۷۶ HTML، هر فایل دقیقاً یک canonical و یک H1 دارد؛ هیچ `rajindustrial.ir` در HTMLها یافت نشد.
+- ۱۳/۱۳ فایل JSON معتبرند.
+- گزارش تازه: [A2 Source Audit — Updated](../evidence/A2-SOURCE-AUDIT-2026-12-21-UPDATED.md)؛ موجودی دقیق: [A2 Source Inventory](../evidence/A2-SOURCE-PACKAGE-INVENTORY-2026-12-21.csv).
+- گزارش قدیمی و اسکریپت Patch قبلی به‌عنوان superseded علامت‌گذاری شدند؛ اسکریپت قبلی نباید اجرا شود. برای ۷۳ Canonical فعلی Patch لازم نیست.
 
-**کار باقی‌مانده:**
-1. اجرای اسکریپت فقط روی یک کپی خروجی از سورس؛ بررسی ۷۳ Canonical، H1، Hreflang، OG و JSON-LD و ثبت Hash قبل/بعد. اسکریپت هنوز اجرا نشده است.
-2. تصمیم مالک درباره URL اضافه `/en/insights/structuring-technical-product-catalogues-b2b/` که در Sitemap و Source وجود دارد اما در ۷۳ ردیف ماتریس نیست.
-3. پس از تعیین تکلیف URL اضافه، تطبیق نهایی ۷۴ URL و ۲۲۲ Hreflang در Sitemap و تعیین تکلیف Sitemap directive در robots.
-4. دریافت Source فعلی/قابل‌ویرایش و Diff/rollback ده مورد Same-host RI7-014/015/017/024/031/043/119/120/121/133؛ بسته Raj Industrial جایگزین Source آن ۱۰ پروژه نیست.
-5. تکمیل internal-link reconciliation فقط برای مواردی که هنوز شاهد ندارند؛ لینک‌های نسبی در نمونه‌های بررسی‌شده ساختار زیرشاخه را حفظ می‌کنند.
+**موارد باز مستقل:**
+1. `sitemap.xml`: ۷۴ URL یکتا و ۲۲۲ hreflang هنوز روی `rajindustrial.ir` هستند؛ ۷۳ مسیر A2 به‌علاوه یک English insight اضافی. تصمیم scope برای URL اضافه لازم است.
+2. `robots.txt`: Sitemap directive هنوز دامنه قدیمی را دارد؛ فایل زیرپوشه‌ای جایگزین robots سطح ریشه هاست نیست.
+3. `index.html`: دو stylesheet (`styles.css` و `/assets/rajh-demo.css`) در بسته موجود نیستند؛ وجودشان روی هاست تست نشده است.
+4. `site.webmanifest`: `start_url=/` و `/favicon.svg` به ریشه هاست اشاره می‌کنند؛ scope نصب PWA باید مشخص شود.
+5. دو 404 دارای `index,follow` و self-canonical هستند؛ HTTP status واقعی و سیاست indexability بررسی نشده‌اند.
+6. ده Same-host candidate (RI7-014/015/017/024/031/043/119/120/121/133) همچنان به source/diff/rollback مستقل نیاز دارند.
 
-**موارد خارج از Patch فعلی:** دو فایل 404 و URL انگلیسی خارج از ماتریس دست‌نخورده می‌مانند. فایل `robots.txt` و `sitemap.xml` نیز تا تصمیم درباره URL اضافه تغییر نمی‌کنند. هیچ Deploy یا Production change مجاز/انجام‌شده نیست.
-
-**شاهد:** [A2 Source Audit 2026-12-21](../evidence/A2-SOURCE-AUDIT-2026-12-21.md) و [A2 Final 93-row Reconciliation](../ALL-eslahi/A2-93-ROW-FINAL-EVIDENCE-RECONCILIATION-2026-12-14.md).
+**اقدام بعدی:** پس از تصمیم درباره URL انگلیسی، یک sitemap candidate محلی برای ۷۴ مسیر تهیه و تطبیق robots/manifest/CSS را فقط در Preview/Local انجام بده. هیچ Production change، Deploy، Redirect، URL Inspection یا Indexing Request انجام نشود. Production recapture برای Canonicalهای جدید نیز جدا از Source audit است.
 
 ### ۲.۲ C1 — Change Control اصلاح H1 در ۱۸ مقاله
 
