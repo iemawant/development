@@ -1,0 +1,167 @@
+﻿TASK 15 - C2 FINAL PREFLIGHT
+Time: 2026-12-23 18:20:54 +03:30
+PowerShell: 5.1.26100.10248
+Preview: C:\xampp\htdocs\rajtm-local
+Base URL: http://rajtm-local.test
+Mode: READ ONLY
+Source changed: NO
+Preview changed: NO
+Production changed: NO
+
+===== Environment =====
+[PASS] C:\xampp\htdocs\rajtm-local :: Path exists: True
+[PASS] C:\xampp\htdocs\rajtm-local\demos\tala-javaher :: Path exists: True
+[PASS] C:\xampp\htdocs\rajtm-local\demos\tala-javaher\index.html :: Path exists: True
+[PASS] C:\xampp\htdocs\rajtm-local\demos\tala-javaher\about.html :: Path exists: True
+[PASS] C:\xampp\htdocs\rajtm-local\demos\tala-javaher\contact.html :: Path exists: True
+[PASS] C:\xampp\htdocs\rajtm-local\demos\tala-javaher\gems.html :: Path exists: True
+[PASS] C:\xampp\htdocs\rajtm-local\demos\tala-javaher\product.html :: Path exists: True
+[PASS] C:\xampp\htdocs\rajtm-local\demos\tala-javaher\shop.html :: Path exists: True
+[PASS] Local DNS :: 127.0.0.1 mapping verified: True
+
+===== HTTP Pages =====
+[PASS] / :: HTTP=200; Location=; Type=text/html
+[PASS] /blog.html :: HTTP=200; Location=; Type=text/html
+[PASS] /demos/tala-javaher/ :: HTTP=200; Location=; Type=text/html
+[PASS] /demos/tala-javaher/about.html :: HTTP=200; Location=; Type=text/html
+[PASS] /demos/tala-javaher/contact.html :: HTTP=200; Location=; Type=text/html
+[PASS] /demos/tala-javaher/gems.html :: HTTP=200; Location=; Type=text/html
+[PASS] /demos/tala-javaher/product.html :: HTTP=200; Location=; Type=text/html
+[PASS] /demos/tala-javaher/shop.html :: HTTP=200; Location=; Type=text/html
+
+===== Tala Assets =====
+[PASS] /favicon.svg :: HTTP=200; LocalBytes=528
+[PASS] /assets/logo.svg :: HTTP=200; LocalBytes=798
+[PASS] /assets/gems/agate.jpg :: HTTP=200; LocalBytes=71626
+[PASS] /assets/gems/diamond.jpg :: HTTP=200; LocalBytes=110356
+[PASS] /assets/gems/p-ruby.jpg :: HTTP=200; LocalBytes=119540
+[PASS] /assets/gems/p-stones.jpg :: HTTP=200; LocalBytes=157837
+[PASS] /assets/gems/px-ruby.jpg :: HTTP=200; LocalBytes=396404
+[PASS] /assets/gems/ruby.jpg :: HTTP=200; LocalBytes=107540
+[PASS] /assets/gems/turquoise.jpg :: HTTP=200; LocalBytes=168357
+[PASS] /assets/gems/u-gems.jpg :: HTTP=200; LocalBytes=368397
+[PASS] /assets/hero/atelier.jpg :: HTTP=200; LocalBytes=220121
+[PASS] /assets/hero/heritage.jpg :: HTTP=200; LocalBytes=302285
+[PASS] /assets/hero/hero-portrait.jpg :: HTTP=200; LocalBytes=170999
+[PASS] /assets/hero/hero-still.jpg :: HTTP=200; LocalBytes=332380
+[PASS] /assets/hero/p-necklace-bust.jpg :: HTTP=200; LocalBytes=137505
+[PASS] /assets/hero/u-gold-dark.jpg :: HTTP=200; LocalBytes=381911
+[PASS] /assets/hero/u-woman-jewelry.jpg :: HTTP=200; LocalBytes=312135
+[PASS] /assets/lifestyle/p-model.jpg :: HTTP=200; LocalBytes=106508
+[PASS] /assets/lifestyle/p-woman-necklace.jpg :: HTTP=200; LocalBytes=194434
+[PASS] /assets/patterns/girih.svg :: HTTP=200; LocalBytes=721
+[PASS] /assets/products/b-bangle.jpg :: HTTP=200; LocalBytes=186386
+[PASS] /assets/products/b-cuban.jpg :: HTTP=200; LocalBytes=180745
+[PASS] /assets/products/b-infinity.jpg :: HTTP=200; LocalBytes=228379
+[PASS] /assets/products/b-italian.jpg :: HTTP=200; LocalBytes=113445
+[PASS] /assets/products/e-chandelier.jpg :: HTTP=200; LocalBytes=268844
+[PASS] /assets/products/e-hoop.jpg :: HTTP=200; LocalBytes=128180
+[PASS] /assets/products/e-mina.jpg :: HTTP=200; LocalBytes=218526
+[PASS] /assets/products/e-ruby.jpg :: HTTP=200; LocalBytes=147689
+[PASS] /assets/products/e-studs.jpg :: HTTP=200; LocalBytes=119491
+[PASS] /assets/products/n-anahita-set.jpg :: HTTP=200; LocalBytes=263021
+[PASS] /assets/products/n-floral.jpg :: HTTP=200; LocalBytes=305495
+[PASS] /assets/products/n-herringbone.jpg :: HTTP=200; LocalBytes=284447
+[PASS] /assets/products/n-mina.jpg :: HTTP=200; LocalBytes=220723
+[PASS] /assets/products/n-minimal.jpg :: HTTP=200; LocalBytes=190946
+[PASS] /assets/products/n-moon.jpg :: HTTP=200; LocalBytes=122125
+[PASS] /assets/products/n-turquoise.jpg :: HTTP=200; LocalBytes=150247
+[PASS] /assets/products/p-bracelet.jpg :: HTTP=200; LocalBytes=308434
+[PASS] /assets/products/p-earring-gold.jpg :: HTTP=200; LocalBytes=397562
+[PASS] /assets/products/p-earrings.jpg :: HTTP=200; LocalBytes=78356
+[PASS] /assets/products/p-gold-plated.jpg :: HTTP=200; LocalBytes=85319
+[PASS] /assets/products/p-goldset.jpg :: HTTP=200; LocalBytes=169837
+[PASS] /assets/products/p-jewelry-dark.jpg :: HTTP=200; LocalBytes=63355
+[PASS] /assets/products/p-necklace2.jpg :: HTTP=200; LocalBytes=81425
+[PASS] /assets/products/p-ring-diamond.jpg :: HTTP=200; LocalBytes=96909
+[PASS] /assets/products/p-rings.jpg :: HTTP=200; LocalBytes=108326
+[PASS] /assets/products/px-necklace.jpg :: HTTP=200; LocalBytes=171429
+[PASS] /assets/products/r-agate.jpg :: HTTP=200; LocalBytes=157992
+[PASS] /assets/products/r-diamond.jpg :: HTTP=200; LocalBytes=113912
+[PASS] /assets/products/r-ruby.jpg :: HTTP=200; LocalBytes=107547
+[PASS] /assets/products/r-wedding.jpg :: HTTP=200; LocalBytes=180432
+[PASS] /assets/products/s-anahita.jpg :: HTTP=200; LocalBytes=180390
+[PASS] /assets/products/u-bracelet-1.jpg :: HTTP=200; LocalBytes=103131
+[PASS] /assets/products/u-earrings2.jpg :: HTTP=200; LocalBytes=258806
+[PASS] /assets/products/u-goldhands.jpg :: HTTP=200; LocalBytes=198265
+[PASS] /assets/products/u-italian-chain.jpg :: HTTP=200; LocalBytes=148581
+[PASS] /assets/products/u-necklace-1.jpg :: HTTP=200; LocalBytes=255706
+[PASS] /assets/products/u-necklace-2.jpg :: HTTP=200; LocalBytes=92096
+[PASS] /assets/products/u-ring-1.jpg :: HTTP=200; LocalBytes=99856
+[PASS] /assets/products/u-ring-2.jpg :: HTTP=200; LocalBytes=190909
+[PASS] /assets/products/u-ring-gold.jpg :: HTTP=200; LocalBytes=138841
+[PASS] /css/styles.css :: HTTP=200; LocalBytes=28442
+[PASS] /image-search/gold-bracelet-jewelry-luxury-photography-1.jpg :: HTTP=200; LocalBytes=45768
+[PASS] /image-search/gold-bracelet-jewelry-luxury-photography-2.jpg :: HTTP=200; LocalBytes=12072
+[PASS] /image-search/gold-bracelet-jewelry-luxury-photography-3.jpg :: HTTP=200; LocalBytes=30058
+[PASS] /image-search/gold-bracelet-jewelry-luxury-photography-4.jpg :: HTTP=200; LocalBytes=116521
+[PASS] /image-search/gold-bracelet-jewelry-luxury-photography-5.jpg :: HTTP=200; LocalBytes=15479
+[PASS] /image-search/gold-earrings-jewelry-photography-luxury-1.jpg :: HTTP=200; LocalBytes=79523
+[PASS] /image-search/gold-earrings-jewelry-photography-luxury-2.jpg :: HTTP=200; LocalBytes=31731
+[PASS] /image-search/gold-earrings-jewelry-photography-luxury-3.jpg :: HTTP=200; LocalBytes=73831
+[PASS] /image-search/gold-earrings-jewelry-photography-luxury-4.jpg :: HTTP=200; LocalBytes=48371
+[PASS] /image-search/gold-earrings-jewelry-photography-luxury-5.jpg :: HTTP=200; LocalBytes=74033
+[PASS] /image-search/luxury-gold-necklace-jewelry-dark-burgun-1.jpg :: HTTP=200; LocalBytes=30939
+[PASS] /image-search/luxury-gold-necklace-jewelry-dark-burgun-2.jpg :: HTTP=200; LocalBytes=12991
+[PASS] /image-search/luxury-gold-necklace-jewelry-dark-burgun-3.jpg :: HTTP=200; LocalBytes=32911
+[PASS] /image-search/luxury-gold-necklace-jewelry-dark-burgun-4.jpg :: HTTP=200; LocalBytes=20743
+[PASS] /image-search/luxury-gold-necklace-jewelry-dark-burgun-5.jpg :: HTTP=200; LocalBytes=14317
+[PASS] /image-search/luxury-gold-ring-jewelry-close-up-elegan-1.jpg :: HTTP=200; LocalBytes=21818
+[PASS] /image-search/luxury-gold-ring-jewelry-close-up-elegan-2.jpg :: HTTP=200; LocalBytes=15483
+[PASS] /image-search/luxury-gold-ring-jewelry-close-up-elegan-3.jpg :: HTTP=200; LocalBytes=21903
+[PASS] /image-search/luxury-gold-ring-jewelry-close-up-elegan-4.jpg :: HTTP=200; LocalBytes=21107
+[PASS] /image-search/luxury-gold-ring-jewelry-close-up-elegan-5.jpg :: HTTP=200; LocalBytes=76773
+[PASS] /image-search/persian-traditional-gold-jewelry-turquoi-1.jpg :: HTTP=200; LocalBytes=411110
+[PASS] /image-search/persian-traditional-gold-jewelry-turquoi-2.jpg :: HTTP=200; LocalBytes=45421
+[PASS] /image-search/persian-traditional-gold-jewelry-turquoi-3.jpg :: HTTP=200; LocalBytes=7976
+[PASS] /image-search/persian-traditional-gold-jewelry-turquoi-4.jpg :: HTTP=200; LocalBytes=5104
+[PASS] /image-search/persian-traditional-gold-jewelry-turquoi-5.jpg :: HTTP=200; LocalBytes=9353
+[PASS] /js/app.js :: HTTP=200; LocalBytes=18036
+[PASS] /js/config.js :: HTTP=200; LocalBytes=1471
+[PASS] /js/data.js :: HTTP=200; LocalBytes=28954
+[PASS] /js/gems.js :: HTTP=200; LocalBytes=2493
+[PASS] /js/gold.js :: HTTP=200; LocalBytes=2942
+[PASS] /js/home.js :: HTTP=200; LocalBytes=3076
+[PASS] /js/product.js :: HTTP=200; LocalBytes=4806
+[PASS] /js/shop.js :: HTTP=200; LocalBytes=4202
+[PASS] Asset Summary :: Total=94; PASS=94; FAIL=0
+
+===== Blog PHP =====
+[REVIEW] First post selection :: FirstPostKey=False; LcpCondition=False
+[FAIL] Fetch priority :: fetchpriority present: False
+[REVIEW] Dynamic eager/lazy logic :: Both eager and lazy loading patterns detected: False
+[PASS] PHP Syntax :: No syntax errors detected in C:\xampp\htdocs\rajtm-local\blog.php
+
+===== Toolbar =====
+[PASS] Script referenced in HTML :: Reference found: True
+[PASS] Script position before main :: ScriptIndex=1270; MainIndex=1893
+[PASS] Initialization function :: initRajhDemo found: True
+[PASS] Spacer mechanism :: Spacer=True; HeightSync=True
+[REVIEW] Late DOMContentLoaded dependency :: DOMContentLoaded reference=True; inspect execution path manually.
+[PASS] JavaScript Syntax :: 
+
+===== Canonical =====
+[REVIEW] /demos/tala-javaher/ :: Count=1; <link rel="canonical" href="https://rajtm.ir/demos/tala-javaher/" />
+[REVIEW] /demos/tala-javaher/about.html :: Count=1; <link rel="canonical" href="https://rajtm.ir/demos/tala-javaher/about.html" />
+[REVIEW] /demos/tala-javaher/contact.html :: Count=1; <link rel="canonical" href="https://rajtm.ir/demos/tala-javaher/contact.html" />
+[REVIEW] /demos/tala-javaher/gems.html :: Count=1; <link rel="canonical" href="https://rajtm.ir/demos/tala-javaher/gems.html" />
+[REVIEW] /demos/tala-javaher/product.html :: Count=1; <link rel="canonical" href="https://rajtm.ir/demos/tala-javaher/" />
+[REVIEW] /demos/tala-javaher/shop.html :: Count=1; <link rel="canonical" href="https://rajtm.ir/demos/tala-javaher/shop.html" />
+
+===== CWV Manual =====
+[MANUAL_REQUIRED] Blog Hub LCP trace :: Chrome Performance trace: LCP element, resource URL, timing and priority.
+[MANUAL_REQUIRED] Tala CLS trace :: Chrome Performance trace: Layout Shift score, .worlds/.world geometry and toolbar.
+[MANUAL_REQUIRED] Comparable conditions :: Use the same mobile viewport, DPR, network profile and cache conditions as baseline.
+
+===== SUMMARY =====
+PASS: 118
+FAIL: 1
+REVIEW: 9
+MANUAL_REQUIRED: 3
+Tala assets: 94
+Asset PASS: 94
+Asset FAIL: 0
+
+IMPORTANT: PASS in this report does not mean C2 is closed.
+Chrome CWV traces and same-condition before/after comparison are required.
+
