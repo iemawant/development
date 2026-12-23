@@ -369,3 +369,12 @@ Transcript مالک در [Task15-C2-Preview-Direct-VHost-Test.txt](../A-23-DEC/T
 - خواندن صریح UTF-8 برای چهار فایل بررسی‌شده موفق بود؛ این نتیجه فقط همان چهار فایل را پوشش می‌دهد.
 
 **گام بعدی:** بررسی read-only منطق ترتیب مقالات در ابتدای `blog.php` و ممیزی بازگشتی وابستگی‌های Tala با وجود/عدم وجود و SHA-256 در Source و Preview. تا تکمیل Manifest هیچ فایلی کپی یا Patch نشود.
+
+
+## ثبت اجرای C2 — ۲۳ دسامبر ۲۰۲۶، ۱۶:۲۷
+
+- گزارش [C2 Ordering and Dependency Reconciliation](../evidence/C2-ORDERING-AND-DEPENDENCY-RECONCILIATION-2026-12-23.md) بر اساس Capture مالک بررسی شد.
+- PHP هیچ sort تاریخ‌محور ندارد و ترتیب اولین کارت از آرایه JSON می‌آید؛ ۲۹ رکورد parse شدند، اما ۱۸ رکورد هم‌تاریخ فاقد timestamp معتبر برای تعیین ترتیب دقیق هستند. بنابراین شرط «اولین رکورد همیشه جدیدترین انتشار است» هنوز کامل اثبات نشده است.
+- فهرست بازگشتی Tala کامل نیست و مسیر shared toolbar در آن درست resolve نشده؛ تا manifest دقیق و fixture ایزوله تأیید نشوند، هیچ فایل کپی یا Patch اجرا نمی‌شود.
+- C2 همچنان PARTIAL / PREVIEW_FIXTURE_AND_PATCH_RETEST_PENDING است. گزارش جزئیات و محدودیت‌ها در سند بالا ثبت شده است.
+- مستندات Execution Log و Evidence Index به‌روزرسانی شدند. هیچ Issue comment، Board transition، Production/Apache/Hosts change یا Deploy انجام نشد.
