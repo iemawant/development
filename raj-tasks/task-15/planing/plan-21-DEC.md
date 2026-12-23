@@ -335,3 +335,15 @@ Transcript مالک در [Task15-C2-Preview-Direct-VHost-Test.txt](../A-23-DEC/T
 **وضعیت C2:** `DIRECT_APACHE_REACHABILITY_CONFIRMED_BLOG_PHP_PASS_PREVIEW_ROOT_403_TALA_404_FIXTURE_REVIEW_REQUIRED`. علت دقیق 403 هنوز معلوم نیست. گام بعدی فقط ممیزی read-only تنظیمات DocumentRoot/DirectoryIndex/دسترسی و فایل‌های Fixture است؛ Patch تا رفع موانع Preview و تأیید کاربر شروع نمی‌شود.
 
 هیچ Patch، Deploy، تغییر Production، Apache/Hosts، Issue یا Board transition انجام نشده است.
+
+
+## ۱۴. تشخیص علت 403 در Preview — ۲۳ دسامبر ۲۰۲۶
+
+گزارش خام: [Task15-C2-Preview-403-Diagnosis.txt](../A-23-DEC/Task15-C2-Preview-403-Diagnosis.txt)؛ تحلیل: [C2 Preview 403 Diagnosis](../evidence/C2-PREVIEW-403-DIAGNOSIS-2026-12-23.md).
+
+- علت 403 ریشه مشخص شد: در DocumentRoot مربوط به `rajtm-local.test` هیچ index file وجود ندارد و vhost فقط `Options FollowSymLinks` دارد؛ بنابراین Directory Listing غیرفعال است و Apache نمی‌تواند صفحه ریشه‌ای ارائه کند.
+- ACLهای NTFS نمایش‌داده‌شده دسترسی Read/Execute برای BUILTIN\Users دارند و Deny صریحی مشاهده نشد؛ شواهد از مشکل ACL پشتیبانی نمی‌کنند.
+- `blog.php` و `blogmaker/posts.json` در Preview با Source هم Hash هستند. فایل‌های `index.html`، JS/CSS دمو، Tala index و `.htaccess` در Preview موجود نیستند. نبود Tala index علت قابل اتکای 404 است.
+- `AllowOverride None` در vhost Preview یعنی کپی `.htaccess` به‌تنهایی قواعد آن را فعال نمی‌کند؛ فعال‌سازی آن نیازمند تصمیم جداگانه است.
+
+**گام بعدی:** بررسی read-only سورس index، .htaccess و وابستگی‌های ارجاع‌شده؛ سپس آماده‌سازی محدود Fixture در Preview با تأیید جداگانه. Directory Listing فعال نشود. هیچ فایل یا تنظیمی در این مرحله تغییر نکرده است.
