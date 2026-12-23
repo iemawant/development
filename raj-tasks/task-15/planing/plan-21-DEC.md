@@ -347,3 +347,14 @@ Transcript مالک در [Task15-C2-Preview-Direct-VHost-Test.txt](../A-23-DEC/T
 - `AllowOverride None` در vhost Preview یعنی کپی `.htaccess` به‌تنهایی قواعد آن را فعال نمی‌کند؛ فعال‌سازی آن نیازمند تصمیم جداگانه است.
 
 **گام بعدی:** بررسی read-only سورس index، .htaccess و وابستگی‌های ارجاع‌شده؛ سپس آماده‌سازی محدود Fixture در Preview با تأیید جداگانه. Directory Listing فعال نشود. هیچ فایل یا تنظیمی در این مرحله تغییر نکرده است.
+
+
+## ۱۵. ممیزی وابستگی سورس C2 — ۲۳ دسامبر ۲۰۲۶
+
+گزارش خام: [Task15-C2-Source-Dependency-Audit.txt](../A-23-DEC/Task15-C2-Source-Dependency-Audit.txt)؛ تحلیل: [C2 Source Dependency Audit](../evidence/C2-SOURCE-DEPENDENCY-AUDIT-2026-12-23.md).
+
+- صفحه اصلی به چندین CSS، فونت، تصویر، JS، chatbot و مسیرهای HTML دیگر وابسته است؛ کپی صرف index.html یک Preview کامل ایجاد نمی‌کند.
+- متن فارسی index در Transcript به‌دلیل Decode پیش‌فرض Get-Content به‌صورت mojibake نمایش داده شده؛ این شاهد خرابی بایت سورس نیست. پیش از بررسی محتوایی باید UTF-8 صریح خوانده شود.
+- `.htaccess` سورس دارای Rewrite عمومی HTTP به HTTPS با مقصد `https://rajtm.ir` است؛ بنابراین نباید بدون بازطراحی شرط‌ها در Preview کپی/فعال شود، چون می‌تواند ترافیک تست را به Production هدایت کند. vhost فعلی Preview نیز `AllowOverride None` دارد.
+
+**گام بعدی:** ممیزی read-only وابستگی‌ها و SHA-256 با Decode صریح UTF-8 برای Blog Hub و Tala؛ سپس آماده‌سازی Fixture محدود در Preview. هیچ تغییری در سورس، Preview، Apache، Hosts، Production، Issue یا Board انجام نشده است.
