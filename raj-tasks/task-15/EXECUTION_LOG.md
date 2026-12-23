@@ -272,3 +272,13 @@ undefined
 - Added `evidence/C2-TALA-DEPENDENCY-AUDIT-REVIEW-2026-12-23.md` with the evidence reconciliation, Preview safety boundary and exact closure gates.
 - **Disposition:** `C2_PARTIAL_BLOCKED_PREVIEW_FIXTURE_INCOMPLETE_TALA_DEPENDENCY_CLOSURE_OPEN_BLOG_LCP_ORDER_AND_NODE_MAPPING_OPEN_NO_PATCH_NO_RETEST`.
 - No Source/Preview/Production files, Apache/Hosts settings, Issue or Board were changed; no comment or closure was made.
+
+
+## 2026-12-23 16:50 — C2 missing-file reference audit reconciled
+
+- Reviewed the owner-run read-only transcript `A-23-DEC/Task15-C2-Missing-File-Reference-Audit.txt` (16:50:44). The scan read all 23 text files successfully and found 77 Tala files missing from Preview.
+- 25 files have direct static path references and are required candidates for a faithful fixture. The remaining 52 have no static text match; this is **not** proof that they are unused. In particular, 51 are images requiring runtime/dynamic-reference review, while the demo `robots.txt` is an SEO-policy item.
+- `product.html`, `js/product.js`, logo, gem/hero/product images and `sitemap.xml` were mapped to their referring files. Source root `index.html` exists but Preview root `index.html` is missing; this is a separate entry-point gap.
+- Added [C2 Missing File Reference Reconciliation](evidence/C2-MISSING-FILE-REFERENCE-RECONCILIATION-2026-12-23.md). Next: produce a path-normalized manifest separating root entry/transitive dependencies, nested routes, shared toolbar assets, SEO-only files and no-match runtime candidates. Record Source/Preview hashes and disposition before any copy.
+- **Disposition:** `C2_PARTIAL_BLOCKED_TALA_MISSING_FILES_CLASSIFIED_STATICALLY_25_DIRECT_REFERENCES_52_UNCLASSIFIED_NO_RUNTIME_PROOF_ROOT_INDEX_MISSING_NO_PATCH_NO_RETEST`.
+- No Source/Preview/Production files, Apache/Hosts settings, Issue or Board were changed; no comment, deploy or closure was made.
