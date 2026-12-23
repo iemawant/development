@@ -481,3 +481,10 @@ This dated addendum corrects the stale interim status while preserving the histo
 - Critical isolation finding: source .htaccess forces HTTP requests to https://rajtm.ir, so it must not be copied/enabled unchanged in Preview. Preview currently has AllowOverride None. Keep Preview rewrites local-only.
 - Next: explicit UTF-8 dependency inventory with source/Preview existence and hashes for Blog Hub and Tala; then stage a minimal Preview-only fixture. No source/Preview/config/Production changes were made.
 - Raw transcript: [Task15-C2-Source-Dependency-Audit.txt](../A-23-DEC/Task15-C2-Source-Dependency-Audit.txt).
+
+
+## C2 UTF-8 dependency audit result — 2026-12-23
+
+- [C2 UTF-8 Dependency Audit Result](C2-UTF8-DEPENDENCY-RESULT-2026-12-23.md): Blog PHP/JSON are hash-identical in Preview and Source (29 posts; all card images currently lazy). Confirm newest-first sort before changing only the first card. Tala page/shared toolbar assets are absent in Preview; HTML references further CSS, images, JS and local routes, so recursive dependency manifest is still required. Explicit UTF-8 reads passed for four inspected files.
+- **Gate:** Preview fixture not ready; no files copied or patched. Next: verify PHP ordering and recursively inventory Tala dependencies.
+- Raw transcript: [Task15-C2-UTF8-Dependency-Audit.txt](../A-23-DEC/Task15-C2-UTF8-Dependency-Audit.txt).
