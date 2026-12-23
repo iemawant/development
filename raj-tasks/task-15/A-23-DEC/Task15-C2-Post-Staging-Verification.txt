@@ -1,0 +1,113 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261223170635
+Username: DESKTOP-FHM0M98\Rayaneh Pardaz
+RunAs User: DESKTOP-FHM0M98\Rayaneh Pardaz
+Configuration Name: 
+Machine: DESKTOP-FHM0M98 (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 23180
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\Rayaneh Pardaz\Desktop\Task15-C2-Post-Staging-Verification-20261223-170635.txt
+
+===== TASK 15 C2 POST-STAGING VERIFICATION =====
+Time: 2026-12-23 17:06:35 +03:30
+Source:  C:\xampp\htdocs\rajtm
+Preview: C:\xampp\htdocs\rajtm-local
+HTTP:    http://rajtm-local.test
+
+===== 1. ROOT INDEX CHECK =====
+
+Location Exists Path
+-------- ------ ----
+Source     True C:\xampp\htdocs\rajtm\index.html
+Preview    True C:\xampp\htdocs\rajtm-local\index.html
+
+
+
+===== 2. BUILD SOURCE INVENTORY =====
+Unique inventory paths: 103
+Expected manifest count: 102
+WARNING: Inventory count differs from expected 102. Review scope before accepting hash parity.
+
+===== 3. SHA256 SOURCE VS PREVIEW =====
+
+Name  Count
+----  -----
+MATCH   103
+
+
+
+===== 5. HTML PAGE HTTP TESTS =====
+
+Path                       StatusCode Status         Redirect Error
+----                       ---------- ------         -------- -----
+/                                   0 REQUEST_FAILED          Exception calling "GetResponse" with "0" argument(s): ...
+/tala-javaher/about.html            0 REQUEST_FAILED          Exception calling "GetResponse" with "0" argument(s): ...
+/tala-javaher/contact.html          0 REQUEST_FAILED          Exception calling "GetResponse" with "0" argument(s): ...
+/tala-javaher/gems.html             0 REQUEST_FAILED          Exception calling "GetResponse" with "0" argument(s): ...
+/tala-javaher/index.html            0 REQUEST_FAILED          Exception calling "GetResponse" with "0" argument(s): ...
+/tala-javaher/product.html          0 REQUEST_FAILED          Exception calling "GetResponse" with "0" argument(s): ...
+/tala-javaher/shop.html             0 REQUEST_FAILED          Exception calling "GetResponse" with "0" argument(s): ...
+
+
+
+===== 6. LOCAL CSS / JS / IMAGE ASSET TESTS =====
+
+===== 7. REDIRECT AND CANONICAL REVIEW =====
+
+Canonical tags:
+WARNING: No canonical tags were detected in tested HTTP page responses.
+
+===== 8. PHP AND APACHE LOG REVIEW =====
+
+--- C:\xampp\apache\logs\error.log ---
+Captured lines: 274
+[Sun Sep 13 10:08:06.017185 2026] [php:error] [pid 4996:tid 1920] [client ::1:60317] PHP Fatal error:  Maximum execution time of 120 seconds exceeded in C:\\xampp\\htdocs\\wordpress\\wp-includes\\Requests\\src\\Transport\\Curl.php on line 538, referer: http://localhost/wordpress/wp-admin/update-core.php?action=do-plugin-upgrade
+[Sun Sep 13 10:27:31.011711 2026] [php:error] [pid 20032:tid 1884] [client ::1:65042] PHP Fatal error:  Maximum execution time of 120 seconds exceeded in C:\\xampp\\htdocs\\wordpress\\wp-includes\\Requests\\src\\Transport\\Curl.php on line 538, referer: http://localhost/wordpress/wp-admin/plugin-install.php?s=elementor&tab=search&type=term
+[Sun Sep 13 10:46:22.867156 2026] [php:error] [pid 20032:tid 1884] [client ::1:49224] PHP Fatal error:  Maximum execution time of 120 seconds exceeded in C:\\xampp\\htdocs\\wordpress\\wp-includes\\Requests\\src\\Transport\\Curl.php on line 538, referer: http://localhost/wordpress/wp-admin/plugin-install.php?s=elementor&tab=search&type=term
+[Sun Sep 13 13:50:41.714588 2026] [php:error] [pid 8992:tid 1912] [client ::1:61924] PHP Fatal error:  Uncaught TypeError: array_search(): Argument #2 ($haystack) must be of type array, null given in C:\\xampp\\htdocs\\wordpress\\wp-content\\plugins\\elementor\\includes\\template-library\\data\\endpoints\\templates.php:63\nStack trace:\n#0 C:\\xampp\\htdocs\\wordpress\\wp-content\\plugins\\elementor\\includes\\template-library\\data\\endpoints\\templates.php(63): array_search('404 page', NULL)\n#1 C:\\xampp\\htdocs\\wordpress\\wp-content\\plugins\\elementor\\includes\\template-library\\data\\endpoints\\templates.php(51): Elementor\\Includes\\TemplateLibrary\\Data\\Endpoints\\Templates->reorder_categories(Array)\n#2 C:\\xampp\\htdocs\\wordpress\\wp-content\\plugins\\elementor\\data\\v2\\base\\base-route.php(322): Elementor\\Includes\\TemplateLibrary\\Data\\Endpoints\\Templates->get_items(Object(WP_REST_Request))\n#3 C:\\xampp\\htdocs\\wordpress\\wp-content\\plugins\\elementor\\data\\v2\\base\\base-route.php(233): Elementor\\Data\\V2\\Base\\Base_Route->base_callback('GET', Object(WP_REST_Request), true)\n#4 C:\\xampp\\htdocs\\wordpress\\wp-includes\\rest-api\\class-wp-rest-server.php(1293): Elementor\\Data\\V2\\Base\\Base_Route->Elementor\\Data\\V2\\Base\\{closure}(Object(WP_REST_Request))\n#5 C:\\xampp\\htdocs\\wordpress\\wp-includes\\rest-api\\class-wp-rest-server.php(1126): WP_REST_Server->respond_to_request(Object(WP_REST_Request), '/elementor/v1/t...', Array, NULL)\n#6 C:\\xampp\\htdocs\\wordpress\\wp-includes\\rest-api\\class-wp-rest-server.php(441): WP_REST_Server->dispatch(Object(WP_REST_Request))\n#7 C:\\xampp\\htdocs\\wordpress\\wp-includes\\rest-api.php(488): WP_REST_Server->serve_request('/elementor/v1/t...')\n#8 C:\\xampp\\htdocs\\wordpress\\wp-includes\\class-wp-hook.php(353): rest_api_loaded(Object(WP))\n#9 C:\\xampp\\htdocs\\wordpress\\wp-includes\\class-wp-hook.php(377): WP_Hook->apply_filters('', Array)\n#10 C:\\xampp\\htdocs\\wordpress\\wp-includes\\plugin.php(571): WP_Hook->do_action(Array)\n#11 C:\\xampp\\htdocs\\wordpress\\wp-includes\\class-wp.php(418): do_action_ref_array('parse_request', Array)\n#12 C:\\xampp\\htdocs\\wordpress\\wp-includes\\class-wp.php(821): WP->parse_request('')\n#13 C:\\xampp\\htdocs\\wordpress\\wp-includes\\functions.php(1352): WP->main('')\n#14 C:\\xampp\\htdocs\\wordpress\\wp-blog-header.php(16): wp()\n#15 C:\\xampp\\htdocs\\wordpress\\index.php(17): require('C:\\\\xampp\\\\htdocs...')\n#16 {main}\n  thrown in C:\\xampp\\htdocs\\wordpress\\wp-content\\plugins\\elementor\\includes\\template-library\\data\\endpoints\\templates.php on line 63, referer: http://localhost/wordpress/wp-admin/post.php?post=23&action=elementor
+[Tue Nov 17 11:29:47.835681 2026] [php:error] [pid 11020:tid 1920] [client 127.0.0.1:54646] PHP Parse error:  Unmatched '}' in C:\\xampp\\htdocs\\internship\\index.php on line 97
+[Tue Nov 17 11:29:49.340149 2026] [php:error] [pid 11020:tid 1920] [client 127.0.0.1:54646] PHP Parse error:  Unmatched '}' in C:\\xampp\\htdocs\\internship\\index.php on line 97
+
+--- C:\xampp\php\logs\php_error_log ---
+LOG_NOT_FOUND
+
+--- C:\xampp\php\logs\php_error_log.txt ---
+LOG_NOT_FOUND
+
+===== 9. VERIFICATION SUMMARY =====
+
+
+ExpectedManifestFiles : 102
+InventoryFiles        : 103
+HashMatches           : 103
+HashIssues            : 0
+RootIndexSource       : True
+RootIndexPreview      : True
+HtmlPagesTested       : 7
+HtmlHttpFailures      : 7
+LocalAssetsTested     : 0
+AssetHttpFailures     : 0
+CanonicalTagsFound    : 0
+Mode                  : READ ONLY
+ProductionChanged     : NO
+SourceChanged         : NO
+PreviewChanged        : NO
+
+
+
+
+Full report: C:\Users\Rayaneh Pardaz\Desktop\Task15-C2-Post-Staging-Verification-20261223-170635.txt
+**********************
+Windows PowerShell transcript end
+End time: 20261223170636
+**********************
