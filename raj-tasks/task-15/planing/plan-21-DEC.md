@@ -320,3 +320,18 @@ Task #15 فقط زمانی برای Review نهایی آماده است که:
 **گام بعدی:** اجرای تست مستقیم با curl به `127.0.0.1`، Host header صریح `rajtm-local.test` و بدون دنبال‌کردن Redirect؛ سپس تکمیل Fixture و تطبیق Hash فایل‌های ضروری. تا اثبات مسیر محلی و تکمیل Fixture، C2 Patch/Retest شروع نمی‌شود.
 
 **وضعیت فعلی C2 Preview:** `PREVIEW_PARTIALLY_READY_DIRECT_VHOST_TEST_PENDING`. هیچ تغییر Apache، Hosts، فایل‌های Project/Preview، Production، Issue یا Board در اجرای این نوبت انجام نشده است.
+
+
+## ۱۳. نتیجه تست مستقیم VirtualHost محلی — ۲۳ دسامبر ۲۰۲۶
+
+Transcript مالک در [Task15-C2-Preview-Direct-VHost-Test.txt](../A-23-DEC/Task15-C2-Preview-Direct-VHost-Test.txt) اجرا و تحلیل شد؛ [گزارش نتیجه](../evidence/C2-DIRECT-VHOST-TEST-RESULT-2026-12-23.md).
+
+- درخواست مستقیم به `127.0.0.1` با Host header برابر `rajtm-local.test` به Apache محلی رسید؛ ریشه Preview پاسخ 403 داد.
+- `/blog.php` در همان Host پاسخ 200 از Apache/PHP محلی داد؛ اجرای PHP برای این endpoint موفق است.
+- مسیر `/demos/tala-javaher/` پاسخ 404 داد؛ وجود مسیر/فایل در Preview هنوز تأیید نشده است.
+- درخواست با Host برابر `rajtm.local` پاسخ 301 به Production داد؛ این رفتار vhost پروژه اصلی است و نباید Local PASS شمرده شود.
+- چون درخواست‌ها بدون دنبال‌کردن Redirect اجرا شدند، خروجی‌ها پاسخ واقعی Apache محلی‌اند. Host header صریح DNS را برای curl دور می‌زند، اما دسترسی عادی مرورگر همچنان به Hosts mapping نیاز دارد.
+
+**وضعیت C2:** `DIRECT_APACHE_REACHABILITY_CONFIRMED_BLOG_PHP_PASS_PREVIEW_ROOT_403_TALA_404_FIXTURE_REVIEW_REQUIRED`. علت دقیق 403 هنوز معلوم نیست. گام بعدی فقط ممیزی read-only تنظیمات DocumentRoot/DirectoryIndex/دسترسی و فایل‌های Fixture است؛ Patch تا رفع موانع Preview و تأیید کاربر شروع نمی‌شود.
+
+هیچ Patch، Deploy، تغییر Production، Apache/Hosts، Issue یا Board transition انجام نشده است.
