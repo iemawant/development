@@ -383,3 +383,16 @@ Transcript مالک در [Task15-C2-Preview-Direct-VHost-Test.txt](../A-23-DEC/T
 ## C2 status addendum — 2026-12-23 16:35 (+03:30)
 
 The 16:31 Tala dependency audit and 16:35 exact-tree inventory supersede any implication that the Preview fixture is ready. The Tala scan resolved only three files (all missing from Preview) and left 31 references unresolved; the exact-tree inventory reports 23 required paths missing and zero exact matches. The Blog Hub ordering review confirms no PHP date sort and cannot establish ordering among 18 same-day records; Trace nodeId 1410 is not mapped to the first-card image. C2 therefore remains **PARTIAL / BLOCKED**, with no patch or retest claimed. See [C2 Tala Dependency Audit Review](../evidence/C2-TALA-DEPENDENCY-AUDIT-REVIEW-2026-12-23.md) for the remaining gates. Do not copy source `.htaccess`, enable directory listing, modify Production, or close C2 until the isolated fixture, both patches and comparable retests pass.
+
+
+## ۱۷. تطبیق Missing File Reference Audit — ۲۳ دسامبر ۲۰۲۶
+
+گزارش خام: [Task15-C2-Missing-File-Reference-Audit.txt](../A-23-DEC/Task15-C2-Missing-File-Reference-Audit.txt)؛ تحلیل: [C2 Missing File Reference Reconciliation](../evidence/C2-MISSING-FILE-REFERENCE-RECONCILIATION-2026-12-23.md).
+
+- ۷۷ فایل Tala در Source موجود و در Preview غایب‌اند. از ۲۳ فایل متنی اسکن‌شده، هر ۲۳ فایل بدون خطای خواندن بررسی شدند.
+- ۲۵ فایل دارای ارجاع مستقیم متنی‌اند و باید در Manifest کامل Fixture به‌عنوان candidate ضروری لحاظ شوند. ۵۲ فایل فاقد تطبیق متنی‌اند؛ این وضعیت اثبات نمی‌کند که فایل‌ها در Runtime استفاده نمی‌شوند. ۵۱ مورد تصویر هستند و نیازمند بررسی ارجاع پویا/CSS/Network‌اند.
+- `robots.txt` دمو یک مورد SEO مستقل است؛ `sitemap.xml` به‌صورت مستقیم از آن ارجاع شده و فقط در صورت آزمون رفتار SEO باید در Fixture بماند.
+- `demos/tala-javaher/index.html` در Source وجود دارد ولی در Preview غایب است؛ این شکاف entry-point جدا از ۷۷ فایل nested است.
+- **گام بعدی:** ساخت Manifest نرمال‌شده و بازگشتی با گروه‌های root entry/transitive، nested routes، shared toolbar، SEO-only و runtime-unclassified؛ برای هر مسیر referrer/type/existence/bytes/SHA-256/disposition ثبت شود. تا بازبینی Manifest هیچ فایل کپی یا حذف نشود.
+
+**وضعیت C2:** `C2_PARTIAL_BLOCKED_TALA_MISSING_FILES_CLASSIFIED_STATICALLY_25_DIRECT_REFERENCES_52_UNCLASSIFIED_NO_RUNTIME_PROOF_ROOT_INDEX_MISSING_NO_PATCH_NO_RETEST`. هیچ Patch، Retest، تغییر Source/Preview/Production، Apache/Hosts، Issue یا Board انجام نشد.
