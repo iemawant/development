@@ -220,3 +220,13 @@ undefined
 - Created `evidence/C2-DIRECT-VHOST-TEST-RESULT-2026-12-23.md` and indexed the raw transcript/result. Apache log also contains prior unclean-shutdown PID-file warning and a certificate-name warning; neither is established as the cause of the HTTP 403/404.
 - **C2 gate:** `DIRECT_APACHE_REACHABILITY_CONFIRMED_BLOG_PHP_PASS_PREVIEW_ROOT_403_TALA_404_FIXTURE_REVIEW_REQUIRED`. Next is read-only inspection of vhost DocumentRoot, DirectoryIndex/access rules and the missing Preview fixture files, followed by user-approved Preview-only fixture preparation if required.
 - No source/Preview/Production files or Apache/Hosts settings were changed; no patch, deploy, Issue comment, Board transition or closure occurred.
+
+
+## 2026-12-23 — C2 Preview 403 diagnosis
+
+- Reviewed owner-run PowerShell 5.1 transcript `A-23-DEC/Task15-C2-Preview-403-Diagnosis.txt` (15:17:06–15:17:07 +03:30). Preview root has no index candidate; Preview vhost Directory block sets `Options FollowSymLinks` (Indexes disabled), `AllowOverride None`, `Require all granted`. Combined with no index file, this explains root 403; do not enable directory listing as a workaround.
+- NTFS ACLs for `C:\xampp`, `C:\xampp\htdocs`, and Preview root show inherited read/execute for BUILTIN\Users and no explicit deny in displayed entries.
+- Preview `blog.php` and `blogmaker/posts.json` hashes match source. Source `index.html`, `assets/rajh-demo.js`, `assets/rajh-demo.css`, `demos/tala-javaher/index.html`, and `.htaccess` are absent in Preview. Missing Tala index explains prior 404. Preview vhost `AllowOverride None` also means `.htaccess` would not be applied if copied without an intentional vhost decision.
+- Created `evidence/C2-PREVIEW-403-DIAGNOSIS-2026-12-23.md` and indexed the raw transcript.
+- **C2 gate:** `ROOT_403_CAUSE_IDENTIFIED_NO_INDEX_AND_INDEXES_DISABLED; BLOG_PHP_PASS; TALA_FIXTURE_MISSING; PREVIEW_FIXTURE_INCOMPLETE`.
+- Next: read-only inspect source index, `.htaccess`, and referenced dependencies; then request/confirm a separate Preview-only staging step. No files/config/Hosts/Production/Issue/Board were changed.
