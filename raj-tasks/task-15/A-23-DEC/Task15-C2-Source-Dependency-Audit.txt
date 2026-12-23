@@ -1,0 +1,750 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261223151918
+Username: DESKTOP-FHM0M98\Rayaneh Pardaz
+RunAs User: DESKTOP-FHM0M98\Rayaneh Pardaz
+Configuration Name: 
+Machine: DESKTOP-FHM0M98 (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 23180
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\Rayaneh Pardaz\Desktop\Task15-C2-Source-Dependency-Audit.txt
+
+===== SOURCE INDEX.HTML =====
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<title>Ø±Ø§Ú˜ | Ø§Ø³ØªÙˆØ¯ÛŒÙˆÛŒ Ø±Ø§Ù‡Ú©Ø§Ø±Ù‡Ø§ÛŒ Ú©Ø³Ø¨â€ŒÙˆÚ©Ø§Ø± | Ø§Ø² Ø´Ù†Ø§Ø®Øª Ù…Ø³Ø¦Ù„Ù‡ ØªØ§ Ø§Ø¬Ø±Ø§ÛŒ Ø±Ø§Ù‡Ú©Ø§Ø±</title>
+
+	<meta name="description"
+		content="Ø±Ø§Ú˜ Ø§Ø³ØªÙˆØ¯ÛŒÙˆÛŒ Ø±Ø§Ù‡Ú©Ø§Ø±Ù‡Ø§ÛŒ Ú©Ø³Ø¨â€ŒÙˆÚ©Ø§Ø± Ø§Ø³Øª. Ø§Ø² Ø·Ø±Ø§Ø­ÛŒ Ù‡ÙˆÛŒØª Ø¨ØµØ±ÛŒ Ùˆ Ø³Ø§ÛŒØª ØªØ§ Ø³ÛŒØ³ØªÙ…â€ŒØ³Ø§Ø²ÛŒ ÙØ±Ø¢ÛŒÙ†Ø¯Ù‡Ø§ØŒ Ø¨Ù‡ Ú©Ø³Ø¨â€ŒÙˆÚ©Ø§Ø±Ù‡Ø§ Ùˆ Ø³Ø§Ø²Ù…Ø§Ù†â€ŒÙ‡Ø§ Ú©Ù…Ú© Ù…ÛŒâ€ŒÚ©Ù†ÛŒÙ… Ù…Ø³Ø§Ø¦Ù„ Ø®ÙˆØ¯ Ø±Ø§ Ø´Ù†Ø§Ø³Ø§ÛŒÛŒ Ùˆ Ø­Ù„ Ú©Ù†Ù†Ø¯.">
+
+	<link rel="canonical" href="https://rajtm.ir/">
+	<meta name="robots" content="index, follow">
+
+	<meta property="og:type" content="website">
+	<meta property="og:locale" content="fa_IR">
+	<meta property="og:site_name" content="Ø±Ø§Ú˜">
+	<meta property="og:title" content="Ø±Ø§Ú˜ | Ø§Ø³ØªÙˆØ¯ÛŒÙˆÛŒ Ø±Ø§Ù‡Ú©Ø§Ø±Ù‡Ø§ÛŒ Ú©Ø³Ø¨â€ŒÙˆÚ©Ø§Ø± | Ø§Ø² Ø´Ù†Ø§Ø®Øª Ù…Ø³Ø¦Ù„Ù‡ ØªØ§ Ø§Ø¬Ø±Ø§ÛŒ Ø±Ø§Ù‡Ú©Ø§Ø±">
+	<meta property="og:description"
+		content="Ø±Ø§Ú˜ Ø§Ø³ØªÙˆØ¯ÛŒÙˆÛŒ Ø±Ø§Ù‡Ú©Ø§Ø±Ù‡Ø§ÛŒ Ú©Ø³Ø¨â€ŒÙˆÚ©Ø§Ø± Ø§Ø³Øª. Ø§Ø² Ø·Ø±Ø§Ø­ÛŒ Ù‡ÙˆÛŒØª Ø¨ØµØ±ÛŒ Ùˆ Ø³Ø§ÛŒØª ØªØ§ Ø³ÛŒØ³ØªÙ…â€ŒØ³Ø§Ø²ÛŒ ÙØ±Ø¢ÛŒÙ†Ø¯Ù‡Ø§ØŒ Ø¨Ù‡ Ú©Ø³Ø¨â€ŒÙˆÚ©Ø§Ø±Ù‡Ø§ Ùˆ Ø³Ø§Ø²Ù…Ø§Ù†â€ŒÙ‡Ø§ Ú©Ù…Ú© Ù…ÛŒâ€ŒÚ©Ù†ÛŒÙ… Ù…Ø³Ø§Ø¦Ù„ Ø®ÙˆØ¯ Ø±Ø§ Ø´Ù†Ø§Ø³Ø§ÛŒÛŒ Ùˆ Ø­Ù„ Ú©Ù†Ù†Ø¯.">
+	<meta property="og:url" content="https://rajtm.ir/">
+
+	<meta name="theme-color" content="#0B1928">
+
+	<link rel="icon" type="image/png" href="/assets/img/raj-mark.png" width="50" height="50">
+	<link rel="preload" href="/assets/fonts/vazirmatn-arabic.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="stylesheet" href="/assets/css/style.css">
+	<link rel="stylesheet" href="/assets/css/raj-contact-dock.css" media=" print" onload="this.media='all'">
+
+	<script type="application/ld+json">
+		{
+		"@context": "https://schema.org",
+		"@type": "Organization",
+		"name": "Ø±Ø§Ú˜",
+		"url": "https://rajtm.ir",
+		"logo": "https://rajtm.ir/assets/img/raj-mark.png",
+		"description": "Ø§Ø³ØªÙˆØ¯ÛŒÙˆÛŒ Ø±Ø§Ù‡Ú©Ø§Ø±Ù‡Ø§ÛŒ Ú©Ø³Ø¨â€ŒÙˆÚ©Ø§Ø±. Ø·Ø±Ø§Ø­ÛŒ Ù‡ÙˆÛŒØª Ø¨ØµØ±ÛŒØŒ Ø³Ø§ÛŒØª Ùˆ Ø³ÛŒØ³ØªÙ…â€ŒØ³Ø§Ø²ÛŒ ÙØ±Ø¢ÛŒÙ†Ø¯Ù‡Ø§ Ø¨Ø±Ø§ÛŒ Ú©Ø³Ø¨â€ŒÙˆÚ©Ø§Ø±Ù‡Ø§ÛŒ Ø±Ùˆ Ø¨Ù‡ Ø±Ø´Ø¯.",
+		"email": "rajteam.co@gmail.com",
+		"sameAs": [
+			"https://t.me/rajteamco",
+			"https://instagram.com/rajteamco"
+		]
+	}
+	</script>
+</head>
+
+<body>
+	<a class="skip-link" href="#content">Ù¾Ø±Ø´ Ø¨Ù‡ Ù…Ø­ØªÙˆØ§</a>
+	<header class="site-header">
+		<div class="container header-in">
+			<a class="brand" href="/" aria-label="Ø±Ø§Ú˜ â€” ØµÙØ­Ù‡Ù” Ø®Ø§Ù†Ù‡">
+				<img src="/assets/img/raj-mark.png" alt="Ù„ÙˆÚ¯ÙˆÛŒ Ø±Ø§Ú˜" width="50" height="50" class="brand-mark">
+				<span class="brand-name">Ø±Ø§Ú˜</span>
+			</a>
+			<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Ø¨Ø§Ø²Ú©Ø±Ø¯Ù† Ù…Ù†Ùˆ">
+      <span class="menu-toggle-box" aria-hidden="true"><span></span><span></span><span></span></span>
+    </button>
+			<nav id="site-nav" class="site-nav" aria-label="Ù†Ø§ÙˆØ¨Ø±ÛŒ Ø§ØµÙ„ÛŒ">
+				<ul>
+					<li><a href="/" aria-current="page">Ø®Ø§Ù†Ù‡</a></li>
+					<li><a href="/services.html">Ø®Ø¯Ù…Ø§Øª</a></li>
+					<li><a href="/packages.html">Ù‡Ù…Ú©Ø§Ø±ÛŒ / Ø¨Ø³ØªÙ‡â€ŒÙ‡Ø§</a></li>
+					<li><a href="/work.html">Ù†Ù…ÙˆÙ†Ù‡â€ŒÚ©Ø§Ø±Ù‡Ø§</a></li>
+					<li><a href="/process.html">ÙØ±Ø¢ÛŒÙ†Ø¯</a></li>
+					<li><a href="/blog.html">ÙˆØ¨Ù„Ø§Ú¯</a></li>
+					<li><a href="/playground.html">Ø¨Ø§Ø²ÛŒâ€ŒØ®Ø§Ù†Ù‡</a></li>
+					<li><a href="/about.html">Ø¯Ø±Ø¨Ø§Ø±Ù‡ Ø±Ø§Ú˜</a></li>
+					<li><a href="/contact.html">ØªÙ…Ø§Ø³</a></li>
+				</ul>
+				<a class="btn btn--primary btn--sm nav-cta--panel" href="/contact.html">Ø´Ø±ÙˆØ¹ Ú¯ÙØªâ€ŒÙˆÚ¯Ùˆ</a>
+			</nav>
+			<a class="btn btn--primary btn--sm nav-cta--header" href="/contact.html">Ø´Ø±ÙˆØ¹ Ú¯ÙØªâ€ŒÙˆÚ¯Ùˆ</a>
+		</div>
+	</header>
+	<main id="content">
+
+		<section class="section hero">
+			<div class="container hero-grid">
+				<div class="hero-copy reveal">
+					<p class="eyebrow">Ø§Ø³ØªÙˆØ¯ÛŒÙˆÛŒ Ø¨Ø±Ù†Ø¯ Ùˆ Ø¯ÛŒØ¬ÛŒØªØ§Ù„â€ŒØ³Ø§Ø²ÛŒ Ú©Ø³Ø¨â€ŒÙˆÚ©Ø§Ø±</p>
+					<h1>Ø§Ø² Ù‡ÙˆÛŒØª Ø¨Ø±Ù†Ø¯ ØªØ§ Ø³ÛŒØ³ØªÙ… Ø¯ÛŒØ¬ÛŒØªØ§Ù„ Ú©Ø³Ø¨â€ŒÙˆÚ©Ø§Ø±ØªØ§Ù†</h1>
+					<p class="lead">Ø±Ø§Ú˜ Ø¨Ù‡ Ú©Ø³Ø¨â€ŒÙˆÚ©Ø§Ø±Ù‡Ø§ÛŒ Ø±Ùˆ Ø¨Ù‡ Ø±Ø´Ø¯ Ú©Ù…Ú© Ù…ÛŒâ€ŒÚ©Ù†Ø¯ Ù‡ÙˆÛŒØª ÙˆØ§Ø¶Ø­ØŒ Ø­Ø¶ÙˆØ± Ø¯ÛŒØ¬ÛŒØªØ§Ù„ Ù‚ÙˆÛŒ Ùˆ Ø³ÛŒØ³ØªÙ… Ú©Ø§Ø±ÛŒ
+						Ù…Ù†Ø¸Ù… Ø¯Ø§Ø´ØªÙ‡ Ø¨Ø§Ø´Ù†Ø¯ â€” ØªØ§ Ø¨Ù‡ØªØ± Ø¯ÛŒØ¯Ù‡ Ø´ÙˆÙ†Ø¯ Ùˆ Ø±Ø§Ø­Øªâ€ŒØªØ± Ø±Ø´Ø¯ Ú©Ù†Ù†Ø¯.</p>
+					<div class="cta-row">
+						<a class="btn btn--primary" href="/contact.html">Ø´Ø±ÙˆØ¹ ÛŒÚ© Ú¯ÙØªâ€ŒÙˆÚ¯Ùˆ</a>
+						<a class="btn btn--ghost" href="/packages.html">Ø¯ÛŒØ¯Ù† Ø¨Ø³ØªÙ‡â€ŒÙ‡Ø§ÛŒ Ù‡Ù…Ú©Ø§Ø±ÛŒ</a>
+					</div>
+					<p class="hero-note">Ø¢Ø³ÛŒØ¨â€ŒØ´Ù†Ø§Ø³ÛŒØŒ ØªØ­Ù„ÛŒÙ„ Ùˆ <a href="/services.html">Ø·Ø±Ø§Ø­ÛŒ Ù…Ø¯Ù„ Ú©Ø³Ø¨â€ŒÙˆÚ©Ø§Ø±</a> Ø´Ù…Ø§ Ø¨Ø§ Ù…Ø§
+					</p>
+				</div>
+				<aside class="frame-panel reveal" aria-label="Ú†Ø§Ø±Ú†ÙˆØ¨ Ø±Ø§Ú˜: Ø§Ø² Ù‡ÙˆÛŒØª ØªØ§ Ø±Ø´Ø¯">
+					<p class="frame-title">Ú†Ø§Ø±Ú†ÙˆØ¨ Ø±Ø§Ú˜</p>
+					<ol class="flow flow--panel">
+						<li class="flow-node">
+							<span class="flow-dot" aria-hidden="true"></span>
+							<p class="flow-term">Ù‡ÙˆÛŒØª</p>
+							<p class="flow-desc">Ú†Ù‡ Ù‡Ø³ØªÛŒØ¯ Ùˆ Ú†Ú¯ÙˆÙ†Ù‡ Ø´Ù†Ø§Ø®ØªÙ‡ Ù…ÛŒâ€ŒØ´ÙˆÛŒØ¯ØŸ</p>
+						</li>
+						<li class="flow-node">
+							<span class="flow-dot" aria-hidden="true"></span>
+							<p class="flow-term">Ø­Ø¶ÙˆØ±</p>
+							<p class="flow-desc">Ù…Ø®Ø§Ø·Ø¨ Ú†Ú¯ÙˆÙ†Ù‡ Ø´Ù…Ø§ Ø±Ø§ Ù¾ÛŒØ¯Ø§ Ùˆ Ø¯Ø±Ú© Ù…ÛŒâ€ŒÚ©Ù†Ø¯ØŸ</p>
+						</li>
+						<li class="flow-node">
+							<span class="flow-dot" aria-hidden="true"></span>
+							<p class="flow-term">Ø³ÛŒØ³ØªÙ…</p>
+							<p class="flow-desc">Ú©Ø§Ø±Ù‡Ø§ Ú†Ú¯ÙˆÙ†Ù‡ Ù…Ù†Ø¸Ù…â€ŒØªØ± Ùˆ Ú©Ù…â€ŒØ§ØµØ·Ú©Ø§Ú©â€ŒØªØ± Ù¾ÛŒØ´ Ù…ÛŒâ€ŒØ±ÙˆÙ†Ø¯ØŸ</p>
+						</li>
+						<li class="flow-node flow-node--end">
+							<span class="flow-dot" aria-hidden="true"></span>
+							<p class="flow-term">Ø±Ø´Ø¯</p>
+							<p class="flow-desc">Ù†ØªÛŒØ¬Ù‡â€ŒÛŒ Ù‡Ù…Ø§Ù‡Ù†Ú¯â€ŒØ´Ø¯Ù† Ø§ÛŒÙ† Ø¨Ø®Ø´â€ŒÙ‡Ø§.</p>
+						</li>
+					</ol>
+				</aside>
+			</div>
+		</section>
+
+		<section class="section" aria-labelledby="work-title">
+			<div class="container">
+				<div class="section-head reveal">
+					<p class="eyebrow">Ú©Ø§Ø±Ù‡Ø§ Ùˆ Ø¢Ù…ÙˆØ®ØªÙ‡â€ŒÙ‡Ø§</p>
+					<h2 id="work-title">Ø¨Ù‡â€ŒØ¬Ø§ÛŒ ÙˆØ¹Ø¯Ù‡ØŒ Ø¢Ù†Ú†Ù‡ Ø³Ø§Ø®ØªÙ‡â€ŒØ§ÛŒÙ…</h2>
+					<p class="lead">Ø±Ø§Ú˜ Ø¬ÙˆØ§Ù† Ø§Ø³Øª. Ù†Ù…ÙˆÙ†Ù‡â€ŒÙ‡Ø§ÛŒÛŒ Ø§Ø² Ø·Ø±Ø§Ø­ÛŒ Ø³Ø§ÛŒØª Ùˆ Ø¨Ø±Ù†Ø¯ÛŒÙ†Ú¯ Ú©Ø³Ø¨â€ŒÙˆÚ©Ø§Ø±Ù‡Ø§ÛŒ Ù…Ø®ØªÙ„Ù Ø±Ø§ Ù…ÛŒâ€ŒØ¨ÛŒÙ†ÛŒØ¯.</p>
+				</div>
+				<div class="cases-grid">
+					<article class="case-card reveal">
+						<span class="badge">Ú©Ø§ÙÙ‡ Ø±Ø§ÛŒÚ©Ø§</span>
+						<img src="/assets/img/work/raika_look.webp" alt="Ø·Ø±Ø§Ø­ÛŒ Ù…Ù†ÙˆÛŒ Ø¢Ù†Ù„Ø§ÛŒÙ† Ú©Ø§ÙÙ‡ Ø±Ø§ÛŒÚ©Ø§ ØªÙˆØ³Ø· Ø±Ø§Ú˜" width="600" height="328" loading="lazy" decoding="async">
+						<h3>Ø·Ø±Ø§Ø­ÛŒ Ø³Ø§ÛŒØª Ú©Ø§ÙÙ‡ â€” Ù…Ù†ÙˆÛŒ Ø¢Ù†Ù„Ø§ÛŒÙ†</h3>
+						<p>Ø·Ø±Ø§Ø­ÛŒ Ø³Ø§ÛŒØª Ú©Ø§ÙÙ‡ Ø±Ø§ÛŒÚ©Ø§Ø› Ø³Ø§Ø¯Ù‡â€ŒØªØ±ÛŒÙ† Ùˆ Ú©Ø§Ø±Ø¨Ø±Ø¯ÛŒâ€ŒØªØ±ÛŒÙ† Ø­Ø§Ù„Øª Ø³Ø§Ø®Øª Ø³Ø§ÛŒØª Ø¨Ø±Ø§ÛŒ Ú©Ø§ÙÙ‡ Ùˆ Ú©Ø³Ø¨â€ŒÙˆÚ©Ø§Ø±Ù‡Ø§ÛŒ Ú©ÙˆÚ†Ú©
+						</p>
+						<a class="pkg-link"
+							href="https://raikamenu.ir/"><button class="raj-btn">Ù…Ø´Ø§Ù‡Ø¯Ù‡ ÙˆØ¨Ø³Ø§ÛŒØª</button></a>
+					</article>
+					<article class="case-card reveal">
+						<span class="badge">Ù¾Ø±ÙˆÚ˜Ù‡ Ø³Ø§ÛŒØª Ø±ÙØªÛŒÙ†Ú¯</span>
+						<img src="/assets/img/work/rafting_look.webp" alt="ÙˆØ¨Ø³Ø§ÛŒØª Ù…Ø¹Ø±ÙÛŒ ØªÙˆØ± Ø±ÙØªÛŒÙ†Ú¯ Ø·Ø±Ø§Ø­ÛŒ Ø´Ø¯Ù‡ ØªÙˆØ³Ø· Ø±Ø§Ú˜"width="600" height="331" loading="lazy" decoding="async">
+						<h3>ÙˆØ¨Ø³Ø§ÛŒØª Ù…Ø¹Ø±ÙÛŒ Ùˆ Ù‡Ù…Ø§Ù‡Ù†Ú¯ÛŒ ØªÙˆØ± Ø±ÙØªÛŒÙ†Ú¯</h3>
+						<p>Ø§ÛŒÙ† ÙˆØ¨Ø³Ø§ÛŒØª Ø¨Ø§ Ù‡Ø¯Ù Ù…Ø¹Ø±ÙÛŒ ØªÛŒÙ… Ø±ÙØªÛŒÙ†Ú¯ Ù…Ø´ØªØ±ÛŒ Ùˆ Ù‡Ù…Ø§Ù‡Ù†Ú¯ÛŒ Ø¨Ø±Ú¯Ø²Ø§Ø±ÛŒ ØªÙˆØ± Ù‡Ø§ Ø³Ø§Ø®ØªÙ‡ Ø´Ø¯Ù‡ Ø§Ø³Øª.</p>
+						<a class="pkg-link"
+							href="https://raftingparsi.ir"><button class="raj-btn">Ù…Ø´Ø§Ù‡Ø¯Ù‡ ÙˆØ¨Ø³Ø§ÛŒØª</button></a>
+					</article>
+					<article class="case-card reveal">
+						<span class="badge">Ø¨Ø§Øº Ø±Ø³ØªÙˆØ±Ø§Ù† Ù‡Ù…ÛŒØ³Ø§</span>
+						<img src="/assets/img/work/hamisa_look.webp" alt="Ø·Ø±Ø§Ø­ÛŒ ÙˆØ¨Ø³Ø§ÛŒØª Ø¨Ø§Øº Ø±Ø³ØªÙˆØ±Ø§Ù† Ù‡Ù…ÛŒØ³Ø§ ØªÙˆØ³Ø· Ø±Ø§Ú˜" width="600" height="325" loading="lazy" decoding="async">
+						<h3>Ø·Ø±Ø§Ø­ÛŒ Ø³Ø§ÛŒØª Ø¨Ø§Øº Ø±Ø³ØªÙˆØ±Ø§Ù† Ù‡Ù…ÛŒØ³Ø§</h3>
+						<p>Ø·Ø±Ø§Ø­ÛŒ Ø³Ø§ÛŒØª Ø¨Ø§Øº Ø±Ø³ØªÙˆØ±Ø§Ù† Ø¨Ø§ Ù…Ù†ÙˆÛŒ Ø¢Ù†Ù„Ø§ÛŒÙ†ØŒ Ø¸Ø§Ù‡Ø± Ø³Ù†ØªÛŒ Ùˆ Ø³Ø±Ø¹Øª Ù…Ù†Ø§Ø³Ø¨ Ø¨Ø±Ø§ÛŒ Ú©Ø³Ø¨â€ŒÙˆÚ©Ø§Ø±Ù‡Ø§ÛŒ Ù…Ø­Ù„ÛŒ</p>
+						<a class="pkg-link"
+							href="https://hamisaesf.ir/"><button class="raj-btn">Ù…Ø´Ø§Ù‡Ø¯Ù‡ ÙˆØ¨Ø³Ø§ÛŒØª</button></a>
+					</article>
+				</div>
+				<p class="section-foot reveal"><a class="text-link" href="/work.html">Ù‡Ù…Ù‡Ù” Ù¾Ø±ÙˆÙ†Ø¯Ù‡â€ŒÙ‡Ø§ Ø¯Ø± ØµÙØ­Ù‡Ù”
+						Ù†Ù…ÙˆÙ†Ù‡â€ŒÚ©Ø§Ø±Ù‡Ø§</a></p>
+			</div>
+		</section>
+
+		<section class="section" aria-labelledby="problem-title">
+			<div class="container">
+				<div class="section-head reveal">
+					<p class="eyebrow">ÙˆØ¶Ø¹ÛŒØª Ø¢Ø´Ù†Ø§</p>
+					<h2 id="problem-title">Ø§Ú¯Ø± Ø´Ù…Ø§ Ù‡Ù… ÙˆØ¶Ø¹ÛŒØª Ø¢Ø´Ù†Ø§ Ùˆ Ù…Ø´Ø§Ø¨Ù‡ÛŒ Ø¯Ø§Ø±ÛŒØ¯ØŒ Ø¨Ø§ Ù…Ø§ Ù‡Ù…Ø±Ø§Ù‡ Ø´ÙˆÛŒØ¯</h2>
+					<p class="lead">Ø¨ÛŒØ´ØªØ± Ú©Ø³Ø¨â€ŒÙˆÚ©Ø§Ø±Ù‡Ø§ÛŒ Ú©ÙˆÚ†Ú© Ùˆ Ø±Ùˆ Ø¨Ù‡ Ø±Ø´Ø¯ØŒ Ù†Ù‡ Ù…Ø´Ú©Ù„ Ø¬Ø¯ÛŒÙ Â«Ù†Ø¯Ø§Ø´ØªÙ†Â»ØŒ Ú©Ù‡ Ù…Ø´Ú©Ù„ Â«Ù¾Ø±Ø§Ú©Ù†Ø¯Ú¯ÛŒÂ» Ø¯Ø§Ø±Ù†Ø¯.
+					</p>
+				</div>
+				<ul class="problems-grid">
+					<li class="problem-card reveal"><span class="tick" aria-hidden="true"></span>Ù‡ÙˆÛŒØª Ø¨ØµØ±ÛŒ Ù†Ø§Ù…Ù†Ø¸Ù… Ø§Ø³ØªØ›
+						Ù‡Ø± Ø§Ø¨Ø²Ø§Ø± ÛŒÚ© Ø±Ù†Ú¯ Ùˆ ÛŒÚ© Ø³Ø¨Ú©.</li>
+					<li class="problem-card reveal"><span class="tick" aria-hidden="true"></span>ÙˆØ¨â€ŒØ³Ø§ÛŒØª Ù‚Ø¯ÛŒÙ…ÛŒ Ø§Ø³Øª ÛŒØ§
+						Ø§ØµÙ„Ø§Ù‹ ÙˆØ¬ÙˆØ¯ Ù†Ø¯Ø§Ø±Ø¯.</li>
+					<li class="problem-card reveal"><span class="tick" aria-hidden="true"></span>Ù…Ø´ØªØ±ÛŒ Ø¯Ø§Ø±ÛŒØ¯ØŒ Ø§Ù…Ø§ Ø­Ø¶ÙˆØ±
+						Ø¯ÛŒØ¬ÛŒØªØ§Ù„ Ø¯Ø±Ø³Øª Ø´Ú©Ù„ Ù†Ú¯Ø±ÙØªÙ‡.</li>
+					<li class="problem-card reveal"><span class="tick" aria-hidden="true"></span>Ù…Ø­ØªÙˆØ§ØŒ Ø³Ø§ÛŒØª Ùˆ Ø´Ø¨Ú©Ù‡â€ŒÙ‡Ø§ÛŒ
+						Ø§Ø¬ØªÙ…Ø§Ø¹ÛŒ Ø§Ø² Ù‡Ù… Ø¬Ø¯Ø§ Ù‡Ø³ØªÙ†Ø¯.</li>
+					<li class="problem-card reveal"><span class="tick" aria-hidden="true"></span>Ú©Ø§Ø±Ù‡Ø§ÛŒ ØªÚ©Ø±Ø§Ø±ÛŒØŒ Ø²Ù…Ø§Ù†
+						Ø²ÛŒØ§Ø¯ÛŒ Ø§Ø² Ø´Ù…Ø§ Ùˆ ØªÛŒÙ…â€ŒØªØ§Ù† Ù…ÛŒâ€ŒÚ¯ÛŒØ±Ù†Ø¯.</li>
+					<li class="problem-card reveal"><span class="tick" aria-hidden="true"></span>Ù…Ø³ÛŒØ± Ù…Ø´Ø®ØµÛŒ Ø§Ø² Â«Ø¢Ø´Ù†Ø§ÛŒÛŒÂ»
+						ØªØ§ Â«Ù…Ø´ØªØ±ÛŒâ€ŒØ´Ø¯Ù†Â» ÙˆØ¬ÙˆØ¯ Ù†Ø¯Ø§Ø±Ø¯.</li>
+				</ul>
+				<blockquote class="quote-block reveal">
+					<p>ÙˆÙ‚ØªÛŒ ØªØµÙˆÛŒØ± Ø¨Ø±Ù†Ø¯ØŒ Ø§Ø¨Ø²Ø§Ø±Ù‡Ø§ Ùˆ Ù…Ø³ÛŒØ± Ø§Ø±ØªØ¨Ø§Ø· Ø¨Ø§ Ù…Ø´ØªØ±ÛŒ Ù‡Ø±Ú©Ø¯Ø§Ù… Ø±Ø§Ù‡ Ø®ÙˆØ¯Ø´Ø§Ù† Ø±Ø§ Ù…ÛŒâ€ŒØ±ÙˆÙ†Ø¯ØŒ Ø±Ø´Ø¯ Ù‡Ù… Ø³Ø®Øªâ€ŒØªØ±
+						Ù…ÛŒâ€ŒØ´ÙˆØ¯.</p>
+				</blockquote>
+				<p class="section-foot reveal" style="margin-top: 1.5rem;">
+					<a class="text-link" href="/services.html">Ø¨Ø¨ÛŒÙ†ÛŒØ¯ Ø±Ø§Ú˜ Ú†Ø·ÙˆØ± Ø§ÛŒÙ† Ù¾Ø±Ø§Ú©Ù†Ø¯Ú¯ÛŒâ€ŒÙ‡Ø§ Ø±Ø§ Ø­Ù„ Ù…ÛŒâ€ŒÚ©Ù†Ø¯</a>
+				</p>
+			</div>
+		</section>
+
+		<section class="section section--soft" aria-labelledby="view-title">
+			<div class="container viewpoint reveal">
+				<div>
+					<p class="eyebrow">Ø¯ÛŒØ¯Ú¯Ø§Ù‡ Ø±Ø§Ú˜</p>
+					<h2 id="view-title">Ø§ÙˆÙ„ Ù…Ø³Ø¦Ù„Ù‡ Ø±Ø§ Ù…ÛŒâ€ŒÙÙ‡Ù…ÛŒÙ…ØŒ Ø¨Ø¹Ø¯ Ø±Ø§Ù‡â€ŒØ­Ù„ Ù¾ÛŒØ´Ù†Ù‡Ø§Ø¯ Ù…ÛŒâ€ŒÚ©Ù†ÛŒÙ….</h2>
+				</div>
+				<p class="lead">Ø§ÙˆÙ„ Ú©Ø³Ø¨â€ŒÙˆÚ©Ø§Ø± Ø´Ù…Ø§ØŒ Ù…Ø®Ø§Ø·Ø¨â€ŒØªØ§Ù† Ùˆ Ù†Ù‚Ø·Ù‡â€ŒÛŒ ÙˆØ§Ù‚Ø¹ÛŒ Ù…Ø³Ø¦Ù„Ù‡ Ø±Ø§ Ù…ÛŒâ€ŒÙÙ‡Ù…ÛŒÙ…Ø› Ø¨Ø¹Ø¯ ØªØ±Ú©ÛŒØ¨ Ø¯Ø±Ø³ØªÛŒ Ø§Ø² Ù‡ÙˆÛŒØªØŒ
+					Ø­Ø¶ÙˆØ± Ø¯ÛŒØ¬ÛŒØªØ§Ù„ØŒ Ù…Ø­ØªÙˆØ§ØŒ Ø¬Ø³Øªâ€ŒÙˆØ¬Ùˆ ÛŒØ§ Ø³ÛŒØ³ØªÙ… Ø±Ø§ Ù¾ÛŒØ´Ù†Ù‡Ø§Ø¯ Ù…ÛŒâ€ŒÚ©Ù†ÛŒÙ…ØŒ Ù†Ù‡ Ø¨ÛŒØ´ØªØ±ØŒ Ù†Ù‡ Ú©Ù…ØªØ±</p>
+			</div>
+		</section>
+
+		<section class="section section--dark" aria-labelledby="frame-title-h">
+			<div class="container">
+				<div class="section-head reveal">
+					<p class="eyebrow eyebrow--on-dark">Ú†Ø§Ø±Ú†ÙˆØ¨ Ø§Ø®ØªØµØ§ØµÛŒ Ø±Ø§Ú˜</p>
+					<h2 id="frame-title-h">Ù‡ÙˆÛŒØªØŒ Ø­Ø¶ÙˆØ±ØŒ Ø³ÛŒØ³ØªÙ… Ùˆ Ø¨Ø¹Ø¯ Ø±Ø´Ø¯</h2>
+					<p class="lead lead--on-dark">Ú†Ù‡Ø§Ø± Ú¯Ø§Ù… Ø¨Ù‡â€ŒÙ‡Ù…â€ŒÙ¾ÛŒÙˆØ³ØªÙ‡: Ù‡Ø± Ø¨Ø®Ø´ØŒ Ø¨Ø®Ø´ Ø¨Ø¹Ø¯ÛŒ Ø±Ø§ Ù…Ù…Ú©Ù† Ù…ÛŒâ€ŒÚ©Ù†Ø¯ Ùˆ Ø±Ø´Ø¯ØŒ Ù†ØªÛŒØ¬Ù‡â€ŒÛŒ
+						Ù‡Ù…Ø§Ù‡Ù†Ú¯ÛŒ Ø¢Ù†â€ŒÙ‡Ø§Ø³Øª.</p>
+				</div>
+				<ol class="flow flow--band reveal">
+					<li class="flow-node">
+						<span class="flow-dot" aria-hidden="true"></span>
+						<p class="flow-term">Ù‡ÙˆÛŒØª</p>
+						<p class="flow-desc">Ú†Ù‡ Ù‡Ø³ØªÛŒØ¯ Ùˆ Ú†Ú¯ÙˆÙ†Ù‡ Ø´Ù†Ø§Ø®ØªÙ‡ Ù…ÛŒâ€ŒØ´ÙˆÛŒØ¯ØŸ</p>
+					</li>
+					<li class="flow-node">
+						<span class="flow-dot" aria-hidden="true"></span>
+						<p class="flow-term">Ø­Ø¶ÙˆØ±</p>
+						<p class="flow-desc">Ù…Ø®Ø§Ø·Ø¨ Ú†Ú¯ÙˆÙ†Ù‡ Ø´Ù…Ø§ Ø±Ø§ Ù¾ÛŒØ¯Ø§ Ùˆ Ø¯Ø±Ú© Ù…ÛŒâ€ŒÚ©Ù†Ø¯ØŸ</p>
+					</li>
+					<li class="flow-node">
+						<span class="flow-dot" aria-hidden="true"></span>
+						<p class="flow-term">Ø³ÛŒØ³ØªÙ…</p>
+						<p class="flow-desc">Ú©Ø§Ø±Ù‡Ø§ Ú†Ú¯ÙˆÙ†Ù‡ Ù…Ù†Ø¸Ù…â€ŒØªØ± Ùˆ Ú©Ù…â€ŒØ§ØµØ·Ú©Ø§Ú©â€ŒØªØ± Ù¾ÛŒØ´ Ù…ÛŒâ€ŒØ±ÙˆÙ†Ø¯ØŸ</p>
+					</li>
+					<li class="flow-node flow-node--end">
+						<span class="flow-dot" aria-hidden="true"></span>
+						<p class="flow-term">Ø±Ø´Ø¯</p>
+						<p class="flow-desc">Ù†ØªÛŒØ¬Ù‡â€ŒÛŒ Ù‡Ù…Ø§Ù‡Ù†Ú¯â€ŒØ´Ø¯Ù† Ø§ÛŒÙ† Ø¨Ø®Ø´â€ŒÙ‡Ø§</p>
+					</li>
+				</ol>
+			</div>
+		</section>
+
+		<section class="section" aria-labelledby="cap-title">
+			<div class="container">
+				<div class="section-head reveal">
+					<p class="eyebrow">Ø®Ø¯Ù…Ø§Øª</p>
+					<h2 id="cap-title">Ø³Ù‡ Ø³ØªÙˆÙ†ØŒ ÛŒÚ© Ø³ÛŒØ³ØªÙ… Ù…Ù†Ø³Ø¬Ù…</h2>
+					<p class="lead">Ø®Ø¯Ù…Ø§Øª Ø±Ø§Ú˜ ÙÙ‡Ø±Ø³ØªÛŒ Ù¾Ø±Ø§Ú©Ù†Ø¯Ù‡ Ø§Ø² Ø¯ÙˆØ§Ø²Ø¯Ù‡ Ú©Ø§Ø± Ù†ÛŒØ³ØªØ› Ø³Ù‡ Ø³ØªÙˆÙ†ÛŒ Ø§Ø³Øª Ú©Ù‡ Ù‡Ø±Ú©Ø¯Ø§Ù…ØŒ Ø³ØªÙˆÙ† Ø¨Ø¹Ø¯ÛŒ Ø±Ø§
+						Ù…Ù…Ú©Ù† Ù…ÛŒâ€ŒÚ©Ù†Ø¯.</p>
+				</div>
+				<div class="pillars-grid">
+					<article class="pillar-card reveal" id="pillar-identity">
+						<h3 class="pillar-name">Ù‡ÙˆÛŒØª</h3>
+						<p class="pillar-tag">Ú©Ø³Ø¨â€ŒÙˆÚ©Ø§Ø±ØªØ§Ù† ÙˆØ§Ø¶Ø­ Ùˆ Ù‚Ø§Ø¨Ù„â€ŒØªØ´Ø®ÛŒØµ Ø´ÙˆØ¯.</p>
+						<ul class="pillar-list">
+							<li>Ø¬Ù‡Øªâ€ŒØ¯Ù‡ÛŒ Ø¨Ø±Ù†Ø¯</li>
+							<li>Ù‡ÙˆÛŒØª Ø¨ØµØ±ÛŒ Ùˆ Ø¨Ø±Ù†Ø¯ÛŒÙ†Ú¯ Ú©Ø³Ø¨ Ùˆ Ú©Ø§Ø± Ú©ÙˆÚ†Ú©</li>
+							<li>Ø¨Ø§Ø²Ø·Ø±Ø§Ø­ÛŒ Ø¨Ø±Ù†Ø¯</li>
+							<li>Ø·Ø±Ø§Ø­ÛŒ Ù…Ø³ÛŒØ± Ø¨ØµØ±ÛŒ Ø´Ø¨Ú©Ù‡â€ŒÙ‡Ø§ÛŒ Ø§Ø¬ØªÙ…Ø§Ø¹ÛŒ</li>
+						</ul>
+
+					</article>
+					<article class="pillar-card reveal" id="pillar-presence">
+						<h3 class="pillar-name">Ø­Ø¶ÙˆØ±</h3>
+						<p class="pillar-tag">Ø¯Ø± Ù„Ø­Ø¸Ù‡â€ŒÛŒ Ù†ÛŒØ§Ø²ØŒ Ù¾ÛŒØ¯Ø§ Ùˆ Ø¯Ø±Ø³Øª ÙÙ‡Ù…ÛŒØ¯Ù‡ Ø´ÙˆÛŒØ¯.</p>
+						<ul class="pillar-list">
+							<li>Ø·Ø±Ø§Ø­ÛŒ Ùˆ ØªÙˆØ³Ø¹Ù‡ ÙˆØ¨â€ŒØ³Ø§ÛŒØª</li>
+							<li>ØªØ¬Ø±Ø¨Ù‡ Ùˆ Ø±Ø§Ø¨Ø· Ú©Ø§Ø±Ø¨Ø±ÛŒ</li>
+							<li>Ù…Ø­ØªÙˆØ§ÛŒ Ù¾Ø§ÛŒÙ‡ Ùˆ Ø²ÛŒØ±Ø³Ø§Ø®Øª Ù…Ø­ØªÙˆØ§</li>
+							<li>Ø¨Ù‡ÛŒÙ†Ù‡â€ŒØ³Ø§Ø²ÛŒ Ø¨Ø±Ø§ÛŒ Ø¬Ø³Øªâ€ŒÙˆØ¬Ùˆ</li>
+							<li>Ø¨Ù‡Ø¨ÙˆØ¯ Ù…Ø³ÛŒØ± ØªØ¨Ø¯ÛŒÙ„ Ù…Ø®Ø§Ø·Ø¨ Ø¨Ù‡ Ù…Ø´ØªØ±ÛŒ</li>
+						</ul>
+
+					</article>
+					<article class="pillar-card reveal" id="pillar-systems">
+						<h3 class="pillar-name">Ø³ÛŒØ³ØªÙ…</h3>
+						<p class="pillar-tag">Ú©Ø§Ø±Ù‡Ø§ÛŒ Ù¾Ø±Ø§Ú©Ù†Ø¯Ù‡ Ùˆ ØªÚ©Ø±Ø§Ø±ÛŒØŒ Ù…Ù†Ø¸Ù… Ùˆ Ø³Ø¨Ú© Ø´ÙˆÙ†Ø¯.</p>
+						<ul class="pillar-list">
+							<li>Ø«Ø¨Øª Ùˆ Ù¾ÛŒÚ¯ÛŒØ±ÛŒ Ø¯Ø±Ø®ÙˆØ§Ø³Øªâ€ŒÙ‡Ø§</li>
+							<li>Ù…Ø¯ÛŒØ±ÛŒØª Ø³Ø§Ø¯Ù‡ Ø³Ø±Ù†Ø®â€ŒÙ‡Ø§ Ùˆ Ù…Ø´ØªØ±ÛŒâ€ŒÙ‡Ø§</li>
+							<li>Ø§ØªØµØ§Ù„ Ø§Ø¨Ø²Ø§Ø±Ù‡Ø§</li>
+							<li>Ø§ØªÙˆÙ…Ø§Ø³ÛŒÙˆÙ† ÙØ±Ø§ÛŒÙ†Ø¯Ù‡Ø§ÛŒ ØªÚ©Ø±Ø§Ø±ÛŒ</li>
+							<li>Ø§Ø¨Ø²Ø§Ø±Ù‡Ø§ÛŒ Ø¯Ø§Ø®Ù„ÛŒ Ø³Ø¨Ú©</li>
+							<li>Ø¯Ø³ØªÛŒØ§Ø±Ù‡Ø§ Ùˆ Ø±Ø§Ù‡Ú©Ø§Ø±Ù‡Ø§ÛŒ Ù‡ÙˆØ´Ù…Ù†Ø¯ØŒ ÙÙ‚Ø· Ø¯Ø± ØµÙˆØ±Øª ØªÙ†Ø§Ø³Ø¨ Ø¨Ø§ Ù…Ø³Ø¦Ù„Ù‡</li>
+						</ul>
+						<p class="pillar-note">Ù‡ÙˆØ´ Ù…ØµÙ†ÙˆØ¹ÛŒ ØªÙˆØ§Ù†Ø§ÛŒÛŒÙ Ø¯Ø§Ø®Ù„ Ø§ÛŒÙ† Ø³ØªÙˆÙ† Ø§Ø³ØªØŒ Ù†Ù‡ ÙˆÛŒØªØ±ÛŒÙ† Ø¨Ø±Ù†Ø¯.</p>
+					</article>
+				</div>
+				<p class="section-foot reveal">
+					<a class="text-link" href="/services.html">Ø¬Ø²Ø¦ÛŒØ§Øª Ù‡Ø± Ø³ØªÙˆÙ† Ø±Ø§ Ø¯Ø± ØµÙØ­Ù‡Ù” Ø®Ø¯Ù…Ø§Øª Ø¨Ø¨ÛŒÙ†ÛŒØ¯</a>
+					<a class="text-link" href="/cafe-restaurant.html">Ù†Ù…ÙˆÙ†Ù‡â€ŒØ§ÛŒ Ø§Ø² Ø±Ø§Ù‡Ú©Ø§Ø± ØªØ®ØµØµÛŒ Ø¨Ø±Ø§ÛŒ ÛŒÚ© ØµÙ†Ø¹Øª</a>
+				</p>
+			</div>
+		</section>
+
+		<section class="section section--soft" aria-labelledby="pkg-title">
+			<div class="container">
+				<div class="section-head reveal">
+					<p class="eyebrow">Ø¨Ø³ØªÙ‡â€ŒÙ‡Ø§ÛŒ Ù‡Ù…Ú©Ø§Ø±ÛŒ</p>
+					<h2 id="pkg-title">Ú†Ù‡Ø§Ø± Ø³Ø·Ø­ Ù‡Ù…Ú©Ø§Ø±ÛŒØŒ Ø¨Ø±Ø§ÛŒ Ú†Ù‡Ø§Ø± Ù…Ø±Ø­Ù„Ù‡ Ø§Ø² Ø±Ø´Ø¯</h2>
+					<p class="lead">Ø§Ø² ÛŒÚ© Ø´Ø±ÙˆØ¹ Ø¬Ù…Ø¹â€ŒÙˆØ¬ÙˆØ± ØªØ§ Ù‡Ù…Ø±Ø§Ù‡ÛŒ Ø¨Ù„Ù†Ø¯Ù…Ø¯ØªØ› Ù‡Ø± Ø³Ø·Ø­ Ø¨Ø±Ø§ÛŒ Ù…Ø±Ø­Ù„Ù‡â€ŒØ§ÛŒ Ù…Ø´Ø®Øµ Ø§Ø² Ú©Ø³Ø¨â€ŒÙˆÚ©Ø§Ø± Ø§Ø³Øª.
+					</p>
+				</div>
+				<div class="pkg-grid">
+					<article class="pkg-card reveal">
+						<h3 class="pkg-name">Ø´Ø±ÙˆØ¹</h3>
+						<p class="pkg-pos">Ø¨Ø±Ø§ÛŒ Ú©Ø³Ø¨â€ŒÙˆÚ©Ø§Ø±Ù‡Ø§ÛŒ Ú©ÙˆÚ†Ú©ÛŒ Ú©Ù‡ Ù…ÛŒâ€ŒØ®ÙˆØ§Ù‡Ù†Ø¯ Ø¨Ø§ ÛŒÚ© Ø¯Ø§Ù…Ù†Ù‡â€ŒÛŒ Ù…ØªÙ…Ø±Ú©Ø² Ùˆ Ú©Ø§Ø±Ø¨Ø±Ø¯ÛŒØŒ
+							Ø­Ø±ÙÙ‡â€ŒØ§ÛŒâ€ŒØªØ± Ø¯ÛŒØ¯Ù‡ Ø´ÙˆÙ†Ø¯.</p>
+						<p class="pkg-price">Û±Û¸Ù«Û¹ Ù…ÛŒÙ„ÛŒÙˆÙ† ØªÙˆÙ…Ø§Ù†</p>
+						<p class="pkg-duration">Ø­Ø¯ÙˆØ¯ Û· ØªØ§ Û±Û´ Ø±ÙˆØ² Ú©Ø§Ø±ÛŒ</p>
+						<a class="pkg-link" href="/packages.html#start">Ø¬Ø²Ø¦ÛŒØ§Øª Ùˆ Ù…ÙˆØ§Ø±Ø¯ Ø´Ø§Ù…Ù„</a>
+					</article>
+					<article class="pkg-card reveal">
+						<h3 class="pkg-name">Ø±Ø´Ø¯</h3>
+						<p class="pkg-pos">Ø¨Ø±Ø§ÛŒ Ú©Ø³Ø¨â€ŒÙˆÚ©Ø§Ø± ÙØ¹Ø§Ù„ÛŒ Ú©Ù‡ Ø¨Ù‡ Ø­Ø¶ÙˆØ± Ø¯ÛŒØ¬ÛŒØªØ§Ù„ Ù‡Ù…Ø§Ù‡Ù†Ú¯â€ŒØªØ± Ùˆ Ø¬Ø¯ÛŒâ€ŒØªØ± Ù†ÛŒØ§Ø² Ø¯Ø§Ø±Ø¯.</p>
+						<p class="pkg-price">Û²Û¹Ù«Û¹ Ù…ÛŒÙ„ÛŒÙˆÙ† ØªÙˆÙ…Ø§Ù†</p>
+						<p class="pkg-duration">Ø­Ø¯ÙˆØ¯ Û² ØªØ§ Û³ Ù‡ÙØªÙ‡</p>
+						<a class="pkg-link" href="/packages.html#growth">Ø¬Ø²Ø¦ÛŒØ§Øª Ùˆ Ù…ÙˆØ§Ø±Ø¯ Ø´Ø§Ù…Ù„</a>
+					</article>
+					<article class="pkg-card reveal">
+						<h3 class="pkg-name">ØªÙˆØ³Ø¹Ù‡</h3>
+						<p class="pkg-pos">Ø¨Ø±Ø§ÛŒ Ú©Ø³Ø¨â€ŒÙˆÚ©Ø§Ø±ÛŒ Ú©Ù‡ Ø¨Ù‡ Ø¨Ø§Ø²Ø·Ø±Ø§Ø­ÛŒ Ø¹Ù…ÛŒÙ‚â€ŒØªØ± Ùˆ Ù¾Ø§ÛŒÙ‡â€ŒÛŒ Ø¯ÛŒØ¬ÛŒØªØ§Ù„ Ø¬Ø¯ÛŒâ€ŒØªØ± Ù†ÛŒØ§Ø² Ø¯Ø§Ø±Ø¯.</p>
+						<p class="pkg-price">ÛµÛµÙ«Û¹ Ù…ÛŒÙ„ÛŒÙˆÙ† ØªÙˆÙ…Ø§Ù†</p>
+						<p class="pkg-duration">Ø­Ø¯ÙˆØ¯ Û³ ØªØ§ Ûµ Ù‡ÙØªÙ‡</p>
+						<a class="pkg-link" href="/packages.html#develop">Ø¬Ø²Ø¦ÛŒØ§Øª Ùˆ Ù…ÙˆØ§Ø±Ø¯ Ø´Ø§Ù…Ù„</a>
+					</article>
+					<article class="pkg-card reveal">
+						<h3 class="pkg-name">Ù‡Ù…Ø±Ø§Ù‡ÛŒ</h3>
+						<p class="pkg-pos">Ø¨Ø±Ø§ÛŒ Ú©Ø³Ø¨â€ŒÙˆÚ©Ø§Ø± Ø±Ùˆ Ø¨Ù‡ Ø±Ø´Ø¯ÛŒ Ú©Ù‡ Ú†Ù†Ø¯ Ù…Ø³Ø¦Ù„Ù‡â€ŒÛŒ Ø¨Ù‡â€ŒÙ‡Ù…â€ŒÙ¾ÛŒÙˆØ³ØªÙ‡ Ø¯Ø§Ø±Ø¯ Ùˆ ÛŒÚ© Ù…Ø³ÛŒØ± Ù…Ù†Ø³Ø¬Ù… Ùˆ
+							Ù…Ø±Ø­Ù„Ù‡â€ŒØ¨Ù‡â€ŒÙ…Ø±Ø­Ù„Ù‡ Ù…ÛŒâ€ŒØ®ÙˆØ§Ù‡Ø¯.</p>
+						<p class="pkg-price">Ø´Ø±ÙˆØ¹ Ø§Ø² Û¹Û¹Ù«Û¹ Ù…ÛŒÙ„ÛŒÙˆÙ† ØªÙˆÙ…Ø§Ù†</p>
+						<p class="pkg-duration">Ù…Ø¹Ù…ÙˆÙ„Ø§Ù‹ Ø¨ÛŒÙ† Û² ØªØ§ Û³ Ù…Ø§Ù‡ØŒ Ø¨Ø³ØªÙ‡ Ø¨Ù‡ Ù¾Ø±ÙˆÚ˜Ù‡</p>
+						<a class="pkg-link" href="/packages.html#partner">Ø¬Ø²Ø¦ÛŒØ§Øª Ùˆ Ù…ÙˆØ§Ø±Ø¯ Ø´Ø§Ù…Ù„</a>
+						Ø§Ú¯Ø± Ù‡Ù†ÙˆØ² ÙˆØ¨â€ŒØ³Ø§ÛŒØª Ù†Ø¯Ø§Ø±ÛŒØ¯ØŒ Ø§Ù‚Ø¯Ø§Ù… Ú©Ù†ÛŒØ¯ <a href="/packages.html#start">Â«Ø´Ø±ÙˆØ¹Â»</a>
+					</article>
+				</div>
+				<div class="guide-box reveal" role="note">
+					<p class="guide-title">Ú©Ø¯Ø§Ù… Ø³Ø·Ø­ Ø¨Ø±Ø§ÛŒ Ø´Ù…Ø§Ø³ØªØŸ</p>
+					<p>Ø§Ú¯Ø± Ù‡Ù†ÙˆØ² ÙˆØ¨â€ŒØ³Ø§ÛŒØª Ù†Ø¯Ø§Ø±ÛŒØ¯ØŒ Ø§Ø² Â«Ø´Ø±ÙˆØ¹Â» Ø§Ú¯Ø± Ø­Ø¶ÙˆØ± ÙØ¹Ø§Ù„ Ø§Ù…Ø§ Ù¾Ø±Ø§Ú©Ù†Ø¯Ù‡ Ø¯Ø§Ø±ÛŒØ¯ØŒ Â«Ø±Ø´Ø¯Â» Ø§Ú¯Ø± Ø¨Ù‡ Ø¨Ø§Ø²Ø·Ø±Ø§Ø­ÛŒ Ø¬Ø¯ÛŒ
+						Ø±Ø³ÛŒØ¯Ù‡â€ŒØ§ÛŒØ¯ØŒ Â«ØªÙˆØ³Ø¹Ù‡Â» Ùˆ Ø§Ú¯Ø± Ú†Ù†Ø¯ Ù…Ø³Ø¦Ù„Ù‡â€ŒÛŒ Ø¨Ù‡â€ŒÙ‡Ù…â€ŒÙ¾ÛŒÙˆØ³ØªÙ‡ Ø¯Ø§Ø±ÛŒØ¯ØŒ Â«Ù‡Ù…Ø±Ø§Ù‡ÛŒÂ»</p>
+				</div>
+			</div>
+		</section>
+
+		<section class="section section--soft" aria-labelledby="proc-title">
+			<div class="container">
+				<div class="section-head reveal">
+					<p class="eyebrow">ÙØ±Ø¢ÛŒÙ†Ø¯</p>
+					<h2 id="proc-title">ÙØ±Ø¢ÛŒÙ†Ø¯ÛŒ Ø¢Ø±Ø§Ù…ØŒ Ø´ÙØ§Ù Ùˆ ØªÚ©Ø±Ø§Ø±Ø´ÙˆÙ†Ø¯Ù‡</h2>
+				</div>
+				<ol class="steps-row">
+					<li class="step reveal"><span class="step-num">Û±</span>Ø´Ù†Ø§Ø®Øª</li>
+					<li class="step reveal"><span class="step-num">Û²</span>Ø¨Ø±Ø±Ø³ÛŒ</li>
+					<li class="step reveal"><span class="step-num">Û³</span>Ø·Ø±Ø§Ø­ÛŒ</li>
+					<li class="step reveal"><span class="step-num">Û´</span>Ø³Ø§Ø®Øª</li>
+					<li class="step reveal"><span class="step-num">Ûµ</span>Ø§ØªØµØ§Ù„</li>
+					<li class="step reveal"><span class="step-num">Û¶</span>Ø¨Ù‡Ø¨ÙˆØ¯</li>
+				</ol>
+				<p class="section-foot reveal"><a class="text-link" href="/process.html">Ø¬Ø²Ø¦ÛŒØ§Øª ÙØ±Ø¢ÛŒÙ†Ø¯ Ø±Ø§Ú˜</a></p>
+			</div>
+		</section>
+
+		<section class="section" aria-labelledby="about-title">
+			<div class="container about-split">
+				<div class="reveal">
+					<p class="eyebrow">Ø¯Ø±Ø¨Ø§Ø±Ù‡ Ø±Ø§Ú˜</p>
+					<h2 id="about-title">ÛŒÚ© ØªÛŒÙ… Ú©ÙˆÚ†Ú©ØŒ Ø¬Ø¯ÛŒ</h2>
+					<p class="lead">Ø±Ø§Ú˜ Ø§Ø² ÛŒÚ© ØªÛŒÙ… Ú©ÙˆÚ†Ú© Ø¯Ø§Ù†Ø´Ú¯Ø§Ù‡ÛŒ Ø´Ø±ÙˆØ¹ Ø´Ø¯Ù‡ Ùˆ Ø¨Ø§ Ù¾Ø±ÙˆÚ˜Ù‡â€ŒÙ‡Ø§ÛŒ ÙˆØ§Ù‚Ø¹ÛŒ Ùˆ Ø¢Ø²Ù…Ø§ÛŒØ´â€ŒÙ‡Ø§ÛŒ Ø¯Ø§Ø®Ù„ÛŒ Ø±Ø´Ø¯
+						Ù…ÛŒâ€ŒÚ©Ù†Ø¯. Ú©ÙˆÚ†Ú© Ø¨ÙˆØ¯Ù† ÛŒØ¹Ù†ÛŒ ØªØµÙ…ÛŒÙ…â€ŒÙ‡Ø§ÛŒ Ø³Ø±ÛŒØ¹â€ŒØªØ±ØŒ ØªÙˆØ¬Ù‡ Ø¨ÛŒØ´ØªØ± Ùˆ ØªØ¹Ù‡Ø¯ ÙˆØ§Ù‚Ø¹ÛŒ Ø¨Ù‡ Ù†ØªÛŒØ¬Ù‡.</p>
+					<div class="cta-row"><a class="btn btn--ghost" href="/about.html">Ø¢Ø´Ù†Ø§ÛŒÛŒ Ø¨Ø§ Ø±Ø§Ú˜</a></div>
+				</div>
+				<div class="about-panel reveal" aria-hidden="true">
+					<img src="/assets/img/raj-wordmark.png" alt="Ù„ÙˆÚ¯ÙˆÛŒ Ù†ÙˆØ´ØªØ§Ø±ÛŒ Ø±Ø§Ú˜" loading="lazy" width="4321" height="4321">
+				</div>
+			</div>
+		</section>
+
+		<section class="section section--dark cta-final" aria-labelledby="cta-title">
+			<div class="container reveal">
+				<h2 id="cta-title">Ù…Ø³Ø¦Ù„Ù‡ Ú©Ø³Ø¨â€ŒÙˆÚ©Ø§Ø±ØªØ§Ù† Ø±Ø§ Ø¨Ø§ Ù…Ø§ Ø¯Ø± Ù…ÛŒØ§Ù† Ø¨Ú¯Ø°Ø§Ø±ÛŒØ¯</h2>
+				<p class="lead lead--on-dark">ÛŒÚ© Ú¯ÙØªâ€ŒÙˆÚ¯ÙˆÛŒ Ú©ÙˆØªØ§Ù‡ Ú©Ø§ÙÛŒ Ø§Ø³Øª ØªØ§ Ø¨ÙÙ‡Ù…ÛŒÙ… Ú†Ø·ÙˆØ± Ù…ÛŒâ€ŒØªÙˆØ§Ù†ÛŒÙ… Ú©Ù…Ú© Ú©Ù†ÛŒÙ…Ø› Ø­ØªÛŒ Ø§Ú¯Ø±
+					Ù†ØªÛŒØ¬Ù‡ Ø§ÛŒÙ† Ø¨Ø§Ø´Ø¯ Ú©Ù‡ Ø§Ù„Ø§Ù† Ø¨Ù‡ Ù…Ø§ Ù†ÛŒØ§Ø² Ù†Ø¯Ø§Ø±ÛŒØ¯.</p>
+				<div class="cta-row">
+					<a class="btn btn--primary" href="/contact.html">Ø¨Ø±Ø§ÛŒ Ø¨Ø±Ø±Ø³ÛŒ Ù¾Ø±ÙˆÚ˜Ù‡ Ù¾ÛŒØ§Ù… Ø¨Ø¯Ù‡ÛŒØ¯</a>
+					<a class="btn btn--light-ghost" href="/packages.html">Ø¯ÛŒØ¯Ù† Ø¨Ø³ØªÙ‡â€ŒÙ‡Ø§</a>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container footer-grid">
+			<div class="footer-brand">
+				<img src="/assets/img/raj-mark.png" alt="Ù„ÙˆÚ¯ÙˆÛŒ Ø±Ø§Ú˜" width="50" height="50" loading="lazy">
+				<p class="footer-line">Ø±Ø§Ú˜ (RAJ) â€” Ø§Ø² Ø´Ù†Ø§Ø®Øª Ù…Ø³Ø¦Ù„Ù‡ ØªØ§ Ø§Ø¬Ø±Ø§ÛŒ Ø±Ø§Ù‡Ú©Ø§Ø±</p>
+				<p class="footer-sub">Ø§Ø³ØªÙˆØ¯ÛŒÙˆÛŒ Ø±Ø§Ù‡Ú©Ø§Ø±Ù‡Ø§ÛŒ Ú©Ø³Ø¨â€ŒÙˆÚ©Ø§Ø±</p>
+			</div>
+			<nav class="footer-nav" aria-label="Ù†Ø§ÙˆØ¨Ø±ÛŒ Ù¾Ø§Ù†ÙˆØ´Øª">
+				<p class="footer-title">ØµÙØ­Ù‡â€ŒÙ‡Ø§</p>
+				<ul>
+					<li><a href="/">Ø®Ø§Ù†Ù‡</a></li>
+					<li><a href="/services.html">Ø®Ø¯Ù…Ø§Øª</a></li>
+					<li><a href="/packages.html">Ù‡Ù…Ú©Ø§Ø±ÛŒ / Ø¨Ø³ØªÙ‡â€ŒÙ‡Ø§</a></li>
+					<li><a href="/work.html">Ù†Ù…ÙˆÙ†Ù‡â€ŒÚ©Ø§Ø±Ù‡Ø§</a></li>
+					<li><a href="/process.html">ÙØ±Ø¢ÛŒÙ†Ø¯</a></li>
+					<li><a href="/blog.html">ÙˆØ¨Ù„Ø§Ú¯</a></li>
+					<li><a href="/playground.html">Ø¨Ø§Ø²ÛŒâ€ŒØ®Ø§Ù†Ù‡</a></li>
+					<li><a href="/about.html">Ø¯Ø±Ø¨Ø§Ø±Ù‡ Ø±Ø§Ú˜</a></li>
+					<li><a href="/contact.html">ØªÙ…Ø§Ø³</a></li>
+				</ul>
+			</nav>
+			<div class="footer-contact">
+				<p class="footer-title">Ø§Ø±ØªØ¨Ø§Ø·</p>
+				<p><a class="ltr" href="mailto:rajteam.co@gmail.com" dir="ltr">rajteam.co@gmail.com</a></p>
+				<p><a href="/privacy.html">Ø­Ø±ÛŒÙ… Ø®ØµÙˆØµÛŒ</a></p>
+				<p><a href="/contact.html">ÙØ±Ù… ØªÙ…Ø§Ø³</a></p>
+			</div>
+		</div>
+		<div class="container footer-bottom">
+			<p>Â© Û±Û´Û°Ûµ Ø±Ø§Ú˜ â€” ØªÙ…Ø§Ù…ÛŒ Ø­Ù‚ÙˆÙ‚ Ù…Ø­ÙÙˆØ¸ Ø§Ø³Øª.</p>
+		</div>
+	</footer>
+
+	<div class="raj-dock" data-raj-dock>
+		<div class="raj-dock__rail">
+
+			<button
+      class="raj-dock__handle"
+      type="button"
+      aria-expanded="false"
+      aria-controls="raj-dock-list"
+      aria-label="Ù†Ù…Ø§ÛŒØ´ Ø±Ø§Ù‡â€ŒÙ‡Ø§ÛŒ Ø§Ø±ØªØ¨Ø§Ø·ÛŒ"
+      data-raj-dock-toggle
+    >
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M8 10l4 4 4-4"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"/>
+      </svg>
+    </button>
+
+			<ul class="raj-dock__list" id="raj-dock-list" aria-label="Ø±Ø§Ù‡â€ŒÙ‡Ø§ÛŒ Ø§Ø±ØªØ¨Ø§Ø·ÛŒ">
+
+				<!-- CALL -->
+				<li class="raj-dock__item">
+					<a class="raj-dock__btn raj-dock__btn--call" href="tel:+989135850931"
+						aria-label="ØªÙ…Ø§Ø³ ØªÙ„ÙÙ†ÛŒ Ø¨Ø§ 09135850931">
+						<span class="raj-dock__ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <path
+                d="M6.6 3h2.2l1.6 4-2 1.4a11.4 11.4 0 0 0 5.2 5.2l1.4-2 4 1.6v2.2A2.6 2.6 0 0 1 16.4 18 13.4 13.4 0 0 1 5 6.6 2.6 2.6 0 0 1 6.6 3Z"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </span>
+						<span class="raj-dock__text">
+            <span class="raj-dock__label">ØªÙ…Ø§Ø³</span>
+						<span class="raj-dock__meta" dir="ltr">09135850931</span>
+						</span>
+					</a>
+				</li>
+
+				<!-- TELEGRAM -->
+				<li class="raj-dock__item">
+					<a class="raj-dock__btn raj-dock__btn--tg" href="https://t.me/rajteamco" target="_blank"
+						rel="noopener noreferrer nofollow" aria-label="Ú¯ÙØªÚ¯Ùˆ Ø¯Ø± ØªÙ„Ú¯Ø±Ø§Ù… Ø¨Ø§ rajteamco">
+						<span class="raj-dock__ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <path
+                d="M21.5 4.3 2.9 11.2c-1 .4-1 1 .1 1.3l4.6 1.4 1.8 5.5c.2.6.4.8.9.4l2.6-1.9 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-14.6c.2-1.1-.5-1.6-1.6-1.7ZM8.6 14.6l9.2-5.8c.4-.3.8-.1.5.2l-7.8 7.1-.3 3.3-1.6-4.8Z"
+                fill="currentColor"
+              />
+            </svg>
+          </span>
+						<span class="raj-dock__text">
+            <span class="raj-dock__label">ØªÙ„Ú¯Ø±Ø§Ù…</span>
+						<span class="raj-dock__meta" dir="ltr">@rajteamco</span>
+						</span>
+					</a>
+				</li>
+
+				<!-- INSTAGRAM -->
+				<li class="raj-dock__item">
+					<a class="raj-dock__btn raj-dock__btn--ig" href="https://instagram.com/rajteamco" target="_blank"
+						rel="noopener noreferrer nofollow" aria-label="Ø§ÛŒÙ†Ø³ØªØ§Ú¯Ø±Ø§Ù… rajteamco">
+						<span class="raj-dock__ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <path
+                d="M12 3.6c2.7 0 3 0 4.1.1 1 0 1.6.2 2 .4.5.2.9.5 1.3.9.4.4.7.8.9 1.3.2.4.4 1 .4 2 .1 1.1.1 1.4.1 4.1s0 3-.1 4.1c0 1-.2 1.6-.4 2-.2.5-.5.9-.9 1.3-.4.4-.8.7-1.3.9-.4.2-1 .4-2 .4-1.1.1-1.4.1-4.1.1s-3 0-4.1-.1c-1 0-1.6-.2-2-.4-.5-.2-.9-.5-1.3-.9-.4-.4-.7-.8-.9-1.3-.2-.4-.4-1-.4-2C3.6 15 3.6 14.7 3.6 12s0-3 .1-4.1c0-1 .2-1.6.4-2 .2-.5.5-.9.9-1.3.4-.4.8-.7 1.3-.9.4-.2 1-.4 2-.4C9 3.6 9.3 3.6 12 3.6Zm0 3.6a4.8 4.8 0 1 0 0 9.6 4.8 4.8 0 0 0 0-9.6Zm0 7.9a3.1 3.1 0 1 1 0-6.2 3.1 3.1 0 0 1 0 6.2Zm6.1-8.1a1.1 1.1 0 1 1-2.3 0 1.1 1.1 0 0 1 2.3 0Z"
+                fill="currentColor"
+              />
+            </svg>
+          </span>
+						<span class="raj-dock__text">
+            <span class="raj-dock__label">Ø§ÛŒÙ†Ø³ØªØ§Ú¯Ø±Ø§Ù…</span>
+						<span class="raj-dock__meta" dir="ltr">@rajteamco</span>
+						</span>
+					</a>
+				</li>
+
+			</ul>
+		</div>
+	</div>
+	<script src="/assets/js/raj-contact-dock.js" defer></script>
+	<script src="/raj-chatbot/chatbot.js" defer data-dock-aware="false" data-bottom="60"></script>
+	<script src="/assets/js/main.js" defer></script>
+	<!-- Google tag (gtag.js) -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-MGMPC3VVZY"></script>
+	<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag(){dataLayer.push(arguments);}
+		gtag('js', new Date());
+		gtag('config', 'G-MGMPC3VVZY');
+	</script>
+</body>
+
+</html>
+
+===== SOURCE HTACCESS =====
+
+# ==========================================
+# RAJTM - HTTPS, Canonical Host & Redirects
+# ==========================================
+
+RewriteEngine On
+
+
+# ------------------------------------------
+# A3 - Direct legacy demo redirects
+# ------------------------------------------
+
+RewriteRule ^demos/raj-marmar/?$ https://rajtm.ir/demos/marmar/ [R=301,L,NE]
+RewriteRule ^demos/mobile-store/?$ https://rajtm.ir/demos/arka-phone/ [R=301,L,NE]
+
+
+# ------------------------------------------
+# 1. Force HTTPS + non-www
+# ------------------------------------------
+
+RewriteCond %{HTTP_HOST} ^www\.rajtm\.ir$ [NC,OR]
+RewriteCond %{HTTPS} !=on
+RewriteRule ^ https://rajtm.ir%{REQUEST_URI} [R=301,L,NE]
+
+# ------------------------------------------
+# 2. Remove index.html from URLs
+# ------------------------------------------
+
+RewriteCond %{THE_REQUEST} \s/+(.*/)?index\.html(?:[\s?]) [NC]
+RewriteRule ^(.*/)?index\.html$ /$1 [R=301,L,NE]
+
+# ------------------------------------------
+# 3. Legacy demo redirects
+# ------------------------------------------
+
+RewriteRule ^demos/mehrgan-pharmacy/?$ /demos/darokhaneh/ [R=301,L]
+RewriteRule ^demos/charkh-gel/?$ /demos/pottery/ [R=301,L]
+RewriteRule ^demos/noir-mafia/?$ /demos/mafia/ [R=301,L]
+RewriteRule ^demos/ivan-kohan/?$ /demos/ivan/ [R=301,L]
+RewriteRule ^demos/elora/?$ /demos/elora-beauty/ [R=301,L]
+RewriteRule ^demos/shokoufe-khane/?$ /demos/shekofeh/ [R=301,L]
+RewriteRule ^demos/mobile/?$ /demos/arka-phone/ [R=301,L]
+RewriteRule ^demos/atari/?$ /demos/risheh/ [R=301,L]
+RewriteRule ^demos/jastokhiz/?$ /demos/kid-learning/ [R=301,L]
+RewriteRule ^demos/gaming-shop/?$ /demos/voltage/ [R=301,L]
+RewriteRule ^demos/coffee/?$ /demos/roastkhaneh/ [R=301,L]
+RewriteRule ^demos/khaneh/?$ /demos/khanehno/ [R=301,L]
+
+# ------------------------------------------
+# 4. Legacy demo URLs without active pages
+# ------------------------------------------
+
+RewriteRule ^demos/nocturne/?$ /work.html [R=301,L]
+RewriteRule ^demos/kaghaz/?$ /work.html [R=301,L]
+RewriteRule ^demos/boresh-grooming/?$ /work.html [R=301,L]
+RewriteRule ^demos/?$ /work.html [R=301,L]
+
+# ------------------------------------------
+# 5. Ambra legacy URLs
+# ------------------------------------------
+
+RewriteRule ^demos/ambra-eyewear/shop\.html/?$ /demos/ambra/ [R=301,L]
+RewriteRule ^demos/ambra-eyewear/?$ /demos/ambra/ [R=301,L]
+
+# ------------------------------------------
+# 6. Other legacy and duplicate URLs
+# ------------------------------------------
+
+RewriteRule ^demos/nabz/nabz/?$ /demos/nabz/ [R=301,L]
+
+# ------------------------------------------
+# 7. Additional 404 legacy URL corrections
+# ------------------------------------------
+
+# ------------------------------------------
+# 8. Blog routing
+# ------------------------------------------
+
+RewriteRule ^blog\.html$ blog.php [L]
+
+# ==========================================
+# 9. Static asset caching
+# ==========================================
+
+<IfModule mod_expires.c>
+    ExpiresActive On
+
+    ExpiresByType image/webp "access plus 1 year"
+    ExpiresByType image/png "access plus 1 year"
+    ExpiresByType image/jpeg "access plus 1 year"
+    ExpiresByType image/svg+xml "access plus 1 year"
+
+    ExpiresByType text/css "access plus 1 month"
+    ExpiresByType application/javascript "access plus 1 month"
+
+    ExpiresByType font/woff2 "access plus 1 year"
+</IfModule>
+
+===== INDEX DEPENDENCIES =====
+<link rel="canonical" href="https://rajtm.ir/">
+<link rel="icon" type="image/png" href="/assets/img/raj-mark.png" width="50" height="50">
+<link rel="preload" href="/assets/fonts/vazirmatn-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/style.css">
+<link rel="stylesheet" href="/assets/css/raj-contact-dock.css" media=" print" onload="this.media='all'">
+<script type="application/ld+json">
+<a class="skip-link" href="#content">پرش به محتوا</a>
+<a class="brand" href="/" aria-label="راژ — صفحهٔ خانه">
+<img src="/assets/img/raj-mark.png" alt="لوگوی راژ" width="50" height="50" class="brand-mark">
+<li><a href="/" aria-current="page">خانه</a></li>
+<li><a href="/services.html">خدمات</a></li>
+<li><a href="/packages.html">همکاری / بسته‌ها</a></li>
+<li><a href="/work.html">نمونه‌کارها</a></li>
+<li><a href="/process.html">فرآیند</a></li>
+<li><a href="/blog.html">وبلاگ</a></li>
+<li><a href="/playground.html">بازی‌خانه</a></li>
+<li><a href="/about.html">درباره راژ</a></li>
+<li><a href="/contact.html">تماس</a></li>
+<a class="btn btn--primary btn--sm nav-cta--panel" href="/contact.html">شروع گفت‌وگو</a>
+<a class="btn btn--primary btn--sm nav-cta--header" href="/contact.html">شروع گفت‌وگو</a>
+<a class="btn btn--primary" href="/contact.html">شروع یک گفت‌وگو</a>
+<a class="btn btn--ghost" href="/packages.html">دیدن بسته‌های همکاری</a>
+<p class="hero-note">آسیب‌شناسی، تحلیل و <a href="/services.html">طراحی مدل کسب‌وکار</a> شما با ما
+<img src="/assets/img/work/raika_look.webp" alt="طراحی منوی آنلاین کافه رایکا توسط راژ" width="600" height="328" loading="lazy" decoding="async">
+href="https://raikamenu.ir/"><button class="raj-btn">مشاهده وبسایت</button></a>
+<img src="/assets/img/work/rafting_look.webp" alt="وبسایت معرفی تور رفتینگ طراحی شده توسط راژ"width="600" height="331" loading="lazy" decoding="async">
+href="https://raftingparsi.ir"><button class="raj-btn">مشاهده وبسایت</button></a>
+<img src="/assets/img/work/hamisa_look.webp" alt="طراحی وبسایت باغ رستوران همیسا توسط راژ" width="600" height="325" loading="lazy" decoding="async">
+href="https://hamisaesf.ir/"><button class="raj-btn">مشاهده وبسایت</button></a>
+<p class="section-foot reveal"><a class="text-link" href="/work.html">همهٔ پرونده‌ها در صفحهٔ
+<a class="text-link" href="/services.html">ببینید راژ چطور این پراکندگی‌ها را حل می‌کند</a>
+<a class="text-link" href="/services.html">جزئیات هر ستون را در صفحهٔ خدمات ببینید</a>
+<a class="text-link" href="/cafe-restaurant.html">نمونه‌ای از راهکار تخصصی برای یک صنعت</a>
+<a class="pkg-link" href="/packages.html#start">جزئیات و موارد شامل</a>
+<a class="pkg-link" href="/packages.html#growth">جزئیات و موارد شامل</a>
+<a class="pkg-link" href="/packages.html#develop">جزئیات و موارد شامل</a>
+<a class="pkg-link" href="/packages.html#partner">جزئیات و موارد شامل</a>
+اگر هنوز وب‌سایت ندارید، اقدام کنید <a href="/packages.html#start">«شروع»</a>
+<p class="section-foot reveal"><a class="text-link" href="/process.html">جزئیات فرآیند راژ</a></p>
+<div class="cta-row"><a class="btn btn--ghost" href="/about.html">آشنایی با راژ</a></div>
+<img src="/assets/img/raj-wordmark.png" alt="لوگوی نوشتاری راژ" loading="lazy" width="4321" height="4321">
+<a class="btn btn--primary" href="/contact.html">برای بررسی پروژه پیام بدهید</a>
+<a class="btn btn--light-ghost" href="/packages.html">دیدن بسته‌ها</a>
+<img src="/assets/img/raj-mark.png" alt="لوگوی راژ" width="50" height="50" loading="lazy">
+<li><a href="/">خانه</a></li>
+<li><a href="/services.html">خدمات</a></li>
+<li><a href="/packages.html">همکاری / بسته‌ها</a></li>
+<li><a href="/work.html">نمونه‌کارها</a></li>
+<li><a href="/process.html">فرآیند</a></li>
+<li><a href="/blog.html">وبلاگ</a></li>
+<li><a href="/playground.html">بازی‌خانه</a></li>
+<li><a href="/about.html">درباره راژ</a></li>
+<li><a href="/contact.html">تماس</a></li>
+<p><a class="ltr" href="mailto:rajteam.co@gmail.com" dir="ltr">rajteam.co@gmail.com</a></p>
+<p><a href="/privacy.html">حریم خصوصی</a></p>
+<p><a href="/contact.html">فرم تماس</a></p>
+<a class="raj-dock__btn raj-dock__btn--call" href="tel:+989135850931"
+<a class="raj-dock__btn raj-dock__btn--tg" href="https://t.me/rajteamco" target="_blank"
+<a class="raj-dock__btn raj-dock__btn--ig" href="https://instagram.com/rajteamco" target="_blank"
+<script src="/assets/js/raj-contact-dock.js" defer></script>
+<script src="/raj-chatbot/chatbot.js" defer data-dock-aware="false" data-bottom="60"></script>
+<script src="/assets/js/main.js" defer></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-MGMPC3VVZY"></script>
+<script>
+
+===== ROOT FILE INVENTORY =====
+
+Mode   Length Name
+----   ------ ----
+d-----        .config
+d-----        .dev
+d-----        aftersale-mock
+d-----        api
+d-----        arshia
+d-----        assets
+d-----        blog
+d-----        blogmaker
+d-----        case-studies
+d-----        crms
+d-----        demos
+d-----        games
+d-----        PHPMailer
+d-----        raj-chatbot
+d-----        raj-lead-tracker
+d-----        shahab-gostar
+d-----        social-landing
+-a---- 3358   .htaccess
+-a---- 0      .sudo_as_admin_successful
+-a---- 4351   404.html
+-a---- 14721  about.html
+-a---- 11958  blog.html
+-a---- 14714  blog.php
+-a---- 16465  cafe-restaurant.html
+-a---- 14466  contact.html
+-a---- 27213  index.html
+-a---- 611    llms.txt
+-a---- 23791  packages.html
+-a---- 18318  playground.html
+-a---- 11686  privacy.html
+-a---- 11880  process.html
+-a---- 237    robots.txt
+-a---- 2814   send-contact.php
+-a---- 15594  services.html
+-a---- 9849   sitemap.xml
+-a---- 72383  work.html
+
+
+
+===== AUDIT COMPLETE - READ ONLY =====
+**********************
+Windows PowerShell transcript end
+End time: 20261223151918
+**********************
