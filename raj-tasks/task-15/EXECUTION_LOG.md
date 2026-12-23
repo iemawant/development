@@ -262,3 +262,13 @@ undefined
 - وضعیت C2: `BLOG_ARRAY_ORDER_PRESERVED_NO_EXPLICIT_SORT; SAME_DAY_ORDER_NOT_PROVEN; BLOG_LCP_TARGET_MAPPING_PENDING; TALA_DEPENDENCY_SCAN_INCOMPLETE; PREVIEW_FIXTURE_NOT_READY; NO_PATCH_APPLIED`.
 - یک مشاهده مستقل درباره inline `goToPage()` و نبود تابع global در فایل pagination ثبت شد؛ خارج از دامنه Patchهای LCP/CLS نگه داشته شد و تغییر نکرد.
 - فقط مستندات GitHub به‌روزرسانی شد. هیچ فایل Source/Preview، Apache/Hosts، Production، Issue یا Board تغییر نکرد؛ هیچ comment یا closure انجام نشد.
+
+
+## 2026-12-23 16:35 — C2 Tala dependency audit review
+
+- Reviewed `A-23-DEC/Task15-C2-Tala-Complete-Dependency-Audit.txt` and `A-23-DEC/Task15-C2-Preview-Exact-Tree-Inventory.txt`. The Tala scan resolves only three unique files; all three are absent from Preview, with 31 unresolved references. It is not a complete transitive dependency manifest.
+- The exact-tree inventory reports 23 required Preview paths missing, zero exact matches, and 102 Tala source files in its broader inventory. No fixture has been staged.
+- Blog LCP remains gated by unproven ordering among 18 same-day posts and missing Trace nodeId 1410-to-image mapping. No LCP patch is justified yet.
+- Added `evidence/C2-TALA-DEPENDENCY-AUDIT-REVIEW-2026-12-23.md` with the evidence reconciliation, Preview safety boundary and exact closure gates.
+- **Disposition:** `C2_PARTIAL_BLOCKED_PREVIEW_FIXTURE_INCOMPLETE_TALA_DEPENDENCY_CLOSURE_OPEN_BLOG_LCP_ORDER_AND_NODE_MAPPING_OPEN_NO_PATCH_NO_RETEST`.
+- No Source/Preview/Production files, Apache/Hosts settings, Issue or Board were changed; no comment or closure was made.
