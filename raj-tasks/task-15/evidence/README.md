@@ -496,3 +496,10 @@ This dated addendum corrects the stale interim status while preserving the histo
 - The Tala recursive scan is incomplete and mis-resolves at least the shared toolbar path; hero/product images and transitive CSS/JS references are not fully represented. A corrected read-only manifest is required before any Preview staging.
 - Raw owner transcript: [Task15-C2-Ordering-Recursive-Dependencies.txt](../A-23-DEC/Task15-C2-Ordering-Recursive-Dependencies.txt).
 - **Disposition:** no patch or file copy; Preview fixture not ready; no Production/Apache/Hosts/Issue/Board changes.
+
+
+## C2 Tala dependency audit review — 2026-12-23
+
+- [C2 Tala Dependency Audit Review](C2-TALA-DEPENDENCY-AUDIT-REVIEW-2026-12-23.md): reconciles the 16:31 owner audit and 16:35 exact-tree inventory. Only three Tala files were resolved; all are absent from Preview, with 31 unresolved references. The 23-path Preview inventory has zero exact matches.
+- Blog LCP remains blocked by unproven ordering within 18 same-day posts and missing Trace nodeId 1410-to-image mapping. No patch or retest is claimed.
+- **Disposition:** `C2_PARTIAL_BLOCKED_PREVIEW_FIXTURE_INCOMPLETE_TALA_DEPENDENCY_CLOSURE_OPEN_BLOG_LCP_ORDER_AND_NODE_MAPPING_OPEN_NO_PATCH_NO_RETEST`.
