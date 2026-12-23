@@ -378,3 +378,8 @@ Transcript مالک در [Task15-C2-Preview-Direct-VHost-Test.txt](../A-23-DEC/T
 - فهرست بازگشتی Tala کامل نیست و مسیر shared toolbar در آن درست resolve نشده؛ تا manifest دقیق و fixture ایزوله تأیید نشوند، هیچ فایل کپی یا Patch اجرا نمی‌شود.
 - C2 همچنان PARTIAL / PREVIEW_FIXTURE_AND_PATCH_RETEST_PENDING است. گزارش جزئیات و محدودیت‌ها در سند بالا ثبت شده است.
 - مستندات Execution Log و Evidence Index به‌روزرسانی شدند. هیچ Issue comment، Board transition، Production/Apache/Hosts change یا Deploy انجام نشد.
+
+
+## C2 status addendum — 2026-12-23 16:35 (+03:30)
+
+The 16:31 Tala dependency audit and 16:35 exact-tree inventory supersede any implication that the Preview fixture is ready. The Tala scan resolved only three files (all missing from Preview) and left 31 references unresolved; the exact-tree inventory reports 23 required paths missing and zero exact matches. The Blog Hub ordering review confirms no PHP date sort and cannot establish ordering among 18 same-day records; Trace nodeId 1410 is not mapped to the first-card image. C2 therefore remains **PARTIAL / BLOCKED**, with no patch or retest claimed. See [C2 Tala Dependency Audit Review](../evidence/C2-TALA-DEPENDENCY-AUDIT-REVIEW-2026-12-23.md) for the remaining gates. Do not copy source `.htaccess`, enable directory listing, modify Production, or close C2 until the isolated fixture, both patches and comparable retests pass.
