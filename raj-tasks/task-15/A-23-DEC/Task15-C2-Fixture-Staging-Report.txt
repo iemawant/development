@@ -1,0 +1,45 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261223170119
+Username: DESKTOP-FHM0M98\Rayaneh Pardaz
+RunAs User: DESKTOP-FHM0M98\Rayaneh Pardaz
+Configuration Name: 
+Machine: DESKTOP-FHM0M98 (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 23180
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\Rayaneh Pardaz\Desktop\Task15-C2-Fixture-Staging-Report.txt
+
+===== TASK 15 C2 PREVIEW FIXTURE STAGING =====
+Source Tala files: 102
+Missing Preview Tala files: 77
+Existing Hash mismatches: 0
+Preview root index exists: False
+Existing Preview Tala tree backed up.
+
+===== STAGING RESULT =====
+Source Tala files: 102
+Files copied: 77
+Tala files hash-verified: 102
+Root index copied: True
+Root index hash verified: True
+Verification errors: 0
+Backup directory: C:\Users\Rayaneh Pardaz\Desktop\Task15-C2-Preview-Backup-20261223-170119
+
+RESULT: PASS - Preview fixture staged and verified.
+Production changed: NO
+Source changed: NO
+Existing Preview files overwritten: NO
+Files deleted: NO
+**********************
+Windows PowerShell transcript end
+End time: 20261223170119
+**********************
