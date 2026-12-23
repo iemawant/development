@@ -448,3 +448,12 @@ This dated addendum corrects the stale interim status while preserving the histo
 - [C2 Preview Safety Audit](C2-PREVIEW-SAFETY-AUDIT-2026-12-23.md): owner-run, read-only Windows PowerShell 5.1 environment audit; two Blog Hub files match by SHA-256, but the Preview is incomplete, its hostname/Apache port configuration is not operational, and all local HTTP(S) probes failed.
 - Raw execution output: [C2-Preview-Safety-Audit.txt](../A-23-DEC/C2-Preview-Safety-Audit.txt).
 - **Disposition:** `BLOCKED_PREVIEW_NOT_READY`. No patch, retest, Production request/deployment, project-file modification, or hosting configuration change was performed. Next gate: complete the isolated Preview, align its VirtualHost with the actual Apache listener, map its hostname to loopback, and prove that requests remain local before any C2 patching.
+
+
+## C2 Preview readiness rerun — 2026-12-23
+
+- [C2 Preview Direct VirtualHost Readiness](C2-PREVIEW-DIRECT-VHOST-READINESS-2026-12-23.md): reconciles the 14:47 owner-run PowerShell 5.1 rerun against the earlier 14:41 audit.
+- The earlier Apache port mismatch is superseded: Apache PID 20448 listens on 80/443, both configured vhosts use port 80, `httpd.exe -t` is Syntax OK, and `httpd.exe -S` lists the expected vhosts. PHP CLI 8.2.12 is available.
+- Preview remains blocked: `rajtm-local.test` has no Hosts mapping; `assets/rajh-demo.js`, `assets/rajh-demo.css`, `demos/tala-javaher/index.html`, and `.htaccess` are missing from Preview. Only `blog.php` and `blogmaker/posts.json` match by SHA-256.
+- Prior `Invoke-WebRequest` requests followed redirects to Production and are not local Preview passes. A direct loopback + explicit Host-header + no-redirect test is the next gate; it has not yet been run.
+- **Status:** `PREVIEW_PARTIALLY_READY_DIRECT_VHOST_TEST_PENDING`; no patch, Preview/Production configuration change, deploy, Issue comment or Board transition.
