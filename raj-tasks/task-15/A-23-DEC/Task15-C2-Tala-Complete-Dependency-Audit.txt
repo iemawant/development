@@ -1,0 +1,97 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261223163143
+Username: DESKTOP-FHM0M98\Rayaneh Pardaz
+RunAs User: DESKTOP-FHM0M98\Rayaneh Pardaz
+Configuration Name: 
+Machine: DESKTOP-FHM0M98 (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 23180
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\Rayaneh Pardaz\Desktop\Task15-C2-Tala-Complete-Dependency-Audit.txt
+
+===== TASK 15 C2 TALA COMPLETE DEPENDENCY AUDIT =====
+Time: 2026-12-23 16:31:43 +03:30
+
+===== COMPLETE DEPENDENCY INVENTORY =====
+
+Path                          SourceExists SourceBytes PreviewExists PreviewBytes Status         
+----                          ------------ ----------- ------------- ------------ ------         
+assets\rajh-demo.css                  True        6355         False              PREVIEW_MISSING
+assets\rajh-demo.js                   True        7971         False              PREVIEW_MISSING
+demos\tala-javaher\index.html         True       12453         False              PREVIEW_MISSING
+
+===== MISSING / MISMATCHED =====
+
+Path                          Status          SourceBytes PreviewBytes
+----                          ------          ----------- ------------
+demos\tala-javaher\index.html PREVIEW_MISSING       12453             
+assets\rajh-demo.js           PREVIEW_MISSING        7971             
+assets\rajh-demo.css          PREVIEW_MISSING        6355
+
+===== EXTERNAL REFERENCES =====
+
+From                          Kind           Reference                                                                                                                                                                        
+----                          ----           ---------                                                                                                                                                                        
+demos\tala-javaher\index.html HTML_ATTRIBUTE #calc                                                                                                                                                                            
+demos\tala-javaher\index.html HTML_ATTRIBUTE #main                                                                                                                                                                            
+demos\tala-javaher\index.html HTML_ATTRIBUTE https://fonts.googleapis.com                                                                                                                                                     
+demos\tala-javaher\index.html HTML_ATTRIBUTE https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=Vazirmatn:wght@300;400;500;600;700;800&display=swap
+demos\tala-javaher\index.html HTML_ATTRIBUTE https://fonts.gstatic.com                                                                                                                                                        
+demos\tala-javaher\index.html HTML_ATTRIBUTE https://rajtm.ir/demos/tala-javaher/
+
+===== UNRESOLVED REFERENCES =====
+
+From                          Kind           Reference                        
+----                          ----           ---------                        
+demos\tala-javaher\index.html HTML_ATTRIBUTE favicon.svg                      
+demos\tala-javaher\index.html HTML_ATTRIBUTE css/styles.css                   
+demos\tala-javaher\index.html HTML_ATTRIBUTE assets/hero/hero-portrait.jpg    
+demos\tala-javaher\index.html HTML_ATTRIBUTE shop.html                        
+demos\tala-javaher\index.html HTML_ATTRIBUTE shop.html?style=heritage         
+demos\tala-javaher\index.html HTML_ATTRIBUTE assets/hero/heritage.jpg         
+demos\tala-javaher\index.html HTML_ATTRIBUTE shop.html?style=italian          
+demos\tala-javaher\index.html HTML_ATTRIBUTE assets/products/n-herringbone.jpg
+demos\tala-javaher\index.html HTML_ATTRIBUTE shop.html                        
+demos\tala-javaher\index.html HTML_ATTRIBUTE shop.html?cat=necklace           
+demos\tala-javaher\index.html HTML_ATTRIBUTE assets/products/n-turquoise.jpg  
+demos\tala-javaher\index.html HTML_ATTRIBUTE shop.html?cat=earring            
+demos\tala-javaher\index.html HTML_ATTRIBUTE assets/products/e-chandelier.jpg 
+demos\tala-javaher\index.html HTML_ATTRIBUTE shop.html?cat=ring               
+demos\tala-javaher\index.html HTML_ATTRIBUTE assets/products/r-diamond.jpg    
+demos\tala-javaher\index.html HTML_ATTRIBUTE shop.html?cat=bracelet           
+demos\tala-javaher\index.html HTML_ATTRIBUTE assets/products/b-bangle.jpg     
+demos\tala-javaher\index.html HTML_ATTRIBUTE shop.html?cat=halfset            
+demos\tala-javaher\index.html HTML_ATTRIBUTE assets/products/s-anahita.jpg    
+demos\tala-javaher\index.html HTML_ATTRIBUTE shop.html?cat=set                
+demos\tala-javaher\index.html HTML_ATTRIBUTE assets/hero/heritage.jpg         
+demos\tala-javaher\index.html HTML_ATTRIBUTE assets/hero/atelier.jpg          
+demos\tala-javaher\index.html HTML_ATTRIBUTE about.html                       
+demos\tala-javaher\index.html HTML_ATTRIBUTE gems.html                        
+demos\tala-javaher\index.html HTML_ATTRIBUTE assets/hero/hero-still.jpg       
+demos\tala-javaher\index.html HTML_ATTRIBUTE shop.html                        
+demos\tala-javaher\index.html HTML_ATTRIBUTE js/config.js                     
+demos\tala-javaher\index.html HTML_ATTRIBUTE js/data.js                       
+demos\tala-javaher\index.html HTML_ATTRIBUTE js/gold.js                       
+demos\tala-javaher\index.html HTML_ATTRIBUTE js/home.js                       
+demos\tala-javaher\index.html HTML_ATTRIBUTE js/app.js
+
+===== SUMMARY =====
+Unique files: 3
+Missing or mismatched: 3
+External references: 6
+Unresolved references: 31
+Mode: READ ONLY
+No files copied, edited, or deleted.
+**********************
+Windows PowerShell transcript end
+End time: 20261223163143
+**********************
