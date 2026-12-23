@@ -441,3 +441,10 @@ This dated addendum corrects the stale interim status while preserving the histo
 - The live Tala Trace embeds the executed shared toolbar JS and CSS. Late DOMContentLoaded insertion of a normal-flow spacer is identified as a source-level layout-shift mechanism; local patch and retest remain pending.
 - Blog Hub LCP is the dynamic featured image of the newest post; the first card alone should be eager/high-priority. No fixed image URL should be hardcoded.
 - Owner-run A2/404 confirmations and C1 reported acceptance are recorded in Owner Disposition; these are not independently re-captured by this execution.
+
+
+## C2 Preview safety audit — 2026-12-23
+
+- [C2 Preview Safety Audit](C2-PREVIEW-SAFETY-AUDIT-2026-12-23.md): owner-run, read-only Windows PowerShell 5.1 environment audit; two Blog Hub files match by SHA-256, but the Preview is incomplete, its hostname/Apache port configuration is not operational, and all local HTTP(S) probes failed.
+- Raw execution output: [C2-Preview-Safety-Audit.txt](../A-23-DEC/C2-Preview-Safety-Audit.txt).
+- **Disposition:** `BLOCKED_PREVIEW_NOT_READY`. No patch, retest, Production request/deployment, project-file modification, or hosting configuration change was performed. Next gate: complete the isolated Preview, align its VirtualHost with the actual Apache listener, map its hostname to loopback, and prove that requests remain local before any C2 patching.
