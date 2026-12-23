@@ -199,3 +199,14 @@ undefined
 - Owner confirmations recorded: 10 Same-host pairs unchanged; CSS assets exist; root sitemap/robots open; PWA_NOT_REQUIRED; 404 nested missing routes return HTTP 404 with the same branded body. These are OWNER_RUN evidence.
 - Owner reports management accepted the direct H1 Production change and Source+hash evidence; recorded as OWNER_REPORTED, not independent manager comment. DOM PASS not claimed; Production rollback not ready without exact backup.
 - No Issue comment or Project Board transition made.
+
+
+## 2026-12-23 — C2 Preview readiness rerun
+
+- Read the uploaded owner-run report `A-23-DEC/Task15-C2-Preview-Safety-Audit-Rerun.txt` (14:47:25 +03:30) and reconciled it with the earlier 14:41 Preview audit.
+- Corrected the earlier Apache-port finding: the active XAMPP Apache parent PID 20448 listens on 80 and 443; the configured `Listen 80` and `*:80` vhosts align. `httpd.exe -t` returned Syntax OK; `httpd.exe -S` listed `rajtm.local` and `rajtm-local.test`. The separate 8080 listener PID 5256 is not the Apache process identified in this rerun.
+- PHP CLI 8.2.12 was confirmed.
+- Preview fixture still has only two verified matching files (`blog.php`, `blogmaker/posts.json`). The Tala HTML and shared `rajh-demo.js` / `rajh-demo.css` assets, plus `.htaccess`, are missing. `rajtm-local.test` remains absent from Hosts.
+- The prior `Invoke-WebRequest` requests followed redirects to `https://rajtm.ir/`; those are not local Preview successes. Direct curl Host-header tests against loopback with redirects disabled are still pending.
+- Added [C2 Preview Direct VirtualHost Readiness](evidence/C2-PREVIEW-DIRECT-VHOST-READINESS-2026-12-23.md) and indexed it. No local or Production patch, Apache/Hosts modification, deploy, Issue comment or Board change.
+- **Current C2 gate:** `PREVIEW_PARTIALLY_READY_DIRECT_VHOST_TEST_PENDING`. Next: direct loopback Host-header proof; then stage and hash-verify missing fixture files; only then proceed to Preview-only patch and retest.
