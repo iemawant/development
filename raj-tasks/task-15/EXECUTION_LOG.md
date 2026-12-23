@@ -230,3 +230,13 @@ undefined
 - Created `evidence/C2-PREVIEW-403-DIAGNOSIS-2026-12-23.md` and indexed the raw transcript.
 - **C2 gate:** `ROOT_403_CAUSE_IDENTIFIED_NO_INDEX_AND_INDEXES_DISABLED; BLOG_PHP_PASS; TALA_FIXTURE_MISSING; PREVIEW_FIXTURE_INCOMPLETE`.
 - Next: read-only inspect source index, `.htaccess`, and referenced dependencies; then request/confirm a separate Preview-only staging step. No files/config/Hosts/Production/Issue/Board were changed.
+
+
+## 2026-12-23 — C2 source dependency audit
+
+- Reviewed owner-run PowerShell 5.1 transcript `A-23-DEC/Task15-C2-Source-Dependency-Audit.txt` (750 lines; 15:19:18 +03:30). Homepage `index.html` has local dependencies including site CSS, font, images, JS, contact dock and chatbot; it also links to multiple root routes. Copying only index.html would not create a complete homepage fixture.
+- The transcript displays Persian HTML as mojibake under default Get-Content decoding. This is a capture/decoding limitation; it is not evidence that the source bytes are corrupt. Require explicit UTF-8 decoding before content-level decisions.
+- Source `.htaccess` contains a generic HTTP-to-HTTPS rule targeting `https://rajtm.ir`; do not copy it or enable unchanged in Preview because it can send Preview traffic to Production. Preview vhost currently has `AllowOverride None`.
+- Created `evidence/C2-SOURCE-DEPENDENCY-AUDIT-2026-12-23.md` and indexed the raw transcript.
+- **C2 gate:** `SOURCE_DEPENDENCY_REVIEWED; UTF8_RECAPTURE_REQUIRED; PREVIEW_FIXTURE_INCOMPLETE; SOURCE_HTACCESS_EXCLUDED_FROM_PREVIEW`.
+- Next: read-only explicit-UTF8 dependency/hash inventory for Blog Hub and Tala, then Preview-only fixture staging after review. No files/config/Hosts/Production/Issue/Board changes were performed.
