@@ -1,0 +1,326 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261223165044
+Username: DESKTOP-FHM0M98\Rayaneh Pardaz
+RunAs User: DESKTOP-FHM0M98\Rayaneh Pardaz
+Configuration Name: 
+Machine: DESKTOP-FHM0M98 (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 23180
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\Rayaneh Pardaz\Desktop\Task15-C2-Missing-File-Reference-Audit.txt
+
+===== TASK 15 C2 MISSING FILE REFERENCE AUDIT =====
+Time: 2026-12-23 16:50:44
+Source: C:\xampp\htdocs\rajtm
+Preview: C:\xampp\htdocs\rajtm-local
+
+===== 1. MISSING TALA FILES =====
+Count: 77
+
+===== 2. TEXT FILE SCAN SCOPE =====
+Text files to scan: 23
+Extensions: .html, .htm, .css, .js, .json, .xml, .php, .txt, .svg
+
+===== 3. TEXT READ VALIDATION =====
+Successfully read: 23
+Read errors: 0
+
+===== 4. CLASSIFICATION SUMMARY =====
+
+Classification        Count
+--------------        -----
+DIRECT_PATH_REFERENCE    25
+NO_STATIC_TEXT_MATCH     52
+
+
+
+===== 5. EXTENSION SUMMARY =====
+
+Extension MissingCount
+--------- ------------
+.html                1
+.txt                 1
+.xml                 1
+.svg                 1
+.jpg                72
+.js                  1
+
+
+
+===== 6. COMPLETE MISSING FILE CLASSIFICATION =====
+
+RelativePath                                                Extension  Bytes DirectRefs BasenameMentions Classification
+------------                                                ---------  ----- ---------- ---------------- --------------
+assets\gems\agate.jpg                                       .jpg       71626          1                1 DIRECT_PATH_RE
+                                                                                                         FERENCE
+assets\gems\diamond.jpg                                     .jpg      110356          1                2 DIRECT_PATH_RE
+                                                                                                         FERENCE
+assets\gems\ruby.jpg                                        .jpg      107540          1                1 DIRECT_PATH_RE
+                                                                                                         FERENCE
+assets\gems\turquoise.jpg                                   .jpg      168357          1                3 DIRECT_PATH_RE
+                                                                                                         FERENCE
+assets\hero\u-gold-dark.jpg                                 .jpg      381911          1                0 DIRECT_PATH_RE
+                                                                                                         FERENCE
+assets\logo.svg                                             .svg         798          1                0 DIRECT_PATH_RE
+                                                                                                         FERENCE
+assets\products\b-cuban.jpg                                 .jpg      180745          1                0 DIRECT_PATH_RE
+                                                                                                         FERENCE
+assets\products\b-infinity.jpg                              .jpg      228379          1                0 DIRECT_PATH_RE
+                                                                                                         FERENCE
+assets\products\b-italian.jpg                               .jpg      113445          1                0 DIRECT_PATH_RE
+                                                                                                         FERENCE
+assets\products\e-hoop.jpg                                  .jpg      128180          1                0 DIRECT_PATH_RE
+                                                                                                         FERENCE
+assets\products\e-mina.jpg                                  .jpg      218526          1                0 DIRECT_PATH_RE
+                                                                                                         FERENCE
+assets\products\e-ruby.jpg                                  .jpg      147689          1                0 DIRECT_PATH_RE
+                                                                                                         FERENCE
+assets\products\e-studs.jpg                                 .jpg      119491          1                0 DIRECT_PATH_RE
+                                                                                                         FERENCE
+assets\products\n-anahita-set.jpg                           .jpg      263021          1                0 DIRECT_PATH_RE
+                                                                                                         FERENCE
+assets\products\n-floral.jpg                                .jpg      305495          1                0 DIRECT_PATH_RE
+                                                                                                         FERENCE
+assets\products\n-mina.jpg                                  .jpg      220723          1                0 DIRECT_PATH_RE
+                                                                                                         FERENCE
+assets\products\n-minimal.jpg                               .jpg      190946          1                0 DIRECT_PATH_RE
+                                                                                                         FERENCE
+assets\products\n-moon.jpg                                  .jpg      122125          1                0 DIRECT_PATH_RE
+                                                                                                         FERENCE
+assets\products\r-agate.jpg                                 .jpg      157992          1                0 DIRECT_PATH_RE
+                                                                                                         FERENCE
+assets\products\r-ruby.jpg                                  .jpg      107547          1                0 DIRECT_PATH_RE
+                                                                                                         FERENCE
+assets\products\r-wedding.jpg                               .jpg      180432          1                0 DIRECT_PATH_RE
+                                                                                                         FERENCE
+assets\products\u-necklace-1.jpg                            .jpg      255706          1                0 DIRECT_PATH_RE
+                                                                                                         FERENCE
+js\product.js                                               .js         4806          1                0 DIRECT_PATH_RE
+                                                                                                         FERENCE
+product.html                                                .html       1328          1                0 DIRECT_PATH_RE
+                                                                                                         FERENCE
+sitemap.xml                                                 .xml         400          1                0 DIRECT_PATH_RE
+                                                                                                         FERENCE
+assets\gems\p-ruby.jpg                                      .jpg      119540          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+assets\gems\p-stones.jpg                                    .jpg      157837          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+assets\gems\px-ruby.jpg                                     .jpg      396404          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+assets\gems\u-gems.jpg                                      .jpg      368397          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+assets\hero\p-necklace-bust.jpg                             .jpg      137505          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+assets\hero\u-woman-jewelry.jpg                             .jpg      312135          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+assets\lifestyle\p-model.jpg                                .jpg      106508          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+assets\lifestyle\p-woman-necklace.jpg                       .jpg      194434          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+assets\products\p-bracelet.jpg                              .jpg      308434          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+assets\products\p-earring-gold.jpg                          .jpg      397562          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+assets\products\p-earrings.jpg                              .jpg       78356          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+assets\products\p-gold-plated.jpg                           .jpg       85319          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+assets\products\p-goldset.jpg                               .jpg      169837          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+assets\products\p-jewelry-dark.jpg                          .jpg       63355          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+assets\products\p-necklace2.jpg                             .jpg       81425          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+assets\products\p-ring-diamond.jpg                          .jpg       96909          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+assets\products\p-rings.jpg                                 .jpg      108326          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+assets\products\px-necklace.jpg                             .jpg      171429          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+assets\products\u-bracelet-1.jpg                            .jpg      103131          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+assets\products\u-earrings2.jpg                             .jpg      258806          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+assets\products\u-goldhands.jpg                             .jpg      198265          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+assets\products\u-italian-chain.jpg                         .jpg      148581          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+assets\products\u-necklace-2.jpg                            .jpg       92096          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+assets\products\u-ring-1.jpg                                .jpg       99856          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+assets\products\u-ring-2.jpg                                .jpg      190909          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+assets\products\u-ring-gold.jpg                             .jpg      138841          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+image-search\gold-bracelet-jewelry-luxury-photography-1.jpg .jpg       45768          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+image-search\gold-bracelet-jewelry-luxury-photography-2.jpg .jpg       12072          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+image-search\gold-bracelet-jewelry-luxury-photography-3.jpg .jpg       30058          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+image-search\gold-bracelet-jewelry-luxury-photography-4.jpg .jpg      116521          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+image-search\gold-bracelet-jewelry-luxury-photography-5.jpg .jpg       15479          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+image-search\gold-earrings-jewelry-photography-luxury-1.jpg .jpg       79523          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+image-search\gold-earrings-jewelry-photography-luxury-2.jpg .jpg       31731          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+image-search\gold-earrings-jewelry-photography-luxury-3.jpg .jpg       73831          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+image-search\gold-earrings-jewelry-photography-luxury-4.jpg .jpg       48371          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+image-search\gold-earrings-jewelry-photography-luxury-5.jpg .jpg       74033          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+image-search\luxury-gold-necklace-jewelry-dark-burgun-1.jpg .jpg       30939          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+image-search\luxury-gold-necklace-jewelry-dark-burgun-2.jpg .jpg       12991          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+image-search\luxury-gold-necklace-jewelry-dark-burgun-3.jpg .jpg       32911          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+image-search\luxury-gold-necklace-jewelry-dark-burgun-4.jpg .jpg       20743          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+image-search\luxury-gold-necklace-jewelry-dark-burgun-5.jpg .jpg       14317          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+image-search\luxury-gold-ring-jewelry-close-up-elegan-1.jpg .jpg       21818          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+image-search\luxury-gold-ring-jewelry-close-up-elegan-2.jpg .jpg       15483          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+image-search\luxury-gold-ring-jewelry-close-up-elegan-3.jpg .jpg       21903          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+image-search\luxury-gold-ring-jewelry-close-up-elegan-4.jpg .jpg       21107          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+image-search\luxury-gold-ring-jewelry-close-up-elegan-5.jpg .jpg       76773          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+image-search\persian-traditional-gold-jewelry-turquoi-1.jpg .jpg      411110          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+image-search\persian-traditional-gold-jewelry-turquoi-2.jpg .jpg       45421          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+image-search\persian-traditional-gold-jewelry-turquoi-3.jpg .jpg        7976          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+image-search\persian-traditional-gold-jewelry-turquoi-4.jpg .jpg        5104          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+image-search\persian-traditional-gold-jewelry-turquoi-5.jpg .jpg        9353          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+robots.txt                                                  .txt          70          0                0 NO_STATIC_TEXT
+                                                                                                         _MATCH
+
+
+
+===== 7. REFERENCE SOURCE DETAILS =====
+
+DIRECT: product.html
+C:\xampp\htdocs\rajtm\demos\tala-javaher\js\app.js
+
+DIRECT: sitemap.xml
+C:\xampp\htdocs\rajtm\demos\tala-javaher\robots.txt
+
+DIRECT: assets\logo.svg
+C:\xampp\htdocs\rajtm\demos\tala-javaher\js\app.js
+
+DIRECT: assets\gems\agate.jpg
+C:\xampp\htdocs\rajtm\demos\tala-javaher\js\gems.js
+
+DIRECT: assets\gems\diamond.jpg
+C:\xampp\htdocs\rajtm\demos\tala-javaher\js\gems.js
+
+DIRECT: assets\gems\ruby.jpg
+C:\xampp\htdocs\rajtm\demos\tala-javaher\js\gems.js
+
+DIRECT: assets\gems\turquoise.jpg
+C:\xampp\htdocs\rajtm\demos\tala-javaher\js\gems.js
+
+DIRECT: assets\hero\u-gold-dark.jpg
+C:\xampp\htdocs\rajtm\demos\tala-javaher\js\data.js
+
+DIRECT: assets\products\b-cuban.jpg
+C:\xampp\htdocs\rajtm\demos\tala-javaher\js\data.js
+
+DIRECT: assets\products\b-infinity.jpg
+C:\xampp\htdocs\rajtm\demos\tala-javaher\js\data.js
+
+DIRECT: assets\products\b-italian.jpg
+C:\xampp\htdocs\rajtm\demos\tala-javaher\js\data.js
+
+DIRECT: assets\products\e-hoop.jpg
+C:\xampp\htdocs\rajtm\demos\tala-javaher\js\data.js
+
+DIRECT: assets\products\e-mina.jpg
+C:\xampp\htdocs\rajtm\demos\tala-javaher\js\data.js
+
+DIRECT: assets\products\e-ruby.jpg
+C:\xampp\htdocs\rajtm\demos\tala-javaher\js\data.js
+
+DIRECT: assets\products\e-studs.jpg
+C:\xampp\htdocs\rajtm\demos\tala-javaher\js\data.js
+
+DIRECT: assets\products\n-anahita-set.jpg
+C:\xampp\htdocs\rajtm\demos\tala-javaher\js\data.js
+
+DIRECT: assets\products\n-floral.jpg
+C:\xampp\htdocs\rajtm\demos\tala-javaher\js\data.js
+
+DIRECT: assets\products\n-mina.jpg
+C:\xampp\htdocs\rajtm\demos\tala-javaher\js\data.js
+
+DIRECT: assets\products\n-minimal.jpg
+C:\xampp\htdocs\rajtm\demos\tala-javaher\js\data.js
+
+DIRECT: assets\products\n-moon.jpg
+C:\xampp\htdocs\rajtm\demos\tala-javaher\js\data.js
+
+DIRECT: assets\products\r-agate.jpg
+C:\xampp\htdocs\rajtm\demos\tala-javaher\js\data.js
+
+DIRECT: assets\products\r-ruby.jpg
+C:\xampp\htdocs\rajtm\demos\tala-javaher\js\data.js
+
+DIRECT: assets\products\r-wedding.jpg
+C:\xampp\htdocs\rajtm\demos\tala-javaher\js\data.js
+
+DIRECT: assets\products\u-necklace-1.jpg
+C:\xampp\htdocs\rajtm\demos\tala-javaher\js\data.js
+
+DIRECT: js\product.js
+C:\xampp\htdocs\rajtm\demos\tala-javaher\product.html
+
+===== 8. ROOT INDEX STATUS =====
+Source index.html exists: True
+Preview index.html exists: False
+
+===== 9. READ ERRORS =====
+No read errors.
+
+===== 10. SAFETY =====
+Mode: READ ONLY
+Files copied: NO
+Files edited: NO
+Files deleted: NO
+.htaccess staged: NO
+Apache configuration changed: NO
+Hosts changed: NO
+Production changed: NO
+
+===== 11. FINAL COUNTS =====
+Missing Tala files: 77
+Direct path references: 25
+Basename-only matches: 0
+No static text match: 52
+Read errors: 0
+
+RESULT: CLASSIFICATION ONLY - NO PATCH AUTHORIZED
+Report: C:\Users\Rayaneh Pardaz\Desktop\Task15-C2-Missing-File-Reference-Audit.txt
+**********************
+Windows PowerShell transcript end
+End time: 20261223165044
+**********************
