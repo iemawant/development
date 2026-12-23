@@ -358,3 +358,14 @@ Transcript مالک در [Task15-C2-Preview-Direct-VHost-Test.txt](../A-23-DEC/T
 - `.htaccess` سورس دارای Rewrite عمومی HTTP به HTTPS با مقصد `https://rajtm.ir` است؛ بنابراین نباید بدون بازطراحی شرط‌ها در Preview کپی/فعال شود، چون می‌تواند ترافیک تست را به Production هدایت کند. vhost فعلی Preview نیز `AllowOverride None` دارد.
 
 **گام بعدی:** ممیزی read-only وابستگی‌ها و SHA-256 با Decode صریح UTF-8 برای Blog Hub و Tala؛ سپس آماده‌سازی Fixture محدود در Preview. هیچ تغییری در سورس، Preview، Apache، Hosts، Production، Issue یا Board انجام نشده است.
+
+
+## ۱۶. نتیجه ممیزی UTF-8 و وابستگی‌های Blog/Tala — ۲۳ دسامبر ۲۰۲۶
+
+گزارش خام: [Task15-C2-UTF8-Dependency-Audit.txt](../A-23-DEC/Task15-C2-UTF8-Dependency-Audit.txt)؛ تحلیل: [C2 UTF-8 Dependency Audit Result](../evidence/C2-UTF8-DEPENDENCY-RESULT-2026-12-23.md).
+
+- `blog.php` و `blogmaker/posts.json` در Source و Preview از نظر SHA-256 برابرند؛ JSON با ۲۹ رکورد Parse شد. تمام تصاویر کارت‌ها هنوز `loading="lazy"` دارند. قبل از Patch کارت اول باید منطق Sort/Filter تأیید شود؛ سه رکورد اول تاریخ یکسان دارند و صرف ترتیب آرایه اثبات جدیدترین‌بودن نیست.
+- فایل Tala و دو asset مشترک JS/CSS در Source موجود ولی در Preview غایب‌اند. HTML تالا علاوه بر آن‌ها به favicon، stylesheet، تصاویر، پنج JS و مسیرهای داخلی دیگر وابسته است؛ ممیزی فعلی Manifest انتقالی کامل CSS/JS نیست.
+- خواندن صریح UTF-8 برای چهار فایل بررسی‌شده موفق بود؛ این نتیجه فقط همان چهار فایل را پوشش می‌دهد.
+
+**گام بعدی:** بررسی read-only منطق ترتیب مقالات در ابتدای `blog.php` و ممیزی بازگشتی وابستگی‌های Tala با وجود/عدم وجود و SHA-256 در Source و Preview. تا تکمیل Manifest هیچ فایلی کپی یا Patch نشود.
