@@ -473,3 +473,11 @@ This dated addendum corrects the stale interim status while preserving the histo
 - Preview `blog.php` and `blogmaker/posts.json` match source SHA-256. Root `index.html`, demo JS/CSS, Tala index, and `.htaccess` are absent from Preview. Tala 404 is explained by its missing fixture.
 - Next: inspect source index/.htaccess/dependencies, then separately authorize and stage only required files into Preview. Do not enable directory listing.
 - Raw transcript: [Task15-C2-Preview-403-Diagnosis.txt](../A-23-DEC/Task15-C2-Preview-403-Diagnosis.txt).
+
+
+## C2 Source dependency audit — 2026-12-23
+
+- [C2 Source Dependency Audit](C2-SOURCE-DEPENDENCY-AUDIT-2026-12-23.md): reviewed the 750-line owner-run source audit. The transcript renders UTF-8 Persian index content as mojibake under default Get-Content decoding; do not infer source corruption. The homepage has multiple local asset dependencies and root routes, so index.html alone is not a complete fixture.
+- Critical isolation finding: source .htaccess forces HTTP requests to https://rajtm.ir, so it must not be copied/enabled unchanged in Preview. Preview currently has AllowOverride None. Keep Preview rewrites local-only.
+- Next: explicit UTF-8 dependency inventory with source/Preview existence and hashes for Blog Hub and Tala; then stage a minimal Preview-only fixture. No source/Preview/config/Production changes were made.
+- Raw transcript: [Task15-C2-Source-Dependency-Audit.txt](../A-23-DEC/Task15-C2-Source-Dependency-Audit.txt).
