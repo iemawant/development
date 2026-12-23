@@ -210,3 +210,13 @@ undefined
 - The prior `Invoke-WebRequest` requests followed redirects to `https://rajtm.ir/`; those are not local Preview successes. Direct curl Host-header tests against loopback with redirects disabled are still pending.
 - Added [C2 Preview Direct VirtualHost Readiness](evidence/C2-PREVIEW-DIRECT-VHOST-READINESS-2026-12-23.md) and indexed it. No local or Production patch, Apache/Hosts modification, deploy, Issue comment or Board change.
 - **Current C2 gate:** `PREVIEW_PARTIALLY_READY_DIRECT_VHOST_TEST_PENDING`. Next: direct loopback Host-header proof; then stage and hash-verify missing fixture files; only then proceed to Preview-only patch and retest.
+
+
+## 2026-12-23 — C2 direct loopback VirtualHost test
+
+- Read and analyzed the owner-run transcript `A-23-DEC/Task15-C2-Preview-Direct-VHost-Test.txt` (15:12:14–15:12:15 +03:30). Tests used `curl.exe` against `127.0.0.1`, explicit Host headers, `--noproxy "*"`, and no redirect following.
+- `rajtm-local.test /` returned HTTP 403 from Apache; exact cause remains unverified. `rajtm-local.test /blog.php` returned HTTP 200 with PHP 8.2.12, confirming local Apache/PHP execution for this endpoint. `rajtm-local.test /demos/tala-javaher/` returned HTTP 404. `rajtm.local /` returned HTTP 301 to `https://rajtm.ir/`; this is the Project vhost redirect and not a Preview pass.
+- All requests reached `127.0.0.1`; curl exit code was 0. HTTP 403/404 are server responses, not connection failures. The explicit Host header bypasses DNS for this curl test only; normal browser access still requires local hostname resolution.
+- Created `evidence/C2-DIRECT-VHOST-TEST-RESULT-2026-12-23.md` and indexed the raw transcript/result. Apache log also contains prior unclean-shutdown PID-file warning and a certificate-name warning; neither is established as the cause of the HTTP 403/404.
+- **C2 gate:** `DIRECT_APACHE_REACHABILITY_CONFIRMED_BLOG_PHP_PASS_PREVIEW_ROOT_403_TALA_404_FIXTURE_REVIEW_REQUIRED`. Next is read-only inspection of vhost DocumentRoot, DirectoryIndex/access rules and the missing Preview fixture files, followed by user-approved Preview-only fixture preparation if required.
+- No source/Preview/Production files or Apache/Hosts settings were changed; no patch, deploy, Issue comment, Board transition or closure occurred.
