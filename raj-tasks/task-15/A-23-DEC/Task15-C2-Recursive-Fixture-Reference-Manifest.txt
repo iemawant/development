@@ -1,0 +1,866 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261223165707
+Username: DESKTOP-FHM0M98\Rayaneh Pardaz
+RunAs User: DESKTOP-FHM0M98\Rayaneh Pardaz
+Configuration Name: 
+Machine: DESKTOP-FHM0M98 (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 23180
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\Rayaneh Pardaz\Desktop\Task15-C2-Recursive-Fixture-Reference-Manifest.txt
+
+===== TASK 15 C2 RECURSIVE MANIFEST =====
+Time: 2026-12-23 16:57:07 +03:30
+
+===== SCAN SCOPE =====
+Text files: 21
+
+===== COMPLETE SOURCE INVENTORY =====
+
+===== INVENTORY SUMMARY =====
+Source files: 102
+Missing in Preview: 77
+Resolved references: 186
+
+===== MISSING FILES =====
+
+Path                                                                            Bytes
+----                                                                            -----
+demos\tala-javaher\product.html                                                  1328
+demos\tala-javaher\robots.txt                                                      70
+demos\tala-javaher\sitemap.xml                                                    400
+demos\tala-javaher\assets\logo.svg                                                798
+demos\tala-javaher\assets\gems\agate.jpg                                        71626
+demos\tala-javaher\assets\gems\diamond.jpg                                     110356
+demos\tala-javaher\assets\gems\p-ruby.jpg                                      119540
+demos\tala-javaher\assets\gems\p-stones.jpg                                    157837
+demos\tala-javaher\assets\gems\px-ruby.jpg                                     396404
+demos\tala-javaher\assets\gems\ruby.jpg                                        107540
+demos\tala-javaher\assets\gems\turquoise.jpg                                   168357
+demos\tala-javaher\assets\gems\u-gems.jpg                                      368397
+demos\tala-javaher\assets\hero\p-necklace-bust.jpg                             137505
+demos\tala-javaher\assets\hero\u-gold-dark.jpg                                 381911
+demos\tala-javaher\assets\hero\u-woman-jewelry.jpg                             312135
+demos\tala-javaher\assets\lifestyle\p-model.jpg                                106508
+demos\tala-javaher\assets\lifestyle\p-woman-necklace.jpg                       194434
+demos\tala-javaher\assets\products\b-cuban.jpg                                 180745
+demos\tala-javaher\assets\products\b-infinity.jpg                              228379
+demos\tala-javaher\assets\products\b-italian.jpg                               113445
+demos\tala-javaher\assets\products\e-hoop.jpg                                  128180
+demos\tala-javaher\assets\products\e-mina.jpg                                  218526
+demos\tala-javaher\assets\products\e-ruby.jpg                                  147689
+demos\tala-javaher\assets\products\e-studs.jpg                                 119491
+demos\tala-javaher\assets\products\n-anahita-set.jpg                           263021
+demos\tala-javaher\assets\products\n-floral.jpg                                305495
+demos\tala-javaher\assets\products\n-mina.jpg                                  220723
+demos\tala-javaher\assets\products\n-minimal.jpg                               190946
+demos\tala-javaher\assets\products\n-moon.jpg                                  122125
+demos\tala-javaher\assets\products\p-bracelet.jpg                              308434
+demos\tala-javaher\assets\products\p-earring-gold.jpg                          397562
+demos\tala-javaher\assets\products\p-earrings.jpg                               78356
+demos\tala-javaher\assets\products\p-gold-plated.jpg                            85319
+demos\tala-javaher\assets\products\p-goldset.jpg                               169837
+demos\tala-javaher\assets\products\p-jewelry-dark.jpg                           63355
+demos\tala-javaher\assets\products\p-necklace2.jpg                              81425
+demos\tala-javaher\assets\products\p-ring-diamond.jpg                           96909
+demos\tala-javaher\assets\products\p-rings.jpg                                 108326
+demos\tala-javaher\assets\products\px-necklace.jpg                             171429
+demos\tala-javaher\assets\products\r-agate.jpg                                 157992
+demos\tala-javaher\assets\products\r-ruby.jpg                                  107547
+demos\tala-javaher\assets\products\r-wedding.jpg                               180432
+demos\tala-javaher\assets\products\u-bracelet-1.jpg                            103131
+demos\tala-javaher\assets\products\u-earrings2.jpg                             258806
+demos\tala-javaher\assets\products\u-goldhands.jpg                             198265
+demos\tala-javaher\assets\products\u-italian-chain.jpg                         148581
+demos\tala-javaher\assets\products\u-necklace-1.jpg                            255706
+demos\tala-javaher\assets\products\u-necklace-2.jpg                             92096
+demos\tala-javaher\assets\products\u-ring-1.jpg                                 99856
+demos\tala-javaher\assets\products\u-ring-2.jpg                                190909
+demos\tala-javaher\assets\products\u-ring-gold.jpg                             138841
+demos\tala-javaher\image-search\gold-bracelet-jewelry-luxury-photography-1.jpg  45768
+demos\tala-javaher\image-search\gold-bracelet-jewelry-luxury-photography-2.jpg  12072
+demos\tala-javaher\image-search\gold-bracelet-jewelry-luxury-photography-3.jpg  30058
+demos\tala-javaher\image-search\gold-bracelet-jewelry-luxury-photography-4.jpg 116521
+demos\tala-javaher\image-search\gold-bracelet-jewelry-luxury-photography-5.jpg  15479
+demos\tala-javaher\image-search\gold-earrings-jewelry-photography-luxury-1.jpg  79523
+demos\tala-javaher\image-search\gold-earrings-jewelry-photography-luxury-2.jpg  31731
+demos\tala-javaher\image-search\gold-earrings-jewelry-photography-luxury-3.jpg  73831
+demos\tala-javaher\image-search\gold-earrings-jewelry-photography-luxury-4.jpg  48371
+demos\tala-javaher\image-search\gold-earrings-jewelry-photography-luxury-5.jpg  74033
+demos\tala-javaher\image-search\luxury-gold-necklace-jewelry-dark-burgun-1.jpg  30939
+demos\tala-javaher\image-search\luxury-gold-necklace-jewelry-dark-burgun-2.jpg  12991
+demos\tala-javaher\image-search\luxury-gold-necklace-jewelry-dark-burgun-3.jpg  32911
+demos\tala-javaher\image-search\luxury-gold-necklace-jewelry-dark-burgun-4.jpg  20743
+demos\tala-javaher\image-search\luxury-gold-necklace-jewelry-dark-burgun-5.jpg  14317
+demos\tala-javaher\image-search\luxury-gold-ring-jewelry-close-up-elegan-1.jpg  21818
+demos\tala-javaher\image-search\luxury-gold-ring-jewelry-close-up-elegan-2.jpg  15483
+demos\tala-javaher\image-search\luxury-gold-ring-jewelry-close-up-elegan-3.jpg  21903
+demos\tala-javaher\image-search\luxury-gold-ring-jewelry-close-up-elegan-4.jpg  21107
+demos\tala-javaher\image-search\luxury-gold-ring-jewelry-close-up-elegan-5.jpg  76773
+demos\tala-javaher\image-search\persian-traditional-gold-jewelry-turquoi-1.jpg 411110
+demos\tala-javaher\image-search\persian-traditional-gold-jewelry-turquoi-2.jpg  45421
+demos\tala-javaher\image-search\persian-traditional-gold-jewelry-turquoi-3.jpg   7976
+demos\tala-javaher\image-search\persian-traditional-gold-jewelry-turquoi-4.jpg   5104
+demos\tala-javaher\image-search\persian-traditional-gold-jewelry-turquoi-5.jpg   9353
+demos\tala-javaher\js\product.js                                                 4806
+
+
+
+===== REFERENCE MAP =====
+
+Referrer                          Reference                                        Type                    ResolvedPath
+--------                          ---------                                        ----                    ------------
+demos\tala-javaher\about.html     favicon.svg                                      HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\favic
+                                                                                                           on.svg
+demos\tala-javaher\about.html     css/styles.css                                   HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\css\s
+                                                                                                           tyles.css
+demos\tala-javaher\about.html     https://rajtm.ir/demos/tala-javaher/about.html   HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\about
+                                                                                                           .html
+demos\tala-javaher\about.html     index.html                                       HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\index
+                                                                                                           .html
+demos\tala-javaher\about.html     assets/hero/atelier.jpg                          HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\asset
+                                                                                                           s\hero\ateli
+                                                                                                           er.jpg
+demos\tala-javaher\about.html     contact.html                                     HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\conta
+                                                                                                           ct.html
+demos\tala-javaher\about.html     assets/hero/hero-still.jpg                       HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\asset
+                                                                                                           s\hero\hero-
+                                                                                                           still.jpg
+demos\tala-javaher\about.html     js/config.js                                     HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\js\co
+                                                                                                           nfig.js
+demos\tala-javaher\about.html     js/data.js                                       HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\js\da
+                                                                                                           ta.js
+demos\tala-javaher\about.html     js/gold.js                                       HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\js\go
+                                                                                                           ld.js
+demos\tala-javaher\about.html     js/app.js                                        HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\js\ap
+                                                                                                           p.js
+demos\tala-javaher\contact.html   favicon.svg                                      HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\favic
+                                                                                                           on.svg
+demos\tala-javaher\contact.html   css/styles.css                                   HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\css\s
+                                                                                                           tyles.css
+demos\tala-javaher\contact.html   https://rajtm.ir/demos/tala-javaher/contact.html HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\conta
+                                                                                                           ct.html
+demos\tala-javaher\contact.html   index.html                                       HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\index
+                                                                                                           .html
+demos\tala-javaher\contact.html   js/config.js                                     HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\js\co
+                                                                                                           nfig.js
+demos\tala-javaher\contact.html   js/data.js                                       HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\js\da
+                                                                                                           ta.js
+demos\tala-javaher\contact.html   js/gold.js                                       HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\js\go
+                                                                                                           ld.js
+demos\tala-javaher\contact.html   js/app.js                                        HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\js\ap
+                                                                                                           p.js
+demos\tala-javaher\gems.html      favicon.svg                                      HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\favic
+                                                                                                           on.svg
+demos\tala-javaher\gems.html      css/styles.css                                   HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\css\s
+                                                                                                           tyles.css
+demos\tala-javaher\gems.html      https://rajtm.ir/demos/tala-javaher/gems.html    HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\gems.
+                                                                                                           html
+demos\tala-javaher\gems.html      index.html                                       HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\index
+                                                                                                           .html
+demos\tala-javaher\gems.html      assets/products/n-turquoise.jpg                  HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\asset
+                                                                                                           s\products\n
+                                                                                                           -turquoise.j
+                                                                                                           pg
+demos\tala-javaher\gems.html      js/config.js                                     HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\js\co
+                                                                                                           nfig.js
+demos\tala-javaher\gems.html      js/data.js                                       HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\js\da
+                                                                                                           ta.js
+demos\tala-javaher\gems.html      js/gold.js                                       HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\js\go
+                                                                                                           ld.js
+demos\tala-javaher\gems.html      js/gems.js                                       HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\js\ge
+                                                                                                           ms.js
+demos\tala-javaher\gems.html      js/app.js                                        HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\js\ap
+                                                                                                           p.js
+demos\tala-javaher\index.html     favicon.svg                                      HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\favic
+                                                                                                           on.svg
+demos\tala-javaher\index.html     css/styles.css                                   HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\css\s
+                                                                                                           tyles.css
+demos\tala-javaher\index.html     https://rajtm.ir/demos/tala-javaher/             HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\index
+                                                                                                           .html
+demos\tala-javaher\index.html     /assets/rajh-demo.js                             HTML_REFERENCE          assets\rajh-
+                                                                                                           demo.js
+demos\tala-javaher\index.html     /assets/rajh-demo.css                            HTML_REFERENCE          assets\rajh-
+                                                                                                           demo.css
+demos\tala-javaher\index.html     assets/hero/hero-portrait.jpg                    HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\asset
+                                                                                                           s\hero\hero-
+                                                                                                           portrait.jpg
+demos\tala-javaher\index.html     shop.html                                        HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\shop.
+                                                                                                           html
+demos\tala-javaher\index.html     shop.html?style=heritage                         HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\shop.
+                                                                                                           html
+demos\tala-javaher\index.html     assets/hero/heritage.jpg                         HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\asset
+                                                                                                           s\hero\herit
+                                                                                                           age.jpg
+demos\tala-javaher\index.html     shop.html?style=italian                          HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\shop.
+                                                                                                           html
+demos\tala-javaher\index.html     assets/products/n-herringbone.jpg                HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\asset
+                                                                                                           s\products\n
+                                                                                                           -herringbone
+                                                                                                           .jpg
+demos\tala-javaher\index.html     shop.html                                        HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\shop.
+                                                                                                           html
+demos\tala-javaher\index.html     shop.html?cat=necklace                           HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\shop.
+                                                                                                           html
+demos\tala-javaher\index.html     assets/products/n-turquoise.jpg                  HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\asset
+                                                                                                           s\products\n
+                                                                                                           -turquoise.j
+                                                                                                           pg
+demos\tala-javaher\index.html     shop.html?cat=earring                            HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\shop.
+                                                                                                           html
+demos\tala-javaher\index.html     assets/products/e-chandelier.jpg                 HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\asset
+                                                                                                           s\products\e
+                                                                                                           -chandelier.
+                                                                                                           jpg
+demos\tala-javaher\index.html     shop.html?cat=ring                               HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\shop.
+                                                                                                           html
+demos\tala-javaher\index.html     assets/products/r-diamond.jpg                    HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\asset
+                                                                                                           s\products\r
+                                                                                                           -diamond.jpg
+demos\tala-javaher\index.html     shop.html?cat=bracelet                           HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\shop.
+                                                                                                           html
+demos\tala-javaher\index.html     assets/products/b-bangle.jpg                     HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\asset
+                                                                                                           s\products\b
+                                                                                                           -bangle.jpg
+demos\tala-javaher\index.html     shop.html?cat=halfset                            HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\shop.
+                                                                                                           html
+demos\tala-javaher\index.html     assets/products/s-anahita.jpg                    HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\asset
+                                                                                                           s\products\s
+                                                                                                           -anahita.jpg
+demos\tala-javaher\index.html     shop.html?cat=set                                HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\shop.
+                                                                                                           html
+demos\tala-javaher\index.html     assets/hero/heritage.jpg                         HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\asset
+                                                                                                           s\hero\herit
+                                                                                                           age.jpg
+demos\tala-javaher\index.html     assets/hero/atelier.jpg                          HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\asset
+                                                                                                           s\hero\ateli
+                                                                                                           er.jpg
+demos\tala-javaher\index.html     about.html                                       HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\about
+                                                                                                           .html
+demos\tala-javaher\index.html     gems.html                                        HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\gems.
+                                                                                                           html
+demos\tala-javaher\index.html     assets/hero/hero-still.jpg                       HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\asset
+                                                                                                           s\hero\hero-
+                                                                                                           still.jpg
+demos\tala-javaher\index.html     shop.html                                        HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\shop.
+                                                                                                           html
+demos\tala-javaher\index.html     js/config.js                                     HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\js\co
+                                                                                                           nfig.js
+demos\tala-javaher\index.html     js/data.js                                       HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\js\da
+                                                                                                           ta.js
+demos\tala-javaher\index.html     js/gold.js                                       HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\js\go
+                                                                                                           ld.js
+demos\tala-javaher\index.html     js/home.js                                       HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\js\ho
+                                                                                                           me.js
+demos\tala-javaher\index.html     js/app.js                                        HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\js\ap
+                                                                                                           p.js
+demos\tala-javaher\product.html   favicon.svg                                      HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\favic
+                                                                                                           on.svg
+demos\tala-javaher\product.html   css/styles.css                                   HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\css\s
+                                                                                                           tyles.css
+demos\tala-javaher\product.html   https://rajtm.ir/demos/tala-javaher/             HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\index
+                                                                                                           .html
+demos\tala-javaher\product.html   js/config.js                                     HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\js\co
+                                                                                                           nfig.js
+demos\tala-javaher\product.html   js/data.js                                       HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\js\da
+                                                                                                           ta.js
+demos\tala-javaher\product.html   js/gold.js                                       HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\js\go
+                                                                                                           ld.js
+demos\tala-javaher\product.html   js/product.js                                    HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\js\pr
+                                                                                                           oduct.js
+demos\tala-javaher\product.html   js/app.js                                        HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\js\ap
+                                                                                                           p.js
+demos\tala-javaher\shop.html      favicon.svg                                      HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\favic
+                                                                                                           on.svg
+demos\tala-javaher\shop.html      css/styles.css                                   HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\css\s
+                                                                                                           tyles.css
+demos\tala-javaher\shop.html      https://rajtm.ir/demos/tala-javaher/shop.html    HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\shop.
+                                                                                                           html
+demos\tala-javaher\shop.html      index.html                                       HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\index
+                                                                                                           .html
+demos\tala-javaher\shop.html      js/config.js                                     HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\js\co
+                                                                                                           nfig.js
+demos\tala-javaher\shop.html      js/data.js                                       HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\js\da
+                                                                                                           ta.js
+demos\tala-javaher\shop.html      js/gold.js                                       HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\js\go
+                                                                                                           ld.js
+demos\tala-javaher\shop.html      js/shop.js                                       HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\js\sh
+                                                                                                           op.js
+demos\tala-javaher\shop.html      js/app.js                                        HTML_REFERENCE          demos\tala-j
+                                                                                                           avaher\js\ap
+                                                                                                           p.js
+demos\tala-javaher\css\styles.css %23n                                             CSS_REFERENCE           demos\tala-j
+                                                                                                           avaher\css\#
+                                                                                                           n
+demos\tala-javaher\css\styles.css ../assets/patterns/girih.svg                     CSS_REFERENCE           demos\tala-j
+                                                                                                           avaher\asset
+                                                                                                           s\patterns\g
+                                                                                                           irih.svg
+demos\tala-javaher\js\app.js      index.html                                       STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\in
+                                                                                                           dex.html
+demos\tala-javaher\js\app.js      assets/logo.svg                                  STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\logo.sv
+                                                                                                           g
+demos\tala-javaher\js\app.js      index.html                                       STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\in
+                                                                                                           dex.html
+demos\tala-javaher\js\app.js      shop.html                                        STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\sh
+                                                                                                           op.html
+demos\tala-javaher\js\app.js      gems.html                                        STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\ge
+                                                                                                           ms.html
+demos\tala-javaher\js\app.js      about.html                                       STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\ab
+                                                                                                           out.html
+demos\tala-javaher\js\app.js      contact.html                                     STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\co
+                                                                                                           ntact.html
+demos\tala-javaher\js\app.js      shop.html                                        STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\sh
+                                                                                                           op.html
+demos\tala-javaher\js\app.js      shop.html?cat=${c.id}                            STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\sh
+                                                                                                           op.html
+demos\tala-javaher\js\app.js      about.html                                       STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\ab
+                                                                                                           out.html
+demos\tala-javaher\js\app.js      gems.html                                        STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\ge
+                                                                                                           ms.html
+demos\tala-javaher\js\app.js      contact.html                                     STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\co
+                                                                                                           ntact.html
+demos\tala-javaher\js\app.js      shop.html?style=heritage                         STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\sh
+                                                                                                           op.html
+demos\tala-javaher\js\app.js      index.html                                       STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\in
+                                                                                                           dex.html
+demos\tala-javaher\js\app.js      shop.html                                        STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\sh
+                                                                                                           op.html
+demos\tala-javaher\js\app.js      gems.html                                        STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\ge
+                                                                                                           ms.html
+demos\tala-javaher\js\app.js      index.html                                       STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\in
+                                                                                                           dex.html
+demos\tala-javaher\js\app.js      shop.html                                        STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\sh
+                                                                                                           op.html
+demos\tala-javaher\js\app.js      gems.html                                        STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\ge
+                                                                                                           ms.html
+demos\tala-javaher\js\app.js      about.html                                       STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\ab
+                                                                                                           out.html
+demos\tala-javaher\js\app.js      contact.html                                     STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\co
+                                                                                                           ntact.html
+demos\tala-javaher\js\app.js      shop.html?wish=1                                 STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\sh
+                                                                                                           op.html
+demos\tala-javaher\js\app.js      product.html?id=${p.id}                          STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\pr
+                                                                                                           oduct.html
+demos\tala-javaher\js\app.js      product.html?id=${p.id}                          STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\pr
+                                                                                                           oduct.html
+demos\tala-javaher\js\app.js      product.html?id=${p.id}                          STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\pr
+                                                                                                           oduct.html
+demos\tala-javaher\js\app.js      product.html?id=${p.id}                          STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\pr
+                                                                                                           oduct.html
+demos\tala-javaher\js\data.js     assets/products/n-turquoise.jpg                  STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\n-turquois
+                                                                                                           e.jpg
+demos\tala-javaher\js\data.js     assets/products/n-turquoise.jpg                  STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\n-turquois
+                                                                                                           e.jpg
+demos\tala-javaher\js\data.js     assets/products/n-anahita-set.jpg                STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\n-anahita-
+                                                                                                           set.jpg
+demos\tala-javaher\js\data.js     assets/hero/heritage.jpg                         STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\hero\he
+                                                                                                           ritage.jpg
+demos\tala-javaher\js\data.js     assets/products/n-herringbone.jpg                STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\n-herringb
+                                                                                                           one.jpg
+demos\tala-javaher\js\data.js     assets/products/n-herringbone.jpg                STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\n-herringb
+                                                                                                           one.jpg
+demos\tala-javaher\js\data.js     assets/products/n-floral.jpg                     STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\n-floral.j
+                                                                                                           pg
+demos\tala-javaher\js\data.js     assets/products/n-floral.jpg                     STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\n-floral.j
+                                                                                                           pg
+demos\tala-javaher\js\data.js     assets/hero/heritage.jpg                         STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\hero\he
+                                                                                                           ritage.jpg
+demos\tala-javaher\js\data.js     assets/products/n-minimal.jpg                    STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\n-minimal.
+                                                                                                           jpg
+demos\tala-javaher\js\data.js     assets/products/n-minimal.jpg                    STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\n-minimal.
+                                                                                                           jpg
+demos\tala-javaher\js\data.js     assets/products/n-moon.jpg                       STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\n-moon.jpg
+demos\tala-javaher\js\data.js     assets/products/n-moon.jpg                       STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\n-moon.jpg
+demos\tala-javaher\js\data.js     assets/products/u-necklace-1.jpg                 STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\u-necklace
+                                                                                                           -1.jpg
+demos\tala-javaher\js\data.js     assets/products/n-mina.jpg                       STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\n-mina.jpg
+demos\tala-javaher\js\data.js     assets/products/n-mina.jpg                       STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\n-mina.jpg
+demos\tala-javaher\js\data.js     assets/hero/heritage.jpg                         STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\hero\he
+                                                                                                           ritage.jpg
+demos\tala-javaher\js\data.js     assets/products/e-chandelier.jpg                 STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\e-chandeli
+                                                                                                           er.jpg
+demos\tala-javaher\js\data.js     assets/products/e-chandelier.jpg                 STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\e-chandeli
+                                                                                                           er.jpg
+demos\tala-javaher\js\data.js     assets/products/e-ruby.jpg                       STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\e-ruby.jpg
+demos\tala-javaher\js\data.js     assets/products/e-ruby.jpg                       STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\e-ruby.jpg
+demos\tala-javaher\js\data.js     assets/products/e-hoop.jpg                       STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\e-hoop.jpg
+demos\tala-javaher\js\data.js     assets/products/e-hoop.jpg                       STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\e-hoop.jpg
+demos\tala-javaher\js\data.js     assets/hero/u-gold-dark.jpg                      STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\hero\u-
+                                                                                                           gold-dark.jp
+                                                                                                           g
+demos\tala-javaher\js\data.js     assets/products/e-mina.jpg                       STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\e-mina.jpg
+demos\tala-javaher\js\data.js     assets/products/e-mina.jpg                       STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\e-mina.jpg
+demos\tala-javaher\js\data.js     assets/hero/heritage.jpg                         STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\hero\he
+                                                                                                           ritage.jpg
+demos\tala-javaher\js\data.js     assets/products/e-studs.jpg                      STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\e-studs.jp
+                                                                                                           g
+demos\tala-javaher\js\data.js     assets/products/e-studs.jpg                      STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\e-studs.jp
+                                                                                                           g
+demos\tala-javaher\js\data.js     assets/hero/hero-still.jpg                       STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\hero\he
+                                                                                                           ro-still.jpg
+demos\tala-javaher\js\data.js     assets/products/r-diamond.jpg                    STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\r-diamond.
+                                                                                                           jpg
+demos\tala-javaher\js\data.js     assets/products/r-diamond.jpg                    STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\r-diamond.
+                                                                                                           jpg
+demos\tala-javaher\js\data.js     assets/products/r-ruby.jpg                       STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\r-ruby.jpg
+demos\tala-javaher\js\data.js     assets/products/r-ruby.jpg                       STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\r-ruby.jpg
+demos\tala-javaher\js\data.js     assets/hero/hero-still.jpg                       STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\hero\he
+                                                                                                           ro-still.jpg
+demos\tala-javaher\js\data.js     assets/products/r-agate.jpg                      STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\r-agate.jp
+                                                                                                           g
+demos\tala-javaher\js\data.js     assets/products/r-agate.jpg                      STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\r-agate.jp
+                                                                                                           g
+demos\tala-javaher\js\data.js     assets/hero/heritage.jpg                         STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\hero\he
+                                                                                                           ritage.jpg
+demos\tala-javaher\js\data.js     assets/products/r-wedding.jpg                    STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\r-wedding.
+                                                                                                           jpg
+demos\tala-javaher\js\data.js     assets/products/r-wedding.jpg                    STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\r-wedding.
+                                                                                                           jpg
+demos\tala-javaher\js\data.js     assets/products/b-bangle.jpg                     STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\b-bangle.j
+                                                                                                           pg
+demos\tala-javaher\js\data.js     assets/products/b-bangle.jpg                     STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\b-bangle.j
+                                                                                                           pg
+demos\tala-javaher\js\data.js     assets/hero/heritage.jpg                         STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\hero\he
+                                                                                                           ritage.jpg
+demos\tala-javaher\js\data.js     assets/products/b-italian.jpg                    STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\b-italian.
+                                                                                                           jpg
+demos\tala-javaher\js\data.js     assets/products/b-italian.jpg                    STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\b-italian.
+                                                                                                           jpg
+demos\tala-javaher\js\data.js     assets/products/b-infinity.jpg                   STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\b-infinity
+                                                                                                           .jpg
+demos\tala-javaher\js\data.js     assets/products/b-infinity.jpg                   STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\b-infinity
+                                                                                                           .jpg
+demos\tala-javaher\js\data.js     assets/products/b-cuban.jpg                      STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\b-cuban.jp
+                                                                                                           g
+demos\tala-javaher\js\data.js     assets/products/b-cuban.jpg                      STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\b-cuban.jp
+                                                                                                           g
+demos\tala-javaher\js\data.js     assets/hero/hero-still.jpg                       STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\hero\he
+                                                                                                           ro-still.jpg
+demos\tala-javaher\js\data.js     assets/products/s-anahita.jpg                    STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\s-anahita.
+                                                                                                           jpg
+demos\tala-javaher\js\data.js     assets/products/s-anahita.jpg                    STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\s-anahita.
+                                                                                                           jpg
+demos\tala-javaher\js\data.js     assets/hero/hero-portrait.jpg                    STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\hero\he
+                                                                                                           ro-portrait.
+                                                                                                           jpg
+demos\tala-javaher\js\data.js     assets/products/e-chandelier.jpg                 STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\e-chandeli
+                                                                                                           er.jpg
+demos\tala-javaher\js\data.js     assets/products/e-ruby.jpg                       STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\e-ruby.jpg
+demos\tala-javaher\js\data.js     assets/products/e-ruby.jpg                       STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\e-ruby.jpg
+demos\tala-javaher\js\data.js     assets/products/n-floral.jpg                     STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\n-floral.j
+                                                                                                           pg
+demos\tala-javaher\js\data.js     assets/hero/heritage.jpg                         STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\hero\he
+                                                                                                           ritage.jpg
+demos\tala-javaher\js\data.js     assets/hero/heritage.jpg                         STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\hero\he
+                                                                                                           ritage.jpg
+demos\tala-javaher\js\data.js     assets/products/b-bangle.jpg                     STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\b-bangle.j
+                                                                                                           pg
+demos\tala-javaher\js\data.js     assets/products/n-mina.jpg                       STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\n-mina.jpg
+demos\tala-javaher\js\data.js     assets/products/e-mina.jpg                       STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\e-mina.jpg
+demos\tala-javaher\js\data.js     assets/hero/hero-still.jpg                       STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\hero\he
+                                                                                                           ro-still.jpg
+demos\tala-javaher\js\data.js     assets/hero/hero-still.jpg                       STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\hero\he
+                                                                                                           ro-still.jpg
+demos\tala-javaher\js\data.js     assets/products/n-herringbone.jpg                STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\n-herringb
+                                                                                                           one.jpg
+demos\tala-javaher\js\data.js     assets/products/b-cuban.jpg                      STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\b-cuban.jp
+                                                                                                           g
+demos\tala-javaher\js\data.js     assets/products/e-hoop.jpg                       STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\product
+                                                                                                           s\e-hoop.jpg
+demos\tala-javaher\js\gems.js     gems.html?id=                                    STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\ge
+                                                                                                           ms.html
+demos\tala-javaher\js\gems.js     assets/gems/turquoise.jpg                        STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\gems\tu
+                                                                                                           rquoise.jpg
+demos\tala-javaher\js\gems.js     assets/gems/ruby.jpg                             STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\gems\ru
+                                                                                                           by.jpg
+demos\tala-javaher\js\gems.js     assets/gems/diamond.jpg                          STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\gems\di
+                                                                                                           amond.jpg
+demos\tala-javaher\js\gems.js     assets/gems/agate.jpg                            STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\as
+                                                                                                           sets\gems\ag
+                                                                                                           ate.jpg
+demos\tala-javaher\js\home.js     gems.html?id=${g.id}                             STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\ge
+                                                                                                           ms.html
+demos\tala-javaher\js\product.js  index.html                                       STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\in
+                                                                                                           dex.html
+demos\tala-javaher\js\product.js  shop.html                                        STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\sh
+                                                                                                           op.html
+demos\tala-javaher\js\product.js  shop.html?cat=${p.category}                      STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\sh
+                                                                                                           op.html
+demos\tala-javaher\js\product.js  gems.html?id=${gem.id}                           STATIC_STRING_CANDIDATE demos\tala-j
+                                                                                                           avaher\js\ge
+                                                                                                           ms.html
+assets\rajh-demo.js               https://rajtm.ir/contact.html                    STATIC_STRING_CANDIDATE contact.html
+
+
+
+===== DUPLICATE REFERENCES =====
+demos\tala-javaher\favicon.svg | References: 6
+demos\tala-javaher\css\styles.css | References: 6
+demos\tala-javaher\about.html | References: 2
+demos\tala-javaher\index.html | References: 6
+demos\tala-javaher\assets\hero\atelier.jpg | References: 2
+demos\tala-javaher\contact.html | References: 2
+demos\tala-javaher\assets\hero\hero-still.jpg | References: 2
+demos\tala-javaher\js\config.js | References: 6
+demos\tala-javaher\js\data.js | References: 6
+demos\tala-javaher\js\gold.js | References: 6
+demos\tala-javaher\js\app.js | References: 6
+demos\tala-javaher\gems.html | References: 2
+demos\tala-javaher\assets\products\n-turquoise.jpg | References: 2
+demos\tala-javaher\shop.html | References: 12
+demos\tala-javaher\assets\hero\heritage.jpg | References: 2
+demos\tala-javaher\js\index.html | References: 5
+demos\tala-javaher\js\shop.html | References: 9
+demos\tala-javaher\js\gems.html | References: 7
+demos\tala-javaher\js\about.html | References: 3
+demos\tala-javaher\js\contact.html | References: 3
+demos\tala-javaher\js\product.html | References: 4
+demos\tala-javaher\js\assets\products\n-turquoise.jpg | References: 2
+demos\tala-javaher\js\assets\hero\heritage.jpg | References: 8
+demos\tala-javaher\js\assets\products\n-herringbone.jpg | References: 3
+demos\tala-javaher\js\assets\products\n-floral.jpg | References: 3
+demos\tala-javaher\js\assets\products\n-minimal.jpg | References: 2
+demos\tala-javaher\js\assets\products\n-moon.jpg | References: 2
+demos\tala-javaher\js\assets\products\n-mina.jpg | References: 3
+demos\tala-javaher\js\assets\products\e-chandelier.jpg | References: 3
+demos\tala-javaher\js\assets\products\e-ruby.jpg | References: 4
+demos\tala-javaher\js\assets\products\e-hoop.jpg | References: 3
+demos\tala-javaher\js\assets\products\e-mina.jpg | References: 3
+demos\tala-javaher\js\assets\products\e-studs.jpg | References: 2
+demos\tala-javaher\js\assets\hero\hero-still.jpg | References: 5
+demos\tala-javaher\js\assets\products\r-diamond.jpg | References: 2
+demos\tala-javaher\js\assets\products\r-ruby.jpg | References: 2
+demos\tala-javaher\js\assets\products\r-agate.jpg | References: 2
+demos\tala-javaher\js\assets\products\r-wedding.jpg | References: 2
+demos\tala-javaher\js\assets\products\b-bangle.jpg | References: 3
+demos\tala-javaher\js\assets\products\b-italian.jpg | References: 2
+demos\tala-javaher\js\assets\products\b-infinity.jpg | References: 2
+demos\tala-javaher\js\assets\products\b-cuban.jpg | References: 3
+demos\tala-javaher\js\assets\products\s-anahita.jpg | References: 2
+
+===== HASH MISMATCHES =====
+
+===== FINAL SAFETY =====
+Files copied: NO
+Files edited: NO
+Files deleted: NO
+Apache changed: NO
+Hosts changed: NO
+Production changed: NO
+
+===== AUDIT COMPLETE =====
+**********************
+Windows PowerShell transcript end
+End time: 20261223165708
+**********************
