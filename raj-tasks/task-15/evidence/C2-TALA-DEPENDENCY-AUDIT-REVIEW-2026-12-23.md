@@ -42,3 +42,7 @@ The prior ordering/dependency reconciliation also identified that the earlier sc
 7. Update Findings Register and acceptance matrix. C2 can be marked complete only after both fixes pass comparable retests and the Preview fixture is demonstrably isolated.
 
 No files were copied or modified on the user's machine. No Source, Production, Apache, Hosts, Issue or Project Board changes were performed. No Issue comment or closure was made.
+
+
+## Exact-tree clarification
+The 16:35 inventory's complete Tala tree table lists 102 source files and marks every one `PreviewExists=False` (`102/102 PREVIEW_MISSING`). The separate required-path matrix contains 23 key fixture paths, also all missing. Thus the 23-path matrix is not the full Tala file count; the full tree is 102 files. No files were copied.
