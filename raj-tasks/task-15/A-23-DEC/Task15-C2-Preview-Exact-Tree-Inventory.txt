@@ -1,0 +1,382 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261223163524
+Username: DESKTOP-FHM0M98\Rayaneh Pardaz
+RunAs User: DESKTOP-FHM0M98\Rayaneh Pardaz
+Configuration Name: 
+Machine: DESKTOP-FHM0M98 (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 23180
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\Rayaneh Pardaz\Desktop\Task15-C2-Preview-Exact-Tree-Inventory.txt
+
+===== TASK 15 C2 PREVIEW EXACT TREE INVENTORY =====
+Time: 2026-12-23 16:35:24
+Source: C:\xampp\htdocs\rajtm
+Preview: C:\xampp\htdocs\rajtm-local
+
+===== DIRECTORY STATUS =====
+
+
+SourceRootExists  : True
+PreviewRootExists : True
+SourceTalaExists  : True
+PreviewTalaExists : False
+
+
+
+
+===== COMPLETE SOURCE TALA FILE TREE =====
+Source Tala file count: 102
+
+RelativePath                                                SourceBytes PreviewExists Status
+------------                                                ----------- ------------- ------
+about.html                                                         5160         False PREVIEW_MISSING
+contact.html                                                       5142         False PREVIEW_MISSING
+favicon.svg                                                         528         False PREVIEW_MISSING
+gems.html                                                          2573         False PREVIEW_MISSING
+index.html                                                        12453         False PREVIEW_MISSING
+product.html                                                       1328         False PREVIEW_MISSING
+robots.txt                                                           70         False PREVIEW_MISSING
+shop.html                                                          2723         False PREVIEW_MISSING
+sitemap.xml                                                         400         False PREVIEW_MISSING
+assets\logo.svg                                                     798         False PREVIEW_MISSING
+assets\gems\agate.jpg                                             71626         False PREVIEW_MISSING
+assets\gems\diamond.jpg                                          110356         False PREVIEW_MISSING
+assets\gems\p-ruby.jpg                                           119540         False PREVIEW_MISSING
+assets\gems\p-stones.jpg                                         157837         False PREVIEW_MISSING
+assets\gems\px-ruby.jpg                                          396404         False PREVIEW_MISSING
+assets\gems\ruby.jpg                                             107540         False PREVIEW_MISSING
+assets\gems\turquoise.jpg                                        168357         False PREVIEW_MISSING
+assets\gems\u-gems.jpg                                           368397         False PREVIEW_MISSING
+assets\hero\atelier.jpg                                          220121         False PREVIEW_MISSING
+assets\hero\heritage.jpg                                         302285         False PREVIEW_MISSING
+assets\hero\hero-portrait.jpg                                    170999         False PREVIEW_MISSING
+assets\hero\hero-still.jpg                                       332380         False PREVIEW_MISSING
+assets\hero\p-necklace-bust.jpg                                  137505         False PREVIEW_MISSING
+assets\hero\u-gold-dark.jpg                                      381911         False PREVIEW_MISSING
+assets\hero\u-woman-jewelry.jpg                                  312135         False PREVIEW_MISSING
+assets\lifestyle\p-model.jpg                                     106508         False PREVIEW_MISSING
+assets\lifestyle\p-woman-necklace.jpg                            194434         False PREVIEW_MISSING
+assets\patterns\girih.svg                                           721         False PREVIEW_MISSING
+assets\products\b-bangle.jpg                                     186386         False PREVIEW_MISSING
+assets\products\b-cuban.jpg                                      180745         False PREVIEW_MISSING
+assets\products\b-infinity.jpg                                   228379         False PREVIEW_MISSING
+assets\products\b-italian.jpg                                    113445         False PREVIEW_MISSING
+assets\products\e-chandelier.jpg                                 268844         False PREVIEW_MISSING
+assets\products\e-hoop.jpg                                       128180         False PREVIEW_MISSING
+assets\products\e-mina.jpg                                       218526         False PREVIEW_MISSING
+assets\products\e-ruby.jpg                                       147689         False PREVIEW_MISSING
+assets\products\e-studs.jpg                                      119491         False PREVIEW_MISSING
+assets\products\n-anahita-set.jpg                                263021         False PREVIEW_MISSING
+assets\products\n-floral.jpg                                     305495         False PREVIEW_MISSING
+assets\products\n-herringbone.jpg                                284447         False PREVIEW_MISSING
+assets\products\n-mina.jpg                                       220723         False PREVIEW_MISSING
+assets\products\n-minimal.jpg                                    190946         False PREVIEW_MISSING
+assets\products\n-moon.jpg                                       122125         False PREVIEW_MISSING
+assets\products\n-turquoise.jpg                                  150247         False PREVIEW_MISSING
+assets\products\p-bracelet.jpg                                   308434         False PREVIEW_MISSING
+assets\products\p-earring-gold.jpg                               397562         False PREVIEW_MISSING
+assets\products\p-earrings.jpg                                    78356         False PREVIEW_MISSING
+assets\products\p-gold-plated.jpg                                 85319         False PREVIEW_MISSING
+assets\products\p-goldset.jpg                                    169837         False PREVIEW_MISSING
+assets\products\p-jewelry-dark.jpg                                63355         False PREVIEW_MISSING
+assets\products\p-necklace2.jpg                                   81425         False PREVIEW_MISSING
+assets\products\p-ring-diamond.jpg                                96909         False PREVIEW_MISSING
+assets\products\p-rings.jpg                                      108326         False PREVIEW_MISSING
+assets\products\px-necklace.jpg                                  171429         False PREVIEW_MISSING
+assets\products\r-agate.jpg                                      157992         False PREVIEW_MISSING
+assets\products\r-diamond.jpg                                    113912         False PREVIEW_MISSING
+assets\products\r-ruby.jpg                                       107547         False PREVIEW_MISSING
+assets\products\r-wedding.jpg                                    180432         False PREVIEW_MISSING
+assets\products\s-anahita.jpg                                    180390         False PREVIEW_MISSING
+assets\products\u-bracelet-1.jpg                                 103131         False PREVIEW_MISSING
+assets\products\u-earrings2.jpg                                  258806         False PREVIEW_MISSING
+assets\products\u-goldhands.jpg                                  198265         False PREVIEW_MISSING
+assets\products\u-italian-chain.jpg                              148581         False PREVIEW_MISSING
+assets\products\u-necklace-1.jpg                                 255706         False PREVIEW_MISSING
+assets\products\u-necklace-2.jpg                                  92096         False PREVIEW_MISSING
+assets\products\u-ring-1.jpg                                      99856         False PREVIEW_MISSING
+assets\products\u-ring-2.jpg                                     190909         False PREVIEW_MISSING
+assets\products\u-ring-gold.jpg                                  138841         False PREVIEW_MISSING
+css\styles.css                                                    28442         False PREVIEW_MISSING
+image-search\gold-bracelet-jewelry-luxury-photography-1.jpg       45768         False PREVIEW_MISSING
+image-search\gold-bracelet-jewelry-luxury-photography-2.jpg       12072         False PREVIEW_MISSING
+image-search\gold-bracelet-jewelry-luxury-photography-3.jpg       30058         False PREVIEW_MISSING
+image-search\gold-bracelet-jewelry-luxury-photography-4.jpg      116521         False PREVIEW_MISSING
+image-search\gold-bracelet-jewelry-luxury-photography-5.jpg       15479         False PREVIEW_MISSING
+image-search\gold-earrings-jewelry-photography-luxury-1.jpg       79523         False PREVIEW_MISSING
+image-search\gold-earrings-jewelry-photography-luxury-2.jpg       31731         False PREVIEW_MISSING
+image-search\gold-earrings-jewelry-photography-luxury-3.jpg       73831         False PREVIEW_MISSING
+image-search\gold-earrings-jewelry-photography-luxury-4.jpg       48371         False PREVIEW_MISSING
+image-search\gold-earrings-jewelry-photography-luxury-5.jpg       74033         False PREVIEW_MISSING
+image-search\luxury-gold-necklace-jewelry-dark-burgun-1.jpg       30939         False PREVIEW_MISSING
+image-search\luxury-gold-necklace-jewelry-dark-burgun-2.jpg       12991         False PREVIEW_MISSING
+image-search\luxury-gold-necklace-jewelry-dark-burgun-3.jpg       32911         False PREVIEW_MISSING
+image-search\luxury-gold-necklace-jewelry-dark-burgun-4.jpg       20743         False PREVIEW_MISSING
+image-search\luxury-gold-necklace-jewelry-dark-burgun-5.jpg       14317         False PREVIEW_MISSING
+image-search\luxury-gold-ring-jewelry-close-up-elegan-1.jpg       21818         False PREVIEW_MISSING
+image-search\luxury-gold-ring-jewelry-close-up-elegan-2.jpg       15483         False PREVIEW_MISSING
+image-search\luxury-gold-ring-jewelry-close-up-elegan-3.jpg       21903         False PREVIEW_MISSING
+image-search\luxury-gold-ring-jewelry-close-up-elegan-4.jpg       21107         False PREVIEW_MISSING
+image-search\luxury-gold-ring-jewelry-close-up-elegan-5.jpg       76773         False PREVIEW_MISSING
+image-search\persian-traditional-gold-jewelry-turquoi-1.jpg      411110         False PREVIEW_MISSING
+image-search\persian-traditional-gold-jewelry-turquoi-2.jpg       45421         False PREVIEW_MISSING
+image-search\persian-traditional-gold-jewelry-turquoi-3.jpg        7976         False PREVIEW_MISSING
+image-search\persian-traditional-gold-jewelry-turquoi-4.jpg        5104         False PREVIEW_MISSING
+image-search\persian-traditional-gold-jewelry-turquoi-5.jpg        9353         False PREVIEW_MISSING
+js\app.js                                                         18036         False PREVIEW_MISSING
+js\config.js                                                       1471         False PREVIEW_MISSING
+js\data.js                                                        28954         False PREVIEW_MISSING
+js\gems.js                                                         2493         False PREVIEW_MISSING
+js\gold.js                                                         2942         False PREVIEW_MISSING
+js\home.js                                                         3076         False PREVIEW_MISSING
+js\product.js                                                      4806         False PREVIEW_MISSING
+js\shop.js                                                         4202         False PREVIEW_MISSING
+
+
+
+===== REQUIRED PATH CHECKS =====
+
+Path                                                 SourceExists PreviewExists Status
+----                                                 ------------ ------------- ------
+demos\tala-javaher\index.html                                True         False PREVIEW_MISSING
+demos\tala-javaher\favicon.svg                               True         False PREVIEW_MISSING
+demos\tala-javaher\css\styles.css                            True         False PREVIEW_MISSING
+demos\tala-javaher\assets\hero\hero-portrait.jpg             True         False PREVIEW_MISSING
+demos\tala-javaher\assets\hero\heritage.jpg                  True         False PREVIEW_MISSING
+demos\tala-javaher\assets\hero\hero-still.jpg                True         False PREVIEW_MISSING
+demos\tala-javaher\assets\hero\atelier.jpg                   True         False PREVIEW_MISSING
+demos\tala-javaher\assets\products\n-herringbone.jpg         True         False PREVIEW_MISSING
+demos\tala-javaher\assets\products\n-turquoise.jpg           True         False PREVIEW_MISSING
+demos\tala-javaher\assets\products\e-chandelier.jpg          True         False PREVIEW_MISSING
+demos\tala-javaher\assets\products\r-diamond.jpg             True         False PREVIEW_MISSING
+demos\tala-javaher\assets\products\b-bangle.jpg              True         False PREVIEW_MISSING
+demos\tala-javaher\assets\products\s-anahita.jpg             True         False PREVIEW_MISSING
+demos\tala-javaher\shop.html                                 True         False PREVIEW_MISSING
+demos\tala-javaher\about.html                                True         False PREVIEW_MISSING
+demos\tala-javaher\gems.html                                 True         False PREVIEW_MISSING
+demos\tala-javaher\js\config.js                              True         False PREVIEW_MISSING
+demos\tala-javaher\js\data.js                                True         False PREVIEW_MISSING
+demos\tala-javaher\js\gold.js                                True         False PREVIEW_MISSING
+demos\tala-javaher\js\home.js                                True         False PREVIEW_MISSING
+demos\tala-javaher\js\app.js                                 True         False PREVIEW_MISSING
+assets\rajh-demo.js                                          True         False PREVIEW_MISSING
+assets\rajh-demo.css                                         True         False PREVIEW_MISSING
+
+
+
+===== SOURCE FILES OUTSIDE EXPECTED TALA PATHS =====
+
+FileName          FullPath                                                                    Bytes
+--------          --------                                                                    -----
+favicon.svg       C:\xampp\htdocs\rajtm\demos\24frame\assets\img\favicon.svg                   1259
+favicon.svg       C:\xampp\htdocs\rajtm\demos\aadin\assets\favicon.svg                          302
+favicon.svg       C:\xampp\htdocs\rajtm\demos\ambra\favicon.svg                                 407
+favicon.svg       C:\xampp\htdocs\rajtm\demos\aniline\favicon.svg                               728
+favicon.svg       C:\xampp\htdocs\rajtm\demos\aram-dental\assets\favicon.svg                    376
+favicon.svg       C:\xampp\htdocs\rajtm\demos\building\favicon.svg                              257
+favicon.svg       C:\xampp\htdocs\rajtm\demos\chaapkhoneh\assets\favicon.svg                    473
+favicon.svg       C:\xampp\htdocs\rajtm\demos\chipu\chipo\assets\icons\favicon.svg              431
+favicon.svg       C:\xampp\htdocs\rajtm\demos\dig-e-aval\assets\icons\favicon.svg               640
+favicon.svg       C:\xampp\htdocs\rajtm\demos\emarat-mina\assets\favicon.svg                   1337
+favicon.svg       C:\xampp\htdocs\rajtm\demos\hamara\assets\favicon.svg                         389
+favicon.svg       C:\xampp\htdocs\rajtm\demos\hamzaban\assets\favicon.svg                       310
+favicon.svg       C:\xampp\htdocs\rajtm\demos\kid-learning\assets\favicon.svg                   390
+favicon.svg       C:\xampp\htdocs\rajtm\demos\lumea\assets\icons\favicon.svg                    330
+favicon.svg       C:\xampp\htdocs\rajtm\demos\marmar\assets\icons\favicon.svg                   327
+favicon.svg       C:\xampp\htdocs\rajtm\demos\men-barber\assets\favicon.svg                     726
+favicon.svg       C:\xampp\htdocs\rajtm\demos\mitra\favicon.svg                                 214
+favicon.svg       C:\xampp\htdocs\rajtm\demos\naqshe-dars\assets\favicon.svg                    298
+favicon.svg       C:\xampp\htdocs\rajtm\demos\navasaz\assets\favicon.svg                        304
+favicon.svg       C:\xampp\htdocs\rajtm\demos\nota\assets\favicon.svg                           241
+favicon.svg       C:\xampp\htdocs\rajtm\demos\paprika\assets\favicon.svg                        284
+favicon.svg       C:\xampp\htdocs\rajtm\demos\peperonpaz\peperonpaz\assets\icons\favicon.svg    431
+favicon.svg       C:\xampp\htdocs\rajtm\demos\poulad\assets\favicon.svg                         653
+favicon.svg       C:\xampp\htdocs\rajtm\demos\print-studio\assets\favicon.svg                   305
+favicon.svg       C:\xampp\htdocs\rajtm\demos\producer-academy\assets\icons\favicon.svg         401
+favicon.svg       C:\xampp\htdocs\rajtm\demos\raj-industrial\favicon.svg                        511
+favicon.svg       C:\xampp\htdocs\rajtm\demos\ritmo\assets\favicon.svg                          442
+favicon.svg       C:\xampp\htdocs\rajtm\demos\roastkhaneh\assets\favicon.svg                    350
+favicon.svg       C:\xampp\htdocs\rajtm\demos\saharkhiz\assets\favicon.svg                      666
+favicon.svg       C:\xampp\htdocs\rajtm\demos\shekofeh\assets\favicon.svg                       280
+favicon.svg       C:\xampp\htdocs\rajtm\demos\tala-javaher\favicon.svg                          528
+favicon.svg       C:\xampp\htdocs\rajtm\demos\tanorio\tanorio\assets\icons\favicon.svg          431
+favicon.svg       C:\xampp\htdocs\rajtm\demos\termeh\assets\favicon.svg                         430
+favicon.svg       C:\xampp\htdocs\rajtm\demos\toranj\assets\favicon.svg                         451
+favicon.svg       C:\xampp\htdocs\rajtm\demos\vitalis\assets\favicon.svg                        266
+favicon.svg       C:\xampp\htdocs\rajtm\demos\volta\assets\img\favicon.svg                      313
+favicon.svg       C:\xampp\htdocs\rajtm\shahab-gostar\website\assets\favicon.svg                225
+styles.css        C:\xampp\htdocs\rajtm\demos\24frame\styles.css                              64073
+styles.css        C:\xampp\htdocs\rajtm\demos\aadin\styles.css                                51020
+styles.css        C:\xampp\htdocs\rajtm\demos\ambra\styles.css                                84273
+styles.css        C:\xampp\htdocs\rajtm\demos\aram-dental\styles.css                          39949
+styles.css        C:\xampp\htdocs\rajtm\demos\arka-phone\styles.css                           42651
+styles.css        C:\xampp\htdocs\rajtm\demos\ashpazkhaneh\styles.css                         37401
+styles.css        C:\xampp\htdocs\rajtm\demos\banafsheh\styles.css                            25760
+styles.css        C:\xampp\htdocs\rajtm\demos\chaapkhoneh\styles.css                          63319
+styles.css        C:\xampp\htdocs\rajtm\demos\chipu\chipo\styles.css                         100003
+styles.css        C:\xampp\htdocs\rajtm\demos\darokhaneh\styles.css                           40906
+styles.css        C:\xampp\htdocs\rajtm\demos\dig-e-aval\css\styles.css                       56470
+styles.css        C:\xampp\htdocs\rajtm\demos\elora-beauty\styles.css                         71502
+styles.css        C:\xampp\htdocs\rajtm\demos\emarat-mina\styles.css                          55669
+styles.css        C:\xampp\htdocs\rajtm\demos\eyvan\styles.css                                41693
+styles.css        C:\xampp\htdocs\rajtm\demos\eyvan-v2\styles.css                             28376
+styles.css        C:\xampp\htdocs\rajtm\demos\fooladin\styles.css                             19020
+styles.css        C:\xampp\htdocs\rajtm\demos\ghandeyas\styles.css                            26428
+styles.css        C:\xampp\htdocs\rajtm\demos\glowria\styles.css                              16389
+styles.css        C:\xampp\htdocs\rajtm\demos\hamara\styles.css                               36144
+styles.css        C:\xampp\htdocs\rajtm\demos\hamzaban\styles.css                             88556
+styles.css        C:\xampp\htdocs\rajtm\demos\ivan\styles.css                                 55851
+styles.css        C:\xampp\htdocs\rajtm\demos\khaneh-gard\css\styles.css                      38203
+styles.css        C:\xampp\htdocs\rajtm\demos\khanehno\styles.css                             40484
+styles.css        C:\xampp\htdocs\rajtm\demos\kid-learning\styles.css                         37271
+styles.css        C:\xampp\htdocs\rajtm\demos\mafia\styles.css                                50564
+styles.css        C:\xampp\htdocs\rajtm\demos\mahrokh\styles.css                              16500
+styles.css        C:\xampp\htdocs\rajtm\demos\marmar\styles.css                               71441
+styles.css        C:\xampp\htdocs\rajtm\demos\men-barber\css\styles.css                       65341
+styles.css        C:\xampp\htdocs\rajtm\demos\mitra\styles.css                                52020
+styles.css        C:\xampp\htdocs\rajtm\demos\nabz\styles.css                                 95656
+styles.css        C:\xampp\htdocs\rajtm\demos\naqshe-dars\styles.css                          43537
+styles.css        C:\xampp\htdocs\rajtm\demos\navasaz\styles.css                              50149
+styles.css        C:\xampp\htdocs\rajtm\demos\niniland\styles.css                             21084
+styles.css        C:\xampp\htdocs\rajtm\demos\nota\styles.css                                 55336
+styles.css        C:\xampp\htdocs\rajtm\demos\nova-pet\styles.css                             66085
+styles.css        C:\xampp\htdocs\rajtm\demos\ood\styles.css                                  46995
+styles.css        C:\xampp\htdocs\rajtm\demos\paprika\styles.css                              38438
+styles.css        C:\xampp\htdocs\rajtm\demos\pari-gold\styles.css                            44964
+styles.css        C:\xampp\htdocs\rajtm\demos\peperonpaz\peperonpaz\styles.css                96910
+styles.css        C:\xampp\htdocs\rajtm\demos\pottery\styles.css                              56718
+styles.css        C:\xampp\htdocs\rajtm\demos\poulad\assets\css\styles.css                    83628
+styles.css        C:\xampp\htdocs\rajtm\demos\print-studio\styles.css                         83843
+styles.css        C:\xampp\htdocs\rajtm\demos\producer-academy\css\styles.css                 68049
+styles.css        C:\xampp\htdocs\rajtm\demos\rahgozar\styles.css                             37529
+styles.css        C:\xampp\htdocs\rajtm\demos\raj-industrial\assets\css\styles.css            34819
+styles.css        C:\xampp\htdocs\rajtm\demos\ritmo\styles.css                                63478
+styles.css        C:\xampp\htdocs\rajtm\demos\roastkhaneh\styles.css                          56066
+styles.css        C:\xampp\htdocs\rajtm\demos\saharkhiz\styles.css                            44440
+styles.css        C:\xampp\htdocs\rajtm\demos\shabzangar\css\styles.css                       53751
+styles.css        C:\xampp\htdocs\rajtm\demos\shekofeh\styles.css                             38553
+styles.css        C:\xampp\htdocs\rajtm\demos\shirt-print\styles.css                          43046
+styles.css        C:\xampp\htdocs\rajtm\demos\shoko\styles.css                                10663
+styles.css        C:\xampp\htdocs\rajtm\demos\tala-javaher\css\styles.css                     28442
+styles.css        C:\xampp\htdocs\rajtm\demos\tanorio\tanorio\styles.css                     100044
+styles.css        C:\xampp\htdocs\rajtm\demos\termeh\styles.css                               54789
+styles.css        C:\xampp\htdocs\rajtm\demos\toranj\styles.css                               49825
+styles.css        C:\xampp\htdocs\rajtm\demos\vera-clinic\styles.css                          39739
+styles.css        C:\xampp\htdocs\rajtm\demos\verda\styles.css                                28880
+styles.css        C:\xampp\htdocs\rajtm\demos\vitalis\styles.css                              52849
+styles.css        C:\xampp\htdocs\rajtm\demos\volta\styles.css                               265122
+styles.css        C:\xampp\htdocs\rajtm\demos\voltage\styles.css                              68253
+styles.css        C:\xampp\htdocs\rajtm\demos\watch-gallary\styles.css                        64730
+styles.css        C:\xampp\htdocs\rajtm\social-landing\assets\css\styles.css                  20073
+hero-portrait.jpg C:\xampp\htdocs\rajtm\demos\tala-javaher\assets\hero\hero-portrait.jpg     170999
+heritage.jpg      C:\xampp\htdocs\rajtm\demos\tala-javaher\assets\hero\heritage.jpg          302285
+hero-still.jpg    C:\xampp\htdocs\rajtm\demos\tala-javaher\assets\hero\hero-still.jpg        332380
+atelier.jpg       C:\xampp\htdocs\rajtm\demos\hamara\assets\atelier.jpg                      378403
+atelier.jpg       C:\xampp\htdocs\rajtm\demos\tala-javaher\assets\hero\atelier.jpg           220121
+n-herringbone.jpg C:\xampp\htdocs\rajtm\demos\tala-javaher\assets\products\n-herringbone.jpg 284447
+n-turquoise.jpg   C:\xampp\htdocs\rajtm\demos\tala-javaher\assets\products\n-turquoise.jpg   150247
+e-chandelier.jpg  C:\xampp\htdocs\rajtm\demos\tala-javaher\assets\products\e-chandelier.jpg  268844
+r-diamond.jpg     C:\xampp\htdocs\rajtm\demos\tala-javaher\assets\products\r-diamond.jpg     113912
+b-bangle.jpg      C:\xampp\htdocs\rajtm\demos\tala-javaher\assets\products\b-bangle.jpg      186386
+s-anahita.jpg     C:\xampp\htdocs\rajtm\demos\tala-javaher\assets\products\s-anahita.jpg     180390
+config.js         C:\xampp\htdocs\rajtm\demos\ambra\config.js                                  2184
+config.js         C:\xampp\htdocs\rajtm\demos\cherie\config.js                                  261
+config.js         C:\xampp\htdocs\rajtm\demos\chipu\chipo\js\config.js                         2873
+config.js         C:\xampp\htdocs\rajtm\demos\hamzaban\config.js                              13006
+config.js         C:\xampp\htdocs\rajtm\demos\men-barber\js\config.js                         33949
+config.js         C:\xampp\htdocs\rajtm\demos\nabz\js\config.js                                3795
+config.js         C:\xampp\htdocs\rajtm\demos\paprika\js\config.js                             1650
+config.js         C:\xampp\htdocs\rajtm\demos\peperonpaz\peperonpaz\js\config.js               2898
+config.js         C:\xampp\htdocs\rajtm\demos\print-studio\js\config.js                        3317
+config.js         C:\xampp\htdocs\rajtm\demos\producer-academy\js\config.js                    1522
+config.js         C:\xampp\htdocs\rajtm\demos\ritmo\js\config.js                               1604
+config.js         C:\xampp\htdocs\rajtm\demos\saharkhiz\config.js                             10431
+config.js         C:\xampp\htdocs\rajtm\demos\shabzangar\js\config.js                          2944
+config.js         C:\xampp\htdocs\rajtm\demos\takapo\assets\js\config.js                       1590
+config.js         C:\xampp\htdocs\rajtm\demos\tala-javaher\js\config.js                        1471
+config.js         C:\xampp\htdocs\rajtm\demos\tanorio\tanorio\js\config.js                     2971
+config.js         C:\xampp\htdocs\rajtm\demos\volta\config.js                                 50118
+config.js         C:\xampp\htdocs\rajtm\social-landing\assets\js\config.js                     1626
+data.js           C:\xampp\htdocs\rajtm\demos\24frame\data.js                                 44942
+data.js           C:\xampp\htdocs\rajtm\demos\aniline\assets\js\data.js                       22057
+data.js           C:\xampp\htdocs\rajtm\demos\ashpazkhaneh\data.js                           158633
+data.js           C:\xampp\htdocs\rajtm\demos\cherie\data.js                                   8919
+data.js           C:\xampp\htdocs\rajtm\demos\chipu\chipo\js\data.js                          21047
+data.js           C:\xampp\htdocs\rajtm\demos\emarat-mina\data.js                             97291
+data.js           C:\xampp\htdocs\rajtm\demos\hamzaban\data.js                                 5390
+data.js           C:\xampp\htdocs\rajtm\demos\ivan\data.js                                    18156
+data.js           C:\xampp\htdocs\rajtm\demos\khaneh-gard\js\data.js                          17229
+data.js           C:\xampp\htdocs\rajtm\demos\mafia\data.js                                   58944
+data.js           C:\xampp\htdocs\rajtm\demos\mahrokh\data.js                                  1920
+data.js           C:\xampp\htdocs\rajtm\demos\marmar\data.js                                  43046
+data.js           C:\xampp\htdocs\rajtm\demos\mitra\data.js                                   10392
+data.js           C:\xampp\htdocs\rajtm\demos\nabz\js\data.js                                 20607
+data.js           C:\xampp\htdocs\rajtm\demos\naqshe-dars\data.js                             28356
+data.js           C:\xampp\htdocs\rajtm\demos\paprika\js\data.js                               8935
+data.js           C:\xampp\htdocs\rajtm\demos\pari-gold\data.js                               20145
+data.js           C:\xampp\htdocs\rajtm\demos\peperonpaz\peperonpaz\js\data.js                21171
+data.js           C:\xampp\htdocs\rajtm\demos\pottery\data.js                                 16669
+data.js           C:\xampp\htdocs\rajtm\demos\poulad\assets\js\data.js                        75509
+data.js           C:\xampp\htdocs\rajtm\demos\producer-academy\js\data.js                     33745
+data.js           C:\xampp\htdocs\rajtm\demos\ritmo\js\data.js                                21732
+data.js           C:\xampp\htdocs\rajtm\demos\shabzangar\js\data.js                           24379
+data.js           C:\xampp\htdocs\rajtm\demos\tala-javaher\js\data.js                         28954
+data.js           C:\xampp\htdocs\rajtm\demos\tanorio\tanorio\js\data.js                      21153
+data.js           C:\xampp\htdocs\rajtm\demos\termeh\data.js                                  22184
+data.js           C:\xampp\htdocs\rajtm\demos\toranj\data.js                                  25148
+data.js           C:\xampp\htdocs\rajtm\demos\voltage\data.js                                 23550
+gold.js           C:\xampp\htdocs\rajtm\demos\tala-javaher\js\gold.js                          2942
+home.js           C:\xampp\htdocs\rajtm\demos\ambra\js\pages\home.js                          10078
+home.js           C:\xampp\htdocs\rajtm\demos\nabz\js\home.js                                 26207
+home.js           C:\xampp\htdocs\rajtm\demos\producer-academy\js\pages\home.js                 888
+home.js           C:\xampp\htdocs\rajtm\demos\takapo\assets\js\pages\home.js                  23144
+home.js           C:\xampp\htdocs\rajtm\demos\tala-javaher\js\home.js                          3076
+app.js            C:\xampp\htdocs\rajtm\arshia\assets\js\app.js                               10936
+app.js            C:\xampp\htdocs\rajtm\crms\shahab-gostar-2\app.js                           53464
+app.js            C:\xampp\htdocs\rajtm\demos\aniline\assets\js\app.js                        41830
+app.js            C:\xampp\htdocs\rajtm\demos\chaapkhoneh\app.js                              16589
+app.js            C:\xampp\htdocs\rajtm\demos\cherie\app.js                                   39271
+app.js            C:\xampp\htdocs\rajtm\demos\chipu\chipo\js\app.js                            7012
+app.js            C:\xampp\htdocs\rajtm\demos\khaneh-gard\js\app.js                           59098
+app.js            C:\xampp\htdocs\rajtm\demos\mahrokh\app.js                                  25701
+app.js            C:\xampp\htdocs\rajtm\demos\men-barber\js\app.js                            68449
+app.js            C:\xampp\htdocs\rajtm\demos\paprika\js\app.js                               21254
+app.js            C:\xampp\htdocs\rajtm\demos\pari-gold\app.js                                33998
+app.js            C:\xampp\htdocs\rajtm\demos\peperonpaz\peperonpaz\js\app.js                  7933
+app.js            C:\xampp\htdocs\rajtm\demos\poulad\assets\js\app.js                         62916
+app.js            C:\xampp\htdocs\rajtm\demos\print-studio\js\app.js                           6812
+app.js            C:\xampp\htdocs\rajtm\demos\producer-academy\js\app.js                      22234
+app.js            C:\xampp\htdocs\rajtm\demos\shabzangar\js\app.js                            37000
+app.js            C:\xampp\htdocs\rajtm\demos\takapo\assets\js\app.js                          8892
+app.js            C:\xampp\htdocs\rajtm\demos\tala-javaher\js\app.js                          18036
+app.js            C:\xampp\htdocs\rajtm\demos\tanorio\tanorio\js\app.js                        7817
+app.js            C:\xampp\htdocs\rajtm\raj-lead-tracker\assets\js\app.js                     28305
+app.js            C:\xampp\htdocs\rajtm\social-landing\assets\js\app.js                        5835
+
+
+
+===== SUMMARY =====
+Required paths: 23
+Source missing: 0
+Preview missing: 23
+Hash mismatches: 0
+Exact matches: 0
+Tala source files: 102
+Read-only audit: YES
+Files copied or modified: NO
+Apache / Hosts modified: NO
+Production modified: NO
+**********************
+Windows PowerShell transcript end
+End time: 20261223163525
+**********************
