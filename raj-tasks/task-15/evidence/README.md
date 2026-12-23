@@ -457,3 +457,11 @@ This dated addendum corrects the stale interim status while preserving the histo
 - Preview remains blocked: `rajtm-local.test` has no Hosts mapping; `assets/rajh-demo.js`, `assets/rajh-demo.css`, `demos/tala-javaher/index.html`, and `.htaccess` are missing from Preview. Only `blog.php` and `blogmaker/posts.json` match by SHA-256.
 - Prior `Invoke-WebRequest` requests followed redirects to Production and are not local Preview passes. A direct loopback + explicit Host-header + no-redirect test is the next gate; it has not yet been run.
 - **Status:** `PREVIEW_PARTIALLY_READY_DIRECT_VHOST_TEST_PENDING`; no patch, Preview/Production configuration change, deploy, Issue comment or Board transition.
+
+
+## C2 Direct VirtualHost test — 2026-12-23
+
+- [C2 Direct VirtualHost Test Result](C2-DIRECT-VHOST-TEST-RESULT-2026-12-23.md): owner-run direct loopback curl test with explicit Host headers and redirects disabled.
+- Preview `blog.php` returned HTTP 200 from local Apache/PHP; Preview root returned 403; Tala route returned 404. Project vhost `rajtm.local` returned 301 to Production, which is not a local Preview pass.
+- Exact cause of root 403 remains unverified. Direct Apache reachability is proven; Preview is not ready for C2 patch/Browser Retest. Next: read-only inspect DocumentRoot/DirectoryIndex/access rules and verify missing fixture files/Hashes.
+- Raw transcript: [Task15-C2-Preview-Direct-VHost-Test.txt](../A-23-DEC/Task15-C2-Preview-Direct-VHost-Test.txt).
