@@ -1,0 +1,313 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261223164825
+Username: DESKTOP-FHM0M98\Rayaneh Pardaz
+RunAs User: DESKTOP-FHM0M98\Rayaneh Pardaz
+Configuration Name: 
+Machine: DESKTOP-FHM0M98 (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 23180
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\Rayaneh Pardaz\Desktop\Task15-C2-Fixture-Manifest-Reconciliation.txt
+
+===== TASK 15 C2 FIXTURE / RECURSIVE MANIFEST RECONCILIATION =====
+Time: 2026-12-23 16:48:25 +03:30
+PowerShell: 5.1.26100.10248
+Source: C:\xampp\htdocs\rajtm
+Preview: C:\xampp\htdocs\rajtm-local
+
+===== 1. ROOT VALIDATION =====
+PRESENT: C:\xampp\htdocs\rajtm
+PRESENT: C:\xampp\htdocs\rajtm-local
+
+===== 2. PREVIOUS FIXTURE SEED MANIFEST =====
+Previous seed manifest entries: 27
+
+===== 3. RECURSIVE TALA INVENTORY =====
+Source Tala files: 102
+Preview Tala files: 25
+
+===== 4. BUILDING COMPLETE CANDIDATE SET =====
+
+===== 5. SHA256 RECONCILIATION =====
+Total candidate paths: 107
+
+===== 6. CLASSIFICATION SUMMARY =====
+
+Classification                 Count
+--------------                 -----
+HASH_MATCH                        29
+PREVIEW_MISSING                   78
+HASH_MISMATCH                      0
+SOURCE_AND_PREVIEW_MISSING         0
+SOURCE_MISSING_PREVIEW_PRESENT     0
+READ_OR_HASH_ERROR                 0
+
+
+
+===== 7. PREVIOUS 27-FILE SEED RECONCILIATION =====
+
+RelativePath                                         SourceExists PreviewExists Status
+------------                                         ------------ ------------- ------
+assets\rajh-demo.css                                         True          True HASH_MATCH
+assets\rajh-demo.js                                          True          True HASH_MATCH
+demos\tala-javaher\about.html                                True          True HASH_MATCH
+demos\tala-javaher\assets\hero\atelier.jpg                   True          True HASH_MATCH
+demos\tala-javaher\assets\hero\heritage.jpg                  True          True HASH_MATCH
+demos\tala-javaher\assets\hero\hero-portrait.jpg             True          True HASH_MATCH
+demos\tala-javaher\assets\hero\hero-still.jpg                True          True HASH_MATCH
+demos\tala-javaher\assets\patterns\girih.svg                 True          True HASH_MATCH
+demos\tala-javaher\assets\products\b-bangle.jpg              True          True HASH_MATCH
+demos\tala-javaher\assets\products\e-chandelier.jpg          True          True HASH_MATCH
+demos\tala-javaher\assets\products\n-herringbone.jpg         True          True HASH_MATCH
+demos\tala-javaher\assets\products\n-turquoise.jpg           True          True HASH_MATCH
+demos\tala-javaher\assets\products\r-diamond.jpg             True          True HASH_MATCH
+demos\tala-javaher\assets\products\s-anahita.jpg             True          True HASH_MATCH
+demos\tala-javaher\contact.html                              True          True HASH_MATCH
+demos\tala-javaher\css\styles.css                            True          True HASH_MATCH
+demos\tala-javaher\favicon.svg                               True          True HASH_MATCH
+demos\tala-javaher\gems.html                                 True          True HASH_MATCH
+demos\tala-javaher\index.html                                True          True HASH_MATCH
+demos\tala-javaher\js\app.js                                 True          True HASH_MATCH
+demos\tala-javaher\js\config.js                              True          True HASH_MATCH
+demos\tala-javaher\js\data.js                                True          True HASH_MATCH
+demos\tala-javaher\js\gems.js                                True          True HASH_MATCH
+demos\tala-javaher\js\gold.js                                True          True HASH_MATCH
+demos\tala-javaher\js\home.js                                True          True HASH_MATCH
+demos\tala-javaher\js\shop.js                                True          True HASH_MATCH
+demos\tala-javaher\shop.html                                 True          True HASH_MATCH
+
+
+
+===== 8. COMPLETE RECURSIVE TALA MANIFEST =====
+Tala candidate count: 102
+Source recursive count: 102
+Preview recursive count: 25
+
+RelativePath                                                                   SourceExists PreviewExists Status
+------------                                                                   ------------ ------------- ------
+demos\tala-javaher\about.html                                                          True          True HASH_MATCH
+demos\tala-javaher\assets\gems\agate.jpg                                               True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\gems\diamond.jpg                                             True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\gems\p-ruby.jpg                                              True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\gems\p-stones.jpg                                            True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\gems\px-ruby.jpg                                             True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\gems\ruby.jpg                                                True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\gems\turquoise.jpg                                           True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\gems\u-gems.jpg                                              True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\hero\atelier.jpg                                             True          True HASH_MATCH
+demos\tala-javaher\assets\hero\heritage.jpg                                            True          True HASH_MATCH
+demos\tala-javaher\assets\hero\hero-portrait.jpg                                       True          True HASH_MATCH
+demos\tala-javaher\assets\hero\hero-still.jpg                                          True          True HASH_MATCH
+demos\tala-javaher\assets\hero\p-necklace-bust.jpg                                     True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\hero\u-gold-dark.jpg                                         True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\hero\u-woman-jewelry.jpg                                     True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\lifestyle\p-model.jpg                                        True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\lifestyle\p-woman-necklace.jpg                               True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\logo.svg                                                     True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\patterns\girih.svg                                           True          True HASH_MATCH
+demos\tala-javaher\assets\products\b-bangle.jpg                                        True          True HASH_MATCH
+demos\tala-javaher\assets\products\b-cuban.jpg                                         True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\products\b-infinity.jpg                                      True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\products\b-italian.jpg                                       True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\products\e-chandelier.jpg                                    True          True HASH_MATCH
+demos\tala-javaher\assets\products\e-hoop.jpg                                          True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\products\e-mina.jpg                                          True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\products\e-ruby.jpg                                          True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\products\e-studs.jpg                                         True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\products\n-anahita-set.jpg                                   True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\products\n-floral.jpg                                        True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\products\n-herringbone.jpg                                   True          True HASH_MATCH
+demos\tala-javaher\assets\products\n-mina.jpg                                          True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\products\n-minimal.jpg                                       True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\products\n-moon.jpg                                          True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\products\n-turquoise.jpg                                     True          True HASH_MATCH
+demos\tala-javaher\assets\products\p-bracelet.jpg                                      True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\products\p-earring-gold.jpg                                  True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\products\p-earrings.jpg                                      True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\products\p-gold-plated.jpg                                   True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\products\p-goldset.jpg                                       True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\products\p-jewelry-dark.jpg                                  True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\products\p-necklace2.jpg                                     True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\products\p-ring-diamond.jpg                                  True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\products\p-rings.jpg                                         True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\products\px-necklace.jpg                                     True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\products\r-agate.jpg                                         True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\products\r-diamond.jpg                                       True          True HASH_MATCH
+demos\tala-javaher\assets\products\r-ruby.jpg                                          True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\products\r-wedding.jpg                                       True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\products\s-anahita.jpg                                       True          True HASH_MATCH
+demos\tala-javaher\assets\products\u-bracelet-1.jpg                                    True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\products\u-earrings2.jpg                                     True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\products\u-goldhands.jpg                                     True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\products\u-italian-chain.jpg                                 True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\products\u-necklace-1.jpg                                    True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\products\u-necklace-2.jpg                                    True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\products\u-ring-1.jpg                                        True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\products\u-ring-2.jpg                                        True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\assets\products\u-ring-gold.jpg                                     True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\contact.html                                                        True          True HASH_MATCH
+demos\tala-javaher\css\styles.css                                                      True          True HASH_MATCH
+demos\tala-javaher\favicon.svg                                                         True          True HASH_MATCH
+demos\tala-javaher\gems.html                                                           True          True HASH_MATCH
+demos\tala-javaher\image-search\gold-bracelet-jewelry-luxury-photography-1.jpg         True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\image-search\gold-bracelet-jewelry-luxury-photography-2.jpg         True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\image-search\gold-bracelet-jewelry-luxury-photography-3.jpg         True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\image-search\gold-bracelet-jewelry-luxury-photography-4.jpg         True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\image-search\gold-bracelet-jewelry-luxury-photography-5.jpg         True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\image-search\gold-earrings-jewelry-photography-luxury-1.jpg         True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\image-search\gold-earrings-jewelry-photography-luxury-2.jpg         True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\image-search\gold-earrings-jewelry-photography-luxury-3.jpg         True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\image-search\gold-earrings-jewelry-photography-luxury-4.jpg         True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\image-search\gold-earrings-jewelry-photography-luxury-5.jpg         True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\image-search\luxury-gold-necklace-jewelry-dark-burgun-1.jpg         True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\image-search\luxury-gold-necklace-jewelry-dark-burgun-2.jpg         True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\image-search\luxury-gold-necklace-jewelry-dark-burgun-3.jpg         True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\image-search\luxury-gold-necklace-jewelry-dark-burgun-4.jpg         True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\image-search\luxury-gold-necklace-jewelry-dark-burgun-5.jpg         True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\image-search\luxury-gold-ring-jewelry-close-up-elegan-1.jpg         True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\image-search\luxury-gold-ring-jewelry-close-up-elegan-2.jpg         True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\image-search\luxury-gold-ring-jewelry-close-up-elegan-3.jpg         True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\image-search\luxury-gold-ring-jewelry-close-up-elegan-4.jpg         True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\image-search\luxury-gold-ring-jewelry-close-up-elegan-5.jpg         True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\image-search\persian-traditional-gold-jewelry-turquoi-1.jpg         True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\image-search\persian-traditional-gold-jewelry-turquoi-2.jpg         True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\image-search\persian-traditional-gold-jewelry-turquoi-3.jpg         True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\image-search\persian-traditional-gold-jewelry-turquoi-4.jpg         True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\image-search\persian-traditional-gold-jewelry-turquoi-5.jpg         True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\index.html                                                          True          True HASH_MATCH
+demos\tala-javaher\js\app.js                                                           True          True HASH_MATCH
+demos\tala-javaher\js\config.js                                                        True          True HASH_MATCH
+demos\tala-javaher\js\data.js                                                          True          True HASH_MATCH
+demos\tala-javaher\js\gems.js                                                          True          True HASH_MATCH
+demos\tala-javaher\js\gold.js                                                          True          True HASH_MATCH
+demos\tala-javaher\js\home.js                                                          True          True HASH_MATCH
+demos\tala-javaher\js\product.js                                                       True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\js\shop.js                                                          True          True HASH_MATCH
+demos\tala-javaher\product.html                                                        True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\robots.txt                                                          True         False PREVIEW_MISSI
+                                                                                                          NG
+demos\tala-javaher\shop.html                                                           True          True HASH_MATCH
+demos\tala-javaher\sitemap.xml                                                         True         False PREVIEW_MISSI
+                                                                                                          NG
+
+
+
+===== 9. ROOT AND BLOG CORE =====
+
+RelativePath         SourceExists PreviewExists Status
+------------         ------------ ------------- ------
+assets\rajh-demo.css         True          True HASH_MATCH
+assets\rajh-demo.js          True          True HASH_MATCH
+blog.php                     True          True HASH_MATCH
+blogmaker\posts.json         True          True HASH_MATCH
+index.html                   True         False PREVIEW_MISSING
+
+
+
+===== 10. PREVIEW-ONLY TALA FILES =====
+No Preview-only Tala files detected.
+
+===== 11. SAFETY EXCLUSIONS =====
+EXCLUDED FROM STAGING: .htaccess
+EXCLUDED FROM STAGING: demos\tala-javaher\.htaccess
+No directory listing changes.
+No Apache configuration changes.
+No Hosts changes.
+No Source or Production writes.
+
+===== 12. FINAL AUDIT DISPOSITION =====
+HASH MATCH: 29
+PREVIEW MISSING: 78
+HASH MISMATCH: 0
+READ/HASH ERRORS: 0
+RESULT: REVIEW REQUIRED - DO NOT PATCH YET
+
+===== AUDIT COMPLETED - READ ONLY =====
+**********************
+Windows PowerShell transcript end
+End time: 20261223164826
+**********************
