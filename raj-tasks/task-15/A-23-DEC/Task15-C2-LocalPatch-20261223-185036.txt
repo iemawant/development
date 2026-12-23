@@ -1,0 +1,54 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261223185036
+Username: DESKTOP-FHM0M98\Rayaneh Pardaz
+RunAs User: DESKTOP-FHM0M98\Rayaneh Pardaz
+Configuration Name: 
+Machine: DESKTOP-FHM0M98 (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 20168
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\Rayaneh Pardaz\Desktop\Task15-C2-LocalPatch-20261223-185036.txt
+
+===== TASK 15 C2 CONTROLLED PATCH =====
+Environment: PASS
+BlogSource : READ OK
+BlogPreview : READ OK
+ToolbarCSS : READ OK
+ToolbarJS : READ OK
+BlogSource : BLOG PATCH PREPARED
+BlogPreview : BLOG PATCH PREPARED
+Toolbar JS patch prepared.
+Toolbar CSS patch prepared.
+
+PRE-WRITE VALIDATION: PASS
+BACKUP: BlogSource
+BACKUP: BlogPreview
+BACKUP: ToolbarCSS
+BACKUP: ToolbarJS
+PATCHED: BlogSource
+PATCHED: BlogPreview
+PATCHED: ToolbarCSS
+PATCHED: ToolbarJS
+BlogSource SHA256: 1463DD0204D482AD7B27D4F51783066211365EB421435A6679861EC5629863DF
+BlogPreview SHA256: C3331328AB01303994040D9D79C84B7559B09D7430AA3FCB8B98EDE284A4247E
+ToolbarCSS SHA256: 081BE54EBD991398557EE185301623B2B4C76D77151F9141E8C37C98C977143C
+ToolbarJS SHA256: 72856FE562DD07CD6CAD910046AD5C177B3840B74755E0AD00EF123669FBF385
+
+===== PATCH COMPLETED =====
+BACKUP_ROOT=C:\Users\Rayaneh Pardaz\Desktop\Task15-C2-LocalPatch-Backup-20261223-185036
+REPORT_PATH=C:\Users\Rayaneh Pardaz\Desktop\Task15-C2-LocalPatch-20261223-185036.txt
+PRODUCTION_CHANGED=NO
+PATCH_STATUS=PASS
+**********************
+Windows PowerShell transcript end
+End time: 20261223185036
+**********************
