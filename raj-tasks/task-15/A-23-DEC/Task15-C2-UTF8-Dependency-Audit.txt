@@ -1,0 +1,196 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261223160903
+Username: DESKTOP-FHM0M98\Rayaneh Pardaz
+RunAs User: DESKTOP-FHM0M98\Rayaneh Pardaz
+Configuration Name: 
+Machine: DESKTOP-FHM0M98 (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 23180
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\Rayaneh Pardaz\Desktop\Task15-C2-UTF8-Dependency-Audit.txt
+
+===== TASK 15 C2 UTF8 DEPENDENCY AUDIT =====
+Time: 2026-12-23 16:09:03 +03:30
+
+===== 1. FILE INVENTORY AND HASHES =====
+
+
+File          : blog.php
+SourceExists  : True
+PreviewExists : True
+HashMatch     : True
+SourceHash    : D27998B31DBD698E8196D48FDFC6126C6384EAF1905121995C404824245F95A0
+PreviewHash   : D27998B31DBD698E8196D48FDFC6126C6384EAF1905121995C404824245F95A0
+
+File          : blogmaker\posts.json
+SourceExists  : True
+PreviewExists : True
+HashMatch     : True
+SourceHash    : 73A3750CC2266A2148B4F17E76D4D7C8285D3232290BC50E562FE077307F4E1E
+PreviewHash   : 73A3750CC2266A2148B4F17E76D4D7C8285D3232290BC50E562FE077307F4E1E
+
+File          : assets\rajh-demo.js
+SourceExists  : True
+PreviewExists : False
+HashMatch     : False
+SourceHash    : 14BF3AFCF43E0E95D984EDCB29D0F81606600489EA632CB17B508E06D459ECF6
+PreviewHash   :
+
+File          : assets\rajh-demo.css
+SourceExists  : True
+PreviewExists : False
+HashMatch     : False
+SourceHash    : 5C244C52394AB34C190CC04A3716EBC7990A88C23FD76FC0EDD76DA1745BE39E
+PreviewHash   :
+
+File          : demos\tala-javaher\index.html
+SourceExists  : True
+PreviewExists : False
+HashMatch     : False
+SourceHash    : 3444CF73BF90ADDAA4D42A7FEC41BCA87185059E83CA92C9DF53B77747F84DFF
+PreviewHash   :
+
+
+
+
+===== 2. UTF8 SOURCE CONTENT VALIDATION =====
+
+--- blog.php ---
+UTF8 READ: SUCCESS
+Characters: 13797
+No common mojibake pattern detected
+
+--- assets\rajh-demo.js ---
+UTF8 READ: SUCCESS
+Characters: 7865
+No common mojibake pattern detected
+
+--- assets\rajh-demo.css ---
+UTF8 READ: SUCCESS
+Characters: 6353
+No common mojibake pattern detected
+
+--- demos\tala-javaher\index.html ---
+UTF8 READ: SUCCESS
+Characters: 10362
+No common mojibake pattern detected
+
+===== 3. BLOG PHP IMPLEMENTATION =====
+7: $postsFile = __DIR__ . '/blogmaker/posts.json';
+14: $posts = array_filter($decoded, function ($p) {
+70: <img src="/assets/img/raj-mark.png" alt="لوگوی راژ" width="40" height="40" class="brand-mark">
+112: <img src="<?= htmlspecialchars($post['image'], ENT_QUOTES, 'UTF-8') ?>" alt="<?= htmlspecialchars($post['title'] ?? '', ENT_QUOTES, 'UTF-8') ?>" loading="lazy">
+138: <img src="/assets/img/raj-mark.png" alt="لوگوی راژ" width="50" height="50" loading="lazy">
+
+===== 4. POSTS JSON STRUCTURE =====
+JSON PARSE: SUCCESS
+Record count: 29
+[
+    {
+        "title":  "چطور بفهمم هزینه توسعه دیجیتال برای کسب‌وکارم ارزش دارد؟",
+        "slug":  "digital-investment-roi",
+        "url":  "https://rajtm.ir/blog/digital-investment-roi.html",
+        "excerpt":  "هزینه کل مالکیت، منافع واقعی، پذیرش کارکنان و آزمون مرحله‌ای را برای تصمیم درباره سرمایه‌گذاری دیجیتال بررسی کنید.",
+        "image":  "https://rajtm.ir/assets/img/blog-pic/digital-investment-roi.webp",
+        "date":  "2026-12-09",
+        "tags":  "توسعه کسب‌وکار, دیجیتال, سئو"
+    },
+    {
+        "title":  "تفاوت SEO و GEO چیست؟ بررسی تفاوت‌ها و کاربرد هرکدام برای کسب‌وکارها",
+        "slug":  "seo-vs-geo",
+        "url":  "https://rajtm.ir/blog/seo-vs-geo.html",
+        "excerpt":  "تفاوت اهداف، روش کشف محتوا و معیارهای SEO و GEO را بشناسید و اولویت مناسب کسب‌وکار خود را مشخص کنید.",
+        "image":  "https://rajtm.ir/assets/img/blog-pic/seo-vs-geo.webp",
+        "date":  "2026-12-09",
+        "tags":  "توسعه کسب‌وکار, دیجیتال, سئو"
+    },
+    {
+        "title":  "چطور از گوگل مشتری واقعی جذب کنم؟ راهنمای عملی برای کسب‌وکارها",
+        "slug":  "google-customer-acquisition",
+        "url":  "https://rajtm.ir/blog/google-customer-acquisition.html",
+        "excerpt":  "از انتخاب عبارت‌های هدفمند و صفحه مناسب تا سنجش سرنخ واجد شرایط و فروش واقعی از گوگل.",
+        "image":  "https://rajtm.ir/assets/img/blog-pic/google-customer-acquisition.webp",
+        "date":  "2026-12-09",
+        "tags":  "توسعه کسب‌وکار, دیجیتال, سئو"
+    }
+]
+
+===== 5. TALA HTML REFERENCES =====
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link
+href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=Vazirmatn:wght@300;400;500;600;700;800&display=swap"
+<link rel="stylesheet" href="css/styles.css">
+<link rel="canonical" href="https://rajtm.ir/demos/tala-javaher/" />
+<script src="/assets/rajh-demo.js"></script>
+<link rel="stylesheet" href="/assets/rajh-demo.css">
+<script type="application/ld+json">
+<a class="skip" href="#main">پرش به محتوا</a>
+<img src="assets/hero/hero-portrait.jpg" alt="زن با نیم‌ست فیروزه و طلای قلم‌زنی روی لباس شرابی">
+<a class="btn btn-gold" href="shop.html">ورود به گالری</a>
+<a class="btn btn-ghost" href="#calc">میز طلا</a>
+<a class="world" href="shop.html?style=heritage">
+<img src="assets/hero/heritage.jpg" alt="زیورآلات سنتی ایرانی با فیروزه، عقیق و میناکاری روی مخمل زرشکی">
+<a class="world" href="shop.html?style=italian">
+<img src="assets/products/n-herringbone.jpg" alt="گردنبند هرینگبون طلای ایتالیایی روی سنگ سیاه">
+<p style="margin-top:28px"><a class="btn btn-ghost" href="shop.html">تمام گالری</a></p>
+href="shop.html?cat=necklace"><img src="assets/products/n-turquoise.jpg" alt=""><span>گردنبند</span></a>
+href="shop.html?cat=earring"><img src="assets/products/e-chandelier.jpg" alt=""><span>گوشواره</span></a>
+href="shop.html?cat=ring"><img src="assets/products/r-diamond.jpg" alt=""><span>انگشتر</span></a>
+href="shop.html?cat=bracelet"><img src="assets/products/b-bangle.jpg" alt=""><span>دستبند</span></a>
+href="shop.html?cat=halfset"><img src="assets/products/s-anahita.jpg" alt=""><span>نیم‌ست</span></a>
+href="shop.html?cat=set"><img src="assets/hero/heritage.jpg" alt=""><span>ست کامل</span></a>
+<img src="assets/hero/atelier.jpg" alt="استادکار زرگر در حال پرداخت انگشتر طلا زیر چراغ کارگاه">
+<p style="margin-top:22px"><a class="btn btn-ghost" href="about.html">داستان آتلیه</a></p>
+<p style="margin-top:24px"><a class="btn btn-ghost" href="gems.html">دانشنامه سنگ</a></p>
+<img src="assets/hero/hero-still.jpg" alt="گردنبند فیروزه، انگشتر یاقوت و زنجیر طلا روی مخمل زرشکی">
+<a class="btn btn-gold" href="shop.html">شروع انتخاب</a>
+<script src="js/config.js"></script>
+<script src="js/data.js"></script>
+<script src="js/gold.js"></script>
+<script src="js/home.js"></script>
+<script src="js/app.js"></script>
+
+===== 6. SHARED DEMO JS/CSS REFERENCES =====
+
+--- assets\rajh-demo.js ---
+const link = document.createElement("a");
+const shell = document.createElement("section");
+const bar = document.createElement("div");
+const contactButton = document.createElement("a");
+const message = document.createElement("p");
+const actions = document.createElement("div");
+shell.appendChild(bar);
+const spacer = document.createElement("div");
+document.body.insertBefore(banner, document.body.firstChild);
+document.addEventListener("DOMContentLoaded", initRajhDemo, {
+
+--- assets\rajh-demo.css ---
+
+===== 7. PREVIEW DIRECTORY STATUS =====
+
+Mode   Length Name
+----   ------ ----
+d-----        assets
+d-----        blog
+d-----        blogmaker
+-a---- 11958  blog.html
+-a---- 14714  blog.php
+
+
+
+===== AUDIT COMPLETE - READ ONLY =====
+**********************
+Windows PowerShell transcript end
+End time: 20261223160903
+**********************
