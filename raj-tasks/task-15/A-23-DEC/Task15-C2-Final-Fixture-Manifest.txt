@@ -1,0 +1,401 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261223162423
+Username: DESKTOP-FHM0M98\Rayaneh Pardaz
+RunAs User: DESKTOP-FHM0M98\Rayaneh Pardaz
+Configuration Name: 
+Machine: DESKTOP-FHM0M98 (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 23180
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\Rayaneh Pardaz\Desktop\Task15-C2-Final-Fixture-Manifest.txt
+
+===== TASK 15 C2 FINAL FIXTURE MANIFEST =====
+Date: 2026-12-23 16:24:23 +03:30
+
+===== 1. ROOT FILES =====
+
+File                 Source Preview
+----                 ------ -------
+index.html             True   False
+index.php             False   False
+blog.php               True    True
+blog.html              True    True
+blogmaker\posts.json   True    True
+404.html               True   False
+.htaccess              True   False
+
+
+
+===== 2. BLOG SOURCE =====
+
+LineNumber Line
+---------- ----
+         7 $postsFile = __DIR__ . '/blogmaker/posts.json';
+         8 $posts = [];
+        10 if (is_file($postsFile) && is_readable($postsFile)) {
+        11     $raw = file_get_contents($postsFile);
+        12     $decoded = json_decode($raw, true);
+        14         $posts = array_filter($decoded, function ($p) {
+        16                    (empty($p['status']) || $p['status'] === 'published') &&
+        17                    (!isset($p['published']) || $p['published'] === true || $p['published'] === 1);
+       106 <?php if (empty($posts)): ?>
+       109     <?php foreach ($posts as $post): ?>
+       112                 <img src="<?= htmlspecialchars($post['image'], ENT_QUOTES, 'UTF-8') ?>" alt="<?=
+           htmlspecialchars($post['title'] ?? '', ENT_QUOTES, 'UTF-8') ?>" loading="lazy">
+       138 				<img src="/assets/img/raj-mark.png" alt="لوگوی راژ" width="50" height="50" loading="lazy">
+       224 		let allPosts = [];
+       228 		    const POSTS_PER_PAGE = 6;
+       239 		    const totalPages = Math.ceil(cards.length / POSTS_PER_PAGE);
+       244 		        const start = (currentPage - 1) * POSTS_PER_PAGE;
+       245 		        const end = start + POSTS_PER_PAGE;
+
+
+
+--- First 180 lines ---
+   1: <?php
+   2: declare(strict_types=1);
+   3:
+   4: ini_set('display_errors', '0');
+   5: error_reporting(0);
+   6:
+   7: $postsFile = __DIR__ . '/blogmaker/posts.json';
+   8: $posts = [];
+   9:
+  10: if (is_file($postsFile) && is_readable($postsFile)) {
+  11:     $raw = file_get_contents($postsFile);
+  12:     $decoded = json_decode($raw, true);
+  13:     if (is_array($decoded)) {
+  14:         $posts = array_filter($decoded, function ($p) {
+  15:             return !empty($p['url']) && !empty($p['title']) &&
+  16:                    (empty($p['status']) || $p['status'] === 'published') &&
+  17:                    (!isset($p['published']) || $p['published'] === true || $p['published'] === 1);
+  18:         });
+  19:     }
+  20: }
+  21: ?>
+  22: <!DOCTYPE html>
+  23: <html lang="fa" dir="rtl">
+  24:
+  25: <head>
+  26: 	<meta charset="utf-8">
+  27: 	<meta name="viewport" content="width=device-width, initial-scale=1">
+  28: 	<title>وبلاگ راژ | مقالات برندینگ و دیجیتال‌سازی کسب‌وکار</title>
+  29: 	<meta name="description" content="مقالات و راهنماهای عملی راژ درباره طراحی هویت بصری، طراحی سایت کسب‌وکارهای کوچک، برندینگ و رشد کسب‌وکارهای کوچک.">
+  30: 	<link rel="canonical" href="https://rajtm.ir/blog.html">
+  31: 	<meta name="robots" content="index, follow">
+  32: 	<meta property="og:type" content="website">
+  33: 	<meta property="og:locale" content="fa_IR">
+  34: 	<meta property="og:site_name" content="راژ">
+  35: 	<meta property="og:title" content="وبلاگ راژ | مقالات برندینگ و دیجیتال‌سازی کسب‌وکار">
+  36: 	<meta property="og:description" content="مقالات و راهنماهای عملی راژ درباره طراحی هویت بصری، طراحی سایت کسب‌وکارهای کوچک، برندینگ و رشد کسب‌وکارهای کوچک.">
+  37: 	<meta property="og:url" content="https://rajtm.ir/blog.html">
+  38: 	<meta name="theme-color" content="#0B1928">
+  39: 	<link rel="icon" type="image/png" href="/assets/img/raj-mark.png">
+  40: 	<link rel="preload" href="/assets/fonts/vazirmatn-arabic.woff2" as="font" type="font/woff2" crossorigin>
+  41: 	<link rel="stylesheet" href="/assets/css/style.css">
+  42: 	<link rel="stylesheet" href="/assets/css/raj-contact-dock.css" media="print" onload="this.media='all'">
+  43: 	<style>
+  44: 		.page-head { padding-bottom: 8px !important; }
+  45: 		.page-head .lead { margin-bottom: 0 !important; }
+  46: 		.blog-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 24px; margin-top: 8px; }
+  47: 		.blog-card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 24px; transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04); position: relative; }
+  48: 		.blog-card:hover { transform: translateY(-5px); box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08); border-color: #bfdbfe; }
+  49: 		.blog-card .badge { display: inline-block; background: #eff6ff; color: #1d4ed8; font-size: 12px; font-weight: 500; padding: 4px 11px; border-radius: 20px; margin-bottom: 14px; }
+  50: 		.blog-card h3 { font-size: 1.15rem; margin: 0 0 10px; line-height: 1.5; font-weight: 700; }
+  51: 		.blog-card h3 a { color: #0f172a; text-decoration: none; transition: color 0.2s; }
+  52: 		.blog-card h3 a:hover { color: #2563eb; }
+  53: 		.blog-card p { color: #64748b; font-size: 0.93rem; line-height: 1.7; margin: 0 0 20px; }
+  54: 		.blog-card .blog-btn { display: inline-flex; align-items: center; gap: 6px; background: #f8fafc; border: 1px solid #e2e8f0; color: #1e40af; padding: 8px 16px; border-radius: 8px; font-size: 0.88rem; font-weight: 500; cursor: pointer; transition: all 0.2s; font-family: inherit; text-decoration: none; }
+  55: 		.blog-card .blog-btn:hover { background: #eff6ff; border-color: #93c5fd; color: #1d4ed8; }
+  56: 		.blog-card img { width: 100%; height: 170px; object-fit: cover; border-radius: 12px; margin-bottom: 16px; }
+  57: 		.blog-pagination { display: flex; justify-content: center; align-items: center; gap: 12px; margin-top: 40px; padding-bottom: 20px; }
+  58: 		.blog-pagination button { background: #ffffff; border: 1px solid #e2e8f0; color: #1e40af; padding: 10px 18px; border-radius: 10px; font-size: 0.9rem; font-weight: 500; cursor: pointer; font-family: inherit; transition: all 0.2s; }
+  59: 		.blog-pagination button:hover:not(:disabled) { background: #eff6ff; border-color: #93c5fd; }
+  60: 		.blog-pagination button:disabled { opacity: 0.4; cursor: not-allowed; }
+  61: 		.blog-pagination .page-info { color: #64748b; font-size: 0.9rem; min-width: 90px; text-align: center; }
+  62: 	</style>
+  63: </head>
+  64:
+  65: <body>
+  66: 	<a class="skip-link" href="#content">پرش به محتوا</a>
+  67: 	<header class="site-header">
+  68: 		<div class="container header-in">
+  69: 			<a class="brand" href="/" aria-label="راژ — صفحهٔ خانه">
+  70: 				<img src="/assets/img/raj-mark.png" alt="لوگوی راژ" width="40" height="40" class="brand-mark">
+  71: 				<span class="brand-name">راژ</span>
+  72: 			</a>
+  73: 			<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="بازکردن منو">
+  74: 				<span class="menu-toggle-box" aria-hidden="true"><span></span><span></span><span></span></span>
+  75: 			</button>
+  76: 			<nav id="site-nav" class="site-nav" aria-label="ناوبری اصلی">
+  77: 				<ul>
+  78: 					<li><a href="/">خانه</a></li>
+  79: 					<li><a href="/services.html">خدمات</a></li>
+  80: 					<li><a href="/packages.html">همکاری / بسته‌ها</a></li>
+  81: 					<li><a href="/work.html">نمونه‌کارها</a></li>
+  82: 					<li><a href="/process.html">فرآیند</a></li>
+  83: 					<li><a href="/blog.html" aria-current="page">وبلاگ</a></li>
+  84: 					<li><a href="/playground.html">بازی‌خانه</a></li>
+  85: 					<li><a href="/about.html">درباره راژ</a></li>
+  86: 					<li><a href="/contact.html">تماس</a></li>
+  87: 				</ul>
+  88: 				<a class="btn btn--primary btn--sm nav-cta--panel" href="/contact.html">شروع گفت‌وگو</a>
+  89: 			</nav>
+  90: 			<a class="btn btn--primary btn--sm nav-cta--header" href="/contact.html">شروع گفت‌وگو</a>
+  91: 		</div>
+  92: 	</header>
+  93:
+  94: 	<main id="content">
+  95: 		<section class="section page-head">
+  96: 			<div class="container">
+  97: 				<p class="eyebrow">وبلاگ راژ</p>
+  98: 				<h1>مقالات و راهنماهای عملی برای رشد کسب‌وکارهای کوچک</h1>
+  99: 				<p class="lead">اینجا درباره طراحی هویت بصری، طراحی سایت، برندینگ و سیستم‌سازی کسب‌وکارهای کوچک می‌نویسیم.</p>
+ 100: 			</div>
+ 101: 		</section>
+ 102:
+ 103: 		<section class="section section--tight">
+ 104: 			<div class="container">
+ 105: 				<div id="blog-list" class="blog-grid">
+ 106: <?php if (empty($posts)): ?>
+ 107:     <p style="text-align:center;opacity:0.6;">هنوز مقاله‌ای منتشر نشده است.</p>
+ 108: <?php else: ?>
+ 109:     <?php foreach ($posts as $post): ?>
+ 110:         <article class="blog-card">
+ 111:             <?php if (!empty($post['image']) && filter_var($post['image'], FILTER_VALIDATE_URL)): ?>
+ 112:                 <img src="<?= htmlspecialchars($post['image'], ENT_QUOTES, 'UTF-8') ?>" alt="<?= htmlspecialchars($post['title'] ?? '', ENT_QUOTES, 'UTF-8') ?>" loading="lazy">
+ 113:             <?php endif; ?>
+ 114:             <span class="badge"><?= htmlspecialchars($post['date'] ?? '', ENT_QUOTES, 'UTF-8') ?></span>
+ 115:             <h3>
+ 116:                 <a href="<?= htmlspecialchars($post['url'], ENT_QUOTES, 'UTF-8') ?>">
+ 117:                     <?= htmlspecialchars($post['title'] ?? '', ENT_QUOTES, 'UTF-8') ?>
+ 118:                 </a>
+ 119:             </h3>
+ 120:             <p><?= htmlspecialchars($post['excerpt'] ?? '', ENT_QUOTES, 'UTF-8') ?></p>
+ 121:             <a href="<?= htmlspecialchars($post['url'], ENT_QUOTES, 'UTF-8') ?>" class="blog-btn">ادامه مطلب ←</a>
+ 122:         </article>
+ 123:     <?php endforeach; ?>
+ 124: <?php endif; ?>
+ 125: 				</div>
+ 126: 				<div id="blog-pagination" class="blog-pagination" style="display:none;">
+ 127: 					<button id="btn-prev" onclick="goToPage(currentPage - 1)">→ قبلی</button>
+ 128: 					<span id="page-info" class="page-info">صفحه ۱ از ۱</span>
+ 129: 					<button id="btn-next" onclick="goToPage(currentPage + 1)">بعدی ←</button>
+ 130: 				</div>
+ 131: 			</div>
+ 132: 		</section>
+ 133: 	</main>
+ 134:
+ 135: 	<footer class="site-footer">
+ 136: 		<div class="container footer-grid">
+ 137: 			<div class="footer-brand">
+ 138: 				<img src="/assets/img/raj-mark.png" alt="لوگوی راژ" width="50" height="50" loading="lazy">
+ 139: 				<p class="footer-line">راژ (RAJ) — از شناخت مسئله تا اجرای راهکار</p>
+ 140: 				<p class="footer-sub">استودیوی راهکارهای کسب‌وکار</p>
+ 141: 			</div>
+ 142: 			<nav class="footer-nav" aria-label="ناوبری پانوشت">
+ 143: 				<p class="footer-title">صفحه‌ها</p>
+ 144: 				<ul>
+ 145: 					<li><a href="/">خانه</a></li>
+ 146: 					<li><a href="/services.html">خدمات</a></li>
+ 147: 					<li><a href="/packages.html">همکاری / بسته‌ها</a></li>
+ 148: 					<li><a href="/work.html">نمونه‌کارها</a></li>
+ 149: 					<li><a href="/process.html">فرآیند</a></li>
+ 150: 					<li><a href="/blog.html">وبلاگ</a></li>
+ 151: 					<li><a href="/playground.html">بازی‌خانه</a></li>
+ 152: 					<li><a href="/about.html">درباره راژ</a></li>
+ 153: 					<li><a href="/contact.html">تماس</a></li>
+ 154: 				</ul>
+ 155: 			</nav>
+ 156: 			<div class="footer-contact">
+ 157: 				<p class="footer-title">ارتباط</p>
+ 158: 				<p><a class="ltr" href="mailto:rajteam.co@gmail.com" dir="ltr">rajteam.co@gmail.com</a></p>
+ 159: 				<p><a href="/privacy.html">حریم خصوصی</a></p>
+ 160: 				<p><a href="/contact.html">فرم تماس</a></p>
+ 161: 			</div>
+ 162: 		</div>
+ 163: 		<div class="container footer-bottom">
+ 164: 			<p>© ۱۴۰۵ راژ — تمامی حقوق محفوظ است.</p>
+ 165: 		</div>
+ 166: 	</footer>
+ 167:
+ 168: 	<div class="raj-dock" data-raj-dock>
+ 169: 		<div class="raj-dock__rail">
+ 170: 			<button class="raj-dock__handle" type="button" aria-expanded="false" aria-controls="raj-dock-list" aria-label="نمایش راه‌های ارتباطی" data-raj-dock-toggle>
+ 171: 				<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+ 172: 					<path d="M8 10l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+ 173: 				</svg>
+ 174: 			</button>
+ 175: 			<ul class="raj-dock__list" id="raj-dock-list" aria-label="راه‌های ارتباطی">
+ 176: 				<li class="raj-dock__item">
+ 177: 					<a class="raj-dock__btn raj-dock__btn--call" href="tel:+989135850931" aria-label="تماس تلفنی با 09135850931">
+ 178: 						<span class="raj-dock__ico" aria-hidden="true">
+ 179: 							<svg viewBox="0 0 24 24" focusable="false">
+ 180: 								<path d="M6.6 3h2.2l1.6 4-2 1.4a11.4 11.4 0 0 0 5.2 5.2l1.4-2 4 1.6v2.2A2.6 2.6 0 0 1 16.4 18 13.4 13.4 0 0 1 5 6.6 2.6 2.6 0 0 1 6.6 3Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+
+===== 3. BLOG DATA =====
+Total records: 1
+
+--- Original order ---
+
+Title
+-----
+{چطور بفهمم هزینه توسعه دیجیتال برای کسب‌وکارم ارزش دارد؟, تفاوت SEO و GEO چیست؟ بررسی تفاوت‌ها و کاربرد هرکدام برای
+کسب‌وکارها, چطور از گوگل مشتری واقعی جذب کنم؟ راهنمای عملی برای کسب‌وکارها, چطور کاری کنیم هوش مصنوعی برندمان را معرفی
+کند؟...}
+
+
+
+--- Date descending ---
+
+Title
+-----
+{چطور بفهمم هزینه توسعه دیجیتال برای کسب‌وکارم ارزش دارد؟, تفاوت SEO و GEO چیست؟ بررسی تفاوت‌ها و کاربرد هرکدام برای
+کسب‌وکارها, چطور از گوگل مشتری واقعی جذب کنم؟ راهنمای عملی برای کسب‌وکارها, چطور کاری کنیم هوش مصنوعی برندمان را معرفی
+کند؟...}
+
+
+
+--- Original vs sorted ---
+
+Position OriginalTitle
+-------- -------------
+       1 {چطور بفهمم هزینه توسعه دیجیتال برای کسب‌وکارم ارزش دارد؟, تفاوت SEO و GEO چیست؟ بررسی تفاوت‌ها و کاربرد
+         هرکدام برای کسب‌وکارها, چطور از گوگل مشتری واقعی جذب کنم؟ راهنمای عملی برای کسب‌وکارها, چطور کاری کنیم هوش
+         مصنوعی برندمان را معرفی کند؟...}
+
+
+
+===== 4. TALA DEPENDENCIES =====
+
+File                                    Source Preview
+----                                    ------ -------
+demos\tala-javaher\index.html             True   False
+demos\tala-javaher\favicon.svg            True   False
+demos\tala-javaher\css\styles.css         True   False
+demos\tala-javaher\js\config.js           True   False
+demos\tala-javaher\js\data.js             True   False
+demos\tala-javaher\js\gold.js             True   False
+demos\tala-javaher\js\home.js             True   False
+demos\tala-javaher\js\app.js              True   False
+demos\tala-javaher\assets\rajh-demo.js   False   False
+demos\tala-javaher\assets\rajh-demo.css  False   False
+demos\tala-javaher\shop.html              True   False
+demos\tala-javaher\about.html             True   False
+demos\tala-javaher\gems.html              True   False
+
+
+
+===== 5. HASH COMPARISON =====
+
+
+File          : blog.php
+SourceExists  : True
+PreviewExists : True
+Result        : MATCH
+SourceSHA256  : D27998B31DBD698E8196D48FDFC6126C6384EAF1905121995C404824245F95A0
+PreviewSHA256 : D27998B31DBD698E8196D48FDFC6126C6384EAF1905121995C404824245F95A0
+
+File          : blogmaker\posts.json
+SourceExists  : True
+PreviewExists : True
+Result        : MATCH
+SourceSHA256  : 73A3750CC2266A2148B4F17E76D4D7C8285D3232290BC50E562FE077307F4E1E
+PreviewSHA256 : 73A3750CC2266A2148B4F17E76D4D7C8285D3232290BC50E562FE077307F4E1E
+
+File          : demos\tala-javaher\index.html
+SourceExists  : True
+PreviewExists : False
+Result        : MISSING
+SourceSHA256  : 3444CF73BF90ADDAA4D42A7FEC41BCA87185059E83CA92C9DF53B77747F84DFF
+PreviewSHA256 :
+
+File          : demos\tala-javaher\assets\rajh-demo.js
+SourceExists  : False
+PreviewExists : False
+Result        : MISSING
+SourceSHA256  :
+PreviewSHA256 :
+
+File          : demos\tala-javaher\assets\rajh-demo.css
+SourceExists  : False
+PreviewExists : False
+Result        : MISSING
+SourceSHA256  :
+PreviewSHA256 :
+
+
+
+
+===== 6. PREVIEW DIRECTORY INVENTORY =====
+
+FullName                                                                                          Length LastWriteTime
+--------                                                                                          ------ -------------
+C:\xampp\htdocs\rajtm-local\blog.html                                                              11958 12/15/2026 ...
+C:\xampp\htdocs\rajtm-local\blog.php                                                               14714 11/26/2026 ...
+C:\xampp\htdocs\rajtm-local\assets\css\raj-contact-dock.css                                         6036 10/5/2026 2...
+C:\xampp\htdocs\rajtm-local\assets\css\style.css                                                   35759 11/26/2026 ...
+C:\xampp\htdocs\rajtm-local\assets\fonts\vazirmatn-arabic.woff2                                    46308 9/14/2026 3...
+C:\xampp\htdocs\rajtm-local\assets\img\raj-mark.png                                                 2764 10/29/2026 ...
+C:\xampp\htdocs\rajtm-local\assets\img\blog-pic\business-change-decision-map.webp                  51256 11/26/2026 ...
+C:\xampp\htdocs\rajtm-local\assets\img\blog-pic\business-development-transformation-signs.webp     52136 11/26/2026 ...
+C:\xampp\htdocs\rajtm-local\assets\img\blog-pic\business-growth-barriers.webp                      79998 11/26/2026 ...
+C:\xampp\htdocs\rajtm-local\assets\img\blog-pic\business-process-automation-guide.jpg             164189 11/12/2026 ...
+C:\xampp\htdocs\rajtm-local\assets\img\blog-pic\business-self-assessment.webp                      50210 11/26/2026 ...
+C:\xampp\htdocs\rajtm-local\assets\img\blog-pic\business-website-type-guide.jpg                   160485 11/12/2026 ...
+C:\xampp\htdocs\rajtm-local\assets\img\blog-pic\crm-what-is-when-business-needs-it.jpg            119657 11/12/2026 ...
+C:\xampp\htdocs\rajtm-local\assets\img\blog-pic\customer-acquisition-journey.webp                  66070 11/26/2026 ...
+C:\xampp\htdocs\rajtm-local\assets\img\blog-pic\eight-reasons-customers-choose-competitors.webp    77672 11/26/2026 ...
+C:\xampp\htdocs\rajtm-local\assets\img\blog-pic\growth-bottleneck-map.webp                         63558 11/26/2026 ...
+C:\xampp\htdocs\rajtm-local\assets\img\blog-pic\growth-development-transformation.webp             45116 11/26/2026 ...
+C:\xampp\htdocs\rajtm-local\assets\img\blog-pic\hazine-tarahi-site.png                            204094 12/5/2026 1...
+C:\xampp\htdocs\rajtm-local\assets\img\blog-pic\logo-visual-identity-branding-difference.jpg      126647 11/12/2026 ...
+C:\xampp\htdocs\rajtm-local\assets\img\blog-pic\menu-online-ya-site-cafe.png                      331712 12/5/2026 1...
+C:\xampp\htdocs\rajtm-local\assets\img\blog-pic\quality-vs-perceived-value.webp                    70712 11/26/2026 ...
+C:\xampp\htdocs\rajtm-local\assets\img\blog-pic\sabt-kasbokar-google-map-neshan-balad.png         284685 12/5/2026 1...
+C:\xampp\htdocs\rajtm-local\assets\img\blog-pic\six-growth-barriers.webp                           57384 11/26/2026 ...
+C:\xampp\htdocs\rajtm-local\assets\img\blog-pic\smaller-competitors-customer-acquisition.webp      79960 11/26/2026 ...
+C:\xampp\htdocs\rajtm-local\assets\img\blog-pic\website-customer-acquisition-conversion-guide.jpg 157309 11/12/2026 ...
+C:\xampp\htdocs\rajtm-local\assets\img\blog-pic\why-smaller-competitors-get-more-customers.webp    71760 11/26/2026 ...
+C:\xampp\htdocs\rajtm-local\assets\js\blog-pagination.js                                            1560 11/26/2026 ...
+C:\xampp\htdocs\rajtm-local\assets\js\main.js                                                       5507 11/5/2026 1...
+C:\xampp\htdocs\rajtm-local\assets\js\raj-contact-dock.js                                           1858 10/5/2026 1...
+C:\xampp\htdocs\rajtm-local\blog\business-development-transformation-signs.html                    41830 12/9/2026 1...
+C:\xampp\htdocs\rajtm-local\blog\business-growth-barriers.html                                     55961 12/9/2026 1...
+C:\xampp\htdocs\rajtm-local\blog\business-process-automation-guide.html                            19038 11/12/2026 ...
+C:\xampp\htdocs\rajtm-local\blog\business-website-type-guide.html                                  24442 11/12/2026 ...
+C:\xampp\htdocs\rajtm-local\blog\crm-what-is-when-business-needs-it.html                           19298 11/12/2026 ...
+C:\xampp\htdocs\rajtm-local\blog\hazine-tarahi-site.html                                           27509 12/5/2026 1...
+C:\xampp\htdocs\rajtm-local\blog\logo-visual-identity-branding-difference.html                     21213 11/12/2026 ...
+C:\xampp\htdocs\rajtm-local\blog\menu-online-ya-site-cafe.html                                     18139 12/5/2026 1...
+C:\xampp\htdocs\rajtm-local\blog\sabt-kasbokar-google-map-neshan-balad.html                        25623 12/5/2026 1...
+C:\xampp\htdocs\rajtm-local\blog\website-customer-acquisition-conversion-guide.html                20183 11/12/2026 ...
+C:\xampp\htdocs\rajtm-local\blog\why-smaller-competitors-get-more-customers.html                   51133 11/26/2026 ...
+C:\xampp\htdocs\rajtm-local\blogmaker\.htaccess                                                       53 11/17/2026 ...
+C:\xampp\htdocs\rajtm-local\blogmaker\delete-post.php                                               7190 10/24/2026 ...
+C:\xampp\htdocs\rajtm-local\blogmaker\index.php                                                    14046 10/24/2026 ...
+C:\xampp\htdocs\rajtm-local\blogmaker\posts.json                                                   20626 12/9/2026 8...
+C:\xampp\htdocs\rajtm-local\blogmaker\save-post.php                                                19212 10/24/2026 ...
+
+
+
+===== 7. AUDIT SUMMARY =====
+Source exists: True
+Preview exists: True
+Audit mode: READ ONLY
+No files copied, edited or deleted.
+
+===== AUDIT COMPLETE =====
+**********************
+Windows PowerShell transcript end
+End time: 20261223162423
+**********************
