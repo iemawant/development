@@ -305,3 +305,18 @@ Task #15 فقط زمانی برای Review نهایی آماده است که:
 **وضعیت C2:** source audit کامل شد؛ Patch و browser retest هنوز انجام نشده‌اند. قدم مهندسی بعدی، ایجاد Preview محلی ایزوله با rewrite بدون canonical redirect عمومی، سپس اعمال Patch محدود Blog و Tala و اجرای PHP/DOM/Performance regression است. هیچ Production change یا Deploy انجام نشده است.
 
 **وضعیت کل Task #15: OPEN / NOT READY FOR FINAL ACCEPTANCE.** C5 تا بسته‌شدن C2 با شواهد retest و تعیین تکلیف تصمیم‌های مدیریتی نباید PASS یا Done اعلام شود.
+
+
+## ۱۲. اصلاح وضعیت Preview پس از اجرای مجدد — ۲۳ دسامبر ۲۰۲۶
+
+گزارش ۱۴:۴۷ مالک در [C2 Preview Direct VirtualHost Readiness](../evidence/C2-PREVIEW-DIRECT-VHOST-READINESS-2026-12-23.md) ثبت شده و یافته قدیمی «Apache فقط روی 8080 گوش می‌دهد و با VirtualHost پورت ۸۰ مغایر است» را صریحاً supersede می‌کند.
+
+- Apache فعال XAMPP با PID 20448 روی پورت‌های 80 و 443 Listen دارد؛ تنظیم `Listen 80` و هر دو VirtualHost روی `*:80` منطبق‌اند.
+- `httpd.exe -t` برابر Syntax OK و `httpd.exe -S` شامل هر دو vhost مورد انتظار است؛ PHP CLI نسخه 8.2.12 تأیید شد.
+- دو فایل `blog.php` و `blogmaker/posts.json` در Project و Preview از نظر SHA-256 برابرند؛ فایل Tala و دو asset مشترک JS/CSS و نیز `.htaccess` در Preview وجود ندارند.
+- `rajtm-local.test` هنوز در Windows Hosts به 127.0.0.1 نگاشت نشده است.
+- درخواست‌های قبلی `Invoke-WebRequest` به `rajtm.local` و `localhost` پس از دنبال‌کردن Redirect به Production رسیده‌اند و Local PASS نیستند.
+
+**گام بعدی:** اجرای تست مستقیم با curl به `127.0.0.1`، Host header صریح `rajtm-local.test` و بدون دنبال‌کردن Redirect؛ سپس تکمیل Fixture و تطبیق Hash فایل‌های ضروری. تا اثبات مسیر محلی و تکمیل Fixture، C2 Patch/Retest شروع نمی‌شود.
+
+**وضعیت فعلی C2 Preview:** `PREVIEW_PARTIALLY_READY_DIRECT_VHOST_TEST_PENDING`. هیچ تغییر Apache، Hosts، فایل‌های Project/Preview، Production، Issue یا Board در اجرای این نوبت انجام نشده است.
