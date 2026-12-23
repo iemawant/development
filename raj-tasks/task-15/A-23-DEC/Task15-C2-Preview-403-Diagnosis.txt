@@ -1,0 +1,357 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261223151706
+Username: DESKTOP-FHM0M98\Rayaneh Pardaz
+RunAs User: DESKTOP-FHM0M98\Rayaneh Pardaz
+Configuration Name: 
+Machine: DESKTOP-FHM0M98 (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 23180
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\Rayaneh Pardaz\Desktop\Task15-C2-Preview-403-Diagnosis.txt
+
+===== TASK 15 C2 PREVIEW 403 DIAGNOSIS =====
+Time: 2026-12-23 15:17:06 +03:30
+
+===== CONFIG: C:\xampp\apache\conf\httpd.conf =====
+
+C:\xampp\apache\conf\httpd.conf:52:# Listen: Allows you to bind Apache to specific IP addresses and/or
+C:\xampp\apache\conf\httpd.conf:56:# Change this to Listen on specific IP addresses as shown below to
+C:\xampp\apache\conf\httpd.conf:59:#Listen 12.34.56.78:80
+C:\xampp\apache\conf\httpd.conf:60:Listen 80
+C:\xampp\apache\conf\httpd.conf:125:LoadModule include_module modules/mod_include.so
+C:\xampp\apache\conf\httpd.conf:222:# ServerName gives the name and port that the server uses to identify itself.
+C:\xampp\apache\conf\httpd.conf:228:ServerName localhost:80
+C:\xampp\apache\conf\httpd.conf:233:# <Directory> blocks below.
+C:\xampp\apache\conf\httpd.conf:235:<Directory />
+C:\xampp\apache\conf\httpd.conf:236:    AllowOverride none
+C:\xampp\apache\conf\httpd.conf:237:    Require all denied
+C:\xampp\apache\conf\httpd.conf:238:</Directory>
+C:\xampp\apache\conf\httpd.conf:248:# DocumentRoot: The directory out of which you will serve your
+C:\xampp\apache\conf\httpd.conf:252:DocumentRoot "C:/xampp/htdocs"
+C:\xampp\apache\conf\httpd.conf:253:<Directory "C:/xampp/htdocs">
+C:\xampp\apache\conf\httpd.conf:255:    # Possible values for the Options directive are "None", "All",
+C:\xampp\apache\conf\httpd.conf:257:    #   Indexes Includes FollowSymLinks SymLinksifOwnerMatch ExecCGI MultiViews
+C:\xampp\apache\conf\httpd.conf:259:    # Note that "MultiViews" must be named *explicitly* --- "Options All"
+C:\xampp\apache\conf\httpd.conf:262:    # The Options directive is both complicated and important.  Please see
+C:\xampp\apache\conf\httpd.conf:263:    # http://httpd.apache.org/docs/2.4/mod/core.html#options
+C:\xampp\apache\conf\httpd.conf:266:    Options Indexes FollowSymLinks Includes ExecCGI
+C:\xampp\apache\conf\httpd.conf:269:    # AllowOverride controls what directives may be placed in .htaccess files.
+C:\xampp\apache\conf\httpd.conf:271:    #   AllowOverride FileInfo AuthConfig Limit
+C:\xampp\apache\conf\httpd.conf:273:    AllowOverride All
+C:\xampp\apache\conf\httpd.conf:278:    Require all granted
+C:\xampp\apache\conf\httpd.conf:279:</Directory>
+C:\xampp\apache\conf\httpd.conf:282:# DirectoryIndex: sets the file that Apache will serve if a directory
+C:\xampp\apache\conf\httpd.conf:286:    DirectoryIndex index.php index.pl index.cgi index.asp index.shtml index.html
+index.htm \
+C:\xampp\apache\conf\httpd.conf:296:    Require all denied
+C:\xampp\apache\conf\httpd.conf:310:# Possible values include: debug, info, notice, warn, error, crit,
+C:\xampp\apache\conf\httpd.conf:354:    # access content that does not live under the DocumentRoot.
+C:\xampp\apache\conf\httpd.conf:358:    # If you include a trailing / on /webpath then the server will
+C:\xampp\apache\conf\httpd.conf:359:    # require it to be present in the URL.  You will also likely
+C:\xampp\apache\conf\httpd.conf:360:    # need to provide a <Directory> section to allow access to
+C:\xampp\apache\conf\httpd.conf:387:<Directory "C:/xampp/cgi-bin">
+C:\xampp\apache\conf\httpd.conf:388:    AllowOverride All
+C:\xampp\apache\conf\httpd.conf:389:    Options None
+C:\xampp\apache\conf\httpd.conf:390:    Require all granted
+C:\xampp\apache\conf\httpd.conf:391:</Directory>
+C:\xampp\apache\conf\httpd.conf:433:    # (You will also need to add "ExecCGI" to the "Options" directive.)
+C:\xampp\apache\conf\httpd.conf:443:    # To parse .shtml files for server-side includes (SSI):
+C:\xampp\apache\conf\httpd.conf:444:    # (You will also need to add "Includes" to the "Options" directive.)
+C:\xampp\apache\conf\httpd.conf:447:    AddOutputFilter INCLUDES .shtml
+C:\xampp\apache\conf\httpd.conf:498:# included to add extra features or to modify the default configuration of
+C:\xampp\apache\conf\httpd.conf:503:Include conf/extra/httpd-mpm.conf
+C:\xampp\apache\conf\httpd.conf:506:#Include conf/extra/httpd-multilang-errordoc.conf
+C:\xampp\apache\conf\httpd.conf:509:Include conf/extra/httpd-autoindex.conf
+C:\xampp\apache\conf\httpd.conf:512:Include conf/extra/httpd-languages.conf
+C:\xampp\apache\conf\httpd.conf:515:Include conf/extra/httpd-userdir.conf
+C:\xampp\apache\conf\httpd.conf:518:Include conf/extra/httpd-info.conf
+C:\xampp\apache\conf\httpd.conf:521:Include conf/extra/httpd-vhosts.conf
+C:\xampp\apache\conf\httpd.conf:524:#Include conf/extra/httpd-manual.conf
+C:\xampp\apache\conf\httpd.conf:528:#Include conf/extra/httpd-dav.conf
+C:\xampp\apache\conf\httpd.conf:531:#Include conf/extra/httpd-default.conf
+C:\xampp\apache\conf\httpd.conf:533:Include "conf/extra/httpd-proxy.conf"
+C:\xampp\apache\conf\httpd.conf:535:Include "conf/extra/httpd-default.conf"
+C:\xampp\apache\conf\httpd.conf:537:Include "conf/extra/httpd-xampp.conf"
+C:\xampp\apache\conf\httpd.conf:541:Include conf/extra/proxy-html.conf
+C:\xampp\apache\conf\httpd.conf:545:Include conf/extra/httpd-ssl.conf
+C:\xampp\apache\conf\httpd.conf:556:# XAMPP: We disable operating system specific optimizations for a listening
+C:\xampp\apache\conf\httpd.conf:564:Include "conf/extra/httpd-ajp.conf"
+
+===== CONFIG: C:\xampp\apache\conf\extra\httpd-vhosts.conf =====
+C:\xampp\apache\conf\extra\httpd-vhosts.conf:3:# Required modules: mod_log_config
+C:\xampp\apache\conf\extra\httpd-vhosts.conf:25:# match a ##ServerName or ##ServerAlias in any <VirtualHost> block.
+C:\xampp\apache\conf\extra\httpd-vhosts.conf:29:    ##DocumentRoot "C:/xampp/htdocs/dummy-host.example.com"
+C:\xampp\apache\conf\extra\httpd-vhosts.conf:30:    ##ServerName dummy-host.example.com
+C:\xampp\apache\conf\extra\httpd-vhosts.conf:31:    ##ServerAlias www.dummy-host.example.com
+C:\xampp\apache\conf\extra\httpd-vhosts.conf:38:    ##DocumentRoot "C:/xampp/htdocs/dummy-host2.example.com"
+C:\xampp\apache\conf\extra\httpd-vhosts.conf:39:    ##ServerName dummy-host2.example.com
+C:\xampp\apache\conf\extra\httpd-vhosts.conf:45:    ServerName rajtm.local
+C:\xampp\apache\conf\extra\httpd-vhosts.conf:46:    DocumentRoot "C:/xampp/htdocs/rajtm"
+C:\xampp\apache\conf\extra\httpd-vhosts.conf:48:    <Directory "C:/xampp/htdocs/rajtm">
+C:\xampp\apache\conf\extra\httpd-vhosts.conf:49:        Options Indexes FollowSymLinks
+C:\xampp\apache\conf\extra\httpd-vhosts.conf:50:        AllowOverride All
+C:\xampp\apache\conf\extra\httpd-vhosts.conf:51:        Require all granted
+C:\xampp\apache\conf\extra\httpd-vhosts.conf:52:    </Directory>
+C:\xampp\apache\conf\extra\httpd-vhosts.conf:61:    ServerName rajtm-local.test
+C:\xampp\apache\conf\extra\httpd-vhosts.conf:63:    DocumentRoot "C:/xampp/htdocs/rajtm-local"
+C:\xampp\apache\conf\extra\httpd-vhosts.conf:65:    <Directory "C:/xampp/htdocs/rajtm-local">
+C:\xampp\apache\conf\extra\httpd-vhosts.conf:66:        Options FollowSymLinks
+C:\xampp\apache\conf\extra\httpd-vhosts.conf:67:        AllowOverride None
+C:\xampp\apache\conf\extra\httpd-vhosts.conf:68:        Require all granted
+C:\xampp\apache\conf\extra\httpd-vhosts.conf:69:    </Directory>
+
+===== APACHE VHOST SUMMARY =====
+VirtualHost configuration:
+*:80                   is a NameVirtualHost
+         default server rajtm.local (C:/xampp/apache/conf/extra/httpd-vhosts.conf:44)
+         port 80 namevhost rajtm.local (C:/xampp/apache/conf/extra/httpd-vhosts.conf:44)
+         port 80 namevhost rajtm-local.test (C:/xampp/apache/conf/extra/httpd-vhosts.conf:59)
+*:443                  www.example.com (C:/xampp/apache/conf/extra/httpd-ssl.conf:121)
+ServerRoot: "C:/xampp/apache"
+Main DocumentRoot: "C:/xampp/htdocs"
+Main ErrorLog: "C:/xampp/apache/logs/error.log"
+Mutex ssl-stapling-refresh: using_defaults
+Mutex rewrite-map: using_defaults
+Mutex ssl-stapling: using_defaults
+Mutex proxy: using_defaults
+Mutex ssl-cache: using_defaults
+Mutex default: dir="C:/xampp/apache/logs/" mechanism=default
+PidFile: "C:/xampp/apache/logs/httpd.pid"
+Define: DUMP_VHOSTS
+Define: DUMP_RUN_CFG
+Define: SRVROOT=C:/xampp/apache
+
+===== PREVIEW ROOT =====
+
+
+
+Mode   Length LastWriteTime          Name
+----   ------ -------------          ----
+d-----        12/21/2026 1:10:56 PM  assets
+d-----        12/21/2026 1:10:56 PM  blog
+d-----        12/21/2026 1:10:56 PM  blogmaker
+-a---- 11958  12/15/2026 4:53:25 PM  blog.html
+-a---- 14714  11/26/2026 12:07:35 PM blog.php
+
+
+
+===== ROOT INDEX CANDIDATES =====
+
+File         Exists Path
+----         ------ ----
+index.php     False C:\xampp\htdocs\rajtm-local\index.php
+index.html    False C:\xampp\htdocs\rajtm-local\index.html
+index.htm     False C:\xampp\htdocs\rajtm-local\index.htm
+default.php   False C:\xampp\htdocs\rajtm-local\default.php
+default.html  False C:\xampp\htdocs\rajtm-local\default.html
+
+
+
+===== DIRECTORY ACL =====
+
+--- C:\xampp ---
+
+IdentityReference                           FileSystemRights AccessControlType IsInherited
+-----------------                           ---------------- ----------------- -----------
+BUILTIN\Administrators                           FullControl             Allow        True
+NT AUTHORITY\SYSTEM                              FullControl             Allow        True
+BUILTIN\Users                    ReadAndExecute, Synchronize             Allow        True
+NT AUTHORITY\Authenticated Users         Modify, Synchronize             Allow        True
+NT AUTHORITY\Authenticated Users                  -536805376             Allow        True
+
+
+
+--- C:\xampp\htdocs ---
+
+IdentityReference                           FileSystemRights AccessControlType IsInherited
+-----------------                           ---------------- ----------------- -----------
+BUILTIN\Administrators                           FullControl             Allow        True
+NT AUTHORITY\SYSTEM                              FullControl             Allow        True
+BUILTIN\Users                    ReadAndExecute, Synchronize             Allow        True
+NT AUTHORITY\Authenticated Users         Modify, Synchronize             Allow        True
+NT AUTHORITY\Authenticated Users                  -536805376             Allow        True
+
+
+
+--- C:\xampp\htdocs\rajtm-local ---
+
+IdentityReference                           FileSystemRights AccessControlType IsInherited
+-----------------                           ---------------- ----------------- -----------
+BUILTIN\Administrators                           FullControl             Allow        True
+NT AUTHORITY\SYSTEM                              FullControl             Allow        True
+BUILTIN\Users                    ReadAndExecute, Synchronize             Allow        True
+NT AUTHORITY\Authenticated Users         Modify, Synchronize             Allow        True
+NT AUTHORITY\Authenticated Users                  -536805376             Allow        True
+
+
+
+===== PROJECT VS PREVIEW FILE CHECK =====
+
+
+RelativePath  : index.php
+SourceExists  : False
+PreviewExists : False
+HashMatch     :
+SourceSHA256  :
+PreviewSHA256 :
+
+RelativePath  : index.html
+SourceExists  : True
+PreviewExists : False
+HashMatch     :
+SourceSHA256  : 4FDB3053DFD96900D9C12EE178BBE520B8175242DD9344920CACB5028EE2F750
+PreviewSHA256 :
+
+RelativePath  : blog.php
+SourceExists  : True
+PreviewExists : True
+HashMatch     : True
+SourceSHA256  : D27998B31DBD698E8196D48FDFC6126C6384EAF1905121995C404824245F95A0
+PreviewSHA256 : D27998B31DBD698E8196D48FDFC6126C6384EAF1905121995C404824245F95A0
+
+RelativePath  : blogmaker\posts.json
+SourceExists  : True
+PreviewExists : True
+HashMatch     : True
+SourceSHA256  : 73A3750CC2266A2148B4F17E76D4D7C8285D3232290BC50E562FE077307F4E1E
+PreviewSHA256 : 73A3750CC2266A2148B4F17E76D4D7C8285D3232290BC50E562FE077307F4E1E
+
+RelativePath  : assets\rajh-demo.js
+SourceExists  : True
+PreviewExists : False
+HashMatch     :
+SourceSHA256  : 14BF3AFCF43E0E95D984EDCB29D0F81606600489EA632CB17B508E06D459ECF6
+PreviewSHA256 :
+
+RelativePath  : assets\rajh-demo.css
+SourceExists  : True
+PreviewExists : False
+HashMatch     :
+SourceSHA256  : 5C244C52394AB34C190CC04A3716EBC7990A88C23FD76FC0EDD76DA1745BE39E
+PreviewSHA256 :
+
+RelativePath  : demos\tala-javaher\index.html
+SourceExists  : True
+PreviewExists : False
+HashMatch     :
+SourceSHA256  : 3444CF73BF90ADDAA4D42A7FEC41BCA87185059E83CA92C9DF53B77747F84DFF
+PreviewSHA256 :
+
+RelativePath  : .htaccess
+SourceExists  : True
+PreviewExists : False
+HashMatch     :
+SourceSHA256  : 663078B6DA69D11DB3A4A32B6F4FDBC5688450A96D732563E6302C92C81BD67A
+PreviewSHA256 :
+
+
+
+
+===== APACHE ERROR LOG =====
+[Thu Dec 03 08:51:10.172792 2026] [mpm_winnt:notice] [pid 8024:tid 352] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Thu Dec 03 08:51:10.172792 2026] [mpm_winnt:notice] [pid 8024:tid 352] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Thu Dec 03 08:51:10.172792 2026] [core:notice] [pid 8024:tid 352] AH00094: Command line: 'c:\\xampp\\apache\\bin\\httpd.exe -d C:/xampp/apache'
+[Thu Dec 03 08:51:10.472673 2026] [mpm_winnt:notice] [pid 8024:tid 352] AH00418: Parent: Created child process 7064
+[Thu Dec 03 08:51:10.690043 2026] [ssl:warn] [pid 7064:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Dec 03 08:51:10.718427 2026] [ssl:warn] [pid 7064:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Dec 03 08:51:10.749837 2026] [mpm_winnt:notice] [pid 7064:tid 372] AH00354: Child: Starting 150 worker threads.
+[Thu Dec 03 11:31:51.108817 2026] [ssl:warn] [pid 14392:tid 356] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Dec 03 11:31:51.144032 2026] [core:warn] [pid 14392:tid 356] AH00098: pid file C:/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Thu Dec 03 11:31:51.144998 2026] [ssl:warn] [pid 14392:tid 356] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Dec 03 11:31:51.175020 2026] [mpm_winnt:notice] [pid 14392:tid 356] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Thu Dec 03 11:31:51.175020 2026] [mpm_winnt:notice] [pid 14392:tid 356] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Thu Dec 03 11:31:51.175020 2026] [core:notice] [pid 14392:tid 356] AH00094: Command line: 'c:\\xampp\\apache\\bin\\httpd.exe -d C:/xampp/apache'
+[Thu Dec 03 11:31:51.475169 2026] [mpm_winnt:notice] [pid 14392:tid 356] AH00418: Parent: Created child process 25988
+[Thu Dec 03 11:31:51.707652 2026] [ssl:warn] [pid 25988:tid 380] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Dec 03 11:31:51.737760 2026] [ssl:warn] [pid 25988:tid 380] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Dec 03 11:31:51.762933 2026] [mpm_winnt:notice] [pid 25988:tid 380] AH00354: Child: Starting 150 worker threads.
+[Mon Dec 21 11:56:52.719399 2026] [ssl:warn] [pid 28388:tid 396] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Dec 21 11:56:52.814545 2026] [core:warn] [pid 28388:tid 396] AH00098: pid file C:/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Mon Dec 21 11:56:52.814545 2026] [ssl:warn] [pid 28388:tid 396] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Dec 21 11:56:53.053391 2026] [mpm_winnt:notice] [pid 28388:tid 396] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Mon Dec 21 11:56:53.053391 2026] [mpm_winnt:notice] [pid 28388:tid 396] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Mon Dec 21 11:56:53.053391 2026] [core:notice] [pid 28388:tid 396] AH00094: Command line: 'c:\\xampp\\apache\\bin\\httpd.exe -d C:/xampp/apache'
+[Mon Dec 21 11:56:53.066428 2026] [mpm_winnt:notice] [pid 28388:tid 396] AH00418: Parent: Created child process 23132
+[Mon Dec 21 11:56:53.293173 2026] [ssl:warn] [pid 23132:tid 348] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Dec 21 11:56:53.314353 2026] [ssl:warn] [pid 23132:tid 348] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Dec 21 11:56:53.357969 2026] [mpm_winnt:notice] [pid 23132:tid 348] AH00354: Child: Starting 150 worker threads.
+[Mon Dec 21 11:58:37.507851 2026] [mpm_winnt:crit] [pid 23132:tid 348] AH02538: Child: Parent process exited abruptly. Child process is ending
+[Mon Dec 21 11:58:56.418436 2026] [ssl:warn] [pid 19632:tid 384] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Dec 21 11:58:56.452448 2026] [core:warn] [pid 19632:tid 384] AH00098: pid file C:/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Mon Dec 21 11:58:56.454912 2026] [ssl:warn] [pid 19632:tid 384] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Dec 21 11:58:56.479243 2026] [mpm_winnt:notice] [pid 19632:tid 384] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Mon Dec 21 11:58:56.479243 2026] [mpm_winnt:notice] [pid 19632:tid 384] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Mon Dec 21 11:58:56.479243 2026] [core:notice] [pid 19632:tid 384] AH00094: Command line: 'c:\\xampp\\apache\\bin\\httpd.exe -d C:/xampp/apache'
+[Mon Dec 21 11:58:56.487312 2026] [mpm_winnt:notice] [pid 19632:tid 384] AH00418: Parent: Created child process 18772
+[Mon Dec 21 11:58:56.711162 2026] [ssl:warn] [pid 18772:tid 352] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Dec 21 11:58:56.739509 2026] [ssl:warn] [pid 18772:tid 352] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Dec 21 11:58:56.769404 2026] [mpm_winnt:notice] [pid 18772:tid 352] AH00354: Child: Starting 150 worker threads.
+[Mon Dec 21 15:03:58.229841 2026] [mpm_winnt:crit] [pid 18772:tid 352] AH02538: Child: Parent process exited abruptly. Child process is ending
+[Mon Dec 21 17:59:35.986069 2026] [ssl:warn] [pid 23932:tid 352] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Dec 21 17:59:36.013455 2026] [core:warn] [pid 23932:tid 352] AH00098: pid file C:/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Mon Dec 21 17:59:36.024556 2026] [ssl:warn] [pid 23932:tid 352] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Dec 21 17:59:36.360715 2026] [mpm_winnt:notice] [pid 23932:tid 352] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Mon Dec 21 17:59:36.360715 2026] [mpm_winnt:notice] [pid 23932:tid 352] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Mon Dec 21 17:59:36.360715 2026] [core:notice] [pid 23932:tid 352] AH00094: Command line: 'c:\\xampp\\apache\\bin\\httpd.exe -d C:/xampp/apache'
+[Mon Dec 21 17:59:36.360715 2026] [mpm_winnt:notice] [pid 23932:tid 352] AH00418: Parent: Created child process 9404
+[Mon Dec 21 17:59:36.599053 2026] [ssl:warn] [pid 9404:tid 348] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Dec 21 17:59:36.629293 2026] [ssl:warn] [pid 9404:tid 348] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Dec 21 17:59:36.659475 2026] [mpm_winnt:notice] [pid 9404:tid 348] AH00354: Child: Starting 150 worker threads.
+[Tue Dec 22 08:05:46.933618 2026] [mpm_winnt:crit] [pid 9404:tid 348] AH02538: Child: Parent process exited abruptly. Child process is ending
+[Wed Dec 23 14:41:46.489306 2026] [ssl:warn] [pid 20448:tid 356] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Dec 23 14:41:46.519010 2026] [core:warn] [pid 20448:tid 356] AH00098: pid file C:/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Dec 23 14:41:46.524011 2026] [ssl:warn] [pid 20448:tid 356] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Dec 23 14:41:47.342143 2026] [mpm_winnt:notice] [pid 20448:tid 356] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Wed Dec 23 14:41:47.342143 2026] [mpm_winnt:notice] [pid 20448:tid 356] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Wed Dec 23 14:41:47.342143 2026] [core:notice] [pid 20448:tid 356] AH00094: Command line: 'c:\\xampp\\apache\\bin\\httpd.exe -d C:/xampp/apache'
+[Wed Dec 23 14:41:47.344671 2026] [mpm_winnt:notice] [pid 20448:tid 356] AH00418: Parent: Created child process 12932
+[Wed Dec 23 14:41:47.578817 2026] [ssl:warn] [pid 12932:tid 396] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Dec 23 14:41:47.610022 2026] [ssl:warn] [pid 12932:tid 396] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Dec 23 14:41:47.639982 2026] [mpm_winnt:notice] [pid 12932:tid 396] AH00354: Child: Starting 150 worker threads.
+
+===== APACHE ACCESS LOG =====
+::1 - - [21/Dec/2026:12:04:02 +0330] "-" 408 - "-" "-"
+::1 - - [21/Dec/2026:13:11:00 +0330] "GET /rajtm-local/blog.html HTTP/1.1" 301 345 "-" "curl/8.23.0"
+::1 - - [21/Dec/2026:13:11:01 +0330] "GET /rajtm-local/blog.php HTTP/1.1" 301 344 "-" "curl/8.23.0"
+::1 - - [21/Dec/2026:13:11:01 +0330] "GET /rajtm-local/blog/why-smaller-competitors-get-more-customers.html HTTP/1.1" 301 388 "-" "curl/8.23.0"
+::1 - - [21/Dec/2026:13:40:27 +0330] "HEAD /rajtm-local/blog.html HTTP/1.1" 301 - "-" "curl/8.23.0"
+::1 - - [21/Dec/2026:14:05:37 +0330] "HEAD /rajtm-local/blog.html HTTP/1.1" 301 - "-" "curl/8.23.0"
+127.0.0.1 - - [21/Dec/2026:14:05:37 +0330] "HEAD /rajtm-local/blog.html HTTP/1.1" 301 - "-" "curl/8.23.0"
+127.0.0.1 - - [21/Dec/2026:14:09:53 +0330] "HEAD /rajtm-local/blog.html HTTP/1.1" 301 - "-" "curl/8.23.0"
+127.0.0.1 - - [21/Dec/2026:14:09:53 +0330] "HEAD / HTTP/1.1" 301 - "-" "curl/8.23.0"
+127.0.0.1 - - [21/Dec/2026:14:09:54 +0330] "HEAD /rajtm-local/ HTTP/1.1" 301 - "-" "curl/8.23.0"
+::1 - - [21/Dec/2026:17:59:44 +0330] "GET / HTTP/1.1" 301 324 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+::1 - - [21/Dec/2026:18:04:45 +0330] "-" 408 - "-" "-"
+127.0.0.1 - - [21/Dec/2026:18:09:37 +0330] "GET /blog.html HTTP/1.1" 301 335 "-" "curl/8.23.0"
+::1 - - [21/Dec/2026:18:20:42 +0330] "GET / HTTP/1.1" 301 324 "-" "curl/8.23.0"
+::1 - - [21/Dec/2026:18:20:42 +0330] "GET /blog.php HTTP/1.1" 301 332 "-" "curl/8.23.0"
+::1 - - [21/Dec/2026:18:20:42 +0330] "GET /demos/tala-javaher/ HTTP/1.1" 301 343 "-" "curl/8.23.0"
+::1 - - [21/Dec/2026:18:28:01 +0330] "HEAD / HTTP/1.1" 301 - "-" "curl/8.23.0"
+::1 - - [21/Dec/2026:18:28:01 +0330] "HEAD /blog.php HTTP/1.1" 301 - "-" "curl/8.23.0"
+127.0.0.1 - - [21/Dec/2026:18:28:01 +0330] "HEAD / HTTP/1.1" 301 - "-" "curl/8.23.0"
+127.0.0.1 - - [21/Dec/2026:18:28:02 +0330] "HEAD /blog.php HTTP/1.1" 301 - "-" "curl/8.23.0"
+127.0.0.1 - - [21/Dec/2026:18:28:02 +0330] "HEAD /demos/tala-javaher/ HTTP/1.1" 301 - "-" "curl/8.23.0"
+fe80::fc07:96fc:d74b:1bca - - [21/Dec/2026:18:34:56 +0330] "GET / HTTP/1.1" 301 354 "-" "HomeNet/1.0"
+2a01:5ec0:b003:bbbd:63e0:3e75:3d0b:3b06 - - [21/Dec/2026:18:34:58 +0330] "GET / HTTP/1.1" 301 354 "-" "HomeNet/1.0"
+2a01:5ec0:b003:bbbd:85f3:b648:59a1:da0c - - [21/Dec/2026:18:35:00 +0330] "GET / HTTP/1.1" 301 354 "-" "HomeNet/1.0"
+2a01:5ec0:b003:bbbd:63e0:3e75:3d0b:3b06 - - [21/Dec/2026:20:00:36 +0330] "GET / HTTP/1.1" 301 354 "-" "HomeNet/1.0"
+2a01:5ec0:b003:bbbd:85f3:b648:59a1:da0c - - [21/Dec/2026:20:00:36 +0330] "GET / HTTP/1.1" 301 354 "-" "HomeNet/1.0"
+127.0.0.1 - - [23/Dec/2026:14:47:26 +0330] "GET / HTTP/1.1" 301 326 "-" "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.10248"
+::1 - - [23/Dec/2026:14:47:27 +0330] "GET / HTTP/1.1" 301 324 "-" "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.10248"
+127.0.0.1 - - [23/Dec/2026:14:52:08 +0330] "GET / HTTP/1.1" 301 326 "-" "curl/8.23.0"
+127.0.0.1 - - [23/Dec/2026:15:12:15 +0330] "GET / HTTP/1.1" 301 326 "-" "curl/8.23.0"
+
+===== DIAGNOSIS COMPLETE - READ ONLY =====
+**********************
+Windows PowerShell transcript end
+End time: 20261223151707
+**********************
