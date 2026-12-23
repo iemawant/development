@@ -488,3 +488,11 @@ This dated addendum corrects the stale interim status while preserving the histo
 - [C2 UTF-8 Dependency Audit Result](C2-UTF8-DEPENDENCY-RESULT-2026-12-23.md): Blog PHP/JSON are hash-identical in Preview and Source (29 posts; all card images currently lazy). Confirm newest-first sort before changing only the first card. Tala page/shared toolbar assets are absent in Preview; HTML references further CSS, images, JS and local routes, so recursive dependency manifest is still required. Explicit UTF-8 reads passed for four inspected files.
 - **Gate:** Preview fixture not ready; no files copied or patched. Next: verify PHP ordering and recursively inventory Tala dependencies.
 - Raw transcript: [Task15-C2-UTF8-Dependency-Audit.txt](../A-23-DEC/Task15-C2-UTF8-Dependency-Audit.txt).
+
+
+## C2 ordering and dependency reconciliation — 2026-12-23
+
+- [C2 Ordering and Dependency Reconciliation](C2-ORDERING-AND-DEPENDENCY-RECONCILIATION-2026-12-23.md): `blog.php` preserves the JSON array order and performs no date sort; 29 records parse successfully, but 18 same-day records have no authoritative timestamp for ordering. The secondary `Total records: 1` output is an aggregation artifact. The LCP node-to-card mapping and newest-first guarantee remain unproven.
+- The Tala recursive scan is incomplete and mis-resolves at least the shared toolbar path; hero/product images and transitive CSS/JS references are not fully represented. A corrected read-only manifest is required before any Preview staging.
+- Raw owner transcript: [Task15-C2-Ordering-Recursive-Dependencies.txt](../A-23-DEC/Task15-C2-Ordering-Recursive-Dependencies.txt).
+- **Disposition:** no patch or file copy; Preview fixture not ready; no Production/Apache/Hosts/Issue/Board changes.
