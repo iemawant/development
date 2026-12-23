@@ -18,7 +18,7 @@ Owner-run PowerShell 5.1 transcript: [Task15-C2-UTF8-Dependency-Audit.txt](../A-
 - Source SHA-256:
   - Tala index: `3444CF73BF90ADDAA4D42A7FEC41BCA87185059E83CA92C9DF53B77747F84DFF`
   - rajh-demo.js: `14BF3AFCF43E0E95D984EDCB29D0F81606600489EA632CB17B508E06D459ECF6`
-  - rajh-demo.css: `5C244C52394AB34C190CC04A3716EBC5687990A88C23FD76FC0EDD76DA1745BE39E`
+  - rajh-demo.css: `5C244C52394AB34C190CC04A3716EBC7990A88C23FD76FC0EDD76DA1745BE39E`
 - Tala HTML references additional local files that must be included in a functional fixture:
   - `favicon.svg`
   - `css/styles.css`
