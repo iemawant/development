@@ -503,3 +503,9 @@ This dated addendum corrects the stale interim status while preserving the histo
 - [C2 Tala Dependency Audit Review](C2-TALA-DEPENDENCY-AUDIT-REVIEW-2026-12-23.md): reconciles the 16:31 owner audit and 16:35 exact-tree inventory. Only three Tala files were resolved; all are absent from Preview, with 31 unresolved references. The 23-path Preview inventory has zero exact matches.
 - Blog LCP remains blocked by unproven ordering within 18 same-day posts and missing Trace nodeId 1410-to-image mapping. No patch or retest is claimed.
 - **Disposition:** `C2_PARTIAL_BLOCKED_PREVIEW_FIXTURE_INCOMPLETE_TALA_DEPENDENCY_CLOSURE_OPEN_BLOG_LCP_ORDER_AND_NODE_MAPPING_OPEN_NO_PATCH_NO_RETEST`.
+
+
+## C2 Missing File Reference Reconciliation — 2026-12-23
+
+- [C2 Missing File Reference Reconciliation](C2-MISSING-FILE-REFERENCE-RECONCILIATION-2026-12-23.md): reviewed the 16:50:44 read-only audit. 77 Tala files are missing from Preview; 25 have direct static references and 52 have no static text match. The latter are unclassified, not proven unused. Source root `index.html` is also missing from Preview. The next step is a normalized manifest with separate page/runtime/SEO groups and source/preview hashes; no copying or deletion is authorized by this audit.
+- Raw transcript: [Task15-C2-Missing-File-Reference-Audit.txt](../A-23-DEC/Task15-C2-Missing-File-Reference-Audit.txt).
