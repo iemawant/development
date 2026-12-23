@@ -250,3 +250,15 @@ undefined
 - Created `evidence/C2-UTF8-DEPENDENCY-RESULT-2026-12-23.md`; its Tala CSS SHA-256 was checked and corrected against the transcript.
 - **C2 gate:** `BLOG_CORE_FILES_HASH_MATCH; BLOG_IMAGES_ALL_LAZY; POST_ORDERING_NOT_YET_VERIFIED; TALA_SEED_FILES_MISSING; TALA_TRANSITIVE_ASSET_MANIFEST_INCOMPLETE; UTF8_READS_PASS_FOR_FOUR_FILES; PREVIEW_FIXTURE_NOT_READY`.
 - Next: read-only inspect blog.php ordering logic and recursively inventory Tala HTML/CSS/JS dependencies with source/Preview hashes. No file copy, source/Preview patch, Apache/Hosts/Production change, deploy or board transition.
+
+
+## 2026-12-23 16:27 — C2 ordering and recursive dependency audit reconciled
+
+- مالک گزارش PowerShell 5.1 را در commit `5c335e4` منتشر کرد؛ گزارش کامل در `A-23-DEC/Task15-C2-Ordering-Recursive-Dependencies.txt` خوانده شد.
+- `blog.php` هیچ sort بر اساس تاریخ انجام نمی‌دهد؛ `array_filter` ترتیب آرایه را حفظ می‌کند. JSON به‌درستی ۲۹ رکورد دارد و تاریخ‌ها در گروه‌های نزولی قرار دارند، اما ۱۸ رکورد هم‌تاریخ 2026-12-09 با داده موجود قابل مرتب‌سازی زمانی نیستند. خروجی ثانویه `Total records: 1` خطای تجمیع آرایه است و مبنای شمارش قرار نگرفت.
+- اولین رکورد فعلی، مقاله `digital-investment-roi.html` است؛ با این حال ترتیب قطعی انتشار جدیدترین مقاله درون گروه هم‌تاریخ و نگاشت Trace nodeId 1410 به تصویر کارت اول هنوز مستقل اثبات نشده است. Patch eager/high-priority فعلاً اعمال نمی‌شود.
+- Tala dependency scan ناقص است: چند تصویر/وابستگی قبلاً شناخته‌شده در خروجی غایب‌اند و مسیر shared toolbar در scan به‌صورت مسیر nested گزارش شده، درحالی‌که inventory قبلی فایل‌ها را در ریشه `assets/` نشان می‌دهد. manifest بازگشتی باید با حل درست root-relative و relative URLها اصلاح شود.
+- گزارش تطبیق: [C2 Ordering and Dependency Reconciliation](evidence/C2-ORDERING-AND-DEPENDENCY-RECONCILIATION-2026-12-23.md).
+- وضعیت C2: `BLOG_ARRAY_ORDER_PRESERVED_NO_EXPLICIT_SORT; SAME_DAY_ORDER_NOT_PROVEN; BLOG_LCP_TARGET_MAPPING_PENDING; TALA_DEPENDENCY_SCAN_INCOMPLETE; PREVIEW_FIXTURE_NOT_READY; NO_PATCH_APPLIED`.
+- یک مشاهده مستقل درباره inline `goToPage()` و نبود تابع global در فایل pagination ثبت شد؛ خارج از دامنه Patchهای LCP/CLS نگه داشته شد و تغییر نکرد.
+- فقط مستندات GitHub به‌روزرسانی شد. هیچ فایل Source/Preview، Apache/Hosts، Production، Issue یا Board تغییر نکرد؛ هیچ comment یا closure انجام نشد.
