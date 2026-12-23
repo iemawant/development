@@ -240,3 +240,13 @@ undefined
 - Created `evidence/C2-SOURCE-DEPENDENCY-AUDIT-2026-12-23.md` and indexed the raw transcript.
 - **C2 gate:** `SOURCE_DEPENDENCY_REVIEWED; UTF8_RECAPTURE_REQUIRED; PREVIEW_FIXTURE_INCOMPLETE; SOURCE_HTACCESS_EXCLUDED_FROM_PREVIEW`.
 - Next: read-only explicit-UTF8 dependency/hash inventory for Blog Hub and Tala, then Preview-only fixture staging after review. No files/config/Hosts/Production/Issue/Board changes were performed.
+
+
+## 2026-12-23 — C2 UTF-8 dependency audit result
+
+- Reviewed `A-23-DEC/Task15-C2-UTF8-Dependency-Audit.txt` (16:09:03 +03:30). Blog `blog.php` and `blogmaker/posts.json` are present in Preview and SHA-256-identical to Source; JSON parses to 29 records. All article images still use `loading="lazy"` in the current PHP template. The first-card eager/fetchpriority patch remains conditional on confirming the actual sort/filter order; the first three JSON records share the same date, so array position alone is not proof of newest-first.
+- Tala index and shared `rajh-demo.js`/`rajh-demo.css` exist in Source but are absent in Preview. Tala also references favicon, CSS, multiple images, five JS files and local routes. The transcript does not yet establish a complete transitive dependency manifest because CSS/JS may add references.
+- Explicit .NET UTF-8 reads succeeded for the four inspected source files (blog.php, rajh-demo.js, rajh-demo.css, Tala index); no common mojibake pattern was detected. This supersedes the earlier capture concern for these four files only.
+- Created `evidence/C2-UTF8-DEPENDENCY-RESULT-2026-12-23.md`; its Tala CSS SHA-256 was checked and corrected against the transcript.
+- **C2 gate:** `BLOG_CORE_FILES_HASH_MATCH; BLOG_IMAGES_ALL_LAZY; POST_ORDERING_NOT_YET_VERIFIED; TALA_SEED_FILES_MISSING; TALA_TRANSITIVE_ASSET_MANIFEST_INCOMPLETE; UTF8_READS_PASS_FOR_FOUR_FILES; PREVIEW_FIXTURE_NOT_READY`.
+- Next: read-only inspect blog.php ordering logic and recursively inventory Tala HTML/CSS/JS dependencies with source/Preview hashes. No file copy, source/Preview patch, Apache/Hosts/Production change, deploy or board transition.
