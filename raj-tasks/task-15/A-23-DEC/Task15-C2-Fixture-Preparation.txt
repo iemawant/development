@@ -1,0 +1,203 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261223164143
+Username: DESKTOP-FHM0M98\Rayaneh Pardaz
+RunAs User: DESKTOP-FHM0M98\Rayaneh Pardaz
+Configuration Name: 
+Machine: DESKTOP-FHM0M98 (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 23180
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\Rayaneh Pardaz\Desktop\Task15-C2-Fixture-Preparation.txt
+===== TASK 15 C2 FIXTURE PREPARATION =====
+Time: 2026-12-23 16:41:43 +03:30
+Source: C:\xampp\htdocs\rajtm
+Preview: C:\xampp\htdocs\rajtm-local
+Backup: C:\Users\Rayaneh Pardaz\Desktop\Task15-C2-Preview-Backup-20261223-164143
+
+===== COPY VERIFICATION =====
+
+File                                                 Status
+----                                                 ------
+assets\rajh-demo.js                                  PASS
+assets\rajh-demo.css                                 PASS
+demos\tala-javaher\index.html                        PASS
+demos\tala-javaher\favicon.svg                       PASS
+demos\tala-javaher\css\styles.css                    PASS
+demos\tala-javaher\shop.html                         PASS
+demos\tala-javaher\about.html                        PASS
+demos\tala-javaher\gems.html                         PASS
+demos\tala-javaher\contact.html                      PASS
+demos\tala-javaher\js\config.js                      PASS
+demos\tala-javaher\js\data.js                        PASS
+demos\tala-javaher\js\app.js                         PASS
+demos\tala-javaher\js\gems.js                        PASS
+demos\tala-javaher\js\gold.js                        PASS
+demos\tala-javaher\js\home.js                        PASS
+demos\tala-javaher\js\shop.js                        PASS
+demos\tala-javaher\assets\hero\atelier.jpg           PASS
+demos\tala-javaher\assets\hero\heritage.jpg          PASS
+demos\tala-javaher\assets\hero\hero-portrait.jpg     PASS
+demos\tala-javaher\assets\hero\hero-still.jpg        PASS
+demos\tala-javaher\assets\patterns\girih.svg         PASS
+demos\tala-javaher\assets\products\b-bangle.jpg      PASS
+demos\tala-javaher\assets\products\e-chandelier.jpg  PASS
+demos\tala-javaher\assets\products\n-herringbone.jpg PASS
+demos\tala-javaher\assets\products\n-turquoise.jpg   PASS
+demos\tala-javaher\assets\products\r-diamond.jpg     PASS
+demos\tala-javaher\assets\products\s-anahita.jpg     PASS
+
+
+
+Files processed: 27
+Failed: 0
+
+===== PATCH REVIEW: blog.php =====
+
+Line 70
+	<header class="site-header"> 		<div class="container header-in"> 			<a class="brand" href="/" aria-label="راژ — صفحهٔ خانه">
+				<img src="/assets/img/raj-mark.png" alt="لوگوی راژ" width="40" height="40" class="brand-mark">
+				<span class="brand-name">راژ</span> 			</a> 			<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="بازکردن منو"> 				<span class="menu-toggle-box" aria-hidden="true"><span></span><span></span><span></span></span> 			</button>
+
+Line 112
+    <?php foreach ($posts as $post): ?>         <article class="blog-card">             <?php if (!empty($post['image']) && filter_var($post['image'], FILTER_VALIDATE_URL)): ?>
+                <img src="<?= htmlspecialchars($post['image'], ENT_QUOTES, 'UTF-8') ?>" alt="<?= htmlspecialchars($post['title'] ?? '', ENT_QUOTES, 'UTF-8') ?>" loading="lazy">
+            <?php endif; ?>             <span class="badge"><?= htmlspecialchars($post['date'] ?? '', ENT_QUOTES, 'UTF-8') ?></span>             <h3>                 <a href="<?= htmlspecialchars($post['url'], ENT_QUOTES, 'UTF-8') ?>">                     <?= htmlspecialchars($post['title'] ?? '', ENT_QUOTES, 'UTF-8') ?>
+
+Line 138
+	<footer class="site-footer"> 		<div class="container footer-grid"> 			<div class="footer-brand">
+				<img src="/assets/img/raj-mark.png" alt="لوگوی راژ" width="50" height="50" loading="lazy">
+				<p class="footer-line">راژ (RAJ) — از شناخت مسئله تا اجرای راهکار</p> 				<p class="footer-sub">استودیوی راهکارهای کسب‌وکار</p> 			</div> 			<nav class="footer-nav" aria-label="ناوبری پانوشت"> 				<p class="footer-title">صفحه‌ها</p>
+
+===== PATCH REVIEW: assets\rajh-demo.js =====
+
+Line 3
+ /* =========================================================
+   RAJH DEMO — Shared sticky demo toolbar
+   File: /assets/rajh-demo.js    ========================================================= */  (function () {   "use strict";
+
+Line 159
+    return shell;   }
+  function createSpacer() {
+    const spacer = document.createElement("div");     spacer.className = "rajh-demo-spacer";     spacer.setAttribute("aria-hidden", "true");     return spacer;   }
+
+Line 160
+  }    function createSpacer() {
+    const spacer = document.createElement("div");
+    spacer.className = "rajh-demo-spacer";     spacer.setAttribute("aria-hidden", "true");     return spacer;   }
+
+Line 161
+   function createSpacer() {     const spacer = document.createElement("div");
+    spacer.className = "rajh-demo-spacer";
+    spacer.setAttribute("aria-hidden", "true");     return spacer;   }    /*
+
+Line 162
+  function createSpacer() {     const spacer = document.createElement("div");     spacer.className = "rajh-demo-spacer";
+    spacer.setAttribute("aria-hidden", "true");
+    return spacer;   }    /*    * Reserve the exact banner height in normal document flow.
+
+Line 163
+    const spacer = document.createElement("div");     spacer.className = "rajh-demo-spacer";     spacer.setAttribute("aria-hidden", "true");
+    return spacer;
+  }    /*    * Reserve the exact banner height in normal document flow.    * This prevents the fixed banner from covering the page content.
+
+Line 170
+   * Reserve the exact banner height in normal document flow.    * This prevents the fixed banner from covering the page content.    */
+  function syncBannerHeight(banner, spacer) {
+    function update() {       const height = Math.ceil(         banner.getBoundingClientRect().height       );
+
+Line 181
+        `${height}px`       );
+      spacer.style.height = `${height}px`;
+    }      update();     window.addEventListener("resize", update, { passive: true });
+
+Line 187
+    update();     window.addEventListener("resize", update, { passive: true });
+    if ("ResizeObserver" in window) {
+      const observer = new ResizeObserver(update);       observer.observe(banner);     }   }
+
+Line 188
+    window.addEventListener("resize", update, { passive: true });      if ("ResizeObserver" in window) {
+      const observer = new ResizeObserver(update);
+      observer.observe(banner);     }   }    /*
+
+Line 194
+  }    /*
+   * Move only common fixed/sticky top headers below the toolbar.
+   * The original header positioning mode is not changed.    */   function positionDemoHeaderBelowBanner(banner) {     const selectors = [       "header",
+
+Line 261
+    update();     window.addEventListener("resize", update, { passive: true });
+    if ("ResizeObserver" in window) {
+      const observer = new ResizeObserver(update);       observer.observe(banner);     }   }
+
+Line 262
+    window.addEventListener("resize", update, { passive: true });      if ("ResizeObserver" in window) {
+      const observer = new ResizeObserver(update);
+      observer.observe(banner);     }   }    function initRajhDemo() {
+
+Line 279
+    document.body.classList.add("rajh-demo-enabled");      const banner = createDemoBanner();
+    const spacer = createSpacer();
+     // The banner is fixed; the spacer preserves the page layout.     document.body.insertBefore(banner, document.body.firstChild);     banner.after(spacer);
+
+Line 281
+    const banner = createDemoBanner();     const spacer = createSpacer();
+    // The banner is fixed; the spacer preserves the page layout.
+    document.body.insertBefore(banner, document.body.firstChild);     banner.after(spacer);      syncBannerHeight(banner, spacer);     positionDemoHeaderBelowBanner(banner);
+
+Line 283
+     // The banner is fixed; the spacer preserves the page layout.     document.body.insertBefore(banner, document.body.firstChild);
+    banner.after(spacer);
+     syncBannerHeight(banner, spacer);     positionDemoHeaderBelowBanner(banner);   }
+
+Line 285
+    document.body.insertBefore(banner, document.body.firstChild);     banner.after(spacer);
+    syncBannerHeight(banner, spacer);
+    positionDemoHeaderBelowBanner(banner);   }    if (document.readyState === "loading") {     document.addEventListener("DOMContentLoaded", initRajhDemo, {
+
+Line 290
+  }    if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initRajhDemo, {
+      once: true     });   } else {     initRajhDemo();   }
+
+===== PATCH REVIEW: assets\rajh-demo.css =====
+
+Line 3
+ /* =========================================================
+   RAJH DEMO — Shared sticky demo toolbar
+   File: /assets/rajh-demo.css    ========================================================= */  body.rajh-demo-enabled {   --rajh-demo-blue: #1769e8;
+
+Line 37
+  z-index: 0; }
+/* ---------- Fixed top toolbar ---------- */
+ .rajh-demo-shell {   position: fixed;   top: 0;   left: 0;
+
+Line 69
+  box-sizing: border-box; }
+/* Reserves exactly the toolbar's height in normal page flow */
+.rajh-demo-spacer {   display: block;   width: 100%;   height: var(--rajh-demo-banner-height, 0px);   min-height: 0;
+
+Line 70
+}  /* Reserves exactly the toolbar's height in normal page flow */
+.rajh-demo-spacer {
+  display: block;   width: 100%;   height: var(--rajh-demo-banner-height, 0px);   min-height: 0;   margin: 0;
+
+===== SAFETY CHECK =====
+Source files were not edited.
+Production was not accessed.
+.htaccess was not copied.
+Apache and Hosts were not modified.
+RESULT: FIXTURE COPY VERIFIED
+**********************
+Windows PowerShell transcript end
+End time: 20261223164144
+**********************
