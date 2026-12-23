@@ -465,3 +465,11 @@ This dated addendum corrects the stale interim status while preserving the histo
 - Preview `blog.php` returned HTTP 200 from local Apache/PHP; Preview root returned 403; Tala route returned 404. Project vhost `rajtm.local` returned 301 to Production, which is not a local Preview pass.
 - Exact cause of root 403 remains unverified. Direct Apache reachability is proven; Preview is not ready for C2 patch/Browser Retest. Next: read-only inspect DocumentRoot/DirectoryIndex/access rules and verify missing fixture files/Hashes.
 - Raw transcript: [Task15-C2-Preview-Direct-VHost-Test.txt](../A-23-DEC/Task15-C2-Preview-Direct-VHost-Test.txt).
+
+
+## C2 Preview 403 diagnosis — 2026-12-23
+
+- [C2 Preview 403 Diagnosis](C2-PREVIEW-403-DIAGNOSIS-2026-12-23.md): root 403 is explained by missing index files combined with Preview vhost `Options FollowSymLinks` (Indexes disabled). NTFS ACLs show inherited read/execute for Users; no explicit deny observed.
+- Preview `blog.php` and `blogmaker/posts.json` match source SHA-256. Root `index.html`, demo JS/CSS, Tala index, and `.htaccess` are absent from Preview. Tala 404 is explained by its missing fixture.
+- Next: inspect source index/.htaccess/dependencies, then separately authorize and stage only required files into Preview. Do not enable directory listing.
+- Raw transcript: [Task15-C2-Preview-403-Diagnosis.txt](../A-23-DEC/Task15-C2-Preview-403-Diagnosis.txt).
