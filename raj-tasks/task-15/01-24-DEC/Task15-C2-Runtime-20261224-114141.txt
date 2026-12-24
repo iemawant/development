@@ -1,0 +1,102 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261224114141
+Username: DESKTOP-FHM0M98\Rayaneh Pardaz
+RunAs User: DESKTOP-FHM0M98\Rayaneh Pardaz
+Configuration Name: 
+Machine: DESKTOP-FHM0M98 (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 11668
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\Rayaneh Pardaz\Desktop\Task15-C2-Runtime-20261224-114141.txt
+
+===== TASK 15 - C2 RUNTIME RETEST =====
+Run ID: 20261224-114141
+Date: 2026-12-24 11:41:41 +03:30
+Output: C:\Users\Rayaneh Pardaz\Desktop\Task15-C2-Runtime-20261224-114141.txt
+
+===== 1. ENVIRONMENT =====
+PHP executable:
+PHP 8.2.12 (cli) (built: Oct 24 2023 21:15:15) (ZTS Visual C++ 2019 x64)
+
+Preview URL: http://rajtm-local.test/blog.php
+Source: C:\xampp\htdocs\rajtm\blog.php
+Preview: C:\xampp\htdocs\rajtm-local\blog.php
+
+===== 2. PHP SYNTAX =====
+
+File: C:\xampp\htdocs\rajtm\blog.php
+No syntax errors detected in C:\xampp\htdocs\rajtm\blog.php
+Exit code: 0
+
+File: C:\xampp\htdocs\rajtm-local\blog.php
+No syntax errors detected in C:\xampp\htdocs\rajtm-local\blog.php
+Exit code: 0
+
+===== 3. SOURCE MARKERS =====
+
+File: C:\xampp\htdocs\rajtm\blog.php
+blog-card = True
+POSTS_PER_PAGE = True
+blog-pagination = True
+btn-prev = True
+btn-next = True
+loading="eager" = False
+fetchpriority="high" = False
+loading="lazy" = True
+
+File: C:\xampp\htdocs\rajtm-local\blog.php
+blog-card = True
+POSTS_PER_PAGE = True
+blog-pagination = True
+btn-prev = True
+btn-next = True
+loading="eager" = False
+fetchpriority="high" = True
+loading="lazy" = True
+
+===== 4. PAGINATION PARAMETER =====
+[NOT DETECTED] Could not identify the GET pagination parameter.
+
+===== 5. HTTP RUNTIME TEST =====
+
+--- PAGE 1 / DEFAULT ---
+URL: http://rajtm-local.test/blog.php
+HTTP Status: 200
+Content-Type: text/html; charset=UTF-8
+Body Length: 34799
+Blog Card Count: 29
+
+[SKIPPED] Page-specific HTTP tests: pagination parameter not detected.
+
+===== 6. FIRST IMAGE ATTRIBUTES =====
+First image tag:
+<img src="/assets/img/raj-mark.png" alt="لوگوی راژ" width="40" height="40" class="brand-mark">
+First image loading: ATTRIBUTE NOT PRESENT
+First image fetchpriority: ATTRIBUTE NOT PRESENT
+
+===== 7. PAGE RESULTS SUMMARY =====
+
+Label            Status CardCount Url
+-----            ------ --------- ---
+PAGE 1 / DEFAULT    200        29 http://rajtm-local.test/blog.php
+
+
+
+===== 8. AUTOMATED OBSERVATIONS =====
+[HTTP PASS] PAGE 1 / DEFAULT
+
+===== END OF C2 RUNTIME RETEST =====
+Transcript file: C:\Users\Rayaneh Pardaz\Desktop\Task15-C2-Runtime-20261224-114141.txt
+**********************
+Windows PowerShell transcript end
+End time: 20261224114141
+**********************
