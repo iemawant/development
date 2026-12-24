@@ -1,0 +1,86 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261224112537
+Username: DESKTOP-FHM0M98\Rayaneh Pardaz
+RunAs User: DESKTOP-FHM0M98\Rayaneh Pardaz
+Configuration Name: 
+Machine: DESKTOP-FHM0M98 (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 11668
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+
+========== 0. ENVIRONMENT ==========
+Date: 2026-12-24T11:25:37.2908432+03:30
+Computer: DESKTOP-FHM0M98
+PowerShell: 5.1.26100.10248
+User: DESKTOP-FHM0M98\Rayaneh Pardaz
+Preview: C:\xampp\htdocs\rajtm-local
+URL: http://rajtm-local.test
+[PASS] ENV-ADMIN | Elevated session | Administrator confirmed
+[PASS] ENV-REPO | Repository path | C:\Git\development
+[PASS] ENV-PREVIEW | Preview directory | C:\xampp\htdocs\rajtm-local
+
+========== 1. PHP SYNTAX ==========
+[PASS] PHP-VERSION | PHP CLI | C:\xampp\php\php.exe | PHP 8.2.12 (cli) (built: Oct 24 2023 21:15:15) (ZTS Visual C++ 2019 x64)
+[PASS] PHP-LINT-SOURCE | PHP syntax | C:\Git\development\raj-tasks\task-15\21-DEC-in-progress\evidence\blog.php | No syntax errors detected in C:\Git\development\raj-tasks\task-15\21-DEC-in-progress\evidence\blog.php
+[PASS] PHP-LINT-PREVIEW | PHP syntax | C:\xampp\htdocs\rajtm-local\blog.php | No syntax errors detected in C:\xampp\htdocs\rajtm-local\blog.php
+
+========== 2. FILE HASHES ==========
+[PASS] BLOG-SOURCE | File and SHA256 | C:\Git\development\raj-tasks\task-15\21-DEC-in-progress\evidence\blog.php | Bytes=15104 | SHA256=A4CFE3BBFE8A3C250A14DB126903B46495211D72A4E24E2DF38743C5DC1A7BA3
+[PASS] BLOG-PREVIEW | File and SHA256 | C:\xampp\htdocs\rajtm-local\blog.php | Bytes=14820 | SHA256=4FDA69CFCFC96899FBAB3F66AD4836731B50C0A69192D92FCE18D32935EEA6DC
+[PASS] BLOG-POSTS-JSON | File and SHA256 | C:\xampp\htdocs\rajtm-local\blogmaker\posts.json | Bytes=20626 | SHA256=73A3750CC2266A2148B4F17E76D4D7C8285D3232290BC50E562FE077307F4E1E
+[PASS] TOOLBAR-SOURCE-JS | File and SHA256 | C:\Git\development\raj-tasks\task-15\21-DEC-in-progress\evidence\js\raj-contact-dock.js | Bytes=1924 | SHA256=0CD7A474448F878D69FC47DBCEB45586CD6BF44F2940EFB116A4C76AC10C7F81
+[PASS] TOOLBAR-PREVIEW-JS | File and SHA256 | C:\xampp\htdocs\rajtm-local\assets\js\raj-contact-dock.js | Bytes=1858 | SHA256=B4335C93052C86EB663683476C6337AA01526048D1089F6B390C6E0997D3161D
+[PASS] TOOLBAR-SOURCE-CSS | File and SHA256 | C:\Git\development\raj-tasks\task-15\21-DEC-in-progress\evidence\css\raj-contact-dock.css | Bytes=6359 | SHA256=9650D2FE630229098C7328B86500F7A770FF9DCB7BDED22DA274637C6AB329CC
+[PASS] TOOLBAR-PREVIEW-CSS | File and SHA256 | C:\xampp\htdocs\rajtm-local\assets\css\raj-contact-dock.css | Bytes=6036 | SHA256=EFA5125E4550EB2F64C7B0EDF75A54945B862EF41F13CD7DDCB7C2E1E1395682
+[FAIL] BLOG-HASH-PARITY | Source/Preview parity | Source=A4CFE3BBFE8A3C250A14DB126903B46495211D72A4E24E2DF38743C5DC1A7BA3 | Preview=4FDA69CFCFC96899FBAB3F66AD4836731B50C0A69192D92FCE18D32935EEA6DC
+[FAIL] TOOLBAR-JS-PARITY | JS Source/Preview parity | Source=0CD7A474448F878D69FC47DBCEB45586CD6BF44F2940EFB116A4C76AC10C7F81 | Preview=B4335C93052C86EB663683476C6337AA01526048D1089F6B390C6E0997D3161D
+[FAIL] TOOLBAR-CSS-PARITY | CSS Source/Preview parity | Source=9650D2FE630229098C7328B86500F7A770FF9DCB7BDED22DA274637C6AB329CC | Preview=EFA5125E4550EB2F64C7B0EDF75A54945B862EF41F13CD7DDCB7C2E1E1395682
+
+========== 3. BLOG JSON ==========
+[PASS] BLOG-JSON-PARSE | JSON parse | Records=29
+[PASS] BLOG-JSON-FIELDS | Title and URL fields | MissingTitle=0 | MissingURL=0
+
+========== 4. LOCAL HTTP ==========
+PS>TerminatingError(Invoke-WebRequest): "Unable to connect to the remote server"
+[FAIL] HTTP-ROOT | Local GET / | Status=Unknown | Location= | Unable to connect to the remote server
+PS>TerminatingError(Invoke-WebRequest): "Unable to connect to the remote server"
+[FAIL] HTTP-BLOG | Local GET /blog.php | Status=Unknown | Location= | Unable to connect to the remote server
+PS>TerminatingError(Invoke-WebRequest): "Unable to connect to the remote server"
+[FAIL] HTTP-TALA | Local GET /demos/tala-javaher/index.html | Status=Unknown | Location= | Unable to connect to the remote server
+[INFO] TALA-PATH | Discovered Preview path | /demos/tala-javaher/index.html
+PS>TerminatingError(Invoke-WebRequest): "Unable to connect to the remote server"
+[FAIL] HTTP-TOOLBAR-JS | Local GET /assets/js/raj-contact-dock.js | Status=Unknown | Location= | Unable to connect to the remote server
+PS>TerminatingError(Invoke-WebRequest): "Unable to connect to the remote server"
+[FAIL] HTTP-TOOLBAR-CSS | Local GET /assets/css/raj-contact-dock.css | Status=Unknown | Location= | Unable to connect to the remote server
+
+========== 5. BLOG HTML ==========
+[FAIL] BLOG-HTML | Blog HTML available | No response body
+
+========== 6. TOOLBAR STATIC CHECKS ==========
+[PASS] TOOLBAR-JS-SYNTAX | Node syntax check | C:\xampp\htdocs\rajtm-local\assets\js\raj-contact-dock.js
+[INFO] TOOLBAR-JS-CONTENT | JS source inspection | Bytes=1812 | Contains aria-expanded=True | Contains Escape=True
+[PASS] TOOLBAR-CSS-BRACES | CSS brace balance | Open=45 | Close=45
+
+========== 7. TALA STATIC OBSERVATIONS ==========
+
+========== 8. FINAL REPORT ==========
+
+PASS=17 | FAIL=9 | WARNING=0 | MANUAL=0 | INFO=2
+SUMMARY: C:\Git\development\raj-tasks\task-15\01-24-DEC\C2-RETEST-2026-12-24\Task15-C2-Retest-20261224-112537-Summary.txt
+CSV: C:\Git\development\raj-tasks\task-15\01-24-DEC\C2-RETEST-2026-12-24\Task15-C2-Retest-20261224-112537.csv
+TRANSCRIPT: C:\Git\development\raj-tasks\task-15\01-24-DEC\C2-RETEST-2026-12-24\Task15-C2-Retest-20261224-112537.txt
+
+TEST FINISHED.
+**********************
+Windows PowerShell transcript end
+End time: 20261224112548
+**********************

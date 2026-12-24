@@ -1,0 +1,20 @@
+﻿TASK 15 - C2 POST-FIX RETEST
+Timestamp: 2026-12-24T11:25:48.3048595+03:30
+Machine: DESKTOP-FHM0M98
+PowerShell: 5.1.26100.10248
+Preview URL: http://rajtm-local.test
+Preview Directory: C:\xampp\htdocs\rajtm-local
+Production Targeted: NO
+
+PASS: 17
+FAIL: 9
+WARNING: 0
+MANUAL_REQUIRED: 0
+INFO: 2
+
+Browser interaction and Performance traces are not covered by static PowerShell checks.
+Blog LCP and Tala CLS still require browser evidence.
+C2 must remain OPEN until all required evidence is reviewed.
+
+CSV: C:\Git\development\raj-tasks\task-15\01-24-DEC\C2-RETEST-2026-12-24\Task15-C2-Retest-20261224-112537.csv
+Transcript: C:\Git\development\raj-tasks\task-15\01-24-DEC\C2-RETEST-2026-12-24\Task15-C2-Retest-20261224-112537.txt
