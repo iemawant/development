@@ -1,0 +1,85 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261224120332
+Username: DESKTOP-FHM0M98\Rayaneh Pardaz
+RunAs User: DESKTOP-FHM0M98\Rayaneh Pardaz
+Configuration Name: 
+Machine: DESKTOP-FHM0M98 (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 11668
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+============================================================
+TASK 15 - C2 CORRECTED RETEST
+============================================================
+Machine: DESKTOP-FHM0M98
+Date: 2026-12-24 12:03:32 +03:30
+PowerShell: 5.1.26100.10248
+PHP executable: C:\xampp\php\php.exe
+Source Blog: C:\xampp\htdocs\rajtm\blog.php
+Preview Blog: C:\xampp\htdocs\rajtm-local\blog.php
+Preview URL: http://rajtm-local.test
+
+[PASS] PHP CLI available - PHP 8.2.12 (cli) (built: Oct 24 2023 21:15:15) (ZTS Visual C++ 2019 x64)
+[PASS] Source PHP syntax - No syntax errors detected in C:\xampp\htdocs\rajtm\blog.php
+[PASS] Preview PHP syntax - No syntax errors detected in C:\xampp\htdocs\rajtm-local\blog.php
+[PASS] Source posts.json parse - JSON records: 29
+[PASS] Preview posts.json parse - JSON records: 29
+[INFO] Source published valid posts - Count: 29
+[INFO] Preview published valid posts - Count: 29
+[PASS] Source/Preview published count - Both JSON files have 29 valid published records.
+[FAIL] Source/Preview blog.php SHA256 - Hashes differ. Source=D27998B31DBD698E8196D48FDFC6126C6384EAF1905121995C404824245F95A0 ; Preview=4FDA69CFCFC96899FBAB3F66AD4836731B50C0A69192D92FCE18D32935EEA6DC
+[PASS] Preview root HTTP - HTTP 200; Content-Type=text/html; FinalURL=http://rajtm-local.test/
+[PASS] Preview blog.php HTTP - HTTP 200; Content-Type=text/html; charset=UTF-8; FinalURL=http://rajtm-local.test/blog.php
+[PASS] Preview HTTP HTML raw HTML card count - Found 29 article cards; JSON expected 29.
+[PASS] Preview HTTP HTML article URLs - All 29 cards have a heading URL; no duplicate URLs.
+[PASS] Preview HTTP HTML first article image detected - src=https://rajtm.ir/assets/img/blog-pic/digital-investment-roi.webp; loading=eager; fetchpriority=high
+[PASS] Preview HTTP HTML first article image priority - First card image has loading=eager and fetchpriority=high.
+[PASS] Preview HTTP HTML later article images lazy loading - 28 of 28 later card images use loading=lazy.
+[PASS] JavaScript: Pagination page size - Expected pagination code found in Preview HTML.
+[PASS] JavaScript: Cards selected from blog-list - Expected pagination code found in Preview HTML.
+[PASS] JavaScript: Total pages calculated - Expected pagination code found in Preview HTML.
+[PASS] JavaScript: Cards hidden by page range - Expected pagination code found in Preview HTML.
+[PASS] JavaScript: Previous disabled on first page - Expected pagination code found in Preview HTML.
+[PASS] JavaScript: Next disabled on last page - Expected pagination code found in Preview HTML.
+[PASS] JavaScript: Previous click listener - Expected pagination code found in Preview HTML.
+[PASS] JavaScript: Next click listener - Expected pagination code found in Preview HTML.
+[PASS] JavaScript: Initial page render - Expected pagination code found in Preview HTML.
+[INFO] Expected client-side page distribution - Total pages=5; visible cards per page=6/6/6/6/5
+[PASS] Toolbar markup: Toolbar root - Marker found.
+[PASS] Toolbar markup: Toolbar toggle - Marker found.
+[PASS] Toolbar markup: Toolbar aria-expanded - Marker found.
+[PASS] Toolbar markup: Toolbar contact phone - Marker found.
+[PASS] Toolbar markup: Toolbar Telegram - Marker found.
+[PASS] Toolbar markup: Toolbar Instagram - Marker found.
+[PASS] Toolbar markup: Toolbar JS reference - Marker found.
+[PASS] Toolbar markup: Toolbar CSS reference - Marker found.
+[PASS] Toolbar asset /assets/css/raj-contact-dock.css - HTTP 200; non-empty response.
+[PASS] Toolbar asset /assets/js/raj-contact-dock.js - HTTP 200; non-empty response.
+[MANUAL_REQUIRED] Browser pagination interaction - PowerShell HTTP cannot execute JavaScript or inspect the rendered browser DOM. Record browser observations separately.
+[MANUAL_REQUIRED] Toolbar open/close and keyboard behavior - Requires real browser interaction: toggle, aria-expanded, Escape, focus return, links, desktop/mobile.
+[MANUAL_REQUIRED] Browser console and failed requests - Requires browser DevTools or browser automation.
+[MANUAL_REQUIRED] CLS/layout shift comparison - Requires browser performance measurement.
+
+==================== RESULT COUNTS ====================
+PASS: 32
+FAIL: 1
+INFO: 3
+MANUAL_REQUIRED: 4
+
+Expected distribution for 29 articles: six per page, final page remainder.
+TXT output: C:\Users\Rayaneh Pardaz\Desktop\Task15-C2-Final-Retest-20261224-120332.txt
+CSV output: C:\Users\Rayaneh Pardaz\Desktop\Task15-C2-Final-Retest-20261224-120332.csv
+
+CSV exported successfully.
+**********************
+Windows PowerShell transcript end
+End time: 20261224120332
+**********************
