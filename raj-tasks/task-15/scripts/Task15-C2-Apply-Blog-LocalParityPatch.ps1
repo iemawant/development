@@ -26,7 +26,10 @@ foreach ($required in @($sourcePath, $previewPath, $phpExe)) {
     }
 }
 
-$allowedRoots = @('C:/xampp/htdocs/rajtm/', 'C:/xampp/htdocs/rajtm-local/')
+$allowedRoots = @(
+    ([System.IO.Path]::GetFullPath('C:/xampp/htdocs/rajtm') + [System.IO.Path]::DirectorySeparatorChar),
+    ([System.IO.Path]::GetFullPath('C:/xampp/htdocs/rajtm-local') + [System.IO.Path]::DirectorySeparatorChar)
+)
 foreach ($target in @($sourcePath, $previewPath)) {
     $full = [System.IO.Path]::GetFullPath($target)
     if (-not ($allowedRoots | Where-Object { $full.StartsWith($_, [System.StringComparison]::OrdinalIgnoreCase) })) {
