@@ -125,3 +125,23 @@ Do not infer CLS PASS from a source patch or from a successful HTTP response. At
 - No comment was posted to Team Board / Issue #15, as requested.
 - No local XAMPP file was changed from this environment. The patch script is prepared in the repository but awaits execution on the Windows desktop.
 - C2 is **NOT COMPLETE** and must remain OPEN pending the evidence above.
+
+
+---
+
+## Addendum — owner-run local Blog patch result (2026-12-25)
+
+The owner executed the prepared PowerShell 5.1 script on the Windows desktop and supplied the terminal output.
+
+**Result: LOCAL PATCH PASS / PHP LINT 2/2 PASS / SOURCE-PREVIEW BYTE PARITY PASS.**
+
+- Source `C:/xampp/htdocs/rajtm/blog.php` and Preview `C:/xampp/htdocs/rajtm-local/blog.php` both passed `php -l`.
+- Both files now report SHA-256 `46CD608F28225495EC80B07C7AD176EA5186F666BBA39866B5F53278E76B5BCA`.
+- The script created Desktop backup directory `Task15-C2-Blog-LocalPatch-Backup-20261225-165401`.
+- Owner's transcript path: `C:\Users\Rayaneh Pardaz\Desktop\Task15-C2-LocalPatch-Transcript.txt`. The raw transcript has not been uploaded; this addendum is based on the output pasted by the owner.
+- The pasted command accidentally included the PowerShell prompt as a command, causing one harmless `Get-Process` error. The subsequent commands executed successfully and the script completed with explicit PASS outputs.
+- Script output states that Production, Apache, Hosts, Toolbar JS/CSS and remote URLs were not modified.
+
+Detailed run evidence: [C2 Local Blog Patch Result](../evidence/C2-LOCAL-BLOG-PATCH-RESULT-2026-12-25.md).
+
+**C2 status is now PARTIAL / OPEN.** The local PHP parity and syntax gates are passed. Browser pagination/Console/Network regression, Toolbar Escape/focus checks, Blog LCP trace and Tala CLS trace remain unverified. No Team Board comment, Issue state change, Project Board change or Production deployment was made.
