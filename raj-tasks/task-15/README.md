@@ -282,3 +282,11 @@ This dated addendum corrects the stale interim status without deleting the histo
 - C1 is owner-reported as accepted by management; Source+hash evidence retained, DOM PASS not claimed, Production rollback remains unavailable without exact backup.
 - C2 traces have been reviewed, the dynamic newest-article LCP behavior is confirmed, and the shared demo toolbar's late DOM insertion mechanism is identified. [Local patch candidates](evidence/C2-LOCAL-PATCH-CANDIDATES-2026-12-21.md) are ready for local implementation; retest is pending.
 - Task #15 remains OPEN / REVIEW. Do not mark Done or deploy without management review and the required local patch/retest evidence.
+
+
+## C2 update — 2026-12-25
+
+- The corrected 2026-12-24 Blog/Toolbar retest is recorded as **32 PASS / 1 FAIL / 3 INFO / 4 MANUAL_REQUIRED**. The sole automated failure is the Source/Preview Blog PHP hash mismatch; browser Console/keyboard and CWV evidence remain open.
+- The owner-run manual observations for pagination and basic contact Toolbar operation are retained as owner-reported checks; they do not prove Escape/focus behavior or CLS improvement.
+- The 2026-12-25 review and local-only patch handoff is documented in [C2 Execution Review and Local Patch](01-24-DEC/Task15-C2-Execution-Review-and-Local-Patch-2026-12-25.md).
+- A guarded PowerShell 5.1 script is available at [Task15-C2-Apply-Blog-LocalParityPatch.ps1](scripts/Task15-C2-Apply-Blog-LocalParityPatch.ps1). It has not been executed on the owner's desktop. C2 remains OPEN; no Production change or Team Board comment was made.
