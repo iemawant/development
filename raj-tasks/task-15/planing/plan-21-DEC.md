@@ -396,3 +396,24 @@ The 16:31 Tala dependency audit and 16:35 exact-tree inventory supersede any imp
 - **گام بعدی:** ساخت Manifest نرمال‌شده و بازگشتی با گروه‌های root entry/transitive، nested routes، shared toolbar، SEO-only و runtime-unclassified؛ برای هر مسیر referrer/type/existence/bytes/SHA-256/disposition ثبت شود. تا بازبینی Manifest هیچ فایل کپی یا حذف نشود.
 
 **وضعیت C2:** `C2_PARTIAL_BLOCKED_TALA_MISSING_FILES_CLASSIFIED_STATICALLY_25_DIRECT_REFERENCES_52_UNCLASSIFIED_NO_RUNTIME_PROOF_ROOT_INDEX_MISSING_NO_PATCH_NO_RETEST`. هیچ Patch، Retest، تغییر Source/Preview/Production، Apache/Hosts، Issue یا Board انجام نشد.
+
+
+## ۱۸. وضعیت C2 پس از Retest و Source Comparison — ۲۵ دسامبر ۲۰۲۶
+
+گزارش مبنا: [کامنت 8027151367 در Issue #15](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/15#issuecomment-8027151367).
+
+- Retest اصلاح‌شده ۲۴ دسامبر: **32 PASS / 1 FAIL / 3 INFO / 4 MANUAL_REQUIRED**. Syntax دو PHP، JSON با ۲۹ مقاله، HTTP 200 ریشه و Blog، ۲۹ کارت یکتا، اولویت eager/high تصویر کارت اول، lazy بودن ۲۸ تصویر بعدی و وجود ساختار Pagination/Toolbar تأیید شدند.
+- تنها FAIL خودکار: اختلاف Hash فایل Blog Source و Preview. Transcript مقایسه، اختلاف 14,714 در برابر 14,820 بایت را ثبت کرده و تفاوت اصلی را در foreach/index و loading تصویر کارت اول نشان می‌دهد.
+- هر دو فایل همچنان inline onclickهای قدیمی goToPage دارند؛ منطق فعال Pagination از addEventListener و state داخل closure استفاده می‌کند. حذف این handlerهای زائد در Patch محلی آماده شده است.
+- دو فایل آرشیوی blog.php و blog (2).php در مخزن، Blob SHA یکسان دارند؛ این آرشیوها شاهد مستقل دو نسخه واقعی Source و Preview نیستند.
+- تست دستی مالک: ۶ کارت صفحه اول، مقالات متفاوت در صفحات بعد، کارکرد قبلی/بعدی و غیرفعال بودن Next در آخرین صفحه؛ باز/بسته شدن Toolbar در دسکتاپ/موبایل و کارکرد لینک‌های تماس. این موارد فقط OWNER-REPORTED هستند.
+- گزارش بازبینی و اسکریپت Patch محلی آماده شده‌اند: [C2 Execution Review](../01-24-DEC/Task15-C2-Execution-Review-and-Local-Patch-2026-12-25.md) و [Local Blog Patch Script](../scripts/Task15-C2-Apply-Blog-LocalParityPatch.ps1).
+
+**گیت‌های باز C2:**
+1. اجرای اسکریپت فقط روی دو فایل محلی XAMPP، ثبت Backup، PHP lint و Hashهای پس از Patch؛ هر Hash متفاوت باید با Diff توضیح داده شود.
+2. Retest مرورگر Blog پس از حذف handlerهای قدیمی، شامل توزیع 6/6/6/6/5، Console و Network.
+3. بررسی Keyboard Toolbar: Escape، بازگشت Focus و Tab order؛ مشاهدات پایه قبلی جایگزین این تست نیست.
+4. ثبت Performance trace وبلاگ برای LCP واقعی و Tala برای CLS/Layout Shift با شرایط قابل مقایسه.
+5. جمع‌بندی نهایی PASS/FAIL/OWNER-REPORTED/NOT TESTED و نگه‌داشتن C2 در OPEN تا تکمیل شواهد.
+
+**محدودیت اجرا در ۲۵ دسامبر:** محیط فعلی به فایل‌های XAMPP و Chrome دسکتاپ مالک دسترسی ندارد؛ بنابراین Patch اجرا نشده و تست مرورگر/Performance جدید ادعا نمی‌شود. هیچ فایل Production، تنظیم Apache/Hosts، Deploy، Rollback، Issue یا Board تغییر نکرده و هیچ کامنتی در Team Board ثبت نشده است.
