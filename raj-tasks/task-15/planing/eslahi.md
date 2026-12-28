@@ -508,3 +508,22 @@ B2 / T-SEO-002 / T-SEO-003 / T-SEO-004 is recorded as `ACCEPTED_WITH_LIMITATION`
 ## A2 Source package received — addendum 2026-12-21
 
 The editable source package is now available at `21-DEC-in-progress/raj-inustrial-source`. See [A2-SOURCE-AUDIT-2026-12-21.md](../evidence/A2-SOURCE-AUDIT-2026-12-21.md). All 73 matrix routes RI7-044–RI7-116 map to source HTML files. Source audit confirms 72 legacy-host canonicals and one root canonical missing the approved trailing slash. Hreflang/OG/JSON-LD URL references and central deployment config also retain legacy-host values. A 73-row manifest and safe PowerShell 5.1 local-copy patch script are prepared; they have not been executed. Sitemap contains 74 URLs and 222 hreflang entries, with one English insight URL outside the 73-row matrix. The 10 same-host source diffs remain a separate dependency. No sitemap/robots/404/Production change is made pending scope and deployment decisions.
+
+
+---
+
+## C5 documentation package execution — 28 December 2026
+
+**Execution disposition:** `C5_DOCUMENTATION_PACKAGE_PREPARED_WITH_C2_ACCEPTANCE_GATES_OPEN`.
+
+The C5 package was reconciled against the latest available evidence, including the owner-run 25-Dec local Blog patch result. This addendum supersedes only the interim C5/C2 status wording above; historical execution entries remain intact.
+
+- The 93-row A2 Decision Matrix was re-counted and reconciled as 73 `CROSS_DOMAIN_RAJINDUSTRIAL`, 19 `SAME_HOST_DEMO`, and one `CROSS_SUBDOMAIN` row. The ten same-host candidates RI7-014/015/017/024/031/043/119/120/121/133 were updated to the 21-Dec owner disposition `OWNER_CONFIRMED_SELF_CANONICAL / KEEP_AS_IS`; no canonical or redirect patch is requested. Exact per-URL canonical hrefs were not archived independently, so the provenance remains owner-run confirmation.
+- The 162-row Findings Register was rechecked. RI7-154 now records the 25-Dec local Blog patch, 2/2 PHP lint, and matching Source/Preview SHA-256, while retaining browser/CWV acceptance as pending.
+- C1, B1, B2, C3 and C4 evidence was reused, not re-executed. Their provenance and limitations remain unchanged.
+- C2: the 24-Dec automated retest remains historically 32 PASS / 1 FAIL / 3 INFO / 4 MANUAL_REQUIRED. The 25-Dec owner-run local patch resolves the Blog PHP syntax and byte-parity gates only. It does not constitute a post-patch Chrome regression, keyboard accessibility check, Blog LCP trace, or Tala CLS trace.
+- The consolidated status, evidence map, open gates and safety boundaries are recorded in [C5 Final Documentation and Acceptance Readiness](../evidence/C5-FINAL-DOCUMENTATION-AND-ACCEPTANCE-READINESS-2026-12-28.md).
+
+**C5 package work completed:** README addendum, Evidence Index addendum, this execution-plan addendum, A2 matrix reconciliation, RI7-154 Findings Register update, final A/B/C status matrix, and traceable Git commits.
+
+**Not claimed:** C2 complete, Task 15 review-ready without qualification, production deployment, production rollback readiness, independent re-capture of owner-run evidence, or Issue closure. The four C2 browser/performance gates and explicit management review remain open. No Production, hosting, Search Console, Project Board or Issue state was changed by this C5 documentation pass.
