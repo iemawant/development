@@ -13,7 +13,7 @@
 وضعیت فعلی که از Issueها بازیابی شد:
 - [Issue #18](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/18): OPEN؛ سه P1 مربوط به Privacy/Analytics، Analytics تکراری در Work و مسیر واقعی فرم تماس هنوز در متن Issue باز هستند.
 - [Issue #15](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/15): OPEN؛ بنابراین صرف وجود شواهد قدیمی به‌معنای تأیید آمادگی Preview برای اجرای بسته #12 نیست.
-- [Issue #12](https://github.com/arshiayazdani-cmd/raj-web-ops/issues/12): OPEN.
+- [Issue #12](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/12): OPEN.
 
 در نتیجه، اجرای آزمون‌های نهایی که مدیر به همان Preview مشروط کرده، در این نوبت شروع نشد. کار مستقل زیر بدون دور زدن این ترتیب انجام شد.
 
