@@ -417,3 +417,18 @@ The 16:31 Tala dependency audit and 16:35 exact-tree inventory supersede any imp
 5. جمع‌بندی نهایی PASS/FAIL/OWNER-REPORTED/NOT TESTED و نگه‌داشتن C2 در OPEN تا تکمیل شواهد.
 
 **محدودیت اجرا در ۲۵ دسامبر:** محیط فعلی به فایل‌های XAMPP و Chrome دسکتاپ مالک دسترسی ندارد؛ بنابراین Patch اجرا نشده و تست مرورگر/Performance جدید ادعا نمی‌شود. هیچ فایل Production، تنظیم Apache/Hosts، Deploy، Rollback، Issue یا Board تغییر نکرده و هیچ کامنتی در Team Board ثبت نشده است.
+
+
+---
+
+## C5 documentation package update — 28 December 2026
+
+The final documentation pass is recorded in [C5 Final Documentation and Acceptance Readiness](../evidence/C5-FINAL-DOCUMENTATION-AND-ACCEPTANCE-READINESS-2026-12-28.md).
+
+- The latest 25-Dec owner-run Blog local patch evidence is incorporated: PHP lint 2/2 PASS and Source/Preview byte parity PASS at SHA-256 `46CD608F28225495EC80B07C7AD176EA5186F666BBA39866B5F53278E76B5BCA`.
+- The earlier 24-Dec retest result (32 PASS / 1 FAIL / 3 INFO / 4 MANUAL_REQUIRED) is retained as a pre-patch result; it is not silently rewritten as a post-patch full-suite PASS.
+- The A2 93-row Decision Matrix now reflects the 21-Dec owner disposition for ten same-host rows: KEEP_AS_IS / self-canonical confirmed; no canonical or redirect patch. Exact href capture remains owner-run evidence and is not represented as an independent assistant capture.
+- RI7-154 in the Findings Register reflects the local Blog patch while keeping Chrome regression, Toolbar keyboard/focus, Blog LCP and Tala CLS unverified.
+- A/B/C status, links to the existing B1/B2 matrices, C1 Change-Control Record, C2 traces/patch evidence, C4 backlog Crosswalk, and the remaining acceptance gates are consolidated in the C5 report.
+
+**Current disposition:** C5 documentation package prepared; C2 remains OPEN/PARTIAL and management review remains required. This is not Task 15 completion or Issue closure. No Production change, Deploy, Rollback, URL Inspection/Indexing request, Board transition or Issue state change was made.
