@@ -290,3 +290,22 @@ This dated addendum corrects the stale interim status without deleting the histo
 - The owner-run manual observations for pagination and basic contact Toolbar operation are retained as owner-reported checks; they do not prove Escape/focus behavior or CLS improvement.
 - The 2026-12-25 review and local-only patch handoff is documented in [C2 Execution Review and Local Patch](01-24-DEC/Task15-C2-Execution-Review-and-Local-Patch-2026-12-25.md).
 - A guarded PowerShell 5.1 script is available at [Task15-C2-Apply-Blog-LocalParityPatch.ps1](scripts/Task15-C2-Apply-Blog-LocalParityPatch.ps1). It has not been executed on the owner's desktop. C2 remains OPEN; no Production change or Team Board comment was made.
+
+
+---
+
+## C5 final documentation package — 28 December 2026
+
+**Current disposition:** `C5_DOCUMENTATION_PACKAGE_PREPARED_WITH_C2_ACCEPTANCE_GATES_OPEN`. The package consolidates the latest evidence without converting owner-reported or local-only results into independent Production verification.
+
+- [C5 Final Documentation and Acceptance Readiness](evidence/C5-FINAL-DOCUMENTATION-AND-ACCEPTANCE-READINESS-2026-12-28.md) — final A/B/C status, evidence provenance, acceptance limitations, open gates and review recommendation.
+- [Evidence Index](evidence/README.md) — updated with the C5 package and direct links to the controlling evidence.
+- [A2 93-row Canonical Decision Matrix](ALL-eslahi/A2-CANONICAL-DECISION-MATRIX.csv) — ten same-host rows reconciled to the 21-Dec owner confirmation; no patch required for those rows.
+- [Findings Register](FINDINGS_REGISTER.csv) — RI7-154 updated with the 25-Dec local Blog patch result; browser/CWV verification remains pending.
+- [C2 Execution Review and Local Patch Handoff](01-24-DEC/Task15-C2-Execution-Review-and-Local-Patch-2026-12-25.md) and [C2 Local Blog Patch Result](evidence/C2-LOCAL-BLOG-PATCH-RESULT-2026-12-25.md) — local PHP syntax and Source/Preview byte parity are PASS; post-patch browser/performance checks are not yet evidenced.
+
+### Final review boundary
+
+A1, A3, B1, B2, C1, C3 and C4 retain their recorded acceptance statuses and limitations. A2 has 93/93 rows reconciled, including the current 73-page source canonical audit and owner disposition for same-host candidates; Production recapture limitations remain. C2 is still OPEN/PARTIAL: the four remaining gates are Blog browser regression (pagination/Console/Network), Toolbar keyboard/focus, Blog LCP trace, and Tala CLS trace.
+
+The 24-Dec retest result (32 PASS / 1 FAIL / 3 INFO / 4 MANUAL_REQUIRED) is historical pre-patch evidence. The 25-Dec local patch resolves PHP lint and local byte parity only; it is not a full post-patch retest. Task #15 remains open pending C2 evidence and explicit management review. No Production deployment or Issue closure is implied.
