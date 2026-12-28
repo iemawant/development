@@ -517,3 +517,21 @@ This dated addendum corrects the stale interim status while preserving the histo
 - The one automatic FAIL is the Blog PHP hash mismatch. Both archived repository copies of blog.php have the same Git blob SHA and are not separate Host/Preview captures.
 - A guarded local-only patch script was prepared at [Task15-C2-Apply-Blog-LocalParityPatch.ps1](../scripts/Task15-C2-Apply-Blog-LocalParityPatch.ps1). It is not yet executed; it targets only the two local XAMPP Blog PHP files, backs them up, validates PHP syntax, and reports post-patch hashes.
 - Remaining evidence: post-patch regression, Console/Network, Toolbar Escape/focus, Blog LCP trace, and Tala CLS trace. No Production or Team Board action was performed. C2 remains OPEN.
+
+
+---
+
+## C5 final documentation and acceptance readiness — 2026-12-28
+
+- [C5 Final Documentation and Acceptance Readiness](C5-FINAL-DOCUMENTATION-AND-ACCEPTANCE-READINESS-2026-12-28.md): consolidated A/B/C status matrix, source/evidence provenance, A2 93-row matrix reconciliation, C1 change-control limitations, latest C2 local patch result, B1/B2 matrix references, RI7-155/156/157 local-only disposition, C4 backlog Crosswalk, and exact remaining acceptance gates.
+- [A2 Canonical Decision Matrix](../ALL-eslahi/A2-CANONICAL-DECISION-MATRIX.csv): 93 data rows (73 Raj Industrial cross-domain, 19 same-host demo, one cross-subdomain). Ten same-host candidate rows were updated to the 21-Dec owner confirmation `KEEP_AS_IS / OWNER_CONFIRMED_SELF_CANONICAL`; exact hrefs were not separately archived, so this remains owner-run evidence.
+- [Findings Register](../FINDINGS_REGISTER.csv): 162 data rows; RI7-154 updated with the 25-Dec local Blog patch, PHP lint 2/2 PASS and matching Source/Preview SHA-256. Browser/CWV acceptance remains pending.
+- [C1 H1 Change-Control Record](H1-CHANGE-CONTROL-RECORD-2026-12-21.md): 18/18 source H1 and 18/18 non-H1 hash evidence; DOM capture limitation and owner-reported management acceptance/Production rollback boundary retained.
+- [C2 Execution Review and Local Patch Handoff](../01-24-DEC/Task15-C2-Execution-Review-and-Local-Patch-2026-12-25.md) and [C2 Local Blog Patch Result](C2-LOCAL-BLOG-PATCH-RESULT-2026-12-25.md): 24-Dec full retest counts remain pre-patch; 25-Dec local PHP lint and byte parity pass only. Four browser/performance gates remain open.
+- [C2 Trace and Source Review](C2-TRACE-AND-SOURCE-REVIEW-2026-12-21.md) and [CWV Trace Follow-up](CWV-TRACE-FOLLOWUP-2026-12-21.md): Blog LCP and Tala CLS evidence and limits.
+- [B1 Activity 8 Reconciliation](../ALL-eslahi/A14-DEC/B-15-DEC/B1-ACTIVITY8-RECONCILIATION-2026-12-15.md): six-page cache/extraction/passive-security evidence and limitations.
+- [B2 53-URL Matrix](../ALL-eslahi/A14-DEC/B-15-DEC/B2-A-53-URL-MATRIX-2026-12-15.csv), [B2 Blog Hub Reconciliation](../ALL-eslahi/A14-DEC/B-15-DEC/B2-B-BLOG-HUB-RECONCILIATION-2026-12-15.md), [B2 Six Case Study Matrix](../ALL-eslahi/A14-DEC/B-15-DEC/B2-C-SIX-CASE-STUDY-MATRIX-2026-12-15.csv), and [B2 Final Completion Report](../ALL-eslahi/A14-DEC/B-15-DEC/B2-FINAL-COMPLETION-REPORT-2026-12-15.md): existing evidence reused; no 53-URL recrawl or new GSC Inspection.
+- [Owner Disposition and Open Items](OWNER-DISPOSITION-AND-OPEN-ITEMS-2026-12-21.md): owner confirmations for ten same-host pairs, PWA decision, root sitemap/robots placement, 404 owner-run tests, C1 disposition and remaining limitations.
+- [T-SEO Backlog Crosswalk](T-SEO-BACKLOG-CROSSWALK-2026-12-21.md): management-summary crosswalk; private `raj-ops-hub` repository was not independently accessed; T-SEO-008 remains DEFERRED and T-SEO-021/022 are regression-only.
+
+**C5 boundary:** documentation package prepared; C2 remains OPEN/PARTIAL and explicit management review is required. No Production, hosting, Search Console, Issue or Project Board state was changed by this documentation pass.
