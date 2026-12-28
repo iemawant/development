@@ -70,7 +70,7 @@ $written = fwrite($fp, json_encode($record, JSON_UNESCAPED_UNICODE | JSON_UNESCA
 fflush($fp);
 flock($fp, LOCK_UN);
 fclose($fp);
-if ($written === false) {
+if ($written === false || $written === 0) {
     respond(500, 'ثبت در صف ناموفق', 'نوشتن رکورد آزمایشی موفق نبود.');
 }
 respond(200, 'درخواست آزمایشی دریافت شد', 'شناسهٔ ' . $requestId . ' در صف محلی ثبت شد؛ هیچ دادهٔ تماس یا پیام واقعی ذخیره/ارسال نشد.');
