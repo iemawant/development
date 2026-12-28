@@ -64,3 +64,16 @@ See [A08-A09-A10 evidence reuse](./02-p2-p3/A08-A09-A10-EVIDENCE-REUSE.md). Prio
 
 ## Overall interpretation
 Static checks confirm that the candidate files contain the intended structural changes. They do not prove the live site or a Preview behaves correctly. Items requiring runtime, owner decision, current source, or physical device remain open in [the 20-item ledger](./06-20-item-status.csv).
+
+
+## A03 — isolated Mock receiver execution
+The local-only receiver logic was exercised in a temporary isolated PHP 8.4 environment:
+- PHP lint: no syntax errors.
+- Synthetic success: HTTP 200 and one queue record.
+- Duplicate request ID: HTTP 409; one record remained.
+- Invalid/non-synthetic payload: HTTP 422.
+- GET: HTTP 405.
+- Server unavailable: curl exit 7 / HTTP 000; queue record count unchanged.
+- Queue record contained only request ID, package, timestamp and status.
+
+This validates only the local mock queue logic. It does not validate the actual main-site endpoint, XAMPP/PHP 8.2 on the user's machine, mail/notification delivery, responsible responder, or browser/screen-reader error presentation.
