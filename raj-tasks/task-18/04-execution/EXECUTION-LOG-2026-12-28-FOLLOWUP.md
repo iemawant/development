@@ -40,3 +40,17 @@ See [06-20-item-status.csv](../06-20-item-status.csv) for the item-by-item ledge
 
 ## Safety / rollback
 All created files are additive candidate/evidence artifacts under `raj-tasks/task-18`. No archived source, live site, host configuration, DNS, Analytics property, privacy text, or deployment was modified. Candidate HTML/PHP must remain isolated from Production. Rollback is deletion of the additive candidate/evidence files only; no existing site source was overwritten.
+
+
+## A03 — آزمون ایزوله گیرنده Mock
+پس از ساخت گیرنده صف محلی، منطق آن در یک محیط موقت جداگانه با PHP CLI 8.4 بررسی شد:
+- `php -l`: بدون خطای syntax.
+- ارسال ساختگی: HTTP 200 و یک رکورد صف.
+- تکرار همان request ID: HTTP 409؛ همچنان فقط یک رکورد برای شناسه.
+- داده نامعتبر: HTTP 422.
+- GET: HTTP 405.
+- قطع ارتباط با سرور محلی: curl exit 7 / HTTP 000؛ صف تغییری نکرد.
+- رکورد صف فقط request ID، package، timestamp و status داشت؛ داده تماس/پیام ذخیره نشد.
+- پیام خطای UI در مرورگر/صفحه‌خوان اجرا نشد.
+
+این تست به XAMPP محلی کاربر، Preview یا endpoint اصلی `send-contact.php` وصل نبود و ایمیل/اعلان/مسئول پاسخ را آزمایش نمی‌کند. بنابراین A03 همچنان برای تحویل واقعی در محیط تیمی BLOCKED است؛ زیرمجموعهٔ Mock PASS شده است.
