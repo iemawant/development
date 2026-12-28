@@ -79,3 +79,10 @@ Blob: `9f7bd4035eb6e1dbbf85c662f20fb2e3070dc416`، 72,383 کاراکتر.
 - تشخیص static: PASS.
 - Preview patch: NOT RUN.
 - یک رویداد مورد انتظار در runtime: NOT RUN.
+
+
+## پیگیری تکمیلی ۲۸ دسامبر
+
+- A03: یک گیرنده صف آزمایشی PHP فقط برای localhost و داده ساختگی، به‌همراه کپی فرم تست آماده شد: [A03 test kit](../05-preview-candidates/A03/A03-TEST-PLAN.md). این ابزار ایمیل ارسال نمی‌کند، داده تماس را ذخیره نمی‌کند و هنوز اجرا نشده است؛ endpoint واقعی `send-contact.php` همچنان در Source قابل دسترس پیدا نشده.
+- A02: [مشخصات singleton](../05-preview-candidates/A02/ANALYTICS-SINGLETON-PATCH.md) آماده شد؛ چون Source Preview در دسترس نبود، هیچ patch روی سایت اعمال نشد.
+- A01: [دو گزینه تصمیم مالک](../05-preview-candidates/A01/OWNER-DECISION.md) ثبت شد؛ تصمیم ارشیا و تست clean-browser/Network همچنان لازم است.
