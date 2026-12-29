@@ -335,3 +335,16 @@
 - No repeat lint run is queued unless source changes or a concrete compatibility issue arises.
 - No database connection, SQL, migration, import, truncate, source/config change, deployment, or Board/Issue comment was performed.
 - Documentation commits: lint report `b7dbc4de4ac3d3aff245240db16c2c1dd2d50d5a`; backlog update `65e2a28257f84e8993f1ae235ccc4f61963491c3`.
+
+
+## 2026-12-29 — G2-06 Chatbot static dependency map
+
+- Owner supplied a read-only include/require map and root-file inventory for `D:\سورس سایت راژ\public_html\raj-chatbot`.
+- Inventory reports 15 root files: 11 PHP files, two front-end assets, one HTML entry point and `.htaccess.bak`.
+- Captured the observed include relationships: `api.php` → `bootstrap.php`; `bootstrap.php` → log/security/db/knowledge/engine/crm_adapter; `engine.php` → configured `$GLOBALS['RAJ_CONFIG_FILE']`, config and knowledge; `install.php` → log/security/db/engine/crm_adapter; `lead.php` → bootstrap.
+- Flagged the configured `RAJ_CONFIG_FILE` target as unresolved. Static grep output does not establish its actual path or existence.
+- The result is a Source-only static map. It does not prove Source/Preview parity, transitive front-end asset closure, runtime behavior, database connectivity or API integration.
+- Created [G2-06-CHATBOT-DEPENDENCY-MAP-2026-12-29.md](AAA-leftover-29-DEC/G2-06-CHATBOT-DEPENDENCY-MAP-2026-12-29.md) and updated the G2-06 backlog entry.
+- Next bounded owner action: one read-only Source/Preview relative-path, size and SHA-256 comparison, plus safe resolution of the configured `RAJ_CONFIG_FILE` target. No copying, installer execution, DB connection or configuration changes.
+- No source/Preview/Production file, database, hosting setting, Apache/Hosts setting, Issue state or Team Board state was changed. No Board/Issue comment was posted.
+- Documentation commits: dependency report `49596c5b4108abf297406fef136bf7236bed00f3`; backlog update `7cce92b1e75a9715e9ece60d7873dfcf3129aa4b`.
