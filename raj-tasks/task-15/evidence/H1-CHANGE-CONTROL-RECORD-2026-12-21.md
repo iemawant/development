@@ -2,7 +2,7 @@
 
 **تاریخ تطبیق:** ۲۱ دسامبر ۲۰۲۶  
 **Finding / Workstream:** اصلاح H1 در ۱۸ مقاله Blog Hub  
-**وضعیت:** `TECHNICAL_SOURCE_CHECK_PASS / PRODUCTION_AUTHORIZATION_NOT_ESTABLISHED / DOM_CAPTURE_FAILED`  
+**وضعیت به‌روز:** `TECHNICAL_SOURCE_CHECK_PASS / OWNER_REPORTED_MANAGEMENT_ACCEPTANCE / DOM_CAPTURE_FAILED / PRODUCTION_ROLLBACK_NOT_READY`  
 **دامنه:** ثبت شواهد موجود؛ بدون اجرای مجدد H1، تغییر فایل یا اقدام Production.
 
 ## 1. تصمیم و دستور کنترل‌کننده
@@ -75,3 +75,17 @@
 3. اگر rollback احتمالی مطرح شود، مالک باید backup/file version دقیق قبل از تغییر و مسیر بازیابی را ارائه کند؛ این سند مجوز rollback نیست.
 
 **نتیجه Change Control:** آزمون Source HTML برابر 18/18 PASS با نوع شاهد OWNER_RUN_CAPTURE؛ DOM browser verification ناموفق/NOT VERIFIED؛ مجوز انتشار Production و rollback نیازمند تصمیم/شاهد مستقل. هیچ تغییری در سایت یا تنظیمات انجام نشد.
+
+
+## Addendum — owner-reported management disposition, 2026-12-29
+
+The later owner record in [Owner Disposition and Open Items](OWNER-DISPOSITION-AND-OPEN-ITEMS-2026-12-21.md), Section 1 and Addendum Section 5, states that the owner confirms management accepts the reported direct Production change and considers the 18-page Source Capture plus matching non-H1 hashes sufficient. The owner also states that a live DOM capture should be requested only if management specifically requires it.
+
+This updates the evidence classification from a simple “decision not located” to:
+
+- **Management acceptance:** `OWNER_REPORTED_MANAGEMENT_ACCEPTANCE` — owner-reported; no separate manager-authored confirmation/comment was independently located in this documentation review.
+- **Source evidence:** `SOURCE_EVIDENCE_ACCEPTED_BY_OWNER` — the 18/18 source H1 and 18/18 non-H1 hash evidence remains the controlling recorded technical evidence; do not repeat the 18-page source audit.
+- **Rendered DOM:** `NOT_VERIFIED` — the prior DOM capture failed to return parseable HTML. No browser DOM PASS is claimed. Request a live DOM capture only if management asks for it.
+- **Production rollback:** `NOT_READY` — the exact file-level backup immediately preceding the reported Production change and a proven restore path are not established by this record. No rollback is authorized or performed.
+
+The owner-reported management acceptance is not generalized into permission for any new Production deployment, unrelated change, or rollback. The original comments and dated decision history above remain preserved. No file on the live site or hosting configuration was changed.
