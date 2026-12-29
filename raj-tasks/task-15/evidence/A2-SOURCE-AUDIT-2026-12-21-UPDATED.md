@@ -112,3 +112,27 @@ Do **not** run `A2-APPLY-LOCAL-SOURCE-PATCH.ps1` or use `A2-SOURCE-PATCH-MANIFES
 **Overall A2:** `CURRENT_SOURCE_CANONICALS_MATCHED / DEPLOYMENT_ARTIFACTS_RECONCILIATION_OPEN / PRODUCTION_NOT_RECAPTURED`.
 
 No source package files, live Production files, redirects, canonical settings, sitemap/robots on the host, Search Console, issue status or Team Board state were changed by this audit. No Team Board comment was posted.
+
+
+## Owner disposition reconciliation and independent static verification — 2026-12-29
+
+This addendum supersedes only the open-decision wording in Sections 4–5 and 8 above; the original source-audit findings and their historical context are retained.
+
+### Owner decisions now recorded
+- The additional English insight URL is explicitly accepted in the Raj Industrial sitemap scope and remains in the 74-URL candidate. It is not a new row in the approved 73-page A2 canonical cohort.
+- The owner confirms that both stylesheet dependencies absent from the archived source package are present on hosting and that the deployed site renders correctly. This remains owner-reported evidence; no CSS patch is indicated.
+- PWA scope is explicitly `PWA_NOT_REQUIRED`; no manifest modification or installability work is required.
+- The owner confirms that host-root `sitemap.xml` and `robots.txt` are located at the hosting document root and open successfully. Their raw live response bodies and headers were not independently captured in the available evidence.
+- The ten Same-host pairs have owner dispositions `KEEP_AS_IS / SELF_CANONICAL_CONFIRMED`; the exact hrefs were visually checked by the owner but are not separately archived. No additional owner decision or canonical patch is required.
+
+### Independent static QA of the prepared candidate
+The local-only candidate `A2-SITEMAP-CANDIDATE-LOCAL-2026-12-21.xml` was re-read and checked against the current source tree on 2026-12-29:
+- 74 `loc` entries; 74 unique.
+- 222 alternate links: 74 `fa`, 74 `en`, and 74 `x-default`.
+- 74 unique alternate targets; no duplicate `loc` or alternate target.
+- All 74 `loc` URLs and all 222 alternate `href` targets map to HTML files in the current source tree (0 missing).
+- All `loc` URLs use `rajtm.ir`; all `lastmod` values remain `2026-11-12` and were not refreshed or fabricated.
+- This is a repository/source mapping check only. The candidate is not deployed; no live sitemap/robots body, HTTP header, Search Console state, or indexation outcome is inferred.
+
+### Current A2 disposition
+`73/73` approved source canonical mappings remain matched. The English URL scope, stylesheet hosting presence, PWA requirement, and host-root file placement have owner dispositions and must not be re-asked as open decisions. Remaining evidence limitations are independent Production recapture of the 73-page cohort and independent raw-body/header capture of the live root sitemap and robots responses, if required for final acceptance. No source, hosting, Production, Search Console, Issue, or Board change was made by this addendum.
