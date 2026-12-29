@@ -187,3 +187,23 @@ C5 package مورخ ۲۸ دسامبر از نظر ساختار و status matrix 
 پس از این اجرای گروه اول، تنها ورودی‌های لازم از مالک/مدیریت در Backlog گروه دوم آمده‌اند. نزدیک‌ترین Gate فنی، چهار تست C2 است. فایل Handoff ترتیب اجرا و محل ثبت شواهد را مشخص می‌کند.
 
 **Task 15 همچنان OPEN / IN PROGRESS است.**
+
+
+## 7. Commit index for this execution
+
+The following commits are in the main-branch history for this documentation sequence:
+
+| Change | Commit |
+|---|---|
+| Findings Register RI7-158–RI7-161 reconciliation | d8b8793b9aa9fff1d29f2973f9ce642372ee3242 |
+| A2 owner disposition/static QA addendum | f340957ff318b900e1c737cb146b8ee5d6f045b4 |
+| C1 H1 Change-Control addendum | 3255d9ed7fdfb2a9605fe30f60ed897766039a4c |
+| Backlog reconciliation and G1 result summary | 48734dadb8aec436e983890b6287bf6a1d4919ec |
+| Backlog ordering-table correction | eed5d639c2ce8cd5ba4fd8b91848dbe8bcdde6b3 |
+| Independent review report creation | 6e3663e78e8da6fa3357aec6408c56908d627fde |
+| Owner test handoff creation | b8a0ecec9c7a67e897564b49c64909b911a911dc |
+| Task 15 README status update | 923e38ca25b182b059ae4170b279656c06b8a170 |
+| Evidence Index update | dda6841016b7b3f285b9005851398fc62bed652f |
+| Execution Log entry and title | 0f51da6a7f0d7544d0fcc91bef3759399e1f6b3b |
+
+The repository main branch was verified after the first documentation sequence at `eed5d639c2ce8cd5ba4fd8b91848dbe8bcdde6b3`; later commits in this table extend that history. No force-push or branch rewrite was used.
