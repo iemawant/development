@@ -1,5 +1,17 @@
 # Evidence Index — Task 15
 
+## Independent Group 1 review — 2026-12-29
+
+- [Group 1 Independent Review](GROUP1-INDEPENDENT-REVIEW-2026-12-29.md): records G1-01 through G1-10, Findings Register structural QA, A2 matrix QA, Sitemap candidate source mapping, C1/C2/C5 status reconciliation, Git provenance, and explicit non-actions.
+- [C2 Owner Test Handoff](C2-OWNER-TEST-HANDOFF-2026-12-29.md): one consolidated execution sequence for the four remaining C2 gates, conditional A2 live captures and C1 evidence if requested.
+- [Findings Register](../FINDINGS_REGISTER.csv): RI7-158 to RI7-161 reconciled with the 21-Dec Owner Disposition. The file retains 162 rows and 16 columns.
+- [A2 Updated Source Audit](A2-SOURCE-AUDIT-2026-12-21-UPDATED.md): 29-Dec addendum records owner decisions and static QA of the 74-URL candidate. No Production capture or deployment is claimed.
+- [H1 Change-Control Record](H1-CHANGE-CONTROL-RECORD-2026-12-21.md): 29-Dec addendum reconciles owner-reported management acceptance and retains DOM/rollback limitations.
+- [Remaining-work backlog](../AAA-leftover-29-DEC/جمع‌بندی%20اولویت%20باقی‌مانده.md): G1 execution results and corrected Group 2 owner gates.
+
+**Boundary:** this is a repository-only review. No Production/Preview site files, hosting settings, Search Console, Issue state or Team Board state were changed; no comment was posted.
+
+
 ## A2 updated source audit — 2026-12-21
 
 | ID | موضوع | منبع | وضعیت | محدودیت |
