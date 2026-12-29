@@ -1,3 +1,5 @@
+# Task 15 — Execution Log
+
 ## 2026-12-13 — A1 reconciliation against final owner-provided capture
 
 - سند اجرایی `planing/eslahi.md` بخش A1، Activity 3، به‌همراه Issue #15، گزارش Activity 3، Findings Register، Execution Log و Captureهای قبلی دوباره خوانده شد.
