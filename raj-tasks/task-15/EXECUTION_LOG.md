@@ -312,3 +312,15 @@
 - Relevant commits created in this sequence: Findings Register d8b8793b9aa9fff1d29f2973f9ce642372ee3242; A2 addendum f340957ff318b900e1c737cb146b8ee5d6f045b4; C1 addendum 3255d9ed7fdfb2a9605fe30f60ed897766039a4c; backlog 48734dadb8aec436e983890b6287bf6a1d4919ec; review report 6e3663e78e8da6fa3357aec6408c56908d627fde; owner handoff b8a0ecec9c7a67e897564b49c64909b911a911dc.
 - No Production/Preview site file, hosting setting, DNS, Apache/Nginx, Search Console, Issue state or Team Board state was changed. No Issue or Team Board comment was posted. No Group 2 owner test is claimed as executed.
 
+
+
+## 2026-12-29 — G2-06 CRM database table existence confirmed by owner
+
+- Owner supplied a screenshot of database `rajtmir_rajcrm`; the visible table tree contains all four expected CRM tables: `leads`, `activities`, `followups`, and `project_status_history`.
+- Classified the narrow table-existence check as `OWNER-VERIFIED / PASS (VISUAL EVIDENCE)`.
+- Reconciled the apparent schema mismatch: `arshia/database/schema.sql` defines the separate Arshia work-management schema and is not the CRM schema. The CRM README/configuration separately identify the four pre-existing CRM tables and database `rajtmir_rajcrm`.
+- Evidence: [CRM-DATABASE-TABLES-OWNER-VERIFICATION-2026-12-29.md](AAA-leftover-29-DEC/CRM-DATABASE-TABLES-OWNER-VERIFICATION-2026-12-29.md).
+- G2-06 remains OPEN for PHP/database connectivity, column/index compatibility, required dependency review, PHP lint and controlled API/integration behavior. None of these are inferred from table visibility.
+- Explicitly retired repetitive database-discovery/table-existence scripts from the next-step queue; do not rerun without contradictory evidence.
+- No database connection, SQL, migration, import, truncate, schema edit, application/Preview/Production change, Board/Issue comment or status transition was performed.
+- Documentation commits: evidence report `8f7d20042bb9f43e6f66257d00da447568e41e63`; G2-06 backlog update `da686c7a77012905319c100352e64553ab2557b0`.
