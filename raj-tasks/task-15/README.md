@@ -1,5 +1,23 @@
 # Task 15 — ممیزی فنی سایت با گزارش RAJ Intelligence 7.0
 
+## Current status — independent Group 1 review, 2026-12-29
+
+**Current Task 15 state:** OPEN / IN PROGRESS — not accepted or closed.  
+**Latest independent repository review:** [Group 1 Independent Review](evidence/GROUP1-INDEPENDENT-REVIEW-2026-12-29.md).  
+**Owner test handoff:** [C2 Owner Test Handoff](evidence/C2-OWNER-TEST-HANDOFF-2026-12-29.md).  
+**Updated remaining-work backlog:** [AAA-leftover-29-DEC](AAA-leftover-29-DEC/جمع‌بندی%20اولویت%20باقی‌مانده.md).
+
+- Group 1 (G1-01 to G1-10) repository review, static QA, reconciliation and documentation has been performed.
+- Findings Register contains 162 data rows and 16 consistent columns; RI7-158 through RI7-161 were reconciled with the 21-Dec owner dispositions.
+- A2 matrix contains 93 reconciled rows: 73 Raj Industrial, 19 Same-host and one Cross-subdomain. The 74-URL Sitemap candidate passed static source mapping checks (74 unique loc, 222 hreflang, no missing source HTML mappings); it remains local-only.
+- Owner decisions already recorded for the extra English URL, host-level CSS, PWA scope, root sitemap/robots placement, ten Same-host pairs and C1 acceptance are not being re-requested. Evidence limitations remain clearly labeled.
+- C2 remains OPEN/PARTIAL. Six owner-run mobile checks are limited evidence only; Blog regression, Toolbar keyboard/focus, Blog LCP and Tala CLS gates remain open. The 28-Dec 503 was not reproduced in final triage and its historical cause is unconfirmed.
+- C1 remains owner-reported management acceptance; browser DOM is not independently verified and Production rollback is not ready without the exact pre-change backup.
+- No Production/Preview source files, hosting settings, Search Console, Issue state or Team Board state were changed by this review. No Issue or Team Board comment was posted.
+
+This dated status supersedes older summary wording below where it conflicts with the later Owner Disposition and C5 records. Historical execution notes are retained.
+
+
 ## A2 updated source audit — 2026-12-21
 
 سورس جاری Raj Industrial در commit `450eb85c691f6490627cc87a8979e5a7225d7813` بررسی شد. ۷۳/۷۳ Canonical صفحه A2 با self-canonical مصوب منطبق‌اند؛ گزارش قبلی بر مبنای سورس قدیمی superseded است. موارد باز انتشار در [گزارش A2 جدید](evidence/A2-SOURCE-AUDIT-2026-12-21-UPDATED.md) و [موجودی سورس](evidence/A2-SOURCE-PACKAGE-INVENTORY-2026-12-21.csv) ثبت شده‌اند. هیچ Production change یا Team Board comment انجام نشده است.
@@ -9,7 +27,7 @@
 **وابستگی زیرساخت:** [#12](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/12)  
 **تصمیم/پذیرش زیرساخت:** [#13](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/13)  
 **ارتباط وبلاگ:** [#10](https://github.com/arshiayazdani2020-cmd/raj-web-ops/issues/10)  
-**آخرین بررسی:** 2026-12-21
+**آخرین بررسی:** 2026-12-29
 
 ## گزارش موجود
 
