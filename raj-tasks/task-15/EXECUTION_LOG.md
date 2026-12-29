@@ -1,5 +1,3 @@
-undefined
-
 ## 2026-12-13 — A1 reconciliation against final owner-provided capture
 
 - سند اجرایی `planing/eslahi.md` بخش A1، Activity 3، به‌همراه Issue #15، گزارش Activity 3، Findings Register، Execution Log و Captureهای قبلی دوباره خوانده شد.
@@ -295,3 +293,20 @@ undefined
 - **Not executed here:** the Windows XAMPP files and Chrome browser are not accessible from this execution environment. No claim is made that local files were patched, PHP was rerun, browser tests passed, or performance traces were captured.
 - No Source/Preview/Production file, Apache/Hosts setting, deployment, rollback, Issue state, Project Board state or Team Board comment was changed. C2 remains OPEN pending owner-machine execution and browser evidence.
 - Report: [Task15-C2-Execution-Review-and-Local-Patch-2026-12-25.md](01-24-DEC/Task15-C2-Execution-Review-and-Local-Patch-2026-12-25.md); script: [Task15-C2-Apply-Blog-LocalParityPatch.ps1](scripts/Task15-C2-Apply-Blog-LocalParityPatch.ps1).
+
+
+## 2026-12-29 — Group 1 independent review and reconciliation
+
+- Executed G1-01 through G1-10 as repository-only review, data QA, evidence reconciliation, backlog correction and test handoff preparation.
+- Read Task 15 README, AUDIT_WORKPLAN, Execution Log, Evidence Index, Findings Register, A2 decision matrix and source audit, Sitemap candidate/review, Owner Disposition, C1 H1 Change-Control Record, C2 owner-run evidence, C5 final readiness report and T-SEO Crosswalk.
+- Findings Register QA: 162 data rows, 16 columns; all rows have consistent width; no blank IDs, duplicate IDs or missing required fields; RI7-001 through RI7-161 are continuous and T-SEO-008 is the one additional row.
+- Reconciled RI7-158 through RI7-161 with Owner Disposition: extra English URL accepted in scope; CSS dependencies owner-confirmed present on hosting; PWA_NOT_REQUIRED; two tested nested 404 routes return HTTP 404 with the expected shared error body. Broader route-matrix coverage remains optional/pending if acceptance requires it.
+- A2 matrix QA: 93 rows / 22 columns; 73 Raj Industrial rows (RI7-044–RI7-116, continuous), 19 Same-host and one Cross-subdomain; no duplicate IDs/source URLs and no blank evidence, owner-decision or next-action fields.
+- Sitemap candidate static QA: 74 unique loc entries, 222 hreflang links (74 each fa/en/x-default), all loc/href targets map to source HTML, no duplicate targets, and all lastmod values remain 2026-11-12. Candidate remains local-only; live root sitemap/robots bodies and headers were not independently captured.
+- C2 review: 24-Dec retest remains historical pre-patch (32 PASS / 1 FAIL / 3 INFO / 4 MANUAL_REQUIRED); 25-Dec PHP lint 2/2 and local byte parity are owner-run PASS; 28-Dec six mobile manual checks are limited PASS; four C2 acceptance gates remain OPEN. The 503 was not reproduced in final triage and root cause remains unconfirmed.
+- C1 review: 18/18 source H1 and 18/18 non-H1 hash evidence retained; DOM capture failed to provide parseable HTML; owner reports management acceptance; exact pre-change Production backup/rollback readiness remains unverified.
+- C5 remains DOCUMENTATION_PACKAGE_PREPARED_WITH_C2_ACCEPTANCE_GATES_OPEN; Task 15 remains OPEN / NOT COMPLETE.
+- Updated FINDINGS_REGISTER.csv, A2-SOURCE-AUDIT-2026-12-21-UPDATED.md, H1-CHANGE-CONTROL-RECORD-2026-12-21.md and the 29-Dec remaining-work backlog. Created GROUP1-INDEPENDENT-REVIEW-2026-12-29.md and C2-OWNER-TEST-HANDOFF-2026-12-29.md. Updated README and Evidence Index.
+- Relevant commits created in this sequence: Findings Register d8b8793b9aa9fff1d29f2973f9ce642372ee3242; A2 addendum f340957ff318b900e1c737cb146b8ee5d6f045b4; C1 addendum 3255d9ed7fdfb2a9605fe30f60ed897766039a4c; backlog 48734dadb8aec436e983890b6287bf6a1d4919ec; review report 6e3663e78e8da6fa3357aec6408c56908d627fde; owner handoff b8a0ecec9c7a67e897564b49c64909b911a911dc.
+- No Production/Preview site file, hosting setting, DNS, Apache/Nginx, Search Console, Issue state or Team Board state was changed. No Issue or Team Board comment was posted. No Group 2 owner test is claimed as executed.
+
