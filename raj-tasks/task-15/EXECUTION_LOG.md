@@ -348,3 +348,15 @@
 - Next bounded owner action: one read-only Source/Preview relative-path, size and SHA-256 comparison, plus safe resolution of the configured `RAJ_CONFIG_FILE` target. No copying, installer execution, DB connection or configuration changes.
 - No source/Preview/Production file, database, hosting setting, Apache/Hosts setting, Issue state or Team Board state was changed. No Board/Issue comment was posted.
 - Documentation commits: dependency report `49596c5b4108abf297406fef136bf7236bed00f3`; backlog update `7cce92b1e75a9715e9ece60d7873dfcf3129aa4b`.
+
+
+## 2026-12-29 — G2-06 Source / Preview comparison
+
+- Read-only SHA-256 comparison of `D:\سورس سایت راژ\public_html\raj-chatbot` (Source) and `C:\xampp\htdocs\rajtm-local\raj-chatbot` (Preview): Source 19 files; Preview 11; 8 missing; 0 extra; 0 differing hashes among the 11 common files.
+- The common 11-file subset is byte-identical by SHA-256.
+- Missing files: `.htaccess.bak`, `config.php`, `index.html`, `install.php`, `logs\.htaccess`, one historical chatbot log and two rate-limit JSON state files.
+- Initial disposition: do not copy the backup, historical log, or rate-limit state files. Do not execute the installer. Inspect config/index/installer and logs protection before deciding whether any app/runtime-safe Preview artifact is needed.
+- Static scan found only the guarded read of `$GLOBALS['RAJ_CONFIG_FILE']` in `engine.php`; no assignment was found in scanned PHP files. Runtime injection remains possible and unverified.
+- Report: `AAA-leftover-29-DEC/G2-06-CHATBOT-SOURCE-PREVIEW-AUDIT-2026-12-29.md` (commit 22271db7c13289b30d1bcf0b4f4341834255496f).
+- Next bounded step: one read-only safe inspection of config structure (redacted), index asset/link targets, installer behavior by static review only, and logs-directory protection.
+- No copying, installer execution, database connection/import, Production or hosting change, Issue/Board state change, or Team Board comment.
