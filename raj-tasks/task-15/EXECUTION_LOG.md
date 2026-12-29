@@ -324,3 +324,14 @@
 - Explicitly retired repetitive database-discovery/table-existence scripts from the next-step queue; do not rerun without contradictory evidence.
 - No database connection, SQL, migration, import, truncate, schema edit, application/Preview/Production change, Board/Issue comment or status transition was performed.
 - Documentation commits: evidence report `8f7d20042bb9f43e6f66257d00da447568e41e63`; G2-06 backlog update `da686c7a77012905319c100352e64553ab2557b0`.
+
+
+## 2026-12-29 — G2-06 PHP syntax validation
+
+- Owner supplied `php -l` output for 25 source files: 14 in `raj-lead-tracker` and 11 in `raj-chatbot`; all 25 reported `No syntax errors detected`.
+- Recorded PHP syntax sub-check as `PASS (OWNER-RUN CLI EVIDENCE, 25/25)`.
+- Runtime behavior, production-version compatibility, DB connectivity/schema compatibility, API security controls and end-to-end integration remain unverified.
+- Evidence: [G2-06-PHP-LINT-RESULT-2026-12-29.md](AAA-leftover-29-DEC/G2-06-PHP-LINT-RESULT-2026-12-29.md).
+- No repeat lint run is queued unless source changes or a concrete compatibility issue arises.
+- No database connection, SQL, migration, import, truncate, source/config change, deployment, or Board/Issue comment was performed.
+- Documentation commits: lint report `b7dbc4de4ac3d3aff245240db16c2c1dd2d50d5a`; backlog update `65e2a28257f84e8993f1ae235ccc4f61963491c3`.
